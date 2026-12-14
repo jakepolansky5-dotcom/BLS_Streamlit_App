@@ -4,6 +4,20 @@ A simple static site that shows K-12 students the top projected jobs in Louisian
 
 Open `index.html` in a browser. No server or build step is needed to view it.
 
+## Putting it on a website
+
+`dist/la-top-jobs.html` is the whole site in one file (data and logo built in). Rebuild it with
+`python top_jobs/make_single_file.py` after `build_data.py` or any edit.
+
+- **Its own page:** upload `la-top-jobs.html` to your web server (e.g. as `/top-jobs/index.html`) and link to it.
+- **Inside an existing page:** upload it, then embed it where it should appear:
+  `<iframe src="/top-jobs/index.html" title="LA Top Jobs" style="display:block;width:100%;height:85vh;border:0"></iframe>`
+  The page scrolls inside the frame; category buttons and links work there.
+- **CMS (WordPress, Drupal, etc.):** most strip `<script>` from pasted HTML, so upload the file (or ask whoever runs
+  the site to) and use the iframe, rather than pasting the code into a page body.
+
+It needs internet access for fonts (Google Fonts); everything else is in the file.
+
 ## Publishing on Streamlit Community Cloud
 
 `top_jobs_app.py` (repo root) serves this page full-screen as its own Streamlit app, separate from the

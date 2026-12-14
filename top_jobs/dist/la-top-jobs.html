@@ -1,0 +1,3116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LA Top Jobs</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap">
+<style>
+/* Layout: one long page; each focus area = big numbered marker + summary list + a job-by-row grid (columns = jobs, rows = what / video / training), collapsing to one card per job on phones. */
+/* Louisiana Works brand: navy, green, gold, coral, gray. One light theme, as in the brand guide. */
+:root {
+  --navy: #04345c;
+  --green: #0c9162;
+  --gold: #ffc107;
+  --coral: #ff6f61;
+  --gray: #d3d3d3;
+
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --tint: #f3f6f9;        /* pale navy wash for alternating sections */
+  --ink: var(--navy);
+  --muted: #4a6580;       /* navy-gray for secondary text (6:1 on white) */
+  --line: var(--gray);
+  --brand: var(--navy);
+  --brand-ink: #ffffff;
+  --gold-soft: #fff3cd;
+  --good: var(--green);
+  --on-navy: #ffffff;
+  --on-navy-muted: #c9d6e3;
+
+  /* Brand fonts, each with the alternative from the guide */
+  --font-display: "Noto Serif", "Georgia Pro", Georgia, serif;      /* headings */
+  --font-body: "Nexa", Arial, sans-serif;                            /* running text */
+  --font-ui: "DIN Next", "DIN Next LT Pro", Bahnschrift, "DIN Alternate", Arial, sans-serif; /* labels, numbers, buttons */
+
+  --step--1: 0.875rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3rem;
+  --step-2: 1.75rem;
+  --step-3: clamp(2rem, 1.4rem + 2.6vw, 3.1rem);
+  --radius: 14px;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+[tabindex="-1"]:focus { outline: none; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: var(--step-0); line-height: 1.55;
+}
+.wrap {
+  max-width: 1180px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; text-wrap: balance; margin: 0; }
+a { color: var(--brand); }
+a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+
+/* utility face: labels, numbers, buttons */
+.eyebrow, .glance th, .glance .pay, .demand, .demand-sub, .chip, .near-toggle, .toggle, .control-label, .clist-head,
+.opn, .pay2, .school, .cell-label, .count, .train-where, .training .kind, .more, .jump a, .parish-pick, .video .cap, .more-vids, .spot, .paym {
+  font-family: var(--font-ui);
+}
+
+/* ---------- header ---------- */
+.hero { padding-block: 2.5rem 2rem; border-bottom: 5px solid var(--green); background: var(--surface); }
+.brand-logo { display: block; height: 64px; width: auto; max-width: 100%; }
+.hero .wrap { display: grid; gap: 1.25rem; }
+.eyebrow { justify-self: start; font-size: var(--step--1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--on-navy); background: var(--navy); padding: .4rem .8rem; margin: 0; }
+.hero h1 { font-size: var(--step-3); font-weight: 800; }
+.hero h1 span { color: var(--green); }
+.hero p.lead { max-width: 62ch; margin: 0; font-size: var(--step-1); line-height: 1.45; }
+.jump { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .5rem; padding: 0; list-style: none; }
+.jump a {
+  display: inline-flex; align-items: center; gap: .55rem; padding: .45rem .9rem .45rem .45rem;
+  border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--ink);
+  background: var(--bg); font-weight: 700;
+}
+.jump a:hover { border-color: var(--brand); }
+.jump .dot {
+  display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 50%;
+  background: var(--brand); color: var(--brand-ink); font-family: var(--font-display); font-weight: 800;
+}
+.jump .soon { color: var(--muted); font-weight: 400; }
+.jump .soon .dot { background: transparent; color: var(--muted); border: 2px dashed var(--line); }
+
+/* ---------- sector ---------- */
+.sector { padding-block: 3rem; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+#sectors > .sector:nth-child(even) { background: var(--tint); }
+.sector-head { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.75rem; }
+.big-num {
+  flex: none; display: grid; place-items: center; width: 5.5rem; height: 5.5rem; border-radius: 50%;
+  background: var(--brand); color: var(--brand-ink); font-family: var(--font-display); font-weight: 800;
+  font-size: 3rem; box-shadow: 0 0 0 5px var(--bg), 0 0 0 9px var(--gold); margin-left: 9px;
+}
+#sectors > .sector:nth-child(even) .big-num { box-shadow: 0 0 0 5px var(--tint), 0 0 0 9px var(--gold); }
+.sector-head h2 { font-size: var(--step-2); font-weight: 800; }
+.sector-head p { margin: .3rem 0 0; color: var(--muted); max-width: 60ch; }
+
+/* summary list: the "at a glance" rows from the mockup */
+.glance { width: 100%; border-collapse: collapse; margin-bottom: 2.25rem; font-variant-numeric: tabular-nums; }
+.glance-scroll { overflow-x: auto; }
+.glance th { text-align: left; font-size: var(--step--1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 0 1rem .5rem 0; border-bottom: 3px solid var(--green); }
+.glance td { padding: .85rem 1rem .85rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.glance td.jobname { font-weight: 700; font-size: var(--step-1); font-family: var(--font-display); white-space: nowrap; }
+.glance .pay { font-weight: 700; font-size: var(--step-1); white-space: nowrap; }
+.glance .pay small { display: block; font-weight: 400; font-size: var(--step--1); color: var(--muted); }
+
+.demand { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; white-space: nowrap; }
+.bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 18px; }
+.bars i { display: block; width: 6px; border-radius: 2px; background: var(--line); }
+.bars i:nth-child(1) { height: 8px; } .bars i:nth-child(2) { height: 13px; } .bars i:nth-child(3) { height: 18px; }
+.bars i.on { background: var(--good); }
+.demand-sub { display: block; font-size: var(--step--1); color: var(--muted); font-weight: 400; margin-top: .15rem; }
+.chip { display: inline-block; margin-top: .35rem; padding: .12rem .6rem; border-radius: 999px; background: var(--coral); color: var(--navy); font-size: var(--step--1); font-weight: 700; }
+
+/* job grid: label column + one column per job, rows aligned with subgrid */
+.track { display: grid; gap: 0 1.1rem; grid-template-rows: repeat(4, auto); }
+.row-labels, .job { display: grid; grid-row: 1 / span 4; grid-template-rows: subgrid; }
+.row-labels { grid-column: 1; }
+.job { grid-column: var(--col); }
+.cell.spacer, .row-label.spacer { padding: 0; border: 0; }
+
+/* "Find training near me": a full-width row under the videos */
+.near { grid-row: 3; grid-column: 1 / -1; position: relative; z-index: 1; display: grid; gap: .8rem; justify-items: start; padding-block: 1rem; border-top: 1px solid var(--line); }
+.near-toggle {
+  display: inline-flex; align-items: center; gap: .5rem; font: inherit; font-weight: 700; font-size: var(--step--1); cursor: pointer;
+  padding: .45rem .95rem .45rem .7rem; border-radius: 999px; border: 2px solid var(--brand); background: var(--surface); color: var(--brand);
+}
+.near-toggle:hover { background: var(--tint); }
+.near-toggle svg { width: 1.05rem; height: 1.05rem; flex: none; }
+.near-toggle .chev { transition: transform .15s ease; }
+.near-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .near-toggle .chev { transition: none; } }
+.near-panel { display: grid; gap: .7rem; width: 100%; padding: .9rem 1rem; background: var(--surface); border-radius: 12px; border: 1px solid var(--line); }
+.near-q { margin: 0; font-weight: 700; }
+.chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.parish-pick { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; font-size: var(--step--1); color: var(--muted); }
+.parish-pick select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .5rem; max-width: 100%; }
+.near-parishes { margin: 0; font-size: var(--step--1); color: var(--muted); max-width: 90ch; }
+.near-hint { margin: 0; font-size: .95rem; color: var(--muted); }
+.train-where { margin: 0 0 .4rem; font-size: var(--step--1); font-weight: 700; color: var(--muted); }
+.training .ask { margin: .55rem 0 0; font-size: var(--step--1); color: var(--muted); }
+.training .ask b { color: var(--ink); }
+.training .kind { display: block; font-size: .75rem; color: var(--muted); }
+.row-label { font-family: var(--font-display); font-weight: 600; font-size: var(--step-1); line-height: 1.15; padding-block: 1rem; border-top: 1px solid var(--line); }
+.cell { padding-block: 1rem; border-top: 1px solid var(--line); min-width: 0; }
+.cell-label { display: none; }
+.what b { font-family: var(--font-display); font-size: var(--step-1); display: block; margin-bottom: .2rem; }
+.what p { margin: 0; font-size: .97rem; }
+
+.video {
+  display: grid; gap: .5rem; text-decoration: none; color: var(--ink);
+}
+.video .thumb {
+  position: relative; aspect-ratio: 16 / 9; max-width: 100%; border-radius: var(--radius); overflow: hidden;
+  background:
+    repeating-linear-gradient(135deg, transparent 0 14px, rgba(255,255,255,.07) 14px 28px),
+    linear-gradient(160deg, #0b4d85, var(--navy));
+  display: grid; place-items: center;
+}
+.video .thumb .play {
+  width: 3.2rem; height: 3.2rem; border-radius: 50%; background: var(--gold); display: grid; place-items: center;
+  transition: transform .15s ease;
+}
+.video .thumb .play::after { content: ""; margin-left: 4px; border-style: solid; border-width: 9px 0 9px 14px; border-color: transparent transparent transparent var(--navy); }
+.video .thumb .tag { position: absolute; left: .6rem; bottom: .5rem; color: var(--on-navy); font-family: var(--font-ui); font-size: var(--step--1); font-weight: 700; }
+.video:hover .play { transform: scale(1.08); }
+@media (prefers-reduced-motion: reduce) { .video .thumb .play { transition: none; } }
+.video .cap { font-size: var(--step--1); color: var(--muted); }
+.video .cap b { color: var(--ink); font-weight: 600; }
+.more-vids { margin: .45rem 0 0; font-size: .8rem; color: var(--muted); }
+
+.training ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .35rem; font-size: .97rem; }
+
+/* coming-soon sectors */
+.soon-card { display: flex; align-items: center; gap: 1.25rem; padding-block: 1.5rem; border-bottom: 1px solid var(--line); color: var(--muted); }
+.soon-card .big-num { width: 3.6rem; height: 3.6rem; font-size: 1.8rem; background: transparent; color: var(--muted); border: 3px dashed var(--line); box-shadow: none; }
+.soon-card h2 { font-size: var(--step-1); color: var(--muted); }
+
+/* ---------- browse all careers ---------- */
+.browse { padding-block: 3rem; background: var(--tint); scroll-margin-top: 1rem; }
+.browse-head { display: grid; gap: .6rem; margin-bottom: 1.5rem; }
+.browse-head h2 { font-size: var(--step-2); font-weight: 800; }
+.browse-head p { margin: 0; color: var(--muted); max-width: 62ch; }
+.groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; align-items: start; }
+.group { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.25rem 1rem; min-width: 0; }
+.group.open { grid-column: 1 / -1; }
+.group-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.group h3 { font-size: var(--step-1); font-weight: 800; }
+.group .count { color: var(--muted); font-size: var(--step--1); }
+
+.controls { display: grid; gap: .7rem; margin-top: .9rem; padding: .8rem .9rem; background: var(--tint); border-radius: 10px; }
+.control { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .5rem; }
+.control-label { font-size: var(--step--1); font-weight: 700; color: var(--muted); min-width: 8.5rem; }
+.toggle {
+  font: inherit; font-size: var(--step--1); font-weight: 700; cursor: pointer;
+  padding: .35rem .8rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+}
+.toggle:hover { border-color: var(--brand); }
+.toggle[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+
+.clist { list-style: none; margin: .6rem 0 0; padding: 0; }
+.sub-h { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; margin: 1.2rem 0 .1rem; color: var(--green); }
+.crow { display: grid; grid-template-columns: minmax(0, 1fr) 8.5rem 4.5rem; gap: .25rem 1rem; align-items: center; padding-block: .65rem; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.crow .nm { font-weight: 700; line-height: 1.3; min-width: 0; }
+.crow .meta { display: flex; flex-wrap: wrap; gap: .35rem .5rem; align-items: center; margin-top: .25rem; font-weight: 400; }
+.school { font-size: .8rem; padding: .05rem .5rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.spot { font-size: .8rem; font-weight: 700; }
+.opn { font-size: var(--step--1); }
+.opn b { font-size: var(--step-0); }
+.meter { display: block; height: 6px; border-radius: 3px; background: var(--line); margin-top: .3rem; overflow: hidden; }
+.meter i { display: block; height: 100%; background: var(--good); border-radius: 3px; }
+.pay2 { text-align: right; font-weight: 700; }
+.pay2 small { display: block; font-weight: 400; font-size: .75rem; color: var(--muted); }
+.clist-head { display: grid; grid-template-columns: minmax(0, 1fr) 8.5rem 4.5rem; gap: 1rem; margin-top: .9rem; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.clist-head span:last-child { text-align: right; }
+.empty { padding: 1rem 0; color: var(--muted); border-top: 1px solid var(--line); margin: 0; }
+.more {
+  margin-top: .6rem; font: inherit; font-weight: 700; cursor: pointer; color: var(--brand);
+  background: none; border: 0; padding: .4rem 0; text-decoration: underline; text-underline-offset: 3px;
+}
+
+@media (max-width: 860px) {
+  .groups { grid-template-columns: minmax(0, 1fr); }
+  .control-label { min-width: 0; width: 100%; }
+}
+@media (max-width: 480px) {
+  .crow, .clist-head { grid-template-columns: minmax(0, 1fr) 6.5rem; }
+  .crow .pay2, .clist-head span:last-child { display: none; }
+  .crow .meta .paym { display: inline; }
+}
+.paym { display: none; font-size: .8rem; font-weight: 700; }
+
+footer { padding-block: 2.5rem 3rem; background: var(--navy); color: var(--on-navy-muted); font-size: var(--step--1); border-top: 5px solid var(--gold); }
+footer a { color: var(--on-navy); }
+footer strong { color: var(--on-navy); }
+footer .wrap { display: grid; gap: .6rem; max-width: 1180px; }
+footer p { margin: 0; max-width: 85ch; }
+.demo-note { background: var(--gold-soft); color: var(--navy) !important; border-radius: 10px; padding: .7rem .9rem; }
+.demo-note strong { color: var(--navy); }
+
+/* phones and small tablets: one card per job */
+@media (max-width: 860px) {
+  .track { display: grid; grid-template-columns: 1fr !important; gap: 1rem; }
+  .row-labels { display: none; }
+  .job { grid-row: auto; display: grid; grid-template-rows: none; gap: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .25rem 1rem; }
+  .cell.spacer { display: none; }
+  .job { grid-column: auto; }
+  .near { grid-row: auto; order: -1; border-top: 0; padding-block: 0 .25rem; }
+  .cell:first-child { border-top: 0; }
+  .cell-label { display: block; font-size: var(--step--1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: .4rem; }
+  .video { grid-template-columns: 9rem 1fr; align-items: center; }
+  .big-num { width: 4.2rem; height: 4.2rem; font-size: 2.2rem; }
+  .glance th.how, .glance td.how { display: none; }
+}
+@media (max-width: 600px) {
+  .glance thead { display: none; }
+  .glance, .glance tbody { display: block; }
+  .glance tr { display: grid; grid-template-columns: auto 1fr; gap: .35rem 1.25rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
+  .glance td { border: 0; padding: 0; }
+  .glance td.jobname { grid-column: 1 / -1; white-space: normal; }
+  .demand { white-space: normal; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="brand-logo" src="logo.png" alt="Louisiana Works" onerror="this.remove()">
+    <p class="eyebrow">Louisiana · Jobs with a big future</p>
+    <h1>Welcome to <span>LA Top Jobs!</span></h1>
+    <p class="lead">Over the next 10 years, Louisiana will need lots of people in these jobs. They pay well, and you can start training for many of them right after high school. Find one that sounds interesting, watch what the work is really like, and see where you can train near home.</p>
+    <ul class="jump" id="jump" aria-label="Jump to a focus area"></ul>
+  </div>
+</header>
+
+<main>
+  <div id="sectors"></div>
+  <section id="all-careers" class="browse" aria-labelledby="browse-title">
+    <div class="wrap">
+      <div class="browse-head">
+        <p class="eyebrow">Every career group</p>
+        <h2 id="browse-title">Browse all in-demand careers</h2>
+        <p>These are the jobs with the most openings in Louisiana each year. Each group shows its top 5. Open a group to see every career, sort by pay or training time, or pick how much school you want.</p>
+      </div>
+      <div class="groups" id="groups"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" id="sources"></div>
+</footer>
+
+<script>
+// Generated by build_data.py. Edit content.json, then rebuild.
+window.TOP_JOBS = {
+  "sectors": [
+    {
+      "id": "trades",
+      "name": "Skilled Trades",
+      "tagline": "Build it, fix it, power it. Louisiana needs people who can work with their hands.",
+      "status": "live",
+      "jobs": [
+        {
+          "soc": "47-2031",
+          "name": "Carpenter",
+          "plural": "Carpenters",
+          "what": "build and repair homes, businesses, and other buildings using wood and other materials. They make structures safe and sturdy.",
+          "path": "Finish high school, then join a paid apprenticeship. You earn money while you learn.",
+          "path_short": "Paid apprenticeship",
+          "train_at": [
+            "apprenticeship",
+            "college"
+          ],
+          "look_for": "carpentry or construction",
+          "videos": [
+            {
+              "url": "https://www.michiganlearning.org/learning-hub/educational-videos/high-schoolers-learn-carpentry/",
+              "title": "High Schoolers Learn Carpentry",
+              "source": "Michigan Learning Channel"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=47203100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "47-2031"
+          ],
+          "anchor": "job-47-2031",
+          "openings_per_year": 970,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 43730,
+          "pay_typical": 49920,
+          "_lmi": {
+            "titles": [
+              "Carpenters"
+            ],
+            "emp_2024": 12298,
+            "emp_2034": 12974,
+            "growth_pct": 5.5
+          }
+        },
+        {
+          "soc": "51-4121",
+          "name": "Welder",
+          "plural": "Welders",
+          "what": "use heat and special tools to join metal pieces together. They help build and repair machines, pipes, ships, and buildings.",
+          "path": "Take a welding program at a community or technical college. Many take less than a year.",
+          "path_short": "Technical college certificate",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "welding",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/welder-gt9vac/",
+              "title": "A day as a welder",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=51412100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "51-4121"
+          ],
+          "anchor": "job-51-4121",
+          "openings_per_year": 1410,
+          "demand": "Very high demand",
+          "growing_fast": false,
+          "pay_start": 50680,
+          "pay_typical": 62250,
+          "_lmi": {
+            "titles": [
+              "Welders, Cutters, Solderers, and Brazers"
+            ],
+            "emp_2024": 13321,
+            "emp_2034": 14145,
+            "growth_pct": 6.2
+          }
+        },
+        {
+          "soc": "47-2111",
+          "name": "Electrician",
+          "plural": "Electricians",
+          "what": "install and repair the wiring and equipment that bring electricity to homes, schools, and businesses, so the lights stay on safely.",
+          "path": "Finish high school, then join a paid apprenticeship (about 4 years). You earn money while you learn.",
+          "path_short": "Paid apprenticeship",
+          "train_at": [
+            "apprenticeship",
+            "college"
+          ],
+          "look_for": "electrical",
+          "videos": [
+            {
+              "url": "https://www.michiganlearning.org/learning-hub/educational-videos/on-the-job-with-motor-city-electric/",
+              "title": "On the Job with Motor City Electric",
+              "source": "Michigan Learning Channel"
+            },
+            {
+              "url": "https://www.pbs.org/video/electrician-jsjfht/",
+              "title": "A day as an electrician",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=47211100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "47-2111"
+          ],
+          "anchor": "job-47-2111",
+          "openings_per_year": 1200,
+          "demand": "Very high demand",
+          "growing_fast": true,
+          "pay_start": 48910,
+          "pay_typical": 61540,
+          "_lmi": {
+            "titles": [
+              "Electricians"
+            ],
+            "emp_2024": 11917,
+            "emp_2034": 13200,
+            "growth_pct": 10.8
+          }
+        },
+        {
+          "soc": "49-9041",
+          "name": "Industrial Mechanic",
+          "plural": "Industrial Mechanics",
+          "what": "keep the big machines in factories and plants running. They find out what is broken and fix it fast.",
+          "path": "Take an industrial maintenance program at a technical college, then keep learning on the job.",
+          "path_short": "Technical college + on-the-job",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "industrial maintenance",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/millwright-6srsar/",
+              "title": "A day as a millwright",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.pbs.org/video/byyou-education-when-i-grow-i-want-be-maintenance-mechanic/",
+              "title": "When I Grow Up: Maintenance Mechanic",
+              "source": "Valley PBS"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=49904100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "49-9041"
+          ],
+          "anchor": "job-49-9041",
+          "openings_per_year": 620,
+          "demand": "High demand",
+          "growing_fast": true,
+          "pay_start": 47470,
+          "pay_typical": 60260,
+          "_lmi": {
+            "titles": [
+              "Industrial Machinery Mechanics"
+            ],
+            "emp_2024": 6023,
+            "emp_2034": 6914,
+            "growth_pct": 14.8
+          }
+        },
+        {
+          "soc": "47-2152",
+          "name": "Plumber",
+          "plural": "Plumbers",
+          "what": "install and fix the pipes that carry water and gas in homes, businesses, and factories.",
+          "path": "Finish high school, then join a paid apprenticeship. You earn money while you learn.",
+          "path_short": "Paid apprenticeship",
+          "train_at": [
+            "apprenticeship",
+            "college"
+          ],
+          "look_for": "plumbing or pipefitting",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/plumbing-jtjo7j/",
+              "title": "Plumbing",
+              "source": "PBS \u00b7 I Build NH"
+            },
+            {
+              "url": "https://www.pbs.org/video/pipefitter-c0khc0/",
+              "title": "Pipefitter",
+              "source": "PBS \u00b7 WVPB American Graduate"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=47215200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "47-2152"
+          ],
+          "anchor": "job-47-2152",
+          "openings_per_year": 900,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 50750,
+          "pay_typical": 63680,
+          "_lmi": {
+            "titles": [
+              "Plumbers, Pipefitters, and Steamfitters"
+            ],
+            "emp_2024": 10049,
+            "emp_2034": 10679,
+            "growth_pct": 6.3
+          }
+        }
+      ],
+      "group": "Skilled Trades & Related"
+    },
+    {
+      "id": "health",
+      "name": "Healthcare",
+      "tagline": "Help people feel better. Hospitals and clinics across Louisiana are hiring.",
+      "status": "live",
+      "jobs": [
+        {
+          "soc": "29-1141",
+          "name": "Registered Nurse",
+          "plural": "Registered Nurses",
+          "what": "care for patients in hospitals, clinics, and schools. They give medicine, check on patients, and work with doctors.",
+          "path": "Earn a nursing degree (2 or 4 years) and pass the state nursing exam.",
+          "path_short": "Nursing degree (2 or 4 years)",
+          "train_at": [
+            "college",
+            "university"
+          ],
+          "look_for": "nursing (ADN or BSN)",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/nurse-akxggs/",
+              "title": "A day as an ER nurse",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=29114100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "29-1141"
+          ],
+          "anchor": "job-29-1141",
+          "openings_per_year": 2780,
+          "demand": "Very high demand",
+          "growing_fast": false,
+          "pay_start": 69040,
+          "pay_typical": 80230,
+          "_lmi": {
+            "titles": [
+              "Registered Nurses"
+            ],
+            "emp_2024": 49294,
+            "emp_2034": 51930,
+            "growth_pct": 5.3
+          }
+        },
+        {
+          "soc": "29-1171",
+          "name": "Nurse Practitioner",
+          "plural": "Nurse Practitioners",
+          "what": "are nurses with extra training. They can examine patients, figure out what is wrong, and prescribe medicine.",
+          "path": "Become a registered nurse first, then earn a graduate degree in nursing.",
+          "path_short": "Nursing degree + graduate degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "nursing degrees, then graduate nursing",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/healthcare-careers-iws0r7/",
+              "title": "Healthcare Careers",
+              "source": "PBS \u00b7 The Career Center"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=29117100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "29-1171"
+          ],
+          "anchor": "job-29-1171",
+          "openings_per_year": 400,
+          "demand": "High demand",
+          "growing_fast": true,
+          "pay_start": 109850,
+          "pay_typical": 125600,
+          "_lmi": {
+            "titles": [
+              "Nurse Practitioners"
+            ],
+            "emp_2024": 4629,
+            "emp_2034": 6296,
+            "growth_pct": 36.0
+          }
+        },
+        {
+          "soc": "31-1131",
+          "name": "Nursing Assistant",
+          "plural": "Certified Nursing Assistants",
+          "what": "help patients with everyday needs like eating, bathing, and moving around. They are often the first step into a nursing career.",
+          "path": "Finish a short, state-approved training program (a few weeks) and pass a skills test.",
+          "path_short": "Short training program",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "nurse aide (CNA)",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/tech-partnernursing-assistant-0h0nvk/",
+              "title": "A day as a nursing assistant",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.pbs.org/video/personal-care-aide-1q1ftk/",
+              "title": "A CNA in senior care",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=31113100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "31-1131"
+          ],
+          "anchor": "job-31-1131",
+          "openings_per_year": 3010,
+          "demand": "Very high demand",
+          "growing_fast": false,
+          "pay_start": 29070,
+          "pay_typical": 30510,
+          "_lmi": {
+            "titles": [
+              "Nursing Assistants"
+            ],
+            "emp_2024": 21481,
+            "emp_2034": 21813,
+            "growth_pct": 1.5
+          }
+        },
+        {
+          "soc": "31-9092",
+          "name": "Medical Assistant",
+          "plural": "Medical Assistants",
+          "what": "keep doctors' offices running. They check patients in, take vital signs, and help doctors during exams.",
+          "path": "Earn a certificate from a community or technical college. It usually takes about a year.",
+          "path_short": "College certificate (about 1 year)",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "medical assisting",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/medical-assistant-75abhy/",
+              "title": "Medical Assistant",
+              "source": "PBS \u00b7 CareerExploreNW"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=31909200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "31-9092"
+          ],
+          "anchor": "job-31-9092",
+          "openings_per_year": 1910,
+          "demand": "Very high demand",
+          "growing_fast": false,
+          "pay_start": 32020,
+          "pay_typical": 36320,
+          "_lmi": {
+            "titles": [
+              "Medical Assistants"
+            ],
+            "emp_2024": 14368,
+            "emp_2034": 15690,
+            "growth_pct": 9.2
+          }
+        }
+      ],
+      "group": "Healthcare"
+    },
+    {
+      "id": "tech",
+      "group": "Tech & Engineering",
+      "name": "Tech & Engineering",
+      "status": "live",
+      "tagline": "Code it, design it, engineer it. Louisiana needs problem-solvers.",
+      "jobs": [
+        {
+          "soc": "15-1252",
+          "name": "Software Developer",
+          "plural": "Software Developers",
+          "what": "write the code behind apps, websites, and games. They plan how a program should work, then build and test it.",
+          "path": "Earn a 4-year degree in computer science or a related field.",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "computer science",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/software-developer-jigcya/",
+              "title": "A day as a software developer",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=15125200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "15-1252"
+          ],
+          "anchor": "job-15-1252",
+          "openings_per_year": 280,
+          "demand": "In demand",
+          "growing_fast": true,
+          "pay_start": 82930,
+          "pay_typical": 102800,
+          "_lmi": {
+            "titles": [
+              "Software Developers"
+            ],
+            "emp_2024": 3953,
+            "emp_2034": 4706,
+            "growth_pct": 19.0
+          }
+        },
+        {
+          "soc": "15-1232",
+          "name": "Computer Support Specialist",
+          "plural": "Computer Support Specialists",
+          "what": "help people when their computers, phones, or networks stop working. They find the problem and fix it.",
+          "path": "Earn a certificate or 2-year degree in information technology. Industry certifications help you get hired.",
+          "path_short": "Certificate or 2-year degree",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "information technology or networking",
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=15123200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "15-1232"
+          ],
+          "anchor": "job-15-1232",
+          "openings_per_year": 250,
+          "demand": "In demand",
+          "growing_fast": false,
+          "pay_start": 45050,
+          "pay_typical": 52440,
+          "_lmi": {
+            "titles": [
+              "Computer User Support Specialists"
+            ],
+            "emp_2024": 4089,
+            "emp_2034": 4105,
+            "growth_pct": 0.4
+          }
+        },
+        {
+          "soc": "17-2051",
+          "name": "Civil Engineer",
+          "plural": "Civil Engineers",
+          "what": "design roads, bridges, levees, and water systems, and make sure they are built safely.",
+          "path": "Earn a 4-year engineering degree. Many go on to earn a state engineering license.",
+          "path_short": "4-year engineering degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "civil engineering",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/engineer-socjlh/",
+              "title": "A day as an engineer",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.pbs.org/show/great-job/",
+              "title": "Great Job! (features a civil engineer)",
+              "source": "PBS \u00b7 Ideastream"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=17205100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "17-2051"
+          ],
+          "anchor": "job-17-2051",
+          "openings_per_year": 220,
+          "demand": "In demand",
+          "growing_fast": false,
+          "pay_start": 78770,
+          "pay_typical": 105380,
+          "_lmi": {
+            "titles": [
+              "Civil Engineers"
+            ],
+            "emp_2024": 3323,
+            "emp_2034": 3574,
+            "growth_pct": 7.6
+          }
+        },
+        {
+          "soc": "15-1211",
+          "name": "Computer Systems Analyst",
+          "plural": "Computer Systems Analysts",
+          "what": "study how a business uses computers and find ways to make its systems work better.",
+          "path": "Earn a 4-year degree in computer science or information systems.",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "computer information systems",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/systems-analyst-9o632x/",
+              "title": "A day as a systems analyst",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=15121100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "15-1211"
+          ],
+          "anchor": "job-15-1211",
+          "openings_per_year": 170,
+          "demand": "In demand",
+          "growing_fast": false,
+          "pay_start": 78760,
+          "pay_typical": 95660,
+          "_lmi": {
+            "titles": [
+              "Computer Systems Analysts"
+            ],
+            "emp_2024": 2561,
+            "emp_2034": 2768,
+            "growth_pct": 8.1
+          }
+        },
+        {
+          "soc": "19-2041",
+          "name": "Environmental Scientist",
+          "plural": "Environmental Scientists",
+          "what": "protect people and nature. They test air, water, and soil for pollution and find ways to clean it up.",
+          "path": "Earn a 4-year degree in environmental science, biology, or chemistry.",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "environmental science",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/soil-scientist-iwpyk0/",
+              "title": "A day as a soil scientist",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=19204100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "19-2041"
+          ],
+          "anchor": "job-19-2041",
+          "openings_per_year": 150,
+          "demand": "In demand",
+          "growing_fast": false,
+          "pay_start": 58500,
+          "pay_typical": 69820,
+          "_lmi": {
+            "titles": [
+              "Environmental Scientists and Specialists, Including Health"
+            ],
+            "emp_2024": 1664,
+            "emp_2034": 1715,
+            "growth_pct": 3.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "group": "Business",
+      "name": "Business",
+      "status": "live",
+      "tagline": "Every company needs people who can manage money, people, and plans.",
+      "jobs": [
+        {
+          "soc": "13-2011",
+          "name": "Accountant",
+          "plural": "Accountants",
+          "what": "keep track of money for businesses and families. They check records, prepare taxes, and help leaders make smart choices.",
+          "path": "Earn a 4-year degree in accounting. Many become Certified Public Accountants (CPAs).",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "accounting",
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=13201100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "13-2011"
+          ],
+          "anchor": "job-13-2011",
+          "openings_per_year": 1150,
+          "demand": "Very high demand",
+          "growing_fast": false,
+          "pay_start": 59960,
+          "pay_typical": 73810,
+          "_lmi": {
+            "titles": [
+              "Accountants and Auditors"
+            ],
+            "emp_2024": 14375,
+            "emp_2034": 15205,
+            "growth_pct": 5.8
+          }
+        },
+        {
+          "soc": "13-1071, 13-1151",
+          "name": "HR & Training Specialist",
+          "plural": "HR & Training Specialists",
+          "what": "hire new workers, help employees with pay and benefits, and teach training classes.",
+          "path": "Earn a 4-year degree in business, human resources, or a related field.",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "business or human resources",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/7-professions-that-put-people-first-enrgoe/",
+              "title": "Professions That Put People First",
+              "source": "PBS \u00b7 Kansas Cool Careers"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=13107100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "13-1071",
+            "13-1151"
+          ],
+          "anchor": "job-13-1071",
+          "openings_per_year": 840,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 48622,
+          "pay_typical": 60302,
+          "_lmi": {
+            "titles": [
+              "Human Resources Specialists",
+              "Training and Development Specialists"
+            ],
+            "emp_2024": 9538,
+            "emp_2034": 10155,
+            "growth_pct": 6.5
+          }
+        },
+        {
+          "soc": "13-1161, 27-3031",
+          "name": "Marketing Specialist",
+          "plural": "Marketing & PR Specialists",
+          "what": "help companies tell people about their products and share news with the public.",
+          "path": "Earn a 4-year degree in marketing, communications, or business.",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "marketing or communications",
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=13116100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "13-1161",
+            "27-3031"
+          ],
+          "anchor": "job-13-1161",
+          "openings_per_year": 660,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 46462,
+          "pay_typical": 59837,
+          "_lmi": {
+            "titles": [
+              "Market Research Analysts and Marketing Specialists",
+              "Public Relations Specialists"
+            ],
+            "emp_2024": 7221,
+            "emp_2034": 7636,
+            "growth_pct": 5.7
+          }
+        },
+        {
+          "soc": "13-1082",
+          "name": "Project Manager",
+          "plural": "Project Managers",
+          "what": "keep big projects on schedule and on budget, from building a new plant to launching new software.",
+          "path": "Earn a 4-year degree, then build experience leading projects. Certifications can help.",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "business or project management",
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=13108200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "13-1082"
+          ],
+          "anchor": "job-13-1082",
+          "openings_per_year": 590,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 66800,
+          "pay_typical": 84850,
+          "_lmi": {
+            "titles": [
+              "Project Management Specialists"
+            ],
+            "emp_2024": 7554,
+            "emp_2034": 8172,
+            "growth_pct": 8.2
+          }
+        },
+        {
+          "soc": "13-1111",
+          "name": "Management Analyst",
+          "plural": "Management Analysts",
+          "what": "study how a business works and suggest ways to save money and work smarter.",
+          "path": "Earn a 4-year degree in business or a related field.",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "business",
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=13111100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "13-1111"
+          ],
+          "anchor": "job-13-1111",
+          "openings_per_year": 490,
+          "demand": "High demand",
+          "growing_fast": true,
+          "pay_start": 73730,
+          "pay_typical": 95540,
+          "_lmi": {
+            "titles": [
+              "Management Analysts"
+            ],
+            "emp_2024": 5216,
+            "emp_2034": 5777,
+            "growth_pct": 10.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "transportation",
+      "group": "Transportation",
+      "name": "Transportation",
+      "status": "live",
+      "tagline": "Louisiana's highways, rivers, and ports need people to keep goods moving.",
+      "jobs": [
+        {
+          "soc": "53-3032, 53-3033",
+          "name": "Truck Driver",
+          "plural": "Truck Drivers",
+          "what": "deliver goods across town or across the country. Long-haul drivers carry big loads in tractor-trailers.",
+          "path": "Finish high school, then earn a commercial driver's license (CDL) in a training program that takes a few weeks.",
+          "path_short": "CDL training (a few weeks)",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "commercial driving (CDL)",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/truck-driver-dqvmyx/",
+              "title": "A day as a truck driver",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=53303200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "53-3032",
+            "53-3033"
+          ],
+          "anchor": "job-53-3032",
+          "openings_per_year": 5000,
+          "demand": "Very high demand",
+          "growing_fast": false,
+          "pay_start": 39129,
+          "pay_typical": 45500,
+          "_lmi": {
+            "titles": [
+              "Heavy and Tractor-Trailer Truck Drivers",
+              "Light Truck Drivers"
+            ],
+            "emp_2024": 44352,
+            "emp_2034": 48026,
+            "growth_pct": 8.3
+          }
+        },
+        {
+          "soc": "53-5011",
+          "name": "Deckhand",
+          "plural": "Sailors & Deckhands",
+          "what": "work on boats, barges, and ships. They help steer, keep watch, tie up the boat, and keep the engines running.",
+          "path": "Start after high school with on-the-job training and a U.S. Coast Guard mariner credential.",
+          "path_short": "On-the-job + Coast Guard credential",
+          "train_at": [
+            "onjob",
+            "college"
+          ],
+          "look_for": "maritime or marine training",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/getting-to-work-in-logistics-hinds-barge-deck-hand-training-uecxy9/",
+              "title": "Barge deckhand training in Mississippi",
+              "source": "PBS \u00b7 Getting to Work"
+            },
+            {
+              "url": "https://www.pbs.org/video/day-life-tugboat-sjt9ec/",
+              "title": "A day on a tugboat",
+              "source": "PBS \u00b7 Jay's Chicago"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=53501100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "53-5011"
+          ],
+          "anchor": "job-53-5011",
+          "openings_per_year": 910,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 37570,
+          "pay_typical": 46610,
+          "_lmi": {
+            "titles": [
+              "Sailors and Marine Oilers"
+            ],
+            "emp_2024": 7184,
+            "emp_2034": 7611,
+            "growth_pct": 5.9
+          }
+        },
+        {
+          "soc": "53-5021",
+          "name": "Boat Captain",
+          "plural": "Boat Captains & Pilots",
+          "what": "steer and command boats and ships, like tugboats pushing barges up the Mississippi River.",
+          "path": "Work your way up from deckhand, take maritime training, and earn a U.S. Coast Guard license.",
+          "path_short": "Maritime training + license",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "maritime or marine training",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/life-on-the-river-pvs1ox/",
+              "title": "Life on the River",
+              "source": "PBS \u00b7 Greater Chattanooga"
+            },
+            {
+              "url": "https://www.pbs.org/video/day-life-tugboat-sjt9ec/",
+              "title": "A day on a tugboat",
+              "source": "PBS \u00b7 Jay's Chicago"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=53502100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "53-5021"
+          ],
+          "anchor": "job-53-5021",
+          "openings_per_year": 710,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 79830,
+          "pay_typical": 117160,
+          "_lmi": {
+            "titles": [
+              "Captains, Mates, and Pilots of Water Vessels"
+            ],
+            "emp_2024": 6395,
+            "emp_2034": 6642,
+            "growth_pct": 3.9
+          }
+        },
+        {
+          "soc": "53-7051",
+          "name": "Forklift Operator",
+          "plural": "Forklift Operators",
+          "what": "drive forklifts and other machines that move heavy materials in warehouses, plants, and ports.",
+          "path": "Start after high school. Most training happens on the job, often with a short safety certification.",
+          "path_short": "On-the-job training",
+          "train_at": [
+            "onjob",
+            "college"
+          ],
+          "look_for": "forklift or warehouse safety",
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=53705100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "53-7051"
+          ],
+          "anchor": "job-53-7051",
+          "openings_per_year": 630,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 40880,
+          "pay_typical": 48950,
+          "_lmi": {
+            "titles": [
+              "Industrial Truck and Tractor Operators"
+            ],
+            "emp_2024": 6556,
+            "emp_2034": 6605,
+            "growth_pct": 0.7
+          }
+        },
+        {
+          "soc": "53-7072, 53-7121",
+          "name": "Cargo Loader",
+          "plural": "Cargo Loaders & Pump Operators",
+          "what": "load and unload cargo from trucks, rail cars, and ships, and run pumps that move liquids like oil and chemicals.",
+          "path": "Start after high school and learn on the job.",
+          "path_short": "On-the-job training",
+          "train_at": [
+            "onjob"
+          ],
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=53712100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "53-7072",
+            "53-7121"
+          ],
+          "anchor": "job-53-7072",
+          "openings_per_year": 290,
+          "demand": "In demand",
+          "growing_fast": false,
+          "pay_start": 59039,
+          "pay_typical": 61844,
+          "_lmi": {
+            "titles": [
+              "Pump Operators, Except Wellhead Pumpers",
+              "Tank Car, Truck, and Ship Loaders"
+            ],
+            "emp_2024": 2607,
+            "emp_2034": 2628,
+            "growth_pct": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "group": "Teaching & Public Service",
+      "name": "Teaching & Public Service",
+      "status": "live",
+      "tagline": "Teach, protect, and serve your community.",
+      "jobs": [
+        {
+          "soc": "25-2012, 25-2021, 25-2022, 25-2031",
+          "name": "Teacher",
+          "plural": "Teachers (K\u201312)",
+          "what": "help kids learn reading, math, science, and more, from kindergarten through high school.",
+          "path": "Earn a 4-year degree and a Louisiana teaching certificate.",
+          "path_short": "4-year degree + teaching certificate",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "education (teacher preparation)",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/teacher-av3odt/",
+              "title": "A day as a teacher",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.pbs.org/video/teacher-rrnw01/",
+              "title": "Another teacher's day",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=25202100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "25-2012",
+            "25-2021",
+            "25-2022",
+            "25-2031"
+          ],
+          "anchor": "job-25-2012",
+          "openings_per_year": 3230,
+          "demand": "Very high demand",
+          "growing_fast": false,
+          "pay_start": 49336,
+          "pay_typical": 58410,
+          "_lmi": {
+            "titles": [
+              "Kindergarten Teachers, Except Special Education",
+              "Elementary School Teachers, Except Special Education",
+              "Middle School Teachers, Except Special and Career/Technical Education",
+              "Secondary School Teachers, Except Special and Career/Technical Education"
+            ],
+            "emp_2024": 45543,
+            "emp_2034": 46339,
+            "growth_pct": 1.7
+          }
+        },
+        {
+          "soc": "33-3051",
+          "name": "Police Officer",
+          "plural": "Police Officers",
+          "what": "protect people and keep communities safe. They answer calls, patrol neighborhoods, and help in emergencies.",
+          "path": "Finish high school, then complete police academy training.",
+          "path_short": "Police academy",
+          "train_at": [
+            "academy",
+            "college"
+          ],
+          "look_for": "criminal justice",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/police-officers-serve-and-protect-7unvjp/",
+              "title": "Police Officers Serve and Protect",
+              "source": "PBS \u00b7 Education and Community"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=33305100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "33-3051"
+          ],
+          "anchor": "job-33-3051",
+          "openings_per_year": 1160,
+          "demand": "Very high demand",
+          "growing_fast": false,
+          "pay_start": 43090,
+          "pay_typical": 48380,
+          "_lmi": {
+            "titles": [
+              "Police and Sheriff's Patrol Officers"
+            ],
+            "emp_2024": 14920,
+            "emp_2034": 15470,
+            "growth_pct": 3.7
+          }
+        },
+        {
+          "soc": "25-2052, 25-2058",
+          "name": "Special Education Teacher",
+          "plural": "Special Education Teachers",
+          "what": "teach students who learn in different ways, and change lessons so every student can succeed.",
+          "path": "Earn a 4-year degree and a special education teaching certificate.",
+          "path_short": "4-year degree + teaching certificate",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "special education",
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=25205200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "25-2052",
+            "25-2058"
+          ],
+          "anchor": "job-25-2052",
+          "openings_per_year": 460,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 50037,
+          "pay_typical": 58940,
+          "_lmi": {
+            "titles": [
+              "Special Education Teachers, Kindergarten and Elementary School",
+              "Special Education Teachers, Secondary School"
+            ],
+            "emp_2024": 6450,
+            "emp_2034": 6566,
+            "growth_pct": 1.8
+          }
+        },
+        {
+          "soc": "21-1012",
+          "name": "School Counselor",
+          "plural": "School & Career Counselors",
+          "what": "help students with schoolwork, plans after graduation, and personal problems.",
+          "path": "Earn a 4-year degree, then a master's degree in counseling.",
+          "path_short": "4-year degree + master's",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "psychology or counseling",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/guidance-counselor-rs8i5k/",
+              "title": "A day as a school counselor",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=21101200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "21-1012"
+          ],
+          "anchor": "job-21-1012",
+          "openings_per_year": 420,
+          "demand": "High demand",
+          "growing_fast": false,
+          "pay_start": 50770,
+          "pay_typical": 61870,
+          "_lmi": {
+            "titles": [
+              "Educational, Guidance, and Career Counselors and Advisors"
+            ],
+            "emp_2024": 4820,
+            "emp_2034": 5179,
+            "growth_pct": 7.4
+          }
+        },
+        {
+          "soc": "33-2011",
+          "name": "Firefighter",
+          "plural": "Firefighters",
+          "what": "put out fires, rescue people, and give emergency medical care.",
+          "path": "Finish high school, complete fire academy training, and earn an EMT certification.",
+          "path_short": "Fire academy + EMT",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "fire science or EMT",
+          "videos": [
+            {
+              "url": "https://www.pbs.org/video/firefighter-3slrqy/",
+              "title": "A day as a firefighter",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=33201100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "codes": [
+            "33-2011"
+          ],
+          "anchor": "job-33-2011",
+          "openings_per_year": 380,
+          "demand": "In demand",
+          "growing_fast": false,
+          "pay_start": 27510,
+          "pay_typical": 33120,
+          "_lmi": {
+            "titles": [
+              "Firefighters"
+            ],
+            "emp_2024": 4867,
+            "emp_2034": 5054,
+            "growth_pct": 3.8
+          }
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "1",
+      "name": "New Orleans",
+      "parishes": [
+        "Jefferson",
+        "Orleans",
+        "Plaquemines",
+        "St. Bernard",
+        "St. Charles",
+        "St. James",
+        "St. John the Baptist",
+        "St. Tammany"
+      ],
+      "schools": [
+        {
+          "name": "Delgado Community College",
+          "url": "https://www.dcc.edu/",
+          "type": "college"
+        },
+        {
+          "name": "Nunez Community College",
+          "url": "https://www.nunez.edu/",
+          "type": "college"
+        },
+        {
+          "name": "Northshore Technical Community College",
+          "url": "https://www.northshorecollege.edu/",
+          "type": "college"
+        },
+        {
+          "name": "University of New Orleans",
+          "url": "https://www.uno.edu/",
+          "type": "university"
+        },
+        {
+          "name": "Southern University at New Orleans",
+          "url": "https://www.suno.edu/",
+          "type": "university"
+        },
+        {
+          "name": "LSU Health New Orleans",
+          "url": "https://www.lsuhsc.edu/",
+          "type": "university",
+          "only": [
+            "health"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Baton Rouge",
+      "parishes": [
+        "Ascension",
+        "East Baton Rouge",
+        "East Feliciana",
+        "Iberville",
+        "Livingston",
+        "Pointe Coupee",
+        "St. Helena",
+        "Tangipahoa",
+        "Washington",
+        "West Baton Rouge",
+        "West Feliciana"
+      ],
+      "schools": [
+        {
+          "name": "Baton Rouge Community College",
+          "url": "https://www.mybrcc.edu/",
+          "type": "college"
+        },
+        {
+          "name": "River Parishes Community College",
+          "url": "https://www.rpcc.edu/",
+          "type": "college"
+        },
+        {
+          "name": "Louisiana State University (LSU)",
+          "url": "https://www.lsu.edu/",
+          "type": "university"
+        },
+        {
+          "name": "Southern University",
+          "url": "https://www.subr.edu/",
+          "type": "university"
+        },
+        {
+          "name": "Southeastern Louisiana University",
+          "url": "https://www.southeastern.edu/",
+          "type": "university"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Houma",
+      "parishes": [
+        "Assumption",
+        "Lafourche",
+        "Terrebonne"
+      ],
+      "schools": [
+        {
+          "name": "Fletcher Technical Community College",
+          "url": "https://www.fletcher.edu/",
+          "type": "college"
+        },
+        {
+          "name": "Nicholls State University",
+          "url": "https://www.nicholls.edu/",
+          "type": "university"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Lafayette",
+      "parishes": [
+        "Acadia",
+        "Evangeline",
+        "Iberia",
+        "Lafayette",
+        "St. Landry",
+        "St. Martin",
+        "St. Mary",
+        "Vermilion"
+      ],
+      "schools": [
+        {
+          "name": "South Louisiana Community College",
+          "url": "https://www.solacc.edu/",
+          "type": "college"
+        },
+        {
+          "name": "University of Louisiana at Lafayette",
+          "url": "https://www.louisiana.edu/",
+          "type": "university"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Lake Charles",
+      "parishes": [
+        "Allen",
+        "Beauregard",
+        "Calcasieu",
+        "Cameron",
+        "Jefferson Davis",
+        "Vernon"
+      ],
+      "schools": [
+        {
+          "name": "SOWELA Technical Community College",
+          "url": "https://www.sowela.edu/",
+          "type": "college"
+        },
+        {
+          "name": "McNeese State University",
+          "url": "https://www.mcneese.edu/",
+          "type": "university"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Alexandria",
+      "parishes": [
+        "Avoyelles",
+        "Catahoula",
+        "Concordia",
+        "Grant",
+        "LaSalle",
+        "Rapides",
+        "Winn"
+      ],
+      "schools": [
+        {
+          "name": "Central Louisiana Technical Community College",
+          "url": "https://www.cltcc.edu/",
+          "type": "college"
+        },
+        {
+          "name": "LSU of Alexandria",
+          "url": "https://www.lsua.edu/",
+          "type": "university"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Shreveport",
+      "parishes": [
+        "Bienville",
+        "Bossier",
+        "Caddo",
+        "Claiborne",
+        "DeSoto",
+        "Lincoln",
+        "Natchitoches",
+        "Red River",
+        "Sabine",
+        "Webster"
+      ],
+      "schools": [
+        {
+          "name": "Bossier Parish Community College",
+          "url": "https://www.bpcc.edu/",
+          "type": "college"
+        },
+        {
+          "name": "Northwest Louisiana Technical Community College",
+          "url": "https://www.nwltc.edu/",
+          "type": "college"
+        },
+        {
+          "name": "LSU Shreveport",
+          "url": "https://www.lsus.edu/",
+          "type": "university"
+        },
+        {
+          "name": "Louisiana Tech University",
+          "url": "https://www.latech.edu/",
+          "type": "university"
+        },
+        {
+          "name": "Grambling State University",
+          "url": "https://www.gram.edu/",
+          "type": "university"
+        },
+        {
+          "name": "Northwestern State University",
+          "url": "https://www.nsula.edu/",
+          "type": "university"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Monroe",
+      "parishes": [
+        "Caldwell",
+        "East Carroll",
+        "Franklin",
+        "Jackson",
+        "Madison",
+        "Morehouse",
+        "Ouachita",
+        "Richland",
+        "Tensas",
+        "Union",
+        "West Carroll"
+      ],
+      "schools": [
+        {
+          "name": "Louisiana Delta Community College",
+          "url": "https://www.ladelta.edu/",
+          "type": "college"
+        },
+        {
+          "name": "University of Louisiana Monroe",
+          "url": "https://www.ulm.edu/",
+          "type": "university"
+        }
+      ]
+    }
+  ],
+  "statewide_training": {
+    "apprenticeship": {
+      "label": "Find a paid apprenticeship",
+      "url": "https://www.apprenticeship.gov/apprenticeship-job-finder"
+    },
+    "onjob": {
+      "label": "Find jobs that train you on HiRE (Louisiana Works)",
+      "url": "https://www.louisianaworks.net/hire/"
+    },
+    "academy": {
+      "text": "Ask your local police department or sheriff's office about its training academy."
+    }
+  },
+  "groups": [
+    {
+      "name": "Skilled Trades & Related",
+      "careers": [
+        {
+          "name": "Maintenance and Repair Workers, General",
+          "soc": [
+            "49-9071"
+          ],
+          "subgroup": "Fix (Mechanics & Repair)",
+          "education": 0,
+          "openings": 2243,
+          "pay": 44000
+        },
+        {
+          "name": "Welders, Cutters, Solderers, and Brazers",
+          "soc": [
+            "51-4121"
+          ],
+          "subgroup": "Make (Plants & Production)",
+          "education": 0,
+          "openings": 1408,
+          "pay": 62200
+        },
+        {
+          "name": "Chemical Plant Operators",
+          "soc": [
+            "51-8091",
+            "51-9011"
+          ],
+          "subgroup": "Make (Plants & Production)",
+          "education": 0,
+          "openings": 1300,
+          "pay": 83900
+        },
+        {
+          "name": "Electricians",
+          "soc": [
+            "47-2111"
+          ],
+          "subgroup": "Build (Construction)",
+          "education": 0,
+          "openings": 1201,
+          "pay": 61500
+        },
+        {
+          "name": "Carpenters",
+          "soc": [
+            "47-2031"
+          ],
+          "subgroup": "Build (Construction)",
+          "education": 0,
+          "openings": 966,
+          "pay": 49900
+        },
+        {
+          "name": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+          "soc": [
+            "51-9061"
+          ],
+          "subgroup": "Safety & Inspection",
+          "education": 0,
+          "openings": 965,
+          "pay": 49500
+        },
+        {
+          "name": "Plumbers, Pipefitters, and Steamfitters",
+          "soc": [
+            "47-2152"
+          ],
+          "subgroup": "Build (Construction)",
+          "education": 0,
+          "openings": 901,
+          "pay": 63700
+        },
+        {
+          "name": "Automotive Service Technicians and Mechanics",
+          "soc": [
+            "49-3023"
+          ],
+          "subgroup": "Fix (Mechanics & Repair)",
+          "education": 1,
+          "openings": 786,
+          "pay": 46400
+        },
+        {
+          "name": "Diesel & Heavy Equipment Mechanics",
+          "soc": [
+            "49-3031",
+            "49-3042"
+          ],
+          "subgroup": "Fix (Mechanics & Repair)",
+          "education": 0,
+          "openings": 773,
+          "pay": 61000
+        },
+        {
+          "name": "Operating Engineers and Other Construction Equipment Operators",
+          "soc": [
+            "47-2073"
+          ],
+          "subgroup": "Build (Construction)",
+          "education": 0,
+          "openings": 665,
+          "pay": 51700
+        },
+        {
+          "name": "Industrial Machinery Mechanics",
+          "soc": [
+            "49-9041"
+          ],
+          "subgroup": "Fix (Mechanics & Repair)",
+          "education": 0,
+          "openings": 616,
+          "pay": 60300
+        },
+        {
+          "name": "Machinists",
+          "soc": [
+            "51-4041"
+          ],
+          "subgroup": "Make (Plants & Production)",
+          "education": 0,
+          "openings": 513,
+          "pay": 61100
+        },
+        {
+          "name": "Painters, Construction and Maintenance",
+          "soc": [
+            "47-2141"
+          ],
+          "subgroup": "Build (Construction)",
+          "education": 0,
+          "openings": 512,
+          "pay": 46400
+        },
+        {
+          "name": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+          "soc": [
+            "49-9021"
+          ],
+          "subgroup": "Fix (Mechanics & Repair)",
+          "education": 1,
+          "openings": 508,
+          "pay": 58600
+        },
+        {
+          "name": "Miscellaneous Assemblers and Fabricators",
+          "soc": [
+            "51-2090"
+          ],
+          "subgroup": "Make (Plants & Production)",
+          "education": 0,
+          "openings": 405,
+          "pay": 45100
+        },
+        {
+          "name": "Occupational Health and Safety Specialists",
+          "soc": [
+            "19-5011"
+          ],
+          "subgroup": "Safety & Inspection",
+          "education": 2,
+          "openings": 260,
+          "pay": 89600
+        },
+        {
+          "name": "Security and Fire Alarm Systems Installers",
+          "soc": [
+            "49-2098"
+          ],
+          "subgroup": "Fix (Mechanics & Repair)",
+          "education": 0,
+          "openings": 167,
+          "pay": 54700
+        },
+        {
+          "name": "Structural Iron and Steel Workers",
+          "soc": [
+            "47-2221"
+          ],
+          "subgroup": "Build (Construction)",
+          "education": 0,
+          "openings": 152,
+          "pay": 68800
+        },
+        {
+          "name": "Construction and Building Inspectors",
+          "soc": [
+            "47-4011"
+          ],
+          "subgroup": "Safety & Inspection",
+          "education": 0,
+          "openings": 145,
+          "pay": 68300
+        },
+        {
+          "name": "Boilermakers",
+          "soc": [
+            "47-2011"
+          ],
+          "subgroup": "Build (Construction)",
+          "education": 0,
+          "openings": 144,
+          "pay": 74000
+        },
+        {
+          "name": "Aircraft Mechanics and Service Technicians",
+          "soc": [
+            "49-3011"
+          ],
+          "subgroup": "Fix (Mechanics & Repair)",
+          "education": 1,
+          "openings": 125,
+          "pay": 79800
+        },
+        {
+          "name": "Chemical Technicians",
+          "soc": [
+            "19-4031"
+          ],
+          "subgroup": "Make (Plants & Production)",
+          "education": 1,
+          "openings": 119,
+          "pay": 85800
+        },
+        {
+          "name": "Electrical Power-Line Installers and Repairers",
+          "soc": [
+            "49-9051"
+          ],
+          "subgroup": "Fix (Mechanics & Repair)",
+          "education": 0,
+          "openings": 118,
+          "pay": 76400
+        },
+        {
+          "name": "Insulation Workers, Floor, Ceiling, and Wall",
+          "soc": [
+            "47-2131"
+          ],
+          "subgroup": "Build (Construction)",
+          "education": 0,
+          "openings": 105,
+          "pay": 47300
+        }
+      ]
+    },
+    {
+      "name": "Healthcare",
+      "careers": [
+        {
+          "name": "Nursing Assistants",
+          "soc": [
+            "31-1131"
+          ],
+          "subgroup": "Nursing & Patient Care",
+          "education": 1,
+          "openings": 3015,
+          "pay": 30500
+        },
+        {
+          "name": "Registered Nurses",
+          "soc": [
+            "29-1141"
+          ],
+          "subgroup": "Nursing & Patient Care",
+          "education": 2,
+          "openings": 2776,
+          "pay": 80200
+        },
+        {
+          "name": "Medical Assistants",
+          "soc": [
+            "31-9092"
+          ],
+          "subgroup": "Nursing & Patient Care",
+          "education": 1,
+          "openings": 1914,
+          "pay": 36300
+        },
+        {
+          "name": "Licensed Practical and Licensed Vocational Nurses",
+          "soc": [
+            "29-2061"
+          ],
+          "subgroup": "Nursing & Patient Care",
+          "education": 1,
+          "openings": 1581,
+          "pay": 57500
+        },
+        {
+          "name": "Substance Abuse, Behavioral Disorder, and Mental Health Counselors",
+          "soc": [
+            "21-1018"
+          ],
+          "subgroup": "Mental Health & Social Work",
+          "education": 2,
+          "openings": 696,
+          "pay": 37900
+        },
+        {
+          "name": "Pharmacy Technicians",
+          "soc": [
+            "29-2052"
+          ],
+          "subgroup": "Dental & Pharmacy",
+          "education": 0,
+          "openings": 644,
+          "pay": 44400
+        },
+        {
+          "name": "Dental Assistants",
+          "soc": [
+            "31-9091"
+          ],
+          "subgroup": "Dental & Pharmacy",
+          "education": 1,
+          "openings": 588,
+          "pay": 44100
+        },
+        {
+          "name": "Nurse Practitioners",
+          "soc": [
+            "29-1171"
+          ],
+          "subgroup": "Nursing & Patient Care",
+          "education": 2,
+          "openings": 403,
+          "pay": 125600
+        },
+        {
+          "name": "Phlebotomists",
+          "soc": [
+            "31-9097"
+          ],
+          "subgroup": "Lab, Imaging & Health Tech",
+          "education": 1,
+          "openings": 392,
+          "pay": 36100
+        },
+        {
+          "name": "Physical Therapist Assistants",
+          "soc": [
+            "31-2021"
+          ],
+          "subgroup": "Therapy & Rehab",
+          "education": 1,
+          "openings": 268,
+          "pay": 65400
+        },
+        {
+          "name": "Clinical Laboratory Technologists and Technicians",
+          "soc": [
+            "29-2010"
+          ],
+          "subgroup": "Lab, Imaging & Health Tech",
+          "education": 2,
+          "openings": 258,
+          "pay": 54500
+        },
+        {
+          "name": "Social Workers (Healthcare & Mental Health)",
+          "soc": [
+            "21-1022",
+            "21-1023"
+          ],
+          "subgroup": "Mental Health & Social Work",
+          "education": 2,
+          "openings": 244,
+          "pay": 55300
+        },
+        {
+          "name": "Speech-Language Pathologists",
+          "soc": [
+            "29-1127"
+          ],
+          "subgroup": "Therapy & Rehab",
+          "education": 2,
+          "openings": 227,
+          "pay": 69600
+        },
+        {
+          "name": "Medical Records Specialists",
+          "soc": [
+            "29-2072"
+          ],
+          "subgroup": "Lab, Imaging & Health Tech",
+          "education": 1,
+          "openings": 226,
+          "pay": 44600
+        },
+        {
+          "name": "Pharmacists",
+          "soc": [
+            "29-1051"
+          ],
+          "subgroup": "Dental & Pharmacy",
+          "education": 2,
+          "openings": 216,
+          "pay": 132400
+        },
+        {
+          "name": "Radiologic Technologists and Technicians",
+          "soc": [
+            "29-2034"
+          ],
+          "subgroup": "Lab, Imaging & Health Tech",
+          "education": 1,
+          "openings": 210,
+          "pay": 63700
+        },
+        {
+          "name": "Dental Hygienists",
+          "soc": [
+            "29-1292"
+          ],
+          "subgroup": "Dental & Pharmacy",
+          "education": 1,
+          "openings": 171,
+          "pay": 85200
+        },
+        {
+          "name": "Respiratory Therapists",
+          "soc": [
+            "29-1126"
+          ],
+          "subgroup": "Therapy & Rehab",
+          "education": 1,
+          "openings": 157,
+          "pay": 75200
+        },
+        {
+          "name": "Physical Therapists",
+          "soc": [
+            "29-1123"
+          ],
+          "subgroup": "Therapy & Rehab",
+          "education": 2,
+          "openings": 149,
+          "pay": 98500
+        },
+        {
+          "name": "Occupational Therapists",
+          "soc": [
+            "29-1122"
+          ],
+          "subgroup": "Therapy & Rehab",
+          "education": 2,
+          "openings": 135,
+          "pay": 98500
+        },
+        {
+          "name": "Surgical Technologists",
+          "soc": [
+            "29-2055"
+          ],
+          "subgroup": "Lab, Imaging & Health Tech",
+          "education": 1,
+          "openings": 132,
+          "pay": 57400
+        },
+        {
+          "name": "Massage Therapists",
+          "soc": [
+            "31-9011"
+          ],
+          "subgroup": "Therapy & Rehab",
+          "education": 1,
+          "openings": 128,
+          "pay": 36500
+        },
+        {
+          "name": "Physician Assistants",
+          "soc": [
+            "29-1071"
+          ],
+          "subgroup": "Nursing & Patient Care",
+          "education": 2,
+          "openings": 122,
+          "pay": 128900
+        },
+        {
+          "name": "Occupational Therapy Assistants",
+          "soc": [
+            "31-2011"
+          ],
+          "subgroup": "Therapy & Rehab",
+          "education": 1,
+          "openings": 105,
+          "pay": 66100
+        }
+      ]
+    },
+    {
+      "name": "Tech & Engineering",
+      "careers": [
+        {
+          "name": "Software Developers",
+          "soc": [
+            "15-1252"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 285,
+          "pay": 102800
+        },
+        {
+          "name": "Computer User Support Specialists",
+          "soc": [
+            "15-1232"
+          ],
+          "subgroup": null,
+          "education": 1,
+          "openings": 251,
+          "pay": 52400
+        },
+        {
+          "name": "Civil Engineers",
+          "soc": [
+            "17-2051"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 224,
+          "pay": 105400
+        },
+        {
+          "name": "Computer Systems Analysts",
+          "soc": [
+            "15-1211"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 166,
+          "pay": 95700
+        },
+        {
+          "name": "Environmental Scientists and Specialists, Including Health",
+          "soc": [
+            "19-2041"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 154,
+          "pay": 69800
+        },
+        {
+          "name": "Industrial Engineers",
+          "soc": [
+            "17-2112"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 149,
+          "pay": 122900
+        },
+        {
+          "name": "Architectural and Civil Drafters",
+          "soc": [
+            "17-3011"
+          ],
+          "subgroup": null,
+          "education": 1,
+          "openings": 118,
+          "pay": 61000
+        },
+        {
+          "name": "Mechanical Engineers",
+          "soc": [
+            "17-2141"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 114,
+          "pay": 119500
+        },
+        {
+          "name": "Surveyors",
+          "soc": [
+            "17-1022"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 109,
+          "pay": 63100
+        },
+        {
+          "name": "Architects, Except Landscape and Naval",
+          "soc": [
+            "17-1011"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 107,
+          "pay": 79600
+        },
+        {
+          "name": "Data Scientists",
+          "soc": [
+            "15-2051"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 105,
+          "pay": 78800
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "careers": [
+        {
+          "name": "Accountants and Auditors",
+          "soc": [
+            "13-2011"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 1152,
+          "pay": 73800
+        },
+        {
+          "name": "Human Resources & Training Specialists",
+          "soc": [
+            "13-1071",
+            "13-1151"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 841,
+          "pay": 60300
+        },
+        {
+          "name": "Marketing & Public Relations Specialists",
+          "soc": [
+            "13-1161",
+            "27-3031"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 655,
+          "pay": 59800
+        },
+        {
+          "name": "Project Management Specialists",
+          "soc": [
+            "13-1082"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 591,
+          "pay": 84800
+        },
+        {
+          "name": "Management Analysts",
+          "soc": [
+            "13-1111"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 490,
+          "pay": 95500
+        },
+        {
+          "name": "Compliance Officers",
+          "soc": [
+            "13-1041"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 335,
+          "pay": 70300
+        },
+        {
+          "name": "Buyers and Purchasing Agents",
+          "soc": [
+            "13-1020"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 313,
+          "pay": 66300
+        },
+        {
+          "name": "Court, Municipal, and License Clerks",
+          "soc": [
+            "43-4031"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 239,
+          "pay": 46600
+        },
+        {
+          "name": "Logisticians",
+          "soc": [
+            "13-1081"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 209,
+          "pay": 75200
+        },
+        {
+          "name": "Advertising Sales Agents",
+          "soc": [
+            "41-3011"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 107,
+          "pay": 48800
+        },
+        {
+          "name": "Personal Financial Advisors",
+          "soc": [
+            "13-2052"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 103,
+          "pay": 78200
+        }
+      ]
+    },
+    {
+      "name": "Transportation",
+      "careers": [
+        {
+          "name": "Truck Drivers",
+          "soc": [
+            "53-3032",
+            "53-3033"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 5001,
+          "pay": 45500
+        },
+        {
+          "name": "Sailors and Marine Oilers",
+          "soc": [
+            "53-5011"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 906,
+          "pay": 46600
+        },
+        {
+          "name": "Captains, Mates, and Pilots of Water Vessels",
+          "soc": [
+            "53-5021"
+          ],
+          "subgroup": null,
+          "education": 1,
+          "openings": 713,
+          "pay": 117200
+        },
+        {
+          "name": "Industrial Truck and Tractor Operators",
+          "soc": [
+            "53-7051"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 628,
+          "pay": 49000
+        },
+        {
+          "name": "Pump Operators & Cargo Loaders",
+          "soc": [
+            "53-7072",
+            "53-7121"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 290,
+          "pay": 61800
+        },
+        {
+          "name": "Crane and Tower Operators",
+          "soc": [
+            "53-7021"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 162,
+          "pay": 61200
+        }
+      ]
+    },
+    {
+      "name": "Teaching & Public Service",
+      "careers": [
+        {
+          "name": "Teachers (Kindergarten through High School)",
+          "soc": [
+            "25-2012",
+            "25-2021",
+            "25-2022",
+            "25-2031"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 3233,
+          "pay": 58400
+        },
+        {
+          "name": "Police and Sheriff's Patrol Officers",
+          "soc": [
+            "33-3051"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 1158,
+          "pay": 48400
+        },
+        {
+          "name": "Special Education Teachers",
+          "soc": [
+            "25-2052",
+            "25-2058"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 464,
+          "pay": 58900
+        },
+        {
+          "name": "Educational, Guidance, and Career Counselors and Advisors",
+          "soc": [
+            "21-1012"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 423,
+          "pay": 61900
+        },
+        {
+          "name": "Firefighters",
+          "soc": [
+            "33-2011"
+          ],
+          "subgroup": null,
+          "education": 1,
+          "openings": 385,
+          "pay": 33100
+        },
+        {
+          "name": "Preschool Teachers, Except Special Education",
+          "soc": [
+            "25-2011"
+          ],
+          "subgroup": null,
+          "education": 1,
+          "openings": 321,
+          "pay": 38000
+        },
+        {
+          "name": "Instructional Coordinators",
+          "soc": [
+            "25-9031"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 216,
+          "pay": 63100
+        },
+        {
+          "name": "Librarians and Media Collections Specialists",
+          "soc": [
+            "25-4022"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 185,
+          "pay": 60700
+        }
+      ]
+    },
+    {
+      "name": "Misc",
+      "careers": [
+        {
+          "name": "Paralegals and Legal Assistants",
+          "soc": [
+            "23-2011"
+          ],
+          "subgroup": null,
+          "education": 1,
+          "openings": 573,
+          "pay": 60300
+        },
+        {
+          "name": "Lawyers",
+          "soc": [
+            "23-1011"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 399,
+          "pay": 104100
+        },
+        {
+          "name": "Pest Control Workers",
+          "soc": [
+            "37-2021"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 278,
+          "pay": 44600
+        },
+        {
+          "name": "Commercial Pilots",
+          "soc": [
+            "53-2012"
+          ],
+          "subgroup": null,
+          "education": 1,
+          "openings": 110,
+          "pay": 95900
+        }
+      ]
+    },
+    {
+      "name": "Creative",
+      "careers": [
+        {
+          "name": "Graphic Designers",
+          "soc": [
+            "27-1024"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 116,
+          "pay": 49900
+        },
+        {
+          "name": "Writers and Authors",
+          "soc": [
+            "27-3043"
+          ],
+          "subgroup": null,
+          "education": 2,
+          "openings": 102,
+          "pay": 89500
+        },
+        {
+          "name": "Photographers",
+          "soc": [
+            "27-4021"
+          ],
+          "subgroup": null,
+          "education": 0,
+          "openings": 102,
+          "pay": 36800
+        }
+      ]
+    }
+  ],
+  "education_levels": [
+    "After high school",
+    "Certificate or 2-year degree",
+    "4-year degree or more"
+  ],
+  "sources": {
+    "projections": "Louisiana Works, Long-Term Occupational Projections 2024-2034 (statewide)",
+    "projections_url": "https://www.laworks.net/LaborMarketInfo/LMI_OccAllProj.asp?years=20242034",
+    "wages": "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, Louisiana, May 2025",
+    "wages_url": "https://www.bls.gov/oes/current/oes_la.htm",
+    "built": "2026-12-14"
+  }
+};
+
+</script>
+<script>
+(function () {
+  const data = window.TOP_JOBS;
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const k = (n) => n ? "$" + Math.round(n / 1000) + "K" : "n/a";
+  const roughly = (n) => (n >= 1000 ? Math.round(n / 100) * 100 : Math.round(n / 10) * 10).toLocaleString("en-US");
+  const level = { "Very high demand": 3, "High demand": 2, "In demand": 1 };
+  const article = (w) => (/^(HR\b|[aeiou])/i.test(w) ? "an " : "a ");
+  const lower = (w) => w.split(" ").map((x) => (/^[A-Z][a-z]/.test(x) ? x.toLowerCase() : x)).join(" ");
+
+  const bars = (label) => {
+    const n = level[label] || 1;
+    return `<span class="bars" aria-hidden="true">${[1, 2, 3].map((i) => `<i class="${i <= n ? "on" : ""}"></i>`).join("")}</span>`;
+  };
+
+  const demandHtml = (j) => `
+    <span class="demand">${bars(j.demand)}${esc(j.demand)}</span>
+    <span class="demand-sub">About ${roughly(j.openings_per_year)} job openings every year</span>
+    ${j.growing_fast ? '<span class="chip">Growing fast</span>' : ""}`;
+
+  // ---------- training near me (LA Works Regional Labor Market Areas) ----------
+  const regions = data.regions || [];
+  const parishToRegion = {};
+  regions.forEach((r) => r.parishes.forEach((p) => { parishToRegion[p] = r.id; }));
+  const allParishes = Object.keys(parishToRegion).sort();
+  let regionId = null;
+  try { regionId = localStorage.getItem("latj-region"); } catch (e) { /* storage blocked */ }
+  if (!regions.some((r) => r.id === regionId)) regionId = null;
+  const openNear = new Set();
+  const region = () => regions.find((r) => r.id === regionId);
+  const PIN = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+  const CHEV = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+  const KIND = { college: "Community & technical college", university: "University" };
+
+  function trainingHtml(j, s) {
+    const r = region();
+    if (!r) return `<p class="near-hint">Choose your region with <b>Find training near me</b> to see schools near you.</p>`;
+    const sw = data.statewide_training || {};
+    const items = [];
+    (j.train_at || []).forEach((t) => {
+      if (t === "college" || t === "university") {
+        r.schools.filter((x) => x.type === t && (!x.only || x.only.includes(s.id)))
+          .forEach((x) => items.push(`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a><span class="kind">${KIND[t]}</span></li>`));
+      } else if (sw[t] && sw[t].url) {
+        items.push(`<li><a href="${esc(sw[t].url)}" target="_blank" rel="noopener">${esc(sw[t].label)}</a><span class="kind">Statewide</span></li>`);
+      } else if (sw[t] && sw[t].text) {
+        items.push(`<li>${esc(sw[t].text)}</li>`);
+      }
+    });
+    return `<p class="train-where">${esc(r.name)} region</p><ul>${items.join("")}</ul>` +
+      (j.look_for ? `<p class="ask">Ask about: <b>${esc(j.look_for)}</b></p>` : "");
+  }
+
+  function nearHtml(s) {
+    const r = region(), open = openNear.has(s.id);
+    const label = r ? `Training near me: ${esc(r.name)} region · Change` : "Find training near me";
+    return `<button type="button" class="near-toggle" data-near="${esc(s.id)}" aria-expanded="${open}" aria-controls="nearp-${esc(s.id)}">${PIN}<span>${label}</span>${CHEV}</button>
+      <div class="near-panel" id="nearp-${esc(s.id)}" ${open ? "" : "hidden"}>
+        <p class="near-q">Which part of Louisiana do you live in?</p>
+        <div class="chips" role="group" aria-label="Louisiana regions">
+          ${regions.map((x) => `<button type="button" class="toggle" data-region="${esc(x.id)}" aria-pressed="${x.id === regionId}">${esc(x.name)}</button>`).join("")}
+        </div>
+        <label class="parish-pick">Not sure? Pick your parish:
+          <select id="parish-${esc(s.id)}" data-parish>
+            <option value="">Choose a parish</option>
+            ${allParishes.map((p) => `<option value="${esc(p)}">${esc(p)}</option>`).join("")}
+          </select>
+        </label>
+        ${r ? `<p class="near-parishes">The ${esc(r.name)} region includes ${esc(r.parishes.join(", "))} parishes.</p>` : ""}
+      </div>`;
+  }
+
+  function setRegion(id) {
+    regionId = id;
+    try { localStorage.setItem("latj-region", id); } catch (e) { /* storage blocked */ }
+    data.sectors.filter((s) => s.status === "live").forEach((s) => {
+      s.jobs.forEach((j) => { const el = document.getElementById("train-" + j.anchor); if (el) el.innerHTML = trainingHtml(j, s); });
+      const n = document.getElementById("near-" + s.id); if (n) n.innerHTML = nearHtml(s);
+    });
+  }
+
+  // In-page links (the category buttons, "Watch the video"): scroll here instead of navigating, because
+  // inside a frame (Streamlit, the preview) a "#section" link can replace the whole page.
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || a.getAttribute("href").length < 2) return;
+    const target = document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1)));
+    if (!target) return;
+    e.preventDefault();
+    const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+    if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+    target.focus({ preventScroll: true });
+  });
+
+  // jump links
+  document.getElementById("jump").innerHTML = data.sectors.map((s, i) => s.status === "live"
+    ? `<li><a href="#${esc(s.id)}"><span class="dot">${i + 1}</span>${esc(s.name)}</a></li>`
+    : `<li class="soon"><a href="#${esc(s.id)}" class="soon"><span class="dot">${i + 1}</span>Coming soon</a></li>`).join("")
+    + `<li><a href="#all-careers"><span class="dot">+</span>All careers</a></li>`;
+
+  // sectors
+  document.getElementById("sectors").innerHTML = data.sectors.map((s, i) => {
+    if (s.status !== "live") {
+      return `<section id="${esc(s.id)}" class="wrap soon-card" aria-label="Focus area ${i + 1}, coming soon">
+        <div class="big-num" aria-hidden="true">${i + 1}</div>
+        <div><h2>${esc(s.name)}</h2><p style="margin:.2rem 0 0">Coming soon</p></div></section>`;
+    }
+    const glance = `
+      <div class="glance-scroll"><table class="glance">
+        <thead><tr><th scope="col">Job</th><th scope="col">Pay</th><th scope="col">Demand in Louisiana</th><th scope="col" class="how">How to get there</th></tr></thead>
+        <tbody>${s.jobs.map((j) => `
+          <tr>
+            <td class="jobname">${esc(j.plural)}</td>
+            <td class="pay">${j.pay_start ? `${k(j.pay_start)}<small>a year to start · ${k(j.pay_typical)} typical</small>` : `${k(j.pay_typical)}<small>typical pay a year</small>`}</td>
+            <td>${demandHtml(j)}</td>
+            <td class="how">${esc(j.path_short)}</td>
+          </tr>`).join("")}
+        </tbody></table></div>`;
+
+    const cols = s.jobs.length;
+    const track = `
+      <div class="track" style="grid-template-columns: minmax(7rem, 9rem) repeat(${cols}, minmax(0, 1fr));">
+        <div class="row-labels" aria-hidden="true">
+          <div class="row-label">What is a…</div>
+          <div class="row-label">What's it like to be a…</div>
+          <div class="row-label spacer"></div>
+          <div class="row-label">Training near you</div>
+        </div>
+        ${s.jobs.map((j, ji) => `
+        <article class="job" id="${esc(j.anchor)}" style="--col:${ji + 2}" aria-label="${esc(j.name)}">
+          <div class="cell what">
+            <span class="cell-label">What is ${article(j.name)}${esc(lower(j.name))}?</span>
+            <b>${esc(j.plural)}</b><p>${esc(j.what)}</p>
+            <p style="margin-top:.5rem;color:var(--muted);font-size:var(--step--1)"><strong style="color:var(--ink)">How to get there:</strong> ${esc(j.path)}</p>
+          </div>
+          <div class="cell">
+            <span class="cell-label">What's it like?</span>
+            ${(() => { const [v, ...more] = j.videos; return `
+            <a class="video" href="${esc(v.url)}" target="_blank" rel="noopener">
+              <span class="thumb"><span class="play" aria-hidden="true"></span><span class="tag">${esc(j.name)}</span></span>
+              <span class="cap"><b>${esc(v.title)}</b> · ${esc(v.source)} ↗</span>
+            </a>
+            ${more.length ? `<p class="more-vids">More: ${more.map((m) => `<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.source === "CareerOneStop" ? "CareerOneStop" : m.title)}</a>`).join(" · ")}</p>` : ""}`; })()}
+          </div>
+          <div class="cell spacer" aria-hidden="true"></div>
+          <div class="cell training">
+            <span class="cell-label">Training near you</span>
+            <div id="train-${esc(j.anchor)}" aria-live="polite">${trainingHtml(j, s)}</div>
+          </div>
+        </article>`).join("")}
+        <div class="near" id="near-${esc(s.id)}">${nearHtml(s)}</div>
+      </div>`;
+
+    return `<section id="${esc(s.id)}" class="sector">
+      <div class="wrap">
+        <div class="sector-head">
+          <div class="big-num" aria-hidden="true">${i + 1}</div>
+          <div><h2>${esc(s.name)}</h2><p>${esc(s.tagline)}</p></div>
+        </div>
+        ${glance}
+        ${track}
+      </div></section>`;
+  }).join("");
+
+  // training-near-me interactions
+  const sectorsEl = document.getElementById("sectors");
+  sectorsEl.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-near]");
+    if (t) {
+      const sid = t.dataset.near;
+      openNear.has(sid) ? openNear.delete(sid) : openNear.add(sid);
+      const n = document.getElementById("near-" + sid);
+      n.innerHTML = nearHtml(data.sectors.find((s) => s.id === sid));
+      n.querySelector("[data-near]").focus();
+      return;
+    }
+    const b = e.target.closest("[data-region]");
+    if (b) {
+      const sid = b.closest(".near").id.slice(5);
+      setRegion(b.dataset.region);
+      document.querySelector(`#near-${sid} [data-region="${b.dataset.region}"]`).focus();
+    }
+  });
+  sectorsEl.addEventListener("change", (e) => {
+    const sel = e.target.closest("[data-parish]");
+    if (!sel || !sel.value) return;
+    const sid = sel.closest(".near").id.slice(5), parish = sel.value;
+    setRegion(parishToRegion[parish]);
+    const again = document.getElementById("parish-" + sid);
+    again.value = parish; again.focus();
+  });
+
+  // ---------- browse all careers ----------
+  const TOP_N = 5;
+  const SCHOOL = ["After high school", "2-year", "4-year+"];
+  const SCHOOL_LONG = ["Start after high school", "Certificate or 2-year degree", "4-year degree or more"];
+  const SORTS = [
+    { id: "openings", label: "Most jobs", fn: (a, b) => b.openings - a.openings },
+    { id: "pay", label: "Highest pay", fn: (a, b) => (b.pay || 0) - (a.pay || 0) || b.openings - a.openings },
+    { id: "training", label: "Fastest training", fn: (a, b) => a.education - b.education || b.openings - a.openings },
+  ];
+  const spotlight = {};
+  data.sectors.forEach((s) => s.jobs.forEach((j) => (j.codes || [j.soc]).forEach((code) => { spotlight[code] = j; })));
+  const state = data.groups.map(() => ({ open: false, sort: "openings", edu: null }));
+  const groupsEl = document.getElementById("groups");
+
+  const careerRow = (c, max) => {
+    const spot = c.soc.map((code) => spotlight[code]).find(Boolean);
+    return `<li class="crow">
+      <div class="nm">${esc(c.name)}
+        <div class="meta"><span class="school">${esc(SCHOOL_LONG[c.education])}</span>
+          <span class="paym">${k(c.pay)} typical pay</span>
+          ${spot ? `<a class="spot" href="#${esc(spot.anchor)}">Watch the video ↑</a>` : ""}</div>
+      </div>
+      <div class="opn"><b>${roughly(c.openings)}</b> a year<span class="meter" aria-hidden="true"><i style="width:${Math.max(4, Math.round(100 * c.openings / max))}%"></i></span></div>
+      <div class="pay2">${k(c.pay)}<small>typical pay</small></div>
+    </li>`;
+  };
+
+  const renderGroup = (gi) => {
+    const g = data.groups[gi], st = state[gi];
+    const max = Math.max(...g.careers.map((c) => c.openings));
+    const sort = SORTS.find((s) => s.id === st.sort);
+    const head = `<div class="clist-head" aria-hidden="true"><span>Career</span><span>Job openings</span><span>Pay</span></div>`;
+    let body;
+    if (!st.open) {
+      body = head + `<ul class="clist">${[...g.careers].sort(SORTS[0].fn).slice(0, TOP_N).map((c) => careerRow(c, max)).join("")}</ul>`;
+    } else {
+      const shown = g.careers.filter((c) => st.edu === null || c.education === st.edu).sort(sort.fn);
+      const hasSubs = g.careers.some((c) => c.subgroup);
+      if (!shown.length) {
+        body = `<p class="empty">None of these careers start at that level of school. Try another choice.</p>`;
+      } else if (hasSubs) {
+        const subs = [...new Set(shown.map((c) => c.subgroup))]; // sub-group order follows the chosen sort
+        body = head + subs.map((sub) => {
+          const rows = shown.filter((c) => c.subgroup === sub);
+          return rows.length ? `<h4 class="sub-h">${esc(sub)}</h4><ul class="clist">${rows.map((c) => careerRow(c, max)).join("")}</ul>` : "";
+        }).join("");
+      } else {
+        body = head + `<ul class="clist">${shown.map((c) => careerRow(c, max)).join("")}</ul>`;
+      }
+      body = `<div class="controls">
+          <div class="control" role="group" aria-label="Sort careers"><span class="control-label">Sort by</span>
+            ${SORTS.map((s) => `<button type="button" class="toggle" data-g="${gi}" data-sort="${s.id}" aria-pressed="${st.sort === s.id}">${s.label}</button>`).join("")}</div>
+          <div class="control" role="group" aria-label="How much school"><span class="control-label">How much school?</span>
+            <button type="button" class="toggle" data-g="${gi}" data-edu="" aria-pressed="${st.edu === null}">Any</button>
+            ${SCHOOL.map((s, i) => `<button type="button" class="toggle" data-g="${gi}" data-edu="${i}" aria-pressed="${st.edu === i}">${s}</button>`).join("")}</div>
+        </div>` + body;
+    }
+    const n = g.careers.length;
+    const more = n > TOP_N || st.open
+      ? `<button type="button" class="more" data-g="${gi}" data-toggle aria-expanded="${st.open}">${st.open ? "Show top 5 only" : `See all ${n} careers`}</button>` : "";
+    return `<div class="group-top"><h3>${esc(g.name)}</h3><span class="count">${n} careers</span></div>${body}${more}`;
+  };
+
+  groupsEl.innerHTML = data.groups.map((g, gi) => `<article class="group" id="group-${gi}" aria-label="${esc(g.name)}">${renderGroup(gi)}</article>`).join("");
+
+  groupsEl.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-g]");
+    if (!b) return;
+    const gi = +b.dataset.g, st = state[gi];
+    if (b.hasAttribute("data-toggle")) { st.open = !st.open; if (!st.open) { st.sort = "openings"; st.edu = null; } }
+    else if (b.dataset.sort) st.sort = b.dataset.sort;
+    else if ("edu" in b.dataset) st.edu = b.dataset.edu === "" ? null : +b.dataset.edu;
+    const card = document.getElementById("group-" + gi);
+    card.classList.toggle("open", st.open);
+    card.innerHTML = renderGroup(gi);
+    const again = card.querySelector(b.hasAttribute("data-toggle") ? "button[data-toggle]" : `button[data-g="${gi}"][data-${b.dataset.sort ? "sort" : "edu"}="${b.dataset.sort ?? b.dataset.edu}"]`);
+    if (again) again.focus();
+    if (b.hasAttribute("data-toggle") && !st.open) card.scrollIntoView({ block: "nearest" });
+  });
+
+  const src = data.sources;
+  document.getElementById("sources").innerHTML = `
+    <p class="demo-note"><strong>Demo version.</strong> "Find training near me" lists public colleges and universities in each Louisiana Works region (Regional Labor Market Area); check each school for its current programs. Videos open in a new tab on PBS, the Michigan Learning Channel, or CareerOneStop.</p>
+    <p><strong>Where the numbers come from.</strong> Job demand: <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.projections)}</a>. "Very high demand" means at least 1,000 openings a year statewide, "High demand" at least 400, and every other job here is marked "In demand." "Growing fast" means the job is expected to grow 10% or more by 2034.</p>
+    <p>Pay: <a href="${esc(src.wages_url)}" target="_blank" rel="noopener">${esc(src.wages)}</a>. Starting pay is what the lower-paid quarter of workers earn (25th percentile); typical pay is the middle (median).</p>
+    <p>In "Browse all in-demand careers," careers that combine several job codes (like K–12 teachers) add up the openings of every code, and their pay is an average weighted by openings. Each career shows the least school you need to start.</p>
+    <p>Want to see every job? Explore the full forecasts and <a href="https://www.laworks.net/Stars/default.aspx" target="_blank" rel="noopener">Louisiana Star Jobs</a> on LA Works.</p>`;
+})();
+</script>
+</body>
+</html>
