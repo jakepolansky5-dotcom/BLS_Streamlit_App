@@ -79,5 +79,5 @@ starting pay yet; the page then shows typical pay for those. Rerun when BLS is r
 
 ## Still to verify
 
-- Videos: each job's `videos` list in `content.json`; the first is the main one. Skilled Trades lead with student-friendly videos from PBS and the Michigan Learning Channel, found by web search but not watched from the build environment. Preview each before showing students. CareerOneStop links (by O*NET code) are kept as backups and are also unchecked.
+- Videos: each job's `videos` list in `content.json`; the first is the main one. Most jobs lead with student-friendly videos from PBS (mostly WVIA's Careers That Work series) and the Michigan Learning Channel; where none was found (accountants and most business jobs, IT support, forklift operators, cargo loaders, special education teachers) the CareerOneStop video is the only one, found by web search but not watched from the build environment. Preview each before showing students. CareerOneStop links (by O*NET code) are kept as backups and are also unchecked.
 - Training near me lists each region's public colleges and universities by type. Link to specific programs (and add private schools, apprenticeship sponsors, academies) as you confirm them.

@@ -253,6 +253,11 @@ window.TOP_JOBS = {
           "look_for": "nursing (ADN or BSN)",
           "videos": [
             {
+              "url": "https://www.pbs.org/video/nurse-akxggs/",
+              "title": "A day as an ER nurse",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=29114100",
               "title": "Career video",
               "source": "CareerOneStop"
@@ -288,6 +293,11 @@ window.TOP_JOBS = {
           ],
           "look_for": "nursing degrees, then graduate nursing",
           "videos": [
+            {
+              "url": "https://www.pbs.org/video/healthcare-careers-iws0r7/",
+              "title": "Healthcare Careers",
+              "source": "PBS \u00b7 The Career Center"
+            },
             {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=29117100",
               "title": "Career video",
@@ -325,6 +335,16 @@ window.TOP_JOBS = {
           "look_for": "nurse aide (CNA)",
           "videos": [
             {
+              "url": "https://www.pbs.org/video/tech-partnernursing-assistant-0h0nvk/",
+              "title": "A day as a nursing assistant",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.pbs.org/video/personal-care-aide-1q1ftk/",
+              "title": "A CNA in senior care",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=31113100",
               "title": "Career video",
               "source": "CareerOneStop"
@@ -360,6 +380,11 @@ window.TOP_JOBS = {
           ],
           "look_for": "medical assisting",
           "videos": [
+            {
+              "url": "https://www.pbs.org/video/medical-assistant-75abhy/",
+              "title": "Medical Assistant",
+              "source": "PBS \u00b7 CareerExploreNW"
+            },
             {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=31909200",
               "title": "Career video",
@@ -406,6 +431,11 @@ window.TOP_JOBS = {
           ],
           "look_for": "computer science",
           "videos": [
+            {
+              "url": "https://www.pbs.org/video/software-developer-jigcya/",
+              "title": "A day as a software developer",
+              "source": "PBS \u00b7 Careers That Work"
+            },
             {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=15125200",
               "title": "Career video",
@@ -479,6 +509,16 @@ window.TOP_JOBS = {
           "look_for": "civil engineering",
           "videos": [
             {
+              "url": "https://www.pbs.org/video/engineer-socjlh/",
+              "title": "A day as an engineer",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.pbs.org/show/great-job/",
+              "title": "Great Job! (features a civil engineer)",
+              "source": "PBS \u00b7 Ideastream"
+            },
+            {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=17205100",
               "title": "Career video",
               "source": "CareerOneStop"
@@ -515,6 +555,11 @@ window.TOP_JOBS = {
           "look_for": "computer information systems",
           "videos": [
             {
+              "url": "https://www.pbs.org/video/systems-analyst-9o632x/",
+              "title": "A day as a systems analyst",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=15121100",
               "title": "Career video",
               "source": "CareerOneStop"
@@ -550,6 +595,11 @@ window.TOP_JOBS = {
           ],
           "look_for": "environmental science",
           "videos": [
+            {
+              "url": "https://www.pbs.org/video/soil-scientist-iwpyk0/",
+              "title": "A day as a soil scientist",
+              "source": "PBS \u00b7 Careers That Work"
+            },
             {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=19204100",
               "title": "Career video",
@@ -631,6 +681,11 @@ window.TOP_JOBS = {
           ],
           "look_for": "business or human resources",
           "videos": [
+            {
+              "url": "https://www.pbs.org/video/7-professions-that-put-people-first-enrgoe/",
+              "title": "Professions That Put People First",
+              "source": "PBS \u00b7 Kansas Cool Careers"
+            },
             {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=13107100",
               "title": "Career video",
@@ -789,6 +844,11 @@ window.TOP_JOBS = {
           "look_for": "commercial driving (CDL)",
           "videos": [
             {
+              "url": "https://www.pbs.org/video/truck-driver-dqvmyx/",
+              "title": "A day as a truck driver",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=53303200",
               "title": "Career video",
               "source": "CareerOneStop"
@@ -828,6 +888,16 @@ window.TOP_JOBS = {
           "look_for": "maritime or marine training",
           "videos": [
             {
+              "url": "https://www.pbs.org/video/getting-to-work-in-logistics-hinds-barge-deck-hand-training-uecxy9/",
+              "title": "Barge deckhand training in Mississippi",
+              "source": "PBS \u00b7 Getting to Work"
+            },
+            {
+              "url": "https://www.pbs.org/video/day-life-tugboat-sjt9ec/",
+              "title": "A day on a tugboat",
+              "source": "PBS \u00b7 Jay's Chicago"
+            },
+            {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=53501100",
               "title": "Career video",
               "source": "CareerOneStop"
@@ -863,6 +933,16 @@ window.TOP_JOBS = {
           ],
           "look_for": "maritime or marine training",
           "videos": [
+            {
+              "url": "https://www.pbs.org/video/life-on-the-river-pvs1ox/",
+              "title": "Life on the River",
+              "source": "PBS \u00b7 Greater Chattanooga"
+            },
+            {
+              "url": "https://www.pbs.org/video/day-life-tugboat-sjt9ec/",
+              "title": "A day on a tugboat",
+              "source": "PBS \u00b7 Jay's Chicago"
+            },
             {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=53502100",
               "title": "Career video",
@@ -983,6 +1063,16 @@ window.TOP_JOBS = {
           "look_for": "education (teacher preparation)",
           "videos": [
             {
+              "url": "https://www.pbs.org/video/teacher-av3odt/",
+              "title": "A day as a teacher",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
+              "url": "https://www.pbs.org/video/teacher-rrnw01/",
+              "title": "Another teacher's day",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=25202100",
               "title": "Career video",
               "source": "CareerOneStop"
@@ -1025,6 +1115,11 @@ window.TOP_JOBS = {
           ],
           "look_for": "criminal justice",
           "videos": [
+            {
+              "url": "https://www.pbs.org/video/police-officers-serve-and-protect-7unvjp/",
+              "title": "Police Officers Serve and Protect",
+              "source": "PBS \u00b7 Education and Community"
+            },
             {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=33305100",
               "title": "Career video",
@@ -1100,6 +1195,11 @@ window.TOP_JOBS = {
           "look_for": "psychology or counseling",
           "videos": [
             {
+              "url": "https://www.pbs.org/video/guidance-counselor-rs8i5k/",
+              "title": "A day as a school counselor",
+              "source": "PBS \u00b7 Careers That Work"
+            },
+            {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=21101200",
               "title": "Career video",
               "source": "CareerOneStop"
@@ -1135,6 +1235,11 @@ window.TOP_JOBS = {
           ],
           "look_for": "fire science or EMT",
           "videos": [
+            {
+              "url": "https://www.pbs.org/video/firefighter-3slrqy/",
+              "title": "A day as a firefighter",
+              "source": "PBS \u00b7 Careers That Work"
+            },
             {
               "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=33201100",
               "title": "Career video",
@@ -2416,6 +2521,6 @@ window.TOP_JOBS = {
     "projections_url": "https://www.laworks.net/LaborMarketInfo/LMI_OccAllProj.asp?years=20242034",
     "wages": "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, Louisiana, May 2025",
     "wages_url": "https://www.bls.gov/oes/current/oes_la.htm",
-    "built": "2026-11-24"
+    "built": "2026-12-14"
   }
 };
