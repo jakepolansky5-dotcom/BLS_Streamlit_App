@@ -34,6 +34,7 @@ def render():
     if md.render_strip(g, title=f"Where {g.label} stands now (monthly LAUS/CES)"):
         st.divider()
     st.markdown(f"##### 🏗️ Detailed jobs, wages and industries (QCEW · {period.label})")
+    ui.qcew_sa_note()
     df = ui.load([g], [period], None, own, lq=True)
     if df.empty:
         st.warning(f"No QCEW data for {g.name} in {period.label}. It may not be released yet.")

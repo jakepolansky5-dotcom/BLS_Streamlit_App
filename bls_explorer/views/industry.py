@@ -15,6 +15,7 @@ from .. import ui
 def render():
     ui.header("Industry Snapshot",
               "Where an industry is concentrated and growing: Louisiana parishes and metros, every state, and the U.S.")
+    ui.qcew_sa_note()
     c1, c2, c3 = st.columns([4, 2, 2])
     with c1:
         ind = ui.industry_select("Industry (NAICS)", key="is_ind", default="23")

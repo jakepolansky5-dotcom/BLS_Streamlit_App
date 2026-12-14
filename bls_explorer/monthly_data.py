@@ -21,6 +21,32 @@ from . import config as C
 
 MEASURES = {"03": "rate", "04": "unemployed", "05": "employed", "06": "labor_force"}
 
+SA_KEY = "sa_choice"
+SA_OPTIONS = ["Seasonally adjusted", "Not seasonally adjusted"]
+
+
+def sa_pref() -> bool:
+    """The app-wide seasonal-adjustment choice (sidebar toggle). Defaults to adjusted."""
+    return st.session_state.get(SA_KEY, SA_OPTIONS[0]) != SA_OPTIONS[1]
+
+
+def adj_label(code: str | None) -> str:
+    return {"SA": "seasonally adjusted", "NSA": "not seasonally adjusted"}.get(code or "", "")
+
+
+def adj_note(adj_values) -> str:
+    """Caption text describing which versions a page ended up showing."""
+    vals = set(v for v in adj_values if v)
+    want = "SA" if sa_pref() else "NSA"
+    if not vals:
+        return ""
+    if vals == {want}:
+        return f"All monthly figures are {adj_label(want)}."
+    if want == "SA":
+        return ("Showing seasonally adjusted figures where BLS publishes them; parishes, custom regions and some "
+                "metro series exist only unadjusted, so those are not seasonally adjusted.")
+    return "Showing not seasonally adjusted figures."
+
 
 def laus_plan(geo) -> dict | None:
     """{measure: [series ids to sum]} or None if LAUS isn't available."""
@@ -38,15 +64,16 @@ def ces_plan(geo, industries=("00000000",)) -> dict:
     """{industry: series id} for geos where CES exists (U.S., states, LA metros)."""
     out = {}
     for ind in industries:
-        sid = blsapi.ces_id(geo, ind, seasonal=geo.kind in ("us", "state"))
+        sid = blsapi.ces_id(geo, ind, seasonal=True)   # adjustment applied at fetch time
         if sid:
             out[ind] = sid
     return out
 
 
 def _fetch(ids: list[str], years: int) -> tuple[pd.DataFrame, list]:
+    """Fetch the user's preferred adjustment of each series (falls back to the other version)."""
     y1 = date.today().year
-    return blsapi.fetch_series(tuple(sorted(set(ids))), y1 - years, y1)
+    return blsapi.fetch_adjusted(tuple(sorted(set(ids))), y1 - years, y1, sa=sa_pref())
 
 
 def laus_series(geos: list, years: int = 3) -> tuple[pd.DataFrame, list]:
@@ -84,7 +111,8 @@ def laus_series(geos: list, years: int = 3) -> tuple[pd.DataFrame, list]:
         last_prelim = prelim[prelim["footnotes"].astype(str).str.contains("P")]["date"]
         f["prelim"] = f.index.isin(set(last_prelim))
         f["geo"], f["geo_key"] = g.name, g.key
-        f["seasonal"] = "SA" if g.kind in ("us", "state") else "NSA"
+        adj = set(prelim["adj"]) if "adj" in prelim else set()
+        f["seasonal"] = "SA" if adj == {"SA"} else "NSA"
         frames.append(f.reset_index().rename(columns={"index": "date"}))
     df = pd.concat(frames, ignore_index=True) if frames else pd.DataFrame()
     return df, msgs
@@ -108,6 +136,7 @@ def ces_series(geos: list, industries: list[str], years: int = 3) -> tuple[pd.Da
     raw["industry"] = raw["industry_code"].map(blsapi.CES_INDUSTRIES)
     raw["jobs"] = raw["value"] * 1000
     raw["prelim"] = raw["footnotes"].astype(str).str.contains("P")
+    raw["seasonal"] = raw["adj"] if "adj" in raw else "NSA"
     return raw, msgs
 
 

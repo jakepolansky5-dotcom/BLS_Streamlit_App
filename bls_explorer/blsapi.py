@@ -201,3 +201,79 @@ def clear_cache():
         for f in CACHE_DIR.glob("*.parquet"):
             os.utime(f, (old, old))
     fetch_series.clear()
+
+
+# ---------------------------------------------------------------------------
+# Seasonal adjustment
+#
+# BLS series IDs encode adjustment in a fixed position:
+#   LAUS  LA[S|U]{ST|MT|CN}...   CPS (U.S. LAUS)  LNS1x... (SA) / LNU0x... (NSA)
+#   CES   CE[S|U]... (U.S.)       SM[S|U]... (states, metros)
+# Parishes/counties (LAUCN) have no seasonally adjusted version.
+# ---------------------------------------------------------------------------
+_CPS_SA_TO_NSA = {"LNS14000000": "LNU04000000", "LNS13000000": "LNU03000000",
+                  "LNS12000000": "LNU02000000", "LNS11000000": "LNU01000000"}
+_CPS_NSA_TO_SA = {v: k for k, v in _CPS_SA_TO_NSA.items()}
+
+
+def variant(sid: str, sa: bool) -> str | None:
+    """The seasonally adjusted (sa=True) or unadjusted version of a series ID, or None if none exists."""
+    if sid in _CPS_SA_TO_NSA or sid in _CPS_NSA_TO_SA:
+        return sid if (sid in _CPS_SA_TO_NSA) == sa else (_CPS_SA_TO_NSA.get(sid) or _CPS_NSA_TO_SA.get(sid))
+    if sid.startswith("LA") and len(sid) == 20:
+        if sid[3:5] == "CN":
+            return None if sa else sid                     # counties: unadjusted only
+        return sid[:2] + ("S" if sa else "U") + sid[3:]
+    if sid.startswith(("CES", "CEU")) or sid.startswith(("SMS", "SMU")):
+        return sid[:2] + ("S" if sa else "U") + sid[3:]
+    return sid if sa is None else None
+
+
+def is_sa(sid: str) -> bool:
+    if sid in _CPS_SA_TO_NSA:
+        return True
+    if sid in _CPS_NSA_TO_SA:
+        return False
+    return len(sid) > 2 and sid[2] == "S" and sid[:2] in ("LA", "CE", "SM")
+
+
+def fetch_adjusted(series_ids: tuple, start_year: int, end_year: int, sa: bool) -> tuple[pd.DataFrame, list]:
+    """Fetch the preferred version (SA or NSA) of each series, falling back to the other.
+
+    `series_ids` may be in either form; results come back under the IDs as given, with an
+    `adj` column ("SA"/"NSA") saying which version was actually used.
+    """
+    want, alt = {}, {}
+    for sid in dict.fromkeys(series_ids):
+        pref = variant(sid, sa)
+        other = variant(sid, not sa)
+        if pref is None:
+            pref, other = other or sid, None
+        want[sid] = pref
+        if other and other != pref:
+            alt[sid] = other
+    df, msgs = fetch_series(tuple(sorted(set(want.values()))), start_year, end_year)
+    got = set(df["series_id"]) if not df.empty else set()
+    missing = [s for s in want if want[s] not in got and s in alt]
+    frames = []
+    if not df.empty:
+        rev = {}
+        for k, v in want.items():
+            rev.setdefault(v, []).append(k)
+        for v, keys in rev.items():
+            part = df[df["series_id"] == v]
+            for k in keys:
+                frames.append(part.assign(series_id=k, adj="SA" if is_sa(v) else "NSA"))
+    if missing:
+        df2, msgs2 = fetch_series(tuple(sorted({alt[s] for s in missing})), start_year, end_year)
+        msgs += msgs2
+        for s in missing:
+            part = df2[df2["series_id"] == alt[s]] if not df2.empty else df2
+            if not part.empty:
+                frames.append(part.assign(series_id=s, adj="SA" if is_sa(alt[s]) else "NSA"))
+    # "Series does not exist" for a version we successfully replaced is expected, not news.
+    replaced = {want[s] for s in missing}
+    msgs = [m for m in msgs if not ("does not exist" in m and any(r in m for r in replaced))]
+    out = pd.concat(frames, ignore_index=True) if frames else \
+        pd.DataFrame(columns=["series_id", "date", "value", "footnotes", "adj"])
+    return out, list(dict.fromkeys(msgs))

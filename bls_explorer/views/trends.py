@@ -24,6 +24,7 @@ def render():
     ui.header("Trend Builder",
               "Monthly, quarterly or annual QCEW series for any mix of geographies and industries, back to "
               f"{qcew.latest_periods()['earliest_year']}.")
+    ui.qcew_sa_note()
     ui.custom_region_builder("tb")
     info = qcew.latest_periods()
     with st.form("tb_form", border=True):

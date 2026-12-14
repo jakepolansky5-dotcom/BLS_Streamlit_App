@@ -22,6 +22,8 @@ from .. import ui
 
 LA_CES = [k for k in blsapi.CES_INDUSTRIES if k != "15000000"]
 YEARS_BACK = 3
+LA_RATE = f"LASST22{'0' * 11}03"
+LA_JOBS = "SMS22000000000000001"
 
 
 # ---------------------------------------------------------------------------
@@ -58,7 +60,7 @@ def state_ids() -> dict:
 def _get(ids, label: str) -> pd.DataFrame:
     y1 = date.today().year
     with st.spinner(f"Loading {label} from the BLS API…"):
-        df, msgs = blsapi.fetch_series(tuple(sorted(ids)), y1 - YEARS_BACK, y1)
+        df, msgs = blsapi.fetch_adjusted(tuple(sorted(ids)), y1 - YEARS_BACK, y1, sa=md.sa_pref())
     for m in msgs:
         if "does not exist" in m or "No Data Available" in m:
             continue
@@ -72,6 +74,17 @@ def summarize(df: pd.DataFrame) -> pd.DataFrame:
         return md.latest(df, "value", ["series_id"])
     df = df.assign(prelim=df["footnotes"].astype(str).str.contains("P"))
     return md.latest(df, "value", ["series_id"])
+
+
+def _adj_of(df: pd.DataFrame, sid: str) -> str:
+    v = df.loc[df["series_id"] == sid, "adj"] if "adj" in df else pd.Series(dtype=str)
+    return md.adj_label(v.iloc[0] if len(v) else None) or "unadjusted"
+
+
+def _adj_help(df: pd.DataFrame, sid: str) -> str:
+    lab = _adj_of(df, sid)
+    extra = "" if lab.startswith("seasonally") else " Month-to-month changes include normal seasonal swings."
+    return lab.capitalize() + "." + extra
 
 
 def _month(ts) -> str:
@@ -111,6 +124,7 @@ def render():
         pills.append(f"Unemployment data: {_month(rate['date'])}{' (preliminary)' if rate['prelim'] else ''}")
     if nf is not None:
         pills.append(f"Payroll jobs: {_month(nf['date'])}{' (preliminary)' if nf['prelim'] else ''}")
+    pills.append("Seasonally adjusted" if md.sa_pref() else "Not seasonally adjusted")
     st.markdown("".join(f'<span class="bx-pill">{p}</span>' for p in pills), unsafe_allow_html=True)
     st.write("")
 
@@ -118,14 +132,14 @@ def render():
     if rate is not None:
         k[0].metric("LA unemployment", f"{rate['value']:.1f}%",
                     delta=f"{rate['mom']:+.1f} pts m/m" if pd.notna(rate["mom"]) else None,
-                    delta_color="inverse", border=True, help="Seasonally adjusted.")
+                    delta_color="inverse", border=True, help=_adj_help(core, LA_RATE))
     if us_rate is not None and rate is not None:
         k[1].metric("U.S. unemployment", f"{us_rate['value']:.1f}%",
                     delta=f"LA {rate['value'] - us_rate['value']:+.1f} pts", delta_color="off", border=True)
     if nf is not None:
         k[2].metric("LA nonfarm jobs", f"{nf['value'] * 1000:,.0f}",
                     delta=f"{nf['mom'] * 1000:+,.0f} m/m" if pd.notna(nf["mom"]) else None, border=True,
-                    help="Seasonally adjusted, CES.")
+                    help=_adj_help(core, LA_JOBS))
         k[3].metric("LA jobs YoY", f"{nf['yoy'] * 1000:+,.0f}" if pd.notna(nf["yoy"]) else "—",
                     delta=f"{nf['yoy_pct']:+.1f}% · U.S. {us_nf['yoy_pct']:+.1f}%" if us_nf is not None and pd.notna(nf["yoy_pct"]) else None,
                     delta_color="normal", border=True)
@@ -150,8 +164,9 @@ def render():
     with tabs[5]:
         _watchlists()
     st.caption("Sources: BLS Local Area Unemployment Statistics (LAUS) and Current Employment Statistics (CES), via the "
-               "BLS Public Data API. State figures are seasonally adjusted; parish and metro figures are not, so they "
-               "are compared with the same month a year earlier. P = preliminary.")
+               "BLS Public Data API. " + md.adj_note(core["adj"] if "adj" in core else [])
+               + " Parish figures are always unadjusted, so compare them with the same month a year earlier. "
+               "P = preliminary. Change adjustment in the sidebar.")
 
 
 def _sectors(core, s, names):
@@ -191,7 +206,7 @@ def _sectors(core, s, names):
     d["index"] = d["value"] / base * 100
     fig = px.line(d, x="date", y="index", color="name", color_discrete_map=ui.color_map(["Louisiana", "United States"]),
                   labels={"index": f"Index ({d['date'].min():%b %Y} = 100)", "date": "", "name": ""})
-    fig.update_layout(title="Total nonfarm jobs, Louisiana vs. U.S. (seasonally adjusted)")
+    fig.update_layout(title=f"Total nonfarm jobs, Louisiana vs. U.S. ({_adj_of(core, LA_JOBS)})")
     st.plotly_chart(ui.style_fig(fig, 360), width="stretch")
     st.caption("Monthly CES estimates are survey-based and get revised; each March they are benchmarked to QCEW counts.")
 
@@ -202,7 +217,7 @@ def _unemployment(core):
     fig = px.line(d, x="date", y="value", color="name", markers=True,
                   color_discrete_map=ui.color_map(["Louisiana", "United States"]),
                   labels={"value": "Unemployment rate (%)", "date": "", "name": ""})
-    fig.update_layout(title="Unemployment rate (seasonally adjusted)")
+    fig.update_layout(title=f"Unemployment rate ({_adj_of(core, LA_RATE)})")
     st.plotly_chart(ui.style_fig(fig, 380), width="stretch")
     lf = core[core["series_id"].isin([f"LASST22{'0' * 11}06", f"LASST22{'0' * 11}05"])].copy()
     lf["name"] = np.where(lf["series_id"].str.endswith("06"), "Labor force", "Employed residents")
@@ -280,7 +295,11 @@ def _metros():
                                 "Nonfarm jobs": st.column_config.NumberColumn(format="localized"),
                                 "Jobs YoY": st.column_config.NumberColumn(format="%+d"),
                                 "Jobs YoY %": st.column_config.NumberColumn(format="%+.1f%%")})
-    st.caption("Metro figures are not seasonally adjusted. Metros use current BLS definitions (Monroe includes Richland Parish).")
+    adj = df.groupby("series_id")["adj"].first() if "adj" in df else pd.Series(dtype=str)
+    sa_n = int((adj == "SA").sum())
+    st.caption(("All metro figures are not seasonally adjusted." if sa_n == 0 else
+                f"{sa_n} of {len(adj)} metro series are seasonally adjusted; the rest are published only unadjusted.")
+               + " Metros use current BLS definitions (Monroe includes Richland Parish).")
 
 
 def _states(rate, nf):

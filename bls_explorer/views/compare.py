@@ -43,6 +43,7 @@ def render():
 
     _monthly_table(geos)
     st.markdown(f"##### 🏗️ Detailed jobs, wages and industries (QCEW · {period.label})")
+    ui.qcew_sa_note()
     df = ui.load(geos, [period], None, own, lq=True)
     if df.empty:
         st.warning("No data for this selection.")
@@ -179,7 +180,7 @@ def _monthly_table(geos):
         months.append(f"payroll jobs through {t['ces_month'].max():%b %Y}")
     st.markdown("##### 🗓️ Where things stand now (monthly LAUS/CES)")
     st.caption("Latest BLS monthly data (" + "; ".join(months) + "). Changes vs. the same month a year earlier. "
-               "States/U.S. seasonally adjusted; parishes, metros and regions not. Payroll jobs (CES) exist only "
+               + md.adj_note(t["seasonal"] if "seasonal" in t else []) + " Payroll jobs (CES) exist only "
                "for the U.S., states and metros.")
     cols = [c for c in ["geo", "rate", "rate_yoy", "lf", "lf_yoy_pct", "emp_yoy", "jobs", "jobs_yoy", "jobs_yoy_pct"] if c in t]
     st.dataframe(t[cols], hide_index=True, width="stretch",

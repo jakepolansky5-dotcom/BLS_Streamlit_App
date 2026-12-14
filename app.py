@@ -11,7 +11,7 @@ import streamlit as st
 st.set_page_config(page_title="Louisiana BLS Data Explorer", page_icon="📈", layout="wide",
                    initial_sidebar_state="expanded")
 
-from bls_explorer import blsapi, config as C, qcew  # noqa: E402
+from bls_explorer import blsapi, config as C, monthly_data as md, qcew  # noqa: E402
 from bls_explorer.views import (compare, industry, labor, monthly, notes, overview, release,  # noqa: E402
                                 trends, watch)
 
@@ -36,11 +36,22 @@ nav = st.navigation(pages)
 
 # ---- sidebar: data status ---------------------------------------------------
 with st.sidebar:
+    # App-wide seasonal adjustment choice. Stored outside the widget key so it survives page changes.
+    st.session_state.setdefault(md.SA_KEY, md.SA_OPTIONS[0])
+    st.session_state["_sa_widget"] = st.session_state[md.SA_KEY]
+    st.radio("📐 Seasonal adjustment", md.SA_OPTIONS, key="_sa_widget",
+             on_change=lambda: st.session_state.__setitem__(md.SA_KEY, st.session_state["_sa_widget"]),
+             help="Applies to monthly BLS data (LAUS unemployment and CES payroll jobs) on every page. Seasonally "
+                  "adjusted figures remove regular seasonal swings, so month-to-month changes are meaningful. "
+                  "BLS publishes adjusted figures for the U.S., states and some metros; parishes and custom regions "
+                  "are only available unadjusted, so they stay unadjusted either way. QCEW is never seasonally "
+                  "adjusted.")
+    st.divider()
     with st.spinner("Checking BLS for the latest data…"):
         info = qcew.latest_periods()
     st.markdown("### 📡 Data status")
     try:
-        core, _ = blsapi.fetch_series(tuple(sorted(monthly.core_ids())), date.today().year - 3, date.today().year)
+        core, _ = blsapi.fetch_adjusted(tuple(sorted(monthly.core_ids())), date.today().year - 3, date.today().year, sa=md.sa_pref())
         months = core.groupby(core["series_id"].str[:2])["date"].max() if not core.empty else {}
         la_m = months.get("LA") if len(months) else None
         sm_m = months.get("SM") if len(months) else None
