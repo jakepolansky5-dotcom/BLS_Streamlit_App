@@ -107,7 +107,9 @@ def _monthly_now(name, wl, region, parishes, baseline):
             fig.update_traces(line=dict(width=1.3))
             fig.update_traces(selector=dict(name=region.name), line=dict(width=3.5))
             fig.add_vline(x=baseline.end_date, line_dash="dash", line_color="gray")
-            fig.update_layout(title="Unemployment rate (region & parishes not seasonally adjusted; LA adjusted)")
+            la_adj = laus.loc[laus["geo_key"] == "22000", "seasonal"]
+            la_lab = "adjusted" if len(la_adj) and la_adj.iloc[0] == "SA" else "not adjusted"
+            fig.update_layout(title=f"Unemployment rate (region & parishes not seasonally adjusted; LA {la_lab})")
             st.plotly_chart(ui.style_fig(fig, 420), width="stretch")
         with b:
             d = laus[laus["geo_key"].isin(keep)].sort_values("date").copy()
@@ -192,6 +194,7 @@ def render():
     md.render_strip(region, title=f"Where things stand now · {len(parishes)}-parish region (LAUS)")
     st.divider()
     st.markdown(f"##### 🏗️ Detailed jobs and wages by industry (QCEW, through {latest.label})")
+    ui.qcew_sa_note()
 
     df = ui.load([region, *parishes, G.LOUISIANA, G.US], periods, inds, own)
     if df.empty:

@@ -38,6 +38,26 @@ def render():
 | **Shift-share** | Splits job change into national growth, industry mix and a regional competitive effect. |
 """)
 
+    st.subheader("Seasonal adjustment")
+    st.markdown("""
+Use **📐 Seasonal adjustment** in the sidebar to switch every monthly LAUS and CES figure in the app between
+seasonally adjusted and not seasonally adjusted. The choice stays as you move between pages.
+
+| Data | Seasonally adjusted available? |
+|---|---|
+| U.S. and state unemployment, labor force (LAUS) | Yes |
+| U.S. and state payroll jobs (CES) | Yes |
+| Metro payroll jobs and unemployment | Some series. The app uses the adjusted version where BLS publishes one and the unadjusted version otherwise, and labels which. |
+| Parish and custom-region unemployment (LAUS) | No. Always unadjusted. |
+| QCEW (all QCEW pages) | No. BLS does not seasonally adjust QCEW. |
+
+* **Adjusted** figures remove regular seasonal patterns (holiday hiring, school years, summer jobs), so
+  month-to-month changes are meaningful. This is what BLS headlines use.
+* **Unadjusted** figures are the raw estimates. Compare them with the same month a year earlier, not the prior
+  month. Use them to match published unadjusted tables or to add areas together.
+* When adjusted data are selected but a series exists only unadjusted, charts on the Monthly Data Explorer label it **(NSA)**.
+""")
+
     st.subheader("Confidentiality suppression")
     st.markdown("""
 BLS withholds cells that could reveal an individual employer, which is common for detailed industries in small

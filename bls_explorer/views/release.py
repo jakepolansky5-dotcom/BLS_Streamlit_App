@@ -20,6 +20,7 @@ def render():
     ui.header("Latest QCEW Release",
               "The newest county-level jobs and wages data for Louisiana, its parishes, and every state. "
               "This page picks up new BLS releases automatically.")
+    ui.qcew_sa_note()
     c1, c2 = st.columns([2, 5])
     with c1:
         period = st.selectbox("Quarter", periods, index=0, format_func=lambda p: p.label, key="rel_period")

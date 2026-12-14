@@ -36,6 +36,15 @@ def _transform(d: pd.DataFrame, value: str, groups: list[str], how: str) -> pd.D
     return d
 
 
+def _mark_nsa(df: pd.DataFrame) -> pd.DataFrame:
+    """When adjusted data were requested but some series exist only unadjusted, label those in legends."""
+    if not md.sa_pref() or "seasonal" not in df or df["seasonal"].nunique() < 2:
+        return df
+    df = df.copy()
+    df["geo"] = np.where(df["seasonal"] == "NSA", df["geo"] + " (NSA)", df["geo"])
+    return df
+
+
 def _chart(d, color, facet, ylab, title, n_facets):
     fig = px.line(d, x="date", y="plot", color=color, facet_row=facet if n_facets > 1 else None,
                   color_discrete_map=ui.color_map(d[color].unique().tolist()), labels={"plot": ylab, "date": "", color: ""})
@@ -85,8 +94,8 @@ def _ces(this_year, max_years):
         st.caption("Monthly payroll jobs aren't published for: " + ", ".join(skipped)
                    + ". (CES covers the U.S., states and metro areas; use QCEW pages for parishes.)")
     if not go and "ces_loaded" not in st.session_state:
-        st.info("Pick regions and industries, then press **Load payroll jobs**. States and the U.S. are seasonally "
-                "adjusted; metros are not.")
+        st.info("Pick regions and industries, then press **Load payroll jobs**. Seasonal adjustment follows the "
+                "sidebar setting; series BLS publishes only unadjusted (some metro sectors) stay unadjusted.")
         return
     st.session_state["ces_loaded"] = True
     if not geos or not inds:
@@ -103,6 +112,7 @@ def _ces(this_year, max_years):
     missing = [(g.name, blsapi.CES_INDUSTRIES[i]) for g in geos for i in inds
                if md.ces_plan(g, [i]) and not ((df["geo_key"] == g.key) & (df["industry_code"] == i)).any()]
 
+    df = _mark_nsa(df)
     d = _transform(df, "jobs", ["geo", "industry"], how)
     if how == "12-month change" or how == "12-month % change":
         d = d.dropna(subset=["plot"])
@@ -116,7 +126,7 @@ def _ces(this_year, max_years):
     with a:
         piv = lt.pivot_table(index="industry", columns="geo", values="yoy_pct")
         piv = piv.reindex(index=[blsapi.CES_INDUSTRIES[i] for i in inds if blsapi.CES_INDUSTRIES[i] in piv.index],
-                          columns=[g.name for g in geos if g.name in piv.columns])
+                          columns=[c for g in geos for c in piv.columns if c in (g.name, g.name + " (NSA)")])
         lim = float(np.nanmax(np.abs(piv.to_numpy()))) if piv.notna().any().any() else 1
         fig = px.imshow(piv, text_auto="+.1f", aspect="auto", color_continuous_scale="RdBu", zmin=-lim, zmax=lim,
                         labels=dict(color="YoY %"))
@@ -131,6 +141,9 @@ def _ces(this_year, max_years):
                                     "mom": st.column_config.NumberColumn("vs prior month", format="%+d"),
                                     "yoy": st.column_config.NumberColumn("YoY", format="%+d"),
                                     "yoy_pct": st.column_config.NumberColumn("YoY %", format="%+.1f%%")})
+    st.caption("📐 " + md.adj_note(df["seasonal"]) + (" Lines marked (NSA) have no seasonally adjusted version."
+                                                  if md.sa_pref() and df["seasonal"].nunique() > 1 else "")
+               + " Change this in the sidebar.")
     if missing:
         st.caption("Not published by BLS: " + "; ".join(f"{g} – {i}" for g, i in missing)
                    + ". Small metros often report only 'Mining, logging, and construction'.")
@@ -171,6 +184,7 @@ def _laus(this_year, max_years):
         st.warning("No data returned.")
         return
     df = df[df["date"].dt.year >= years[0]]
+    df = _mark_nsa(df)
     long = df.melt(id_vars=["geo", "date", "seasonal"], value_vars=[m for m in measures if m in df],
                    var_name="measure", value_name="value")
     long["measure"] = long["measure"].map(LAUS_COLS)
@@ -193,7 +207,7 @@ def _laus(this_year, max_years):
                                     "value": st.column_config.NumberColumn("Latest", format="localized"),
                                     "yoy": st.column_config.NumberColumn("vs. year earlier", format="%+,.1f"),
                                     "yoy_pct": st.column_config.NumberColumn("YoY %", format="%+.1f%%")})
-    st.caption("States and the U.S. are seasonally adjusted; parishes, metros and custom regions are not. "
+    st.caption(md.adj_note(df["seasonal"]) + " "
                "A blank YoY means BLS has no value for the same month a year earlier.")
     ui.download(d, "laus_series", key="dl_laus")
 

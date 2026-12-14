@@ -95,6 +95,13 @@ def header(title: str, subtitle: str = ""):
         st.markdown(f'<div class="bx-sub">{subtitle}</div>', unsafe_allow_html=True)
 
 
+def qcew_sa_note():
+    """QCEW has no seasonally adjusted version; say so when the app-wide toggle asks for adjusted data."""
+    if st.session_state.get("sa_choice", "Seasonally adjusted") != "Not seasonally adjusted":
+        st.caption("📐 QCEW figures are not seasonally adjusted (BLS does not adjust QCEW), so the sidebar setting "
+                   "doesn't change them. Compare with the same quarter a year earlier.")
+
+
 def suppression_note(df: pd.DataFrame | None = None):
     if df is not None and not df.empty and "status" in df and not df["status"].isin(["Partial", "Suppressed"]).any():
         return
