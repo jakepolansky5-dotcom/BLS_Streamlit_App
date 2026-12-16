@@ -107,6 +107,8 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid
 /* summary list: the "at a glance" rows from the mockup */
 .glance { width: 100%; border-collapse: collapse; margin-bottom: 2.25rem; font-variant-numeric: tabular-nums; }
 .glance-scroll { overflow-x: auto; }
+.glance-scroll + .src-note { margin: -1.5rem 0 2.25rem; max-width: 95ch; font-size: .8rem; line-height: 1.5; color: var(--muted); font-family: var(--font-ui); }
+.src-note b { color: var(--ink); }
 .glance th { text-align: left; font-size: var(--step--1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 0 1rem .5rem 0; border-bottom: 3px solid var(--green); }
 .glance td { padding: .85rem 1rem .85rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
 .glance td.jobname { font-weight: 700; font-size: var(--step-1); font-family: var(--font-display); white-space: nowrap; }
@@ -290,7 +292,7 @@ footer p { margin: 0; max-width: 85ch; }
       <div class="browse-head">
         <p class="eyebrow">Every career group</p>
         <h2 id="browse-title">Browse all in-demand careers</h2>
-        <p>These are the jobs with the most openings in Louisiana each year. Each group shows its top 5. Open a group to see every career, sort by pay or training time, or pick how much school you want.</p>
+        <p>These are the jobs with the most openings in Louisiana each year. Each group shows its top 5. Open a group to see every career, sort by pay or training time, or pick how much school you want. Pay shown is typical (median) pay in Louisiana, from the U.S. Bureau of Labor Statistics.</p>
       </div>
       <div class="groups" id="groups"></div>
     </div>
@@ -420,7 +422,11 @@ footer p { margin: 0; max-width: 85ch; }
             <td>${demandHtml(j)}</td>
             <td class="how">${esc(j.path_short)}</td>
           </tr>`).join("")}
-        </tbody></table></div>`;
+        </tbody></table></div>
+      <p class="src-note"><b>Where the pay comes from:</b> what workers in these jobs earn in Louisiana, from the
+        <a href="${esc(data.sources.wages_url)}" target="_blank" rel="noopener">U.S. Bureau of Labor Statistics</a> (${esc(data.sources.wages.replace(/^.*Louisiana, /, ""))}).
+        <b>To start</b> is what the lower-paid quarter of workers earn (25th percentile). <b>Typical</b> is the middle: half earn more, half earn less (median).
+        Job openings come from <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">Louisiana Works' 2024–2034 job forecasts</a>.</p>`;
 
     const cols = s.jobs.length;
     const track = `
@@ -579,7 +585,7 @@ footer p { margin: 0; max-width: 85ch; }
   document.getElementById("sources").innerHTML = `
     <p class="demo-note"><strong>Demo version.</strong> "Find training near me" lists public colleges and universities in each Louisiana Works region (Regional Labor Market Area); check each school for its current programs. Videos open in a new tab on PBS, the Michigan Learning Channel, or CareerOneStop.</p>
     <p><strong>Where the numbers come from.</strong> Job demand: <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.projections)}</a>. "Very high demand" means at least 1,000 openings a year statewide, "High demand" at least 400, and every other job here is marked "In demand." "Growing fast" means the job is expected to grow 10% or more by 2034.</p>
-    <p>Pay: <a href="${esc(src.wages_url)}" target="_blank" rel="noopener">${esc(src.wages)}</a>. Starting pay is what the lower-paid quarter of workers earn (25th percentile); typical pay is the middle (median).</p>
+    <p>Pay: <a href="${esc(src.wages_url)}" target="_blank" rel="noopener">${esc(src.wages)}</a>. Starting pay is what the lower-paid quarter of Louisiana workers in each job earn (25th percentile); typical pay is the middle (median). Statewide figures; most come straight from the BLS data service, and some from <a href="https://www.onetonline.org/" target="_blank" rel="noopener">O*NET OnLine</a>, which republishes the same BLS figures. They are estimates of what current workers earn, not guaranteed first-year pay.</p>
     <p>In "Browse all in-demand careers," careers that combine several job codes (like K–12 teachers) add up the openings of every code, and their pay is an average weighted by openings. Each career shows the least school you need to start.</p>
     <p>Want to see every job? Explore the full forecasts and <a href="https://www.laworks.net/Stars/default.aspx" target="_blank" rel="noopener">Louisiana Star Jobs</a> on LA Works.</p>`;
 })();
