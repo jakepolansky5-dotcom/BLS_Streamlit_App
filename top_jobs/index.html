@@ -134,6 +134,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .crow-detail .pay-stats small { display: block; font-weight: 400; font-size: var(--step--1); color: var(--muted); }
 .crow-detail .schools { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
 .crow-detail .spot-link { font-weight: 700; font-size: .9rem; }
+.crow-detail .cd-desc { margin: 0; max-width: 70ch; line-height: 1.5; }
 
 /* ---------- sector ---------- */
 .sector { padding-block: 3rem; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
@@ -557,7 +558,7 @@ footer p { margin: 0; max-width: 85ch; }
         <article class="job" id="${esc(j.anchor)}" style="--col:${ji + 2}" aria-label="${esc(j.name)}">
           <div class="cell what">
             <span class="cell-label">What is ${article(j.name)}${esc(lower(j.name))}?</span>
-            <b>${esc(j.plural)}</b><p>${esc(j.what)}</p>
+            <b>${esc(j.plural)}</b><p>${esc(j.description || `${j.plural} ${j.what}`)}</p>
             <p style="margin-top:.5rem;color:var(--muted);font-size:var(--step--1)"><strong style="color:var(--ink)">How to get there:</strong> ${esc(j.path)}</p>
           </div>
           <div class="cell">
@@ -654,7 +655,8 @@ footer p { margin: 0; max-width: 85ch; }
           (elsewhere.length ? `<p class="train-where">Programs in other regions</p><ul class="schools">${elsewhere.map((x) => schoolHtml(x, x.regionName)).join("")}</ul>` : "");
       }
     }
-    return `<h5>Pay in Louisiana</h5>
+    return `${c.description ? `<h5>What they do</h5><p class="cd-desc">${esc(c.description)}</p>` : ""}
+      <h5>Pay in Louisiana</h5>
       <div class="pay-stats">${pays.map(([v, lbl]) => `<span class="pay-stat">${k(v)}<small>${lbl}</small></span>`).join("")}</div>
       <h5>Training near you</h5>
       <div>${train}</div>

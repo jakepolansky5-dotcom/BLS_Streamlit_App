@@ -228,6 +228,12 @@ def main() -> None:
         wages, wage_year = {}, prev["sources"]["wages"].rsplit(" ", 1)[-1]
     content["groups"] = build_groups(occ, proj, wages, [s["group"] for s in content["sectors"] if s.get("group")])
     content["education_levels"] = EDU_ORDER
+    # Plain-language descriptions (career_descriptions.json, keyed by the sheet's occupation name)
+    desc = json.loads((HERE / "career_descriptions.json").read_text())
+    for g in content["groups"]:
+        for c in g["careers"]:
+            c["description"] = desc.get(c["name"], "")
+    by_codes = {frozenset(c["soc"]): c["description"] for g in content["groups"] for c in g["careers"]}
     prev_pay = {tuple(c["soc"]): c["pay"] for g in (prev or {}).get("groups", []) for c in g["careers"]}
     prev_start = {tuple(j.get("codes") or [j["soc"]]): j.get("pay_start")
                   for s in (prev or {}).get("sectors", []) for j in s["jobs"]}
@@ -240,6 +246,7 @@ def main() -> None:
         codes = split_codes(job["soc"])
         job["codes"] = codes
         job["anchor"] = "job-" + codes[0]
+        job["description"] = by_codes.get(frozenset(codes), "")
         job.update(spotlight_numbers(codes, proj, wages))
         if stale:
             job["pay_start"] = prev_start.get(tuple(codes))

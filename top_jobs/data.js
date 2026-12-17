@@ -37,15 +37,16 @@ window.TOP_JOBS = {
             "assoc"
           ],
           "prep": {
-            "skills": "Measuring and fractions, reading plans, and using hand and power tools safely.",
-            "classes": "Geometry, shop or drafting, and your school's Jump Start construction courses (like NCCER Core).",
-            "talk_to": "A carpenter or builder, your career and technical education (CTE) teacher, and apprenticeship program coordinators.",
-            "try": "Build a small project like a shelf or birdhouse, or enter SkillsUSA carpentry contests."
+            "skills": "Measuring, fractions, reading building plans, and using tools safely.",
+            "classes": "Geometry, shop or drafting, and your school's Jump Start career classes in construction.",
+            "talk_to": "A carpenter or builder, your career teacher, and the people who run carpentry apprenticeships near you.",
+            "try": "Build a small project like a shelf or birdhouse, or join a SkillsUSA carpentry contest."
           },
           "codes": [
             "47-2031"
           ],
           "anchor": "job-47-2031",
+          "description": "Carpenters build and fix homes and buildings using wood and other materials. They help families and businesses have safe, strong places to live and work.",
           "openings_per_year": 970,
           "demand": "High demand",
           "growing_fast": false,
@@ -276,15 +277,16 @@ window.TOP_JOBS = {
             "assoc"
           ],
           "prep": {
-            "skills": "Steady hands, attention to detail, reading blueprints, and safety habits.",
-            "classes": "Jump Start welding courses, shop or metals, algebra, and geometry.",
-            "talk_to": "A welder at a shipyard, plant, or fabrication shop, and your counselor about dual enrollment in welding.",
-            "try": "Join SkillsUSA welding contests or a summer welding camp at a community college."
+            "skills": "Steady hands, careful work, reading building plans, and staying safe.",
+            "classes": "Your school's Jump Start career classes in welding, shop, algebra, and geometry.",
+            "talk_to": "A welder at a shipyard, plant, or metal shop, and your counselor about college classes you can take in high school (dual enrollment).",
+            "try": "Join a SkillsUSA welding contest or a summer welding camp at a community college."
           },
           "codes": [
             "51-4121"
           ],
           "anchor": "job-51-4121",
+          "description": "Welders use heat to join pieces of metal together. They help build and fix ships, pipelines, bridges, and buildings.",
           "openings_per_year": 1410,
           "demand": "Very high demand",
           "growing_fast": false,
@@ -1117,15 +1119,16 @@ window.TOP_JOBS = {
             "assoc"
           ],
           "prep": {
-            "skills": "Math, problem solving, and following safety rules and building codes.",
-            "classes": "Algebra, physics, and Jump Start electrical or construction courses.",
-            "talk_to": "A licensed electrician and the people who run electrical apprenticeships near you (ask what's on their entry test).",
-            "try": "Build simple circuits with a kit, or try SkillsUSA electrical wiring contests."
+            "skills": "Math, solving problems, and following safety rules.",
+            "classes": "Algebra, physics, and your school's Jump Start career classes in electrical or construction work.",
+            "talk_to": "A licensed electrician, and the people who run electrician apprenticeships near you. Ask what's on their entry test.",
+            "try": "Build simple circuits with a kit, or try a SkillsUSA wiring contest."
           },
           "codes": [
             "47-2111"
           ],
           "anchor": "job-47-2111",
+          "description": "Electricians put in and fix the wiring that brings power to homes, schools, and businesses. They keep the lights on and help prevent fires.",
           "openings_per_year": 1200,
           "demand": "Very high demand",
           "growing_fast": true,
@@ -1623,7 +1626,7 @@ window.TOP_JOBS = {
           "name": "Industrial Mechanic",
           "plural": "Industrial Mechanics",
           "what": "keep the big machines in factories and plants running. They find out what is broken and fix it fast.",
-          "path": "Take an industrial maintenance program at a technical college, then keep learning on the job.",
+          "path": "Take a machine repair program at a technical college, then keep learning on the job.",
           "path_short": "Technical college + on-the-job",
           "train_at": [
             "college"
@@ -1651,15 +1654,16 @@ window.TOP_JOBS = {
             "assoc"
           ],
           "prep": {
-            "skills": "Figuring out how machines work, troubleshooting, and mechanical reasoning.",
-            "classes": "Physics, algebra, and Jump Start manufacturing or industrial maintenance courses.",
-            "talk_to": "A maintenance tech at a local plant; ask about plant tours or job shadowing.",
+            "skills": "Figuring out how machines work, finding what's broken, and fixing it.",
+            "classes": "Physics, algebra, and your school's Jump Start career classes in making things or fixing machines.",
+            "talk_to": "A mechanic at a local plant. Ask if you can tour the plant or follow them for a day.",
             "try": "Fix bikes or small engines, or join a robotics team."
           },
           "codes": [
             "49-9041"
           ],
           "anchor": "job-49-9041",
+          "description": "Industrial mechanics fix and take care of the big machines in factories and plants. They keep work moving so products get made.",
           "openings_per_year": 620,
           "demand": "High demand",
           "growing_fast": true,
@@ -2046,15 +2050,16 @@ window.TOP_JOBS = {
             "assoc"
           ],
           "prep": {
-            "skills": "Measuring, math, problem solving, and talking with customers.",
-            "classes": "Algebra, geometry, and Jump Start construction courses (like NCCER Core).",
-            "talk_to": "A plumber or pipefitter, and plumbing or pipefitting apprenticeship coordinators.",
-            "try": "Help an adult with simple repairs at home, or try SkillsUSA plumbing contests."
+            "skills": "Measuring, math, solving problems, and talking with customers.",
+            "classes": "Algebra, geometry, and your school's Jump Start career classes in construction.",
+            "talk_to": "A plumber or pipefitter, and the people who run plumbing apprenticeships near you.",
+            "try": "Help an adult fix things at home, or try a SkillsUSA plumbing contest."
           },
           "codes": [
             "47-2152"
           ],
           "anchor": "job-47-2152",
+          "description": "Plumbers and pipefitters put in and fix the pipes that carry water, gas, and steam. They help homes have clean water and keep plants and hospitals running.",
           "openings_per_year": 900,
           "demand": "High demand",
           "growing_fast": false,
@@ -2260,15 +2265,16 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Caring for people, staying calm under pressure, science, and clear communication.",
-            "classes": "Biology, chemistry, anatomy, and Jump Start health science courses; ask about dual enrollment.",
-            "talk_to": "A nurse (your school nurse is a great start); ask about shadowing at a hospital.",
-            "try": "Join HOSA, earn a CNA certificate in high school if your school offers it, or volunteer at a hospital."
+            "skills": "Caring for people, staying calm in tough moments, science, and speaking clearly.",
+            "classes": "Biology, chemistry, anatomy (how the body works), and your school's Jump Start career classes in health. Ask about college classes you can take in high school (dual enrollment).",
+            "talk_to": "A nurse. Your school nurse is a great start. Ask if you can follow a nurse at a hospital for a day.",
+            "try": "Join HOSA (a club for future health workers), earn a nursing assistant certificate if your school offers it, or volunteer at a hospital."
           },
           "codes": [
             "29-1141"
           ],
           "anchor": "job-29-1141",
+          "description": "Nurses care for patients in hospitals, clinics, and schools. They give medicine, watch how patients are doing, and help people get well.",
           "openings_per_year": 2780,
           "demand": "Very high demand",
           "growing_fast": false,
@@ -3106,7 +3112,7 @@ window.TOP_JOBS = {
           "name": "Nurse Practitioner",
           "plural": "Nurse Practitioners",
           "what": "are nurses with extra training. They can examine patients, figure out what is wrong, and prescribe medicine.",
-          "path": "Become a registered nurse first, then earn a graduate degree in nursing.",
+          "path": "Become a registered nurse first, then earn a master's degree in nursing.",
           "path_short": "Nursing degree + graduate degree",
           "train_at": [
             "university"
@@ -3128,15 +3134,16 @@ window.TOP_JOBS = {
             "grad"
           ],
           "prep": {
-            "skills": "Science, careful decision-making, leadership, and empathy.",
-            "classes": "Biology, chemistry, statistics, and advanced or dual-enrollment science.",
-            "talk_to": "A nurse practitioner at a clinic or your family's health provider.",
-            "try": "Join HOSA, volunteer in health care, and remember most NPs start as registered nurses."
+            "skills": "Science, making careful choices, leading others, and caring about how people feel.",
+            "classes": "Biology, chemistry, and math, plus advanced science or college classes in high school if you can.",
+            "talk_to": "A nurse practitioner at a clinic, or the person who gives you checkups.",
+            "try": "Join HOSA (a club for future health workers) and volunteer in health care. Most nurse practitioners start out as nurses."
           },
           "codes": [
             "29-1171"
           ],
           "anchor": "job-29-1171",
+          "description": "Nurse practitioners are nurses with extra training. They can examine patients and give them medicine, which helps more people, even in small towns, get care.",
           "openings_per_year": 400,
           "demand": "High demand",
           "growing_fast": true,
@@ -3382,15 +3389,16 @@ window.TOP_JOBS = {
             "cert"
           ],
           "prep": {
-            "skills": "Patience, kindness, teamwork, and clear communication.",
-            "classes": "Health science and biology; some high schools offer CNA certification through Jump Start.",
-            "talk_to": "A CNA at a nursing home or hospital, and your school's health science teacher.",
-            "try": "Volunteer at a senior center, or get CPR certified."
+            "skills": "Patience, kindness, working as a team, and speaking clearly.",
+            "classes": "Health science and biology. Some high schools let you earn your nursing assistant certificate through your school's Jump Start career classes.",
+            "talk_to": "A nursing assistant at a nursing home or hospital, and your school's health science teacher.",
+            "try": "Volunteer at a senior center, or take a CPR class."
           },
           "codes": [
             "31-1131"
           ],
           "anchor": "job-31-1131",
+          "description": "Nursing assistants help patients with everyday needs like eating, bathing, and moving around. They give people comfort and care when they need it most.",
           "openings_per_year": 3010,
           "demand": "Very high demand",
           "growing_fast": false,
@@ -4233,15 +4241,16 @@ window.TOP_JOBS = {
             "assoc"
           ],
           "prep": {
-            "skills": "Organization, communication, computer skills, and basic patient care.",
-            "classes": "Health science, biology, medical terminology, and keyboarding.",
-            "talk_to": "A medical assistant at a doctor's office, and your counselor about dual enrollment.",
-            "try": "Join HOSA, or get CPR and first aid certified."
+            "skills": "Staying organized, talking with people, using computers, and basic patient care.",
+            "classes": "Health science, biology, typing, and medical words if your school teaches them.",
+            "talk_to": "A medical assistant at a doctor's office, and your counselor about college classes you can take in high school (dual enrollment).",
+            "try": "Join HOSA (a club for future health workers), or take a CPR and first aid class."
           },
           "codes": [
             "31-9092"
           ],
           "anchor": "job-31-9092",
+          "description": "Medical assistants check patients in, take their temperature and blood pressure, and help doctors during exams. They help doctors' offices run smoothly.",
           "openings_per_year": 1910,
           "demand": "Very high demand",
           "growing_fast": false,
@@ -5915,15 +5924,16 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Problem solving, logical thinking, sticking with hard problems, and teamwork.",
-            "classes": "As much math as you can, plus computer science (AP Computer Science if offered).",
+            "skills": "Solving puzzles, thinking step by step, sticking with hard problems, and teamwork.",
+            "classes": "As much math as you can, plus computer science (AP Computer Science if your school has it).",
             "talk_to": "A software developer, and your computer science teacher.",
-            "try": "Learn with Code.org or Scratch, then Python; build a website or game; join a coding club."
+            "try": "Learn to code for free with Code.org or Scratch, then try Python. Build a website or game, or join a coding club."
           },
           "codes": [
             "15-1252"
           ],
           "anchor": "job-15-1252",
+          "description": "Software developers write the code that makes apps, websites, and games work. Their programs help people learn, work, shop, and stay in touch.",
           "openings_per_year": 280,
           "demand": "In demand",
           "growing_fast": true,
@@ -6402,7 +6412,7 @@ window.TOP_JOBS = {
           "name": "Computer Support Specialist",
           "plural": "Computer Support Specialists",
           "what": "help people when their computers, phones, or networks stop working. They find the problem and fix it.",
-          "path": "Earn a certificate or 2-year degree in information technology. Industry certifications help you get hired.",
+          "path": "Earn a certificate or 2-year degree in computer support (IT). Passing tech tests, called certifications, helps you get hired.",
           "path_short": "Certificate or 2-year degree",
           "train_at": [
             "college"
@@ -6420,15 +6430,16 @@ window.TOP_JOBS = {
             "assoc"
           ],
           "prep": {
-            "skills": "Troubleshooting, patience, and explaining tech in plain words.",
-            "classes": "Computer science and Jump Start IT courses that lead to industry certifications.",
-            "talk_to": "Your school or district's IT staff.",
-            "try": "Help family set up devices, or build or repair a computer."
+            "skills": "Finding and fixing tech problems, patience, and explaining tech in plain words.",
+            "classes": "Computer science and your school's Jump Start career classes in computers, which can help you earn tech certificates.",
+            "talk_to": "The people who fix computers at your school or district.",
+            "try": "Help your family set up phones and computers, or build or fix a computer."
           },
           "codes": [
             "15-1232"
           ],
           "anchor": "job-15-1232",
+          "description": "Computer support workers help people when their computers, phones, or networks stop working. They keep schools, offices, and hospitals running.",
           "openings_per_year": 250,
           "demand": "In demand",
           "growing_fast": false,
@@ -6833,14 +6844,15 @@ window.TOP_JOBS = {
           ],
           "prep": {
             "skills": "Math, physics, design, and teamwork.",
-            "classes": "Algebra through calculus, physics, and drafting or engineering courses.",
-            "talk_to": "An engineer at your parish public works office or a local engineering firm.",
-            "try": "Try bridge-building contests, Science Olympiad, or build a model levee for a science fair."
+            "classes": "As much math as you can (algebra and beyond), physics, and drafting or engineering classes.",
+            "talk_to": "An engineer at your parish public works office or a local engineering company.",
+            "try": "Try a bridge-building contest or Science Olympiad, or build a model levee for the science fair."
           },
           "codes": [
             "17-2051"
           ],
           "anchor": "job-17-2051",
+          "description": "Civil engineers design roads, bridges, levees, and water systems. They help keep towns safe and connected, even during storms and floods.",
           "openings_per_year": 220,
           "demand": "In demand",
           "growing_fast": false,
@@ -7002,7 +7014,7 @@ window.TOP_JOBS = {
           "name": "Computer Systems Analyst",
           "plural": "Computer Systems Analysts",
           "what": "study how a business uses computers and find ways to make its systems work better.",
-          "path": "Earn a 4-year degree in computer science or information systems.",
+          "path": "Earn a 4-year degree in computer science or a related field.",
           "path_short": "4-year degree",
           "train_at": [
             "university"
@@ -7024,15 +7036,16 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Problem solving, understanding how businesses work, and explaining tech.",
-            "classes": "Computer science, statistics, and business classes.",
-            "talk_to": "IT staff at a company, hospital, or your school district.",
-            "try": "Build a spreadsheet or database project, or compete in FBLA technology events."
+            "skills": "Solving problems, understanding how businesses work, and explaining tech.",
+            "classes": "Computer science, math, and business classes.",
+            "talk_to": "The computer team at a company, hospital, or your school district.",
+            "try": "Make a spreadsheet or database project, or try FBLA tech contests."
           },
           "codes": [
             "15-1211"
           ],
           "anchor": "job-15-1211",
+          "description": "Systems analysts study how a business uses computers and find ways to make them work better. They help people get their work done faster, with fewer problems.",
           "openings_per_year": 170,
           "demand": "In demand",
           "growing_fast": false,
@@ -7426,14 +7439,15 @@ window.TOP_JOBS = {
           ],
           "prep": {
             "skills": "Curiosity, collecting data, and writing up what you find.",
-            "classes": "Biology, chemistry, environmental or earth science, and statistics.",
-            "talk_to": "A scientist at a state agency, coastal restoration group, or university.",
-            "try": "Test local water quality, join a citizen science project, or enter the science fair."
+            "classes": "Biology, chemistry, earth or environmental science, and math.",
+            "talk_to": "A scientist who works for the state, a group that protects the coast, or a university.",
+            "try": "Test water quality near you, join a science project in your community, or enter the science fair."
           },
           "codes": [
             "19-2041"
           ],
           "anchor": "job-19-2041",
+          "description": "Environmental scientists test air, water, and soil to find and clean up pollution. They help protect people's health and Louisiana's wetlands and coast.",
           "openings_per_year": 150,
           "demand": "In demand",
           "growing_fast": false,
@@ -7608,7 +7622,7 @@ window.TOP_JOBS = {
           "name": "Accountant",
           "plural": "Accountants",
           "what": "keep track of money for businesses and families. They check records, prepare taxes, and help leaders make smart choices.",
-          "path": "Earn a 4-year degree in accounting. Many become Certified Public Accountants (CPAs).",
+          "path": "Earn a 4-year degree in accounting. Many then pass a big test to become a CPA (Certified Public Accountant).",
           "path_short": "4-year degree",
           "train_at": [
             "university"
@@ -7625,15 +7639,16 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Math, organization, attention to detail, and honesty.",
+            "skills": "Math, staying organized, paying attention to details, and honesty.",
             "classes": "Algebra, accounting, personal finance, business, and spreadsheets.",
-            "talk_to": "An accountant or CPA, or the person who handles your school's money.",
-            "try": "Keep a budget, serve as a club treasurer, or try FBLA accounting events."
+            "talk_to": "An accountant, or the person who handles money for your school.",
+            "try": "Keep a budget, be the treasurer of a club, or try FBLA accounting contests."
           },
           "codes": [
             "13-2011"
           ],
           "anchor": "job-13-2011",
+          "description": "Accountants keep track of money for businesses, families, and governments. They make sure the numbers add up and taxes get paid, so people can trust where money goes.",
           "openings_per_year": 1150,
           "demand": "Very high demand",
           "growing_fast": false,
@@ -8140,16 +8155,17 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Listening, communication, fairness, and organization.",
-            "classes": "English, psychology, business, and speech.",
-            "talk_to": "A human resources manager at a local employer.",
-            "try": "Help recruit members or plan training for a club; join FBLA."
+            "skills": "Listening, speaking clearly, being fair, and staying organized.",
+            "classes": "English, psychology (how people think and act), business, and speech.",
+            "talk_to": "The person who hires workers at a local business.",
+            "try": "Help a club sign up new members or plan a training, or join FBLA."
           },
           "codes": [
             "13-1071",
             "13-1151"
           ],
           "anchor": "job-13-1071",
+          "description": "These workers hire new people and teach workers the skills they need. They help people find jobs and help workplaces treat everyone fairly.",
           "openings_per_year": 840,
           "demand": "High demand",
           "growing_fast": false,
@@ -8677,8 +8693,8 @@ window.TOP_JOBS = {
           ],
           "prep": {
             "skills": "Creativity, writing, and understanding what people want.",
-            "classes": "English, business or marketing, graphic design, and statistics.",
-            "talk_to": "Someone who does marketing for a local business or nonprofit.",
+            "classes": "English, business or marketing, graphic design, and math.",
+            "talk_to": "Someone who does marketing for a local business or group.",
             "try": "Run social media for a club or event, or join DECA."
           },
           "codes": [
@@ -8686,6 +8702,7 @@ window.TOP_JOBS = {
             "27-3031"
           ],
           "anchor": "job-13-1161",
+          "description": "Marketing and public relations workers help people learn about products, businesses, and good causes. They write messages, plan ads, and share news with the public.",
           "openings_per_year": 660,
           "demand": "High demand",
           "growing_fast": false,
@@ -9133,7 +9150,7 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Planning, leadership, communication, and staying organized.",
+            "skills": "Planning, leading a team, speaking clearly, and staying organized.",
             "classes": "Business, math, English, and any class with big group projects.",
             "talk_to": "A project manager at a construction company, plant, or hospital.",
             "try": "Lead a club project or event with a budget and a timeline."
@@ -9142,6 +9159,7 @@ window.TOP_JOBS = {
             "13-1082"
           ],
           "anchor": "job-13-1082",
+          "description": "Project managers plan big jobs and keep teams on time and on budget. They help things like new buildings, apps, and events get done the right way.",
           "openings_per_year": 590,
           "demand": "High demand",
           "growing_fast": false,
@@ -9648,15 +9666,16 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Breaking down problems, using data, and presenting ideas.",
-            "classes": "Math and statistics, economics, business, and speech.",
-            "talk_to": "A business consultant or manager.",
-            "try": "Try DECA or FBLA case competitions, or Junior Achievement."
+            "skills": "Breaking big problems into small parts, using numbers, and sharing ideas.",
+            "classes": "Math, economics, business, and speech.",
+            "talk_to": "A business owner or manager.",
+            "try": "Try DECA or FBLA case contests, or Junior Achievement."
           },
           "codes": [
             "13-1111"
           ],
           "anchor": "job-13-1111",
+          "description": "Management analysts study how a business works and find ways to make it run better. Their ideas help companies save money and keep people working.",
           "openings_per_year": 490,
           "demand": "High demand",
           "growing_fast": true,
@@ -10200,16 +10219,17 @@ window.TOP_JOBS = {
             "cert"
           ],
           "prep": {
-            "skills": "Safe driving, responsibility, time management, and reading maps.",
-            "classes": "Driver's ed, math, and Jump Start transportation or logistics courses if offered.",
-            "talk_to": "A truck driver, a trucking company recruiter, or a CDL instructor.",
-            "try": "Keep a clean driving record. You can drive trucks in Louisiana at 18 and across state lines at 21."
+            "skills": "Driving safely, being responsible, managing your time, and reading maps.",
+            "classes": "Driver's ed, math, and transportation classes if your school offers them.",
+            "talk_to": "A truck driver, a trucking company, or a teacher at a truck-driving school.",
+            "try": "Keep a clean driving record. In Louisiana you can drive a truck at 18, and across state lines at 21."
           },
           "codes": [
             "53-3032",
             "53-3033"
           ],
           "anchor": "job-53-3032",
+          "description": "Truck drivers deliver goods across town or across the country. Most of the things in stores ride on a truck for part of their trip.",
           "openings_per_year": 5000,
           "demand": "Very high demand",
           "growing_fast": false,
@@ -11123,7 +11143,7 @@ window.TOP_JOBS = {
           "name": "Deckhand",
           "plural": "Sailors & Deckhands",
           "what": "work on boats, barges, and ships. They help steer, keep watch, tie up the boat, and keep the engines running.",
-          "path": "Start after high school with on-the-job training and a U.S. Coast Guard mariner credential.",
+          "path": "Start after high school. You learn on the job and get a mariner card from the U.S. Coast Guard.",
           "path_short": "On-the-job + Coast Guard credential",
           "train_at": [
             "onjob",
@@ -11152,15 +11172,16 @@ window.TOP_JOBS = {
             "assoc"
           ],
           "prep": {
-            "skills": "Teamwork, strength and fitness, safety, and swimming.",
-            "classes": "PE, shop or maintenance courses, and math.",
-            "talk_to": "A deckhand or someone at a towboat or tugboat company near you.",
-            "try": "Become a strong swimmer and take Louisiana's boater education course."
+            "skills": "Teamwork, strength, staying safe, and swimming.",
+            "classes": "PE, shop classes, and math.",
+            "talk_to": "A deckhand, or someone at a towboat or tugboat company near you.",
+            "try": "Become a strong swimmer and take Louisiana's boater safety course."
           },
           "codes": [
             "53-5011"
           ],
           "anchor": "job-53-5011",
+          "description": "Deckhands work on boats, barges, and ships. They help steer, keep watch, and keep engines running to move goods along Louisiana's rivers and coast.",
           "openings_per_year": 910,
           "demand": "High demand",
           "growing_fast": false,
@@ -11182,7 +11203,7 @@ window.TOP_JOBS = {
           "name": "Boat Captain",
           "plural": "Boat Captains & Pilots",
           "what": "steer and command boats and ships, like tugboats pushing barges up the Mississippi River.",
-          "path": "Work your way up from deckhand, take maritime training, and earn a U.S. Coast Guard license.",
+          "path": "Work your way up from deckhand, take boat training classes, and earn a captain's license from the U.S. Coast Guard.",
           "path_short": "Maritime training + license",
           "train_at": [
             "college"
@@ -11211,15 +11232,16 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Leadership, navigation, understanding weather, and making calm decisions.",
+            "skills": "Leading others, finding your way, understanding weather, and staying calm.",
             "classes": "Math, earth science (weather), and physics.",
             "talk_to": "A towboat captain or river pilot.",
-            "try": "Take Louisiana's boater education course and look for summer jobs around boats or marinas."
+            "try": "Take Louisiana's boater safety course, and look for summer jobs around boats or marinas."
           },
           "codes": [
             "53-5021"
           ],
           "anchor": "job-53-5021",
+          "description": "Captains and river pilots steer and command boats and ships, like tugboats pushing barges up the Mississippi River. They help keep Louisiana's ports busy.",
           "openings_per_year": 710,
           "demand": "High demand",
           "growing_fast": false,
@@ -11374,15 +11396,16 @@ window.TOP_JOBS = {
             "cert"
           ],
           "prep": {
-            "skills": "Safety, focus, teamwork, and showing up on time.",
-            "classes": "Shop, manufacturing or logistics courses, and math.",
-            "talk_to": "A warehouse or distribution center supervisor.",
-            "try": "Get a part-time job that builds reliability. You must be 18 to drive a forklift at work."
+            "skills": "Staying safe, paying attention, teamwork, and showing up on time.",
+            "classes": "Shop, career classes about making or shipping things, and math.",
+            "talk_to": "A manager at a warehouse or shipping center.",
+            "try": "Get a part-time job that shows you're dependable. You must be 18 to drive a forklift at work."
           },
           "codes": [
             "53-7051"
           ],
           "anchor": "job-53-7051",
+          "description": "Forklift operators move heavy materials around warehouses, plants, and ports. They help get products where they need to go.",
           "openings_per_year": 630,
           "demand": "High demand",
           "growing_fast": false,
@@ -11441,16 +11464,17 @@ window.TOP_JOBS = {
             "cert"
           ],
           "prep": {
-            "skills": "Following safety rules, stamina, and teamwork.",
+            "skills": "Following safety rules, staying strong all day, and teamwork.",
             "classes": "Shop, basic chemistry, and math.",
-            "talk_to": "Someone who works at a port, rail yard, or terminal; watch for port job fairs.",
-            "try": "Get a part-time job that builds a record of showing up and working safely."
+            "talk_to": "Someone who works at a port, rail yard, or shipping dock. Look for port job fairs.",
+            "try": "Get a part-time job that shows you show up and work safely."
           },
           "codes": [
             "53-7072",
             "53-7121"
           ],
           "anchor": "job-53-7072",
+          "description": "These workers load and unload ships, trucks, and rail cars, and run pumps that move liquids like oil. They help keep supplies moving.",
           "openings_per_year": 290,
           "demand": "In demand",
           "growing_fast": false,
@@ -11509,10 +11533,10 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Explaining ideas, patience, organization, and speaking in front of a group.",
-            "classes": "The subjects you love, English, psychology, and any Jump Start or dual-enrollment teaching courses.",
+            "skills": "Explaining ideas, patience, staying organized, and speaking in front of a group.",
+            "classes": "The subjects you love, English, psychology, and any teaching classes, including college classes you can take in high school (dual enrollment).",
             "talk_to": "Your favorite teacher. Ask what they love about the job and how they got there.",
-            "try": "Tutor younger students, join Educators Rising, or work as a camp counselor."
+            "try": "Tutor younger students, join Educators Rising (a club for future teachers), or work as a camp counselor."
           },
           "codes": [
             "25-2012",
@@ -11521,6 +11545,7 @@ window.TOP_JOBS = {
             "25-2031"
           ],
           "anchor": "job-25-2012",
+          "description": "Teachers help kids learn reading, math, science, and more, from kindergarten through high school. They help students grow and get ready for the future.",
           "openings_per_year": 3230,
           "demand": "Very high demand",
           "growing_fast": false,
@@ -13835,15 +13860,16 @@ window.TOP_JOBS = {
             "bach"
           ],
           "prep": {
-            "skills": "Communication, staying calm, physical fitness, and good judgment.",
-            "classes": "English, civics or government, psychology, and Spanish.",
-            "talk_to": "Your school resource officer or a local officer.",
-            "try": "Join a Law Enforcement Exploring post, and keep a clean record for the background check."
+            "skills": "Talking with people, staying calm, staying fit, and making good choices.",
+            "classes": "English, civics (how government works), psychology, and Spanish.",
+            "talk_to": "Your school resource officer or a local police officer.",
+            "try": "Join a Law Enforcement Exploring program, and keep a clean record. Police check your background before hiring."
           },
           "codes": [
             "33-3051"
           ],
           "anchor": "job-33-3051",
+          "description": "Police officers protect people and keep towns safe. They answer calls for help, patrol neighborhoods, and help in emergencies.",
           "openings_per_year": 1160,
           "demand": "Very high demand",
           "growing_fast": false,
@@ -14011,16 +14037,17 @@ window.TOP_JOBS = {
             "grad"
           ],
           "prep": {
-            "skills": "Patience, creativity, and understanding that people learn in different ways.",
+            "skills": "Patience, creativity, and knowing that people learn in different ways.",
             "classes": "Psychology, child development, and English.",
             "talk_to": "A special education teacher at your school.",
-            "try": "Join a peer buddy program, volunteer with Special Olympics, or join Educators Rising."
+            "try": "Be a peer buddy, volunteer with Special Olympics, or join Educators Rising (a club for future teachers)."
           },
           "codes": [
             "25-2052",
             "25-2058"
           ],
           "anchor": "job-25-2052",
+          "description": "Special education teachers work with students who learn in different ways. They change lessons so every student can succeed.",
           "openings_per_year": 460,
           "demand": "High demand",
           "growing_fast": false,
@@ -14166,15 +14193,16 @@ window.TOP_JOBS = {
             "grad"
           ],
           "prep": {
-            "skills": "Listening, empathy, keeping things private, and problem solving.",
-            "classes": "Psychology, sociology, and English.",
-            "talk_to": "Your school counselor. Ask how they got into counseling.",
-            "try": "Become a peer mentor or volunteer with youth programs."
+            "skills": "Listening, caring about how people feel, keeping secrets safe, and solving problems.",
+            "classes": "Psychology, sociology (how groups of people live together), and English.",
+            "talk_to": "Your school counselor. Ask how they became a counselor.",
+            "try": "Be a peer mentor, or volunteer with kids' programs."
           },
           "codes": [
             "21-1012"
           ],
           "anchor": "job-21-1012",
+          "description": "School and career counselors help students with schoolwork, plans after high school, and personal problems. They help people find a path that fits them.",
           "openings_per_year": 420,
           "demand": "High demand",
           "growing_fast": false,
@@ -14365,7 +14393,7 @@ window.TOP_JOBS = {
           "name": "Firefighter",
           "plural": "Firefighters",
           "what": "put out fires, rescue people, and give emergency medical care.",
-          "path": "Finish high school, complete fire academy training, and earn an EMT certification.",
+          "path": "Finish high school, go through fire academy training, and become an EMT (emergency medical technician).",
           "path_short": "Fire academy + EMT",
           "train_at": [
             "college"
@@ -14388,15 +14416,16 @@ window.TOP_JOBS = {
             "assoc"
           ],
           "prep": {
-            "skills": "Physical fitness, teamwork, staying calm, and first aid.",
+            "skills": "Staying fit, teamwork, staying calm, and first aid.",
             "classes": "PE, health science, and chemistry.",
-            "talk_to": "Firefighters at your local station (many welcome visits).",
-            "try": "Join a Fire Exploring or junior firefighter program, and get CPR certified."
+            "talk_to": "Firefighters at your local fire station. Many are happy to have visitors.",
+            "try": "Join a Fire Exploring or junior firefighter program, and take a CPR class."
           },
           "codes": [
             "33-2011"
           ],
           "anchor": "job-33-2011",
+          "description": "Firefighters put out fires, rescue people, and give emergency medical care. They are often the first to help when something goes wrong.",
           "openings_per_year": 380,
           "demand": "In demand",
           "growing_fast": false,
@@ -14805,6 +14834,7 @@ window.TOP_JOBS = {
           "pay": 44000,
           "pay_start": 35400,
           "pay_top": 75900,
+          "description": "Maintenance workers fix many things in buildings, like pipes, wiring, and machines. They keep schools, apartments, and workplaces safe and working.",
           "training": {
             "1": [
               {
@@ -15012,6 +15042,7 @@ window.TOP_JOBS = {
           "pay": 62200,
           "pay_start": 50700,
           "pay_top": 81800,
+          "description": "Welders use heat to join pieces of metal together. They help build and fix ships, pipelines, bridges, and buildings.",
           "training": {
             "1": [
               {
@@ -15474,6 +15505,7 @@ window.TOP_JOBS = {
           "pay": 83900,
           "pay_start": 64700,
           "pay_top": 114000,
+          "description": "Plant operators run and watch the equipment that makes chemicals, fuels, and plastics. They follow strict safety steps to protect workers and nearby towns.",
           "training": {
             "5": [
               {
@@ -15647,6 +15679,7 @@ window.TOP_JOBS = {
           "pay": 61500,
           "pay_start": 48900,
           "pay_top": 81800,
+          "description": "Electricians put in and fix the wiring that brings power to homes, schools, and businesses. They keep the lights on and help prevent fires.",
           "training": {
             "5": [
               {
@@ -16019,6 +16052,7 @@ window.TOP_JOBS = {
           "pay": 49900,
           "pay_start": 43700,
           "pay_top": 69300,
+          "description": "Carpenters build and fix homes and buildings using wood and other materials. They help families and businesses have safe, strong places to live and work.",
           "training": {
             "5": [
               {
@@ -16199,6 +16233,7 @@ window.TOP_JOBS = {
           "pay": 49500,
           "pay_start": 37100,
           "pay_top": 94400,
+          "description": "Inspectors check products and materials to make sure they are made right. They help make sure the things people buy are safe and work well.",
           "training": {
             "2": [
               {
@@ -16329,6 +16364,7 @@ window.TOP_JOBS = {
           "pay": 63700,
           "pay_start": 50800,
           "pay_top": 79500,
+          "description": "Plumbers and pipefitters put in and fix the pipes that carry water, gas, and steam. They help homes have clean water and keep plants and hospitals running.",
           "training": {
             "5": [
               {
@@ -16457,6 +16493,7 @@ window.TOP_JOBS = {
           "pay": 46400,
           "pay_start": 36900,
           "pay_top": 77800,
+          "description": "Auto mechanics find and fix problems with cars and trucks. They help people get to school, work, and home safely.",
           "training": {
             "1": [
               {
@@ -16710,6 +16747,7 @@ window.TOP_JOBS = {
           "pay": 61000,
           "pay_start": 48200,
           "pay_top": 80200,
+          "description": "Diesel mechanics fix trucks, buses, and big machines like bulldozers. They keep goods moving and building projects on track.",
           "training": {
             "3": [
               {
@@ -16962,6 +17000,7 @@ window.TOP_JOBS = {
           "pay": 51700,
           "pay_start": 46400,
           "pay_top": 75200,
+          "description": "Equipment operators drive bulldozers, diggers, and other big machines on job sites. They help build roads, levees, and buildings.",
           "training": {
             "7": [
               {
@@ -17237,6 +17276,7 @@ window.TOP_JOBS = {
           "pay": 60300,
           "pay_start": 47500,
           "pay_top": 88500,
+          "description": "Industrial mechanics fix and take care of the big machines in factories and plants. They keep work moving so products get made.",
           "training": {
             "7": [
               {
@@ -17468,6 +17508,7 @@ window.TOP_JOBS = {
           "pay": 61100,
           "pay_start": 49000,
           "pay_top": 84900,
+          "description": "Machinists use machines to cut and shape metal into exact parts. Those parts go into cars, airplanes, medical tools, and more.",
           "training": {
             "5": [
               {
@@ -17629,6 +17670,7 @@ window.TOP_JOBS = {
           "pay": 46400,
           "pay_start": 39000,
           "pay_top": 59300,
+          "description": "Painters get walls, buildings, and bridges ready and paint them. Their work protects buildings from weather and makes places look good.",
           "training": {}
         },
         {
@@ -17642,6 +17684,7 @@ window.TOP_JOBS = {
           "pay": 58600,
           "pay_start": 45000,
           "pay_top": 78200,
+          "description": "Heating and air conditioning techs put in and fix the systems that keep buildings cool or warm. In Louisiana's heat, they help keep people safe and comfortable.",
           "training": {
             "1": [
               {
@@ -18084,8 +18127,9 @@ window.TOP_JOBS = {
           "education": 0,
           "openings": 405,
           "pay": 45100,
-          "pay_start": null,
-          "pay_top": null,
+          "pay_start": 36600,
+          "pay_top": 73900,
+          "description": "Assemblers put parts together to build products like machines, electronics, and vehicles. They help factories make the things people use.",
           "training": {}
         },
         {
@@ -18099,6 +18143,7 @@ window.TOP_JOBS = {
           "pay": 89600,
           "pay_start": 73700,
           "pay_top": 132400,
+          "description": "Safety specialists look for dangers at work and help fix them. They help workers get home safe every day.",
           "training": {
             "1": [
               {
@@ -18302,6 +18347,7 @@ window.TOP_JOBS = {
           "pay": 54700,
           "pay_start": 44400,
           "pay_top": 71600,
+          "description": "Alarm installers put in and fix security and fire alarms. They help protect people and buildings from fires and break-ins.",
           "training": {
             "5": [
               {
@@ -18579,6 +18625,7 @@ window.TOP_JOBS = {
           "pay": 68800,
           "pay_start": 51700,
           "pay_top": 80600,
+          "description": "Ironworkers put up the steel frames of buildings and bridges. Their work holds up places where people live, work, and travel.",
           "training": {}
         },
         {
@@ -18592,6 +18639,7 @@ window.TOP_JOBS = {
           "pay": 68300,
           "pay_start": 59700,
           "pay_top": 95400,
+          "description": "Building inspectors check that new buildings, roads, and repairs follow safety rules. They help make sure buildings are safe to live and work in.",
           "training": {
             "1": [
               {
@@ -18635,6 +18683,7 @@ window.TOP_JOBS = {
           "pay": 74000,
           "pay_start": 65900,
           "pay_top": 77300,
+          "description": "Boilermakers build and fix large tanks and boilers that hold liquids and gases. They help power plants and refineries run safely.",
           "training": {}
         },
         {
@@ -18648,6 +18697,7 @@ window.TOP_JOBS = {
           "pay": 79800,
           "pay_start": 65200,
           "pay_top": 107800,
+          "description": "Aircraft mechanics check and fix airplanes and helicopters. They help keep everyone who flies safe.",
           "training": {
             "2": [
               {
@@ -18819,6 +18869,7 @@ window.TOP_JOBS = {
           "pay": 85800,
           "pay_start": 69600,
           "pay_top": 112000,
+          "description": "Chemical techs run tests in labs to help scientists and plants make products safely. Their checks help make sure chemicals and fuels are made right.",
           "training": {
             "5": [
               {
@@ -18882,6 +18933,7 @@ window.TOP_JOBS = {
           "pay": 76400,
           "pay_start": 53400,
           "pay_top": 118000,
+          "description": "Line workers build and fix the power lines that carry electricity. After storms, they work to get the power back on for whole towns.",
           "training": {
             "5": [
               {
@@ -19076,6 +19128,7 @@ window.TOP_JOBS = {
           "pay": 47300,
           "pay_start": 44700,
           "pay_top": 62300,
+          "description": "Insulation workers put a special layer in walls, floors, and ceilings. It keeps buildings warm in winter and cool in summer, which saves energy.",
           "training": {}
         }
       ]
@@ -19094,6 +19147,7 @@ window.TOP_JOBS = {
           "pay": 30500,
           "pay_start": 29100,
           "pay_top": 37400,
+          "description": "Nursing assistants help patients with everyday needs like eating, bathing, and moving around. They give people comfort and care when they need it most.",
           "training": {
             "7": [
               {
@@ -19527,6 +19581,7 @@ window.TOP_JOBS = {
           "pay": 80200,
           "pay_start": 69000,
           "pay_top": 104700,
+          "description": "Nurses care for patients in hospitals, clinics, and schools. They give medicine, watch how patients are doing, and help people get well.",
           "training": {
             "7": [
               {
@@ -20107,6 +20162,7 @@ window.TOP_JOBS = {
           "pay": 36300,
           "pay_start": 32000,
           "pay_top": 44500,
+          "description": "Medical assistants check patients in, take their temperature and blood pressure, and help doctors during exams. They help doctors' offices run smoothly.",
           "training": {
             "2": [
               {
@@ -20741,6 +20797,7 @@ window.TOP_JOBS = {
           "pay": 57500,
           "pay_start": 49600,
           "pay_top": 66200,
+          "description": "Practical nurses care for patients by checking their health, giving some medicines, and helping with daily care. They work closely with nurses and doctors.",
           "training": {
             "6": [
               {
@@ -21208,8 +21265,9 @@ window.TOP_JOBS = {
           "education": 2,
           "openings": 696,
           "pay": 37900,
-          "pay_start": null,
-          "pay_top": null,
+          "pay_start": 34000,
+          "pay_top": 65700,
+          "description": "These counselors talk with people who are dealing with stress, addiction, or mental health problems. They help people heal and get their lives back on track.",
           "training": {}
         },
         {
@@ -21223,6 +21281,7 @@ window.TOP_JOBS = {
           "pay": 44400,
           "pay_start": 37700,
           "pay_top": 52900,
+          "description": "Pharmacy techs help pharmacists count, measure, and package medicine. They help make sure people get the right medicine safely.",
           "training": {
             "4": [
               {
@@ -21765,6 +21824,7 @@ window.TOP_JOBS = {
           "pay": 44100,
           "pay_start": 36600,
           "pay_top": 49600,
+          "description": "Dental assistants help dentists during checkups and keep tools clean. They help patients feel at ease and keep their smiles healthy.",
           "training": {
             "1": [
               {
@@ -22173,6 +22233,7 @@ window.TOP_JOBS = {
           "pay": 125600,
           "pay_start": 109800,
           "pay_top": 159600,
+          "description": "Nurse practitioners are nurses with extra training. They can examine patients and give them medicine, which helps more people, even in small towns, get care.",
           "training": {
             "1": [
               {
@@ -22362,6 +22423,7 @@ window.TOP_JOBS = {
           "pay": 36100,
           "pay_start": 30900,
           "pay_top": 47100,
+          "description": "Phlebotomists take blood for tests and blood drives. Their careful work helps doctors find illnesses and helps blood banks save lives.",
           "training": {
             "8": [
               {
@@ -22870,6 +22932,7 @@ window.TOP_JOBS = {
           "pay": 65400,
           "pay_start": 47000,
           "pay_top": 81500,
+          "description": "Physical therapist assistants help patients exercise and get stronger after an injury or surgery. They help people walk, move, and do what they love again.",
           "training": {
             "1": [
               {
@@ -23052,8 +23115,9 @@ window.TOP_JOBS = {
           "education": 2,
           "openings": 258,
           "pay": 54500,
-          "pay_start": null,
-          "pay_top": null,
+          "pay_start": 39900,
+          "pay_top": 84700,
+          "description": "Lab techs test blood and other samples to look for sickness. Doctors use their results to decide how to treat patients.",
           "training": {}
         },
         {
@@ -23068,6 +23132,7 @@ window.TOP_JOBS = {
           "pay": 55300,
           "pay_start": 48800,
           "pay_top": 76400,
+          "description": "Social workers help people and families through hard times, like illness or mental health struggles. They connect people to the care and support they need.",
           "training": {
             "2": [
               {
@@ -23291,6 +23356,7 @@ window.TOP_JOBS = {
           "pay": 69600,
           "pay_start": 60800,
           "pay_top": 107600,
+          "description": "Speech therapists help people who have trouble talking, understanding, or swallowing. They help kids and adults talk with the people around them.",
           "training": {
             "2": [
               {
@@ -23527,6 +23593,7 @@ window.TOP_JOBS = {
           "pay": 44600,
           "pay_start": 36800,
           "pay_top": 77100,
+          "description": "Medical records workers keep patients' health information neat, correct, and private. Doctors and nurses count on these records to give good care.",
           "training": {
             "4": [
               {
@@ -24102,6 +24169,7 @@ window.TOP_JOBS = {
           "pay": 132400,
           "pay_start": 124600,
           "pay_top": 156700,
+          "description": "Pharmacists give out medicine and explain how to take it safely. They help people stay healthy and avoid harmful mix-ups.",
           "training": {
             "1": [
               {
@@ -24150,6 +24218,7 @@ window.TOP_JOBS = {
           "pay": 63700,
           "pay_start": 58400,
           "pay_top": 82800,
+          "description": "X-ray techs take pictures of the inside of the body. Doctors use these pictures to find out what is wrong and how to help.",
           "training": {
             "1": [
               {
@@ -24447,6 +24516,7 @@ window.TOP_JOBS = {
           "pay": 85200,
           "pay_start": 79600,
           "pay_top": 98300,
+          "description": "Dental hygienists clean teeth and teach people how to care for their mouths. They help stop cavities and gum disease before they start.",
           "training": {
             "7": [
               {
@@ -24488,6 +24558,7 @@ window.TOP_JOBS = {
           "pay": 75200,
           "pay_start": 64400,
           "pay_top": 91200,
+          "description": "Respiratory therapists help people who have trouble breathing, from newborn babies to grandparents. In an emergency, they can help save a life.",
           "training": {
             "1": [
               {
@@ -24633,6 +24704,7 @@ window.TOP_JOBS = {
           "pay": 98500,
           "pay_start": 77700,
           "pay_top": 127600,
+          "description": "Physical therapists help people heal from injuries and move without pain. They help patients get back to school, work, and sports.",
           "training": {
             "2": [
               {
@@ -24716,6 +24788,7 @@ window.TOP_JOBS = {
           "pay": 98500,
           "pay_start": 72400,
           "pay_top": 126600,
+          "description": "Occupational therapists help people who are hurt, sick, or have a disability learn to do everyday things again, like getting dressed or cooking. They help people take care of themselves.",
           "training": {
             "8": [
               {
@@ -24781,6 +24854,7 @@ window.TOP_JOBS = {
           "pay": 57400,
           "pay_start": 47400,
           "pay_top": 74600,
+          "description": "Surgical techs get the operating room ready and hand tools to doctors during surgery. They help operations go safely and smoothly.",
           "training": {
             "1": [
               {
@@ -25114,6 +25188,7 @@ window.TOP_JOBS = {
           "pay": 36500,
           "pay_start": 23300,
           "pay_top": 59700,
+          "description": "Massage therapists use their hands to relax muscles and ease pain. They help people feel better and heal from injuries.",
           "training": {
             "4": [
               {
@@ -25390,6 +25465,7 @@ window.TOP_JOBS = {
           "pay": 128900,
           "pay_start": 117100,
           "pay_top": 162200,
+          "description": "Physician assistants examine patients, figure out what is wrong, and treat them, working with doctors. They help more people see a health care provider sooner.",
           "training": {
             "1": [
               {
@@ -25506,6 +25582,7 @@ window.TOP_JOBS = {
           "pay": 66100,
           "pay_start": 60600,
           "pay_top": 83200,
+          "description": "These assistants help patients practice everyday tasks, like getting dressed or cooking, so they can do more on their own. They work with occupational therapists.",
           "training": {
             "8": [
               {
@@ -25586,6 +25663,7 @@ window.TOP_JOBS = {
           "pay": 102800,
           "pay_start": 82900,
           "pay_top": 151800,
+          "description": "Software developers write the code that makes apps, websites, and games work. Their programs help people learn, work, shop, and stay in touch.",
           "training": {
             "2": [
               {
@@ -25947,6 +26025,7 @@ window.TOP_JOBS = {
           "pay": 52400,
           "pay_start": 45000,
           "pay_top": 90600,
+          "description": "Computer support workers help people when their computers, phones, or networks stop working. They keep schools, offices, and hospitals running.",
           "training": {
             "7": [
               {
@@ -26243,6 +26322,7 @@ window.TOP_JOBS = {
           "pay": 105400,
           "pay_start": 78800,
           "pay_top": 156600,
+          "description": "Civil engineers design roads, bridges, levees, and water systems. They help keep towns safe and connected, even during storms and floods.",
           "training": {
             "2": [
               {
@@ -26421,6 +26501,7 @@ window.TOP_JOBS = {
           "pay": 95700,
           "pay_start": 78800,
           "pay_top": 141800,
+          "description": "Systems analysts study how a business uses computers and find ways to make them work better. They help people get their work done faster, with fewer problems.",
           "training": {
             "2": [
               {
@@ -26715,6 +26796,7 @@ window.TOP_JOBS = {
           "pay": 69800,
           "pay_start": 58500,
           "pay_top": 132800,
+          "description": "Environmental scientists test air, water, and soil to find and clean up pollution. They help protect people's health and Louisiana's wetlands and coast.",
           "training": {
             "1": [
               {
@@ -26921,6 +27003,7 @@ window.TOP_JOBS = {
           "pay": 122900,
           "pay_start": 97500,
           "pay_top": 173700,
+          "description": "Industrial engineers find better ways to make things in factories and plants. They help cut waste, save time, and keep workers safe.",
           "training": {
             "4": [
               {
@@ -27057,6 +27140,7 @@ window.TOP_JOBS = {
           "pay": 61000,
           "pay_start": 48100,
           "pay_top": 107100,
+          "description": "Drafters turn ideas from engineers and architects into detailed drawings, often on a computer. Builders follow these drawings to build roads, bridges, and buildings.",
           "training": {
             "4": [
               {
@@ -27353,6 +27437,7 @@ window.TOP_JOBS = {
           "pay": 119500,
           "pay_start": 81800,
           "pay_top": 181600,
+          "description": "Mechanical engineers design machines, like engines, air conditioners, and tools doctors use. Their work powers things people use every day.",
           "training": {
             "2": [
               {
@@ -27479,6 +27564,7 @@ window.TOP_JOBS = {
           "pay": 63100,
           "pay_start": 48700,
           "pay_top": 111800,
+          "description": "Surveyors measure land to find exact property lines and the shape of the ground. Builders and landowners use their measurements to plan safely.",
           "training": {
             "3": [
               {
@@ -27530,6 +27616,7 @@ window.TOP_JOBS = {
           "pay": 79600,
           "pay_start": 61100,
           "pay_top": 154600,
+          "description": "Architects design buildings like homes, schools, and hospitals. They make sure buildings are safe, useful, and nice places to be.",
           "training": {
             "1": [
               {
@@ -27635,6 +27722,7 @@ window.TOP_JOBS = {
           "pay": 78800,
           "pay_start": 63600,
           "pay_top": 128200,
+          "description": "Data scientists look for patterns in large amounts of information. What they find helps hospitals, businesses, and governments make smarter choices.",
           "training": {
             "2": [
               {
@@ -28013,6 +28101,7 @@ window.TOP_JOBS = {
           "pay": 73800,
           "pay_start": 60000,
           "pay_top": 117100,
+          "description": "Accountants keep track of money for businesses, families, and governments. They make sure the numbers add up and taxes get paid, so people can trust where money goes.",
           "training": {
             "2": [
               {
@@ -28367,6 +28456,7 @@ window.TOP_JOBS = {
           "pay": 60300,
           "pay_start": 48600,
           "pay_top": 101900,
+          "description": "These workers hire new people and teach workers the skills they need. They help people find jobs and help workplaces treat everyone fairly.",
           "training": {
             "7": [
               {
@@ -28763,6 +28853,7 @@ window.TOP_JOBS = {
           "pay": 59800,
           "pay_start": 46500,
           "pay_top": 109100,
+          "description": "Marketing and public relations workers help people learn about products, businesses, and good causes. They write messages, plan ads, and share news with the public.",
           "training": {
             "2": [
               {
@@ -29119,6 +29210,7 @@ window.TOP_JOBS = {
           "pay": 84800,
           "pay_start": 66800,
           "pay_top": 143800,
+          "description": "Project managers plan big jobs and keep teams on time and on budget. They help things like new buildings, apps, and events get done the right way.",
           "training": {
             "7": [
               {
@@ -29480,6 +29572,7 @@ window.TOP_JOBS = {
           "pay": 95500,
           "pay_start": 73700,
           "pay_top": 168000,
+          "description": "Management analysts study how a business works and find ways to make it run better. Their ideas help companies save money and keep people working.",
           "training": {
             "7": [
               {
@@ -29882,6 +29975,7 @@ window.TOP_JOBS = {
           "pay": 70300,
           "pay_start": 49100,
           "pay_top": 120000,
+          "description": "Compliance officers make sure businesses follow the rules and laws. They help keep workers, customers, and the public safe and treated fairly.",
           "training": {
             "2": [
               {
@@ -30025,8 +30119,9 @@ window.TOP_JOBS = {
           "education": 0,
           "openings": 313,
           "pay": 66300,
-          "pay_start": null,
-          "pay_top": null,
+          "pay_start": 55600,
+          "pay_top": 112400,
+          "description": "Buyers pick and order the supplies a business needs. They look for good things at fair prices, which helps keep shelves full and costs down.",
           "training": {}
         },
         {
@@ -30040,6 +30135,7 @@ window.TOP_JOBS = {
           "pay": 46600,
           "pay_start": 37800,
           "pay_top": 65300,
+          "description": "Clerks keep public records, like court papers and licenses, neat and correct. They help people get things done at city hall and the courthouse.",
           "training": {}
         },
         {
@@ -30053,6 +30149,7 @@ window.TOP_JOBS = {
           "pay": 75200,
           "pay_start": 64100,
           "pay_top": 129200,
+          "description": "Logisticians plan how things get from one place to another, like food to stores or parts to factories. They help people get what they need on time.",
           "training": {
             "7": [
               {
@@ -30417,6 +30514,7 @@ window.TOP_JOBS = {
           "pay": 48800,
           "pay_start": 33900,
           "pay_top": 100800,
+          "description": "Ad sales agents sell space for ads on TV, radio, websites, and signs. They help local businesses find new customers.",
           "training": {}
         },
         {
@@ -30430,6 +30528,7 @@ window.TOP_JOBS = {
           "pay": 78200,
           "pay_start": null,
           "pay_top": null,
+          "description": "Financial advisors help people plan how to save and spend money. They help families get ready for big goals like college, a home, or retiring.",
           "training": {
             "1": [
               {
@@ -30647,6 +30746,7 @@ window.TOP_JOBS = {
           "pay": 45500,
           "pay_start": 39100,
           "pay_top": 71700,
+          "description": "Truck drivers deliver goods across town or across the country. Most of the things in stores ride on a truck for part of their trip.",
           "training": {
             "7": [
               {
@@ -31228,6 +31328,7 @@ window.TOP_JOBS = {
           "pay": 46600,
           "pay_start": 37600,
           "pay_top": 92400,
+          "description": "Deckhands work on boats, barges, and ships. They help steer, keep watch, and keep engines running to move goods along Louisiana's rivers and coast.",
           "training": {}
         },
         {
@@ -31241,6 +31342,7 @@ window.TOP_JOBS = {
           "pay": 117200,
           "pay_start": 79800,
           "pay_top": 206900,
+          "description": "Captains and river pilots steer and command boats and ships, like tugboats pushing barges up the Mississippi River. They help keep Louisiana's ports busy.",
           "training": {
             "4": [
               {
@@ -31342,6 +31444,7 @@ window.TOP_JOBS = {
           "pay": 49000,
           "pay_start": 40900,
           "pay_top": 61200,
+          "description": "Forklift operators move heavy materials around warehouses, plants, and ports. They help get products where they need to go.",
           "training": {
             "1": [
               {
@@ -31377,6 +31480,7 @@ window.TOP_JOBS = {
           "pay": 61800,
           "pay_start": 59000,
           "pay_top": 74200,
+          "description": "These workers load and unload ships, trucks, and rail cars, and run pumps that move liquids like oil. They help keep supplies moving.",
           "training": {}
         },
         {
@@ -31390,6 +31494,7 @@ window.TOP_JOBS = {
           "pay": 61200,
           "pay_start": 52100,
           "pay_top": 82600,
+          "description": "Crane operators use giant cranes to lift heavy loads at ports, plants, and building sites. They help load ships and build tall buildings safely.",
           "training": {
             "7": [
               {
@@ -31552,6 +31657,7 @@ window.TOP_JOBS = {
           "pay": 58400,
           "pay_start": 49300,
           "pay_top": 75700,
+          "description": "Teachers help kids learn reading, math, science, and more, from kindergarten through high school. They help students grow and get ready for the future.",
           "training": {
             "2": [
               {
@@ -32059,6 +32165,7 @@ window.TOP_JOBS = {
           "pay": 48400,
           "pay_start": 43100,
           "pay_top": 69100,
+          "description": "Police officers protect people and keep towns safe. They answer calls for help, patrol neighborhoods, and help in emergencies.",
           "training": {
             "1": [
               {
@@ -32200,6 +32307,7 @@ window.TOP_JOBS = {
           "pay": 58900,
           "pay_start": 50000,
           "pay_top": 68300,
+          "description": "Special education teachers work with students who learn in different ways. They change lessons so every student can succeed.",
           "training": {
             "7": [
               {
@@ -32297,6 +32405,7 @@ window.TOP_JOBS = {
           "pay": 61900,
           "pay_start": 50800,
           "pay_top": 87900,
+          "description": "School and career counselors help students with schoolwork, plans after high school, and personal problems. They help people find a path that fits them.",
           "training": {
             "2": [
               {
@@ -32494,6 +32603,7 @@ window.TOP_JOBS = {
           "pay": 33100,
           "pay_start": 27500,
           "pay_top": 56700,
+          "description": "Firefighters put out fires, rescue people, and give emergency medical care. They are often the first to help when something goes wrong.",
           "training": {
             "1": [
               {
@@ -32596,6 +32706,7 @@ window.TOP_JOBS = {
           "pay": 38000,
           "pay_start": 29700,
           "pay_top": 60000,
+          "description": "Preschool teachers help young children learn through play, stories, and songs. They help kids get ready for kindergarten.",
           "training": {
             "7": [
               {
@@ -32785,6 +32896,7 @@ window.TOP_JOBS = {
           "pay": 63100,
           "pay_start": 57200,
           "pay_top": 98300,
+          "description": "Instructional coordinators help schools decide what to teach and how to teach it. They help teachers get better so students learn more.",
           "training": {
             "7": [
               {
@@ -33045,6 +33157,7 @@ window.TOP_JOBS = {
           "pay": 60700,
           "pay_start": 51600,
           "pay_top": 78200,
+          "description": "Librarians help people find books and information, online and on the shelf. They help everyone in a town keep learning.",
           "training": {
             "2": [
               {
@@ -33122,6 +33235,7 @@ window.TOP_JOBS = {
           "pay": 60300,
           "pay_start": 47500,
           "pay_top": 78200,
+          "description": "Paralegals help lawyers by looking up laws, keeping files in order, and getting papers ready. They help cases move forward.",
           "training": {
             "1": [
               {
@@ -33462,6 +33576,7 @@ window.TOP_JOBS = {
           "pay": 104100,
           "pay_start": 76500,
           "pay_top": 227200,
+          "description": "Lawyers give people advice about the law and speak for them in court. They help protect people's rights and settle arguments fairly.",
           "training": {
             "2": [
               {
@@ -33598,6 +33713,7 @@ window.TOP_JOBS = {
           "pay": 44600,
           "pay_start": 35700,
           "pay_top": 58200,
+          "description": "Pest control workers get rid of bugs, mice, and other pests in homes and businesses. They help protect people's health and homes.",
           "training": {}
         },
         {
@@ -33611,6 +33727,7 @@ window.TOP_JOBS = {
           "pay": 95900,
           "pay_start": 63300,
           "pay_top": 169400,
+          "description": "Commercial pilots fly planes and helicopters for things like cargo, tours, medical trips, and spraying crops. They help move people and supplies safely.",
           "training": {}
         }
       ]
@@ -33629,6 +33746,7 @@ window.TOP_JOBS = {
           "pay": 49900,
           "pay_start": 42600,
           "pay_top": 76300,
+          "description": "Graphic designers create the look of logos, posters, websites, and ads. They help businesses and good causes share their message clearly.",
           "training": {
             "1": [
               {
@@ -33855,6 +33973,7 @@ window.TOP_JOBS = {
           "pay": 89500,
           "pay_start": 55900,
           "pay_top": 114800,
+          "description": "Writers create books, articles, scripts, and websites. Their words inform, teach, and entertain people.",
           "training": {
             "2": [
               {
@@ -34213,6 +34332,7 @@ window.TOP_JOBS = {
           "pay": 36800,
           "pay_start": 26200,
           "pay_top": 70300,
+          "description": "Photographers take pictures of people, events, and products. Their photos help tell stories and save important moments.",
           "training": {
             "1": [
               {

@@ -100,6 +100,12 @@ award levels in the job's `awards` (cert, assoc, bach, grad) in `content.json`. 
 levels, and how many students finished. If a region has none, the page shows top programs from other regions.
 It also adds programs from Louisiana's Eligible Training Provider List (state-approved training: non-credit courses, private schools, workforce programs), from the U.S. DOL bulk file at trainingproviderresults.gov, matched by the occupation codes each program lists and placed in regions by city (`CITY_PARISH` in `training_data.py`; the build prints any city it can't place). Apprenticeship and pre-apprenticeship links are added per job via `train_at`.
 
+## Plain-language descriptions
+
+`career_descriptions.json` has a short description for each of the 91 careers (keyed by the sheet's occupation name):
+what the job is, then how it helps people or Louisiana. All careers dropdowns show it, and each featured job uses the
+same text. Written for K-12 readers: everyday words, short sentences, and terms like CDL or EMT spelled out.
+
 ## Middle & high school prep
 
 Each spotlight job's `prep` in `content.json` (skills, classes, talk_to, try) fills the "Get ready in middle & high

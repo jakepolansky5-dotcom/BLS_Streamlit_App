@@ -37,10 +37,10 @@
             "assoc"
           ],
           "prep": {
-            "skills": "Measuring and fractions, reading plans, and using hand and power tools safely.",
-            "classes": "Geometry, shop or drafting, and your school's Jump Start construction courses (like NCCER Core).",
-            "talk_to": "A carpenter or builder, your career and technical education (CTE) teacher, and apprenticeship program coordinators.",
-            "try": "Build a small project like a shelf or birdhouse, or enter SkillsUSA carpentry contests."
+            "skills": "Measuring, fractions, reading building plans, and using tools safely.",
+            "classes": "Geometry, shop or drafting, and your school's Jump Start career classes in construction.",
+            "talk_to": "A carpenter or builder, your career teacher, and the people who run carpentry apprenticeships near you.",
+            "try": "Build a small project like a shelf or birdhouse, or join a SkillsUSA carpentry contest."
           }
         },
         {
@@ -72,10 +72,10 @@
             "assoc"
           ],
           "prep": {
-            "skills": "Steady hands, attention to detail, reading blueprints, and safety habits.",
-            "classes": "Jump Start welding courses, shop or metals, algebra, and geometry.",
-            "talk_to": "A welder at a shipyard, plant, or fabrication shop, and your counselor about dual enrollment in welding.",
-            "try": "Join SkillsUSA welding contests or a summer welding camp at a community college."
+            "skills": "Steady hands, careful work, reading building plans, and staying safe.",
+            "classes": "Your school's Jump Start career classes in welding, shop, algebra, and geometry.",
+            "talk_to": "A welder at a shipyard, plant, or metal shop, and your counselor about college classes you can take in high school (dual enrollment).",
+            "try": "Join a SkillsUSA welding contest or a summer welding camp at a community college."
           }
         },
         {
@@ -113,10 +113,10 @@
             "assoc"
           ],
           "prep": {
-            "skills": "Math, problem solving, and following safety rules and building codes.",
-            "classes": "Algebra, physics, and Jump Start electrical or construction courses.",
-            "talk_to": "A licensed electrician and the people who run electrical apprenticeships near you (ask what's on their entry test).",
-            "try": "Build simple circuits with a kit, or try SkillsUSA electrical wiring contests."
+            "skills": "Math, solving problems, and following safety rules.",
+            "classes": "Algebra, physics, and your school's Jump Start career classes in electrical or construction work.",
+            "talk_to": "A licensed electrician, and the people who run electrician apprenticeships near you. Ask what's on their entry test.",
+            "try": "Build simple circuits with a kit, or try a SkillsUSA wiring contest."
           }
         },
         {
@@ -124,7 +124,7 @@
           "name": "Industrial Mechanic",
           "plural": "Industrial Mechanics",
           "what": "keep the big machines in factories and plants running. They find out what is broken and fix it fast.",
-          "path": "Take an industrial maintenance program at a technical college, then keep learning on the job.",
+          "path": "Take a machine repair program at a technical college, then keep learning on the job.",
           "path_short": "Technical college + on-the-job",
           "train_at": [
             "college"
@@ -152,9 +152,9 @@
             "assoc"
           ],
           "prep": {
-            "skills": "Figuring out how machines work, troubleshooting, and mechanical reasoning.",
-            "classes": "Physics, algebra, and Jump Start manufacturing or industrial maintenance courses.",
-            "talk_to": "A maintenance tech at a local plant; ask about plant tours or job shadowing.",
+            "skills": "Figuring out how machines work, finding what's broken, and fixing it.",
+            "classes": "Physics, algebra, and your school's Jump Start career classes in making things or fixing machines.",
+            "talk_to": "A mechanic at a local plant. Ask if you can tour the plant or follow them for a day.",
             "try": "Fix bikes or small engines, or join a robotics team."
           }
         },
@@ -193,10 +193,10 @@
             "assoc"
           ],
           "prep": {
-            "skills": "Measuring, math, problem solving, and talking with customers.",
-            "classes": "Algebra, geometry, and Jump Start construction courses (like NCCER Core).",
-            "talk_to": "A plumber or pipefitter, and plumbing or pipefitting apprenticeship coordinators.",
-            "try": "Help an adult with simple repairs at home, or try SkillsUSA plumbing contests."
+            "skills": "Measuring, math, solving problems, and talking with customers.",
+            "classes": "Algebra, geometry, and your school's Jump Start career classes in construction.",
+            "talk_to": "A plumber or pipefitter, and the people who run plumbing apprenticeships near you.",
+            "try": "Help an adult fix things at home, or try a SkillsUSA plumbing contest."
           }
         }
       ],
@@ -237,10 +237,10 @@
             "bach"
           ],
           "prep": {
-            "skills": "Caring for people, staying calm under pressure, science, and clear communication.",
-            "classes": "Biology, chemistry, anatomy, and Jump Start health science courses; ask about dual enrollment.",
-            "talk_to": "A nurse (your school nurse is a great start); ask about shadowing at a hospital.",
-            "try": "Join HOSA, earn a CNA certificate in high school if your school offers it, or volunteer at a hospital."
+            "skills": "Caring for people, staying calm in tough moments, science, and speaking clearly.",
+            "classes": "Biology, chemistry, anatomy (how the body works), and your school's Jump Start career classes in health. Ask about college classes you can take in high school (dual enrollment).",
+            "talk_to": "A nurse. Your school nurse is a great start. Ask if you can follow a nurse at a hospital for a day.",
+            "try": "Join HOSA (a club for future health workers), earn a nursing assistant certificate if your school offers it, or volunteer at a hospital."
           }
         },
         {
@@ -248,7 +248,7 @@
           "name": "Nurse Practitioner",
           "plural": "Nurse Practitioners",
           "what": "are nurses with extra training. They can examine patients, figure out what is wrong, and prescribe medicine.",
-          "path": "Become a registered nurse first, then earn a graduate degree in nursing.",
+          "path": "Become a registered nurse first, then earn a master's degree in nursing.",
           "path_short": "Nursing degree + graduate degree",
           "train_at": [
             "university"
@@ -270,10 +270,10 @@
             "grad"
           ],
           "prep": {
-            "skills": "Science, careful decision-making, leadership, and empathy.",
-            "classes": "Biology, chemistry, statistics, and advanced or dual-enrollment science.",
-            "talk_to": "A nurse practitioner at a clinic or your family's health provider.",
-            "try": "Join HOSA, volunteer in health care, and remember most NPs start as registered nurses."
+            "skills": "Science, making careful choices, leading others, and caring about how people feel.",
+            "classes": "Biology, chemistry, and math, plus advanced science or college classes in high school if you can.",
+            "talk_to": "A nurse practitioner at a clinic, or the person who gives you checkups.",
+            "try": "Join HOSA (a club for future health workers) and volunteer in health care. Most nurse practitioners start out as nurses."
           }
         },
         {
@@ -308,10 +308,10 @@
             "cert"
           ],
           "prep": {
-            "skills": "Patience, kindness, teamwork, and clear communication.",
-            "classes": "Health science and biology; some high schools offer CNA certification through Jump Start.",
-            "talk_to": "A CNA at a nursing home or hospital, and your school's health science teacher.",
-            "try": "Volunteer at a senior center, or get CPR certified."
+            "skills": "Patience, kindness, working as a team, and speaking clearly.",
+            "classes": "Health science and biology. Some high schools let you earn your nursing assistant certificate through your school's Jump Start career classes.",
+            "talk_to": "A nursing assistant at a nursing home or hospital, and your school's health science teacher.",
+            "try": "Volunteer at a senior center, or take a CPR class."
           }
         },
         {
@@ -342,10 +342,10 @@
             "assoc"
           ],
           "prep": {
-            "skills": "Organization, communication, computer skills, and basic patient care.",
-            "classes": "Health science, biology, medical terminology, and keyboarding.",
-            "talk_to": "A medical assistant at a doctor's office, and your counselor about dual enrollment.",
-            "try": "Join HOSA, or get CPR and first aid certified."
+            "skills": "Staying organized, talking with people, using computers, and basic patient care.",
+            "classes": "Health science, biology, typing, and medical words if your school teaches them.",
+            "talk_to": "A medical assistant at a doctor's office, and your counselor about college classes you can take in high school (dual enrollment).",
+            "try": "Join HOSA (a club for future health workers), or take a CPR and first aid class."
           }
         }
       ],
@@ -385,10 +385,10 @@
             "bach"
           ],
           "prep": {
-            "skills": "Problem solving, logical thinking, sticking with hard problems, and teamwork.",
-            "classes": "As much math as you can, plus computer science (AP Computer Science if offered).",
+            "skills": "Solving puzzles, thinking step by step, sticking with hard problems, and teamwork.",
+            "classes": "As much math as you can, plus computer science (AP Computer Science if your school has it).",
             "talk_to": "A software developer, and your computer science teacher.",
-            "try": "Learn with Code.org or Scratch, then Python; build a website or game; join a coding club."
+            "try": "Learn to code for free with Code.org or Scratch, then try Python. Build a website or game, or join a coding club."
           }
         },
         {
@@ -396,7 +396,7 @@
           "name": "Computer Support Specialist",
           "plural": "Computer Support Specialists",
           "what": "help people when their computers, phones, or networks stop working. They find the problem and fix it.",
-          "path": "Earn a certificate or 2-year degree in information technology. Industry certifications help you get hired.",
+          "path": "Earn a certificate or 2-year degree in computer support (IT). Passing tech tests, called certifications, helps you get hired.",
           "path_short": "Certificate or 2-year degree",
           "train_at": [
             "college"
@@ -414,10 +414,10 @@
             "assoc"
           ],
           "prep": {
-            "skills": "Troubleshooting, patience, and explaining tech in plain words.",
-            "classes": "Computer science and Jump Start IT courses that lead to industry certifications.",
-            "talk_to": "Your school or district's IT staff.",
-            "try": "Help family set up devices, or build or repair a computer."
+            "skills": "Finding and fixing tech problems, patience, and explaining tech in plain words.",
+            "classes": "Computer science and your school's Jump Start career classes in computers, which can help you earn tech certificates.",
+            "talk_to": "The people who fix computers at your school or district.",
+            "try": "Help your family set up phones and computers, or build or fix a computer."
           }
         },
         {
@@ -453,9 +453,9 @@
           ],
           "prep": {
             "skills": "Math, physics, design, and teamwork.",
-            "classes": "Algebra through calculus, physics, and drafting or engineering courses.",
-            "talk_to": "An engineer at your parish public works office or a local engineering firm.",
-            "try": "Try bridge-building contests, Science Olympiad, or build a model levee for a science fair."
+            "classes": "As much math as you can (algebra and beyond), physics, and drafting or engineering classes.",
+            "talk_to": "An engineer at your parish public works office or a local engineering company.",
+            "try": "Try a bridge-building contest or Science Olympiad, or build a model levee for the science fair."
           }
         },
         {
@@ -463,7 +463,7 @@
           "name": "Computer Systems Analyst",
           "plural": "Computer Systems Analysts",
           "what": "study how a business uses computers and find ways to make its systems work better.",
-          "path": "Earn a 4-year degree in computer science or information systems.",
+          "path": "Earn a 4-year degree in computer science or a related field.",
           "path_short": "4-year degree",
           "train_at": [
             "university"
@@ -485,10 +485,10 @@
             "bach"
           ],
           "prep": {
-            "skills": "Problem solving, understanding how businesses work, and explaining tech.",
-            "classes": "Computer science, statistics, and business classes.",
-            "talk_to": "IT staff at a company, hospital, or your school district.",
-            "try": "Build a spreadsheet or database project, or compete in FBLA technology events."
+            "skills": "Solving problems, understanding how businesses work, and explaining tech.",
+            "classes": "Computer science, math, and business classes.",
+            "talk_to": "The computer team at a company, hospital, or your school district.",
+            "try": "Make a spreadsheet or database project, or try FBLA tech contests."
           }
         },
         {
@@ -519,9 +519,9 @@
           ],
           "prep": {
             "skills": "Curiosity, collecting data, and writing up what you find.",
-            "classes": "Biology, chemistry, environmental or earth science, and statistics.",
-            "talk_to": "A scientist at a state agency, coastal restoration group, or university.",
-            "try": "Test local water quality, join a citizen science project, or enter the science fair."
+            "classes": "Biology, chemistry, earth or environmental science, and math.",
+            "talk_to": "A scientist who works for the state, a group that protects the coast, or a university.",
+            "try": "Test water quality near you, join a science project in your community, or enter the science fair."
           }
         }
       ]
@@ -538,7 +538,7 @@
           "name": "Accountant",
           "plural": "Accountants",
           "what": "keep track of money for businesses and families. They check records, prepare taxes, and help leaders make smart choices.",
-          "path": "Earn a 4-year degree in accounting. Many become Certified Public Accountants (CPAs).",
+          "path": "Earn a 4-year degree in accounting. Many then pass a big test to become a CPA (Certified Public Accountant).",
           "path_short": "4-year degree",
           "train_at": [
             "university"
@@ -555,10 +555,10 @@
             "bach"
           ],
           "prep": {
-            "skills": "Math, organization, attention to detail, and honesty.",
+            "skills": "Math, staying organized, paying attention to details, and honesty.",
             "classes": "Algebra, accounting, personal finance, business, and spreadsheets.",
-            "talk_to": "An accountant or CPA, or the person who handles your school's money.",
-            "try": "Keep a budget, serve as a club treasurer, or try FBLA accounting events."
+            "talk_to": "An accountant, or the person who handles money for your school.",
+            "try": "Keep a budget, be the treasurer of a club, or try FBLA accounting contests."
           }
         },
         {
@@ -588,10 +588,10 @@
             "bach"
           ],
           "prep": {
-            "skills": "Listening, communication, fairness, and organization.",
-            "classes": "English, psychology, business, and speech.",
-            "talk_to": "A human resources manager at a local employer.",
-            "try": "Help recruit members or plan training for a club; join FBLA."
+            "skills": "Listening, speaking clearly, being fair, and staying organized.",
+            "classes": "English, psychology (how people think and act), business, and speech.",
+            "talk_to": "The person who hires workers at a local business.",
+            "try": "Help a club sign up new members or plan a training, or join FBLA."
           }
         },
         {
@@ -617,8 +617,8 @@
           ],
           "prep": {
             "skills": "Creativity, writing, and understanding what people want.",
-            "classes": "English, business or marketing, graphic design, and statistics.",
-            "talk_to": "Someone who does marketing for a local business or nonprofit.",
+            "classes": "English, business or marketing, graphic design, and math.",
+            "talk_to": "Someone who does marketing for a local business or group.",
             "try": "Run social media for a club or event, or join DECA."
           }
         },
@@ -644,7 +644,7 @@
             "bach"
           ],
           "prep": {
-            "skills": "Planning, leadership, communication, and staying organized.",
+            "skills": "Planning, leading a team, speaking clearly, and staying organized.",
             "classes": "Business, math, English, and any class with big group projects.",
             "talk_to": "A project manager at a construction company, plant, or hospital.",
             "try": "Lead a club project or event with a budget and a timeline."
@@ -672,10 +672,10 @@
             "bach"
           ],
           "prep": {
-            "skills": "Breaking down problems, using data, and presenting ideas.",
-            "classes": "Math and statistics, economics, business, and speech.",
-            "talk_to": "A business consultant or manager.",
-            "try": "Try DECA or FBLA case competitions, or Junior Achievement."
+            "skills": "Breaking big problems into small parts, using numbers, and sharing ideas.",
+            "classes": "Math, economics, business, and speech.",
+            "talk_to": "A business owner or manager.",
+            "try": "Try DECA or FBLA case contests, or Junior Achievement."
           }
         }
       ]
@@ -715,10 +715,10 @@
             "cert"
           ],
           "prep": {
-            "skills": "Safe driving, responsibility, time management, and reading maps.",
-            "classes": "Driver's ed, math, and Jump Start transportation or logistics courses if offered.",
-            "talk_to": "A truck driver, a trucking company recruiter, or a CDL instructor.",
-            "try": "Keep a clean driving record. You can drive trucks in Louisiana at 18 and across state lines at 21."
+            "skills": "Driving safely, being responsible, managing your time, and reading maps.",
+            "classes": "Driver's ed, math, and transportation classes if your school offers them.",
+            "talk_to": "A truck driver, a trucking company, or a teacher at a truck-driving school.",
+            "try": "Keep a clean driving record. In Louisiana you can drive a truck at 18, and across state lines at 21."
           }
         },
         {
@@ -726,7 +726,7 @@
           "name": "Deckhand",
           "plural": "Sailors & Deckhands",
           "what": "work on boats, barges, and ships. They help steer, keep watch, tie up the boat, and keep the engines running.",
-          "path": "Start after high school with on-the-job training and a U.S. Coast Guard mariner credential.",
+          "path": "Start after high school. You learn on the job and get a mariner card from the U.S. Coast Guard.",
           "path_short": "On-the-job + Coast Guard credential",
           "train_at": [
             "onjob",
@@ -755,10 +755,10 @@
             "assoc"
           ],
           "prep": {
-            "skills": "Teamwork, strength and fitness, safety, and swimming.",
-            "classes": "PE, shop or maintenance courses, and math.",
-            "talk_to": "A deckhand or someone at a towboat or tugboat company near you.",
-            "try": "Become a strong swimmer and take Louisiana's boater education course."
+            "skills": "Teamwork, strength, staying safe, and swimming.",
+            "classes": "PE, shop classes, and math.",
+            "talk_to": "A deckhand, or someone at a towboat or tugboat company near you.",
+            "try": "Become a strong swimmer and take Louisiana's boater safety course."
           }
         },
         {
@@ -766,7 +766,7 @@
           "name": "Boat Captain",
           "plural": "Boat Captains & Pilots",
           "what": "steer and command boats and ships, like tugboats pushing barges up the Mississippi River.",
-          "path": "Work your way up from deckhand, take maritime training, and earn a U.S. Coast Guard license.",
+          "path": "Work your way up from deckhand, take boat training classes, and earn a captain's license from the U.S. Coast Guard.",
           "path_short": "Maritime training + license",
           "train_at": [
             "college"
@@ -795,10 +795,10 @@
             "bach"
           ],
           "prep": {
-            "skills": "Leadership, navigation, understanding weather, and making calm decisions.",
+            "skills": "Leading others, finding your way, understanding weather, and staying calm.",
             "classes": "Math, earth science (weather), and physics.",
             "talk_to": "A towboat captain or river pilot.",
-            "try": "Take Louisiana's boater education course and look for summer jobs around boats or marinas."
+            "try": "Take Louisiana's boater safety course, and look for summer jobs around boats or marinas."
           }
         },
         {
@@ -824,10 +824,10 @@
             "cert"
           ],
           "prep": {
-            "skills": "Safety, focus, teamwork, and showing up on time.",
-            "classes": "Shop, manufacturing or logistics courses, and math.",
-            "talk_to": "A warehouse or distribution center supervisor.",
-            "try": "Get a part-time job that builds reliability. You must be 18 to drive a forklift at work."
+            "skills": "Staying safe, paying attention, teamwork, and showing up on time.",
+            "classes": "Shop, career classes about making or shipping things, and math.",
+            "talk_to": "A manager at a warehouse or shipping center.",
+            "try": "Get a part-time job that shows you're dependable. You must be 18 to drive a forklift at work."
           }
         },
         {
@@ -851,10 +851,10 @@
             "cert"
           ],
           "prep": {
-            "skills": "Following safety rules, stamina, and teamwork.",
+            "skills": "Following safety rules, staying strong all day, and teamwork.",
             "classes": "Shop, basic chemistry, and math.",
-            "talk_to": "Someone who works at a port, rail yard, or terminal; watch for port job fairs.",
-            "try": "Get a part-time job that builds a record of showing up and working safely."
+            "talk_to": "Someone who works at a port, rail yard, or shipping dock. Look for port job fairs.",
+            "try": "Get a part-time job that shows you show up and work safely."
           }
         }
       ]
@@ -898,10 +898,10 @@
             "bach"
           ],
           "prep": {
-            "skills": "Explaining ideas, patience, organization, and speaking in front of a group.",
-            "classes": "The subjects you love, English, psychology, and any Jump Start or dual-enrollment teaching courses.",
+            "skills": "Explaining ideas, patience, staying organized, and speaking in front of a group.",
+            "classes": "The subjects you love, English, psychology, and any teaching classes, including college classes you can take in high school (dual enrollment).",
             "talk_to": "Your favorite teacher. Ask what they love about the job and how they got there.",
-            "try": "Tutor younger students, join Educators Rising, or work as a camp counselor."
+            "try": "Tutor younger students, join Educators Rising (a club for future teachers), or work as a camp counselor."
           }
         },
         {
@@ -934,10 +934,10 @@
             "bach"
           ],
           "prep": {
-            "skills": "Communication, staying calm, physical fitness, and good judgment.",
-            "classes": "English, civics or government, psychology, and Spanish.",
-            "talk_to": "Your school resource officer or a local officer.",
-            "try": "Join a Law Enforcement Exploring post, and keep a clean record for the background check."
+            "skills": "Talking with people, staying calm, staying fit, and making good choices.",
+            "classes": "English, civics (how government works), psychology, and Spanish.",
+            "talk_to": "Your school resource officer or a local police officer.",
+            "try": "Join a Law Enforcement Exploring program, and keep a clean record. Police check your background before hiring."
           }
         },
         {
@@ -964,10 +964,10 @@
             "grad"
           ],
           "prep": {
-            "skills": "Patience, creativity, and understanding that people learn in different ways.",
+            "skills": "Patience, creativity, and knowing that people learn in different ways.",
             "classes": "Psychology, child development, and English.",
             "talk_to": "A special education teacher at your school.",
-            "try": "Join a peer buddy program, volunteer with Special Olympics, or join Educators Rising."
+            "try": "Be a peer buddy, volunteer with Special Olympics, or join Educators Rising (a club for future teachers)."
           }
         },
         {
@@ -997,10 +997,10 @@
             "grad"
           ],
           "prep": {
-            "skills": "Listening, empathy, keeping things private, and problem solving.",
-            "classes": "Psychology, sociology, and English.",
-            "talk_to": "Your school counselor. Ask how they got into counseling.",
-            "try": "Become a peer mentor or volunteer with youth programs."
+            "skills": "Listening, caring about how people feel, keeping secrets safe, and solving problems.",
+            "classes": "Psychology, sociology (how groups of people live together), and English.",
+            "talk_to": "Your school counselor. Ask how they became a counselor.",
+            "try": "Be a peer mentor, or volunteer with kids' programs."
           }
         },
         {
@@ -1008,7 +1008,7 @@
           "name": "Firefighter",
           "plural": "Firefighters",
           "what": "put out fires, rescue people, and give emergency medical care.",
-          "path": "Finish high school, complete fire academy training, and earn an EMT certification.",
+          "path": "Finish high school, go through fire academy training, and become an EMT (emergency medical technician).",
           "path_short": "Fire academy + EMT",
           "train_at": [
             "college"
@@ -1031,10 +1031,10 @@
             "assoc"
           ],
           "prep": {
-            "skills": "Physical fitness, teamwork, staying calm, and first aid.",
+            "skills": "Staying fit, teamwork, staying calm, and first aid.",
             "classes": "PE, health science, and chemistry.",
-            "talk_to": "Firefighters at your local station (many welcome visits).",
-            "try": "Join a Fire Exploring or junior firefighter program, and get CPR certified."
+            "talk_to": "Firefighters at your local fire station. Many are happy to have visitors.",
+            "try": "Join a Fire Exploring or junior firefighter program, and take a CPR class."
           }
         }
       ]
