@@ -14802,7 +14802,204 @@ window.TOP_JOBS = {
           "subgroup": "Fix (Mechanics & Repair)",
           "education": 0,
           "openings": 2243,
-          "pay": 44000
+          "pay": 44000,
+          "pay_start": 35400,
+          "pay_top": 75900,
+          "training": {
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 56,
+                "programs": [
+                  {
+                    "title": "Building/Property Maintenance",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 56
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://careertraining.ed2go.com/delgadocc/training-programs/maintenance-technician",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Maintenance Technician",
+                    "awards": [
+                      "72 weeks",
+                      "about $1,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "TRINITY CHRISTIAN UNIVERSITY",
+                "city": "Marrero",
+                "url": "https://tcu.vpweb.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Training For The Homeless: Maintenance Program",
+                    "awards": [
+                      "8 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Building/Property Maintenance",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              },
+              {
+                "name": "Remington College - Lafayette",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Diploma in Construction and Building Maintenance",
+                    "awards": [
+                      "36 weeks",
+                      "about $14,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Fiber Optic Technician",
+                    "awards": [
+                      "18 weeks",
+                      "about $11,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "ITI Technical College",
+                "city": "Baton Rouge",
+                "url": "http://www.iticollege.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Air Conditioning & Electrical",
+                    "awards": [
+                      "72 weeks",
+                      "about $21,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Air Conditioning, Refrigeration & Electrical AOS",
+                    "awards": [
+                      "96 weeks",
+                      "about $31,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College-Baton Rouge Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Construction and Building Maintenance",
+                    "awards": [
+                      "36 weeks",
+                      "about $14,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Millwright Level 1",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Property & Apartment Certificate Training (PACT)",
+                    "awards": [
+                      "16 weeks",
+                      "about $2,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Welders, Cutters, Solderers, and Brazers",
@@ -14812,7 +15009,458 @@ window.TOP_JOBS = {
           "subgroup": "Make (Plants & Production)",
           "education": 0,
           "openings": 1408,
-          "pay": 62200
+          "pay": 62200,
+          "pay_start": 50700,
+          "pay_top": 81800,
+          "training": {
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 409,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 409
+                  },
+                  {
+                    "title": "Introduction to Welding - WF",
+                    "awards": [
+                      "12 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 65
+                  },
+                  {
+                    "title": "Welding-Certificate of Technical Studies (CTS) Program II",
+                    "awards": [
+                      "48 weeks",
+                      "about $2,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 47,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 47
+                  },
+                  {
+                    "title": "Welding Plus",
+                    "awards": [
+                      "16 weeks",
+                      "about $5,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "New Orleans/Bayou Chapter Associated Builders & Contractors",
+                "city": "St. Rose",
+                "url": "http://www.abcbayou.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Welding",
+                    "awards": [
+                      "16 weeks",
+                      "about $4,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 334,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 334
+                  },
+                  {
+                    "title": "Short-Term Welding Training",
+                    "awards": [
+                      "8 weeks",
+                      "about $600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 175,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 175
+                  },
+                  {
+                    "title": "Maritime Structural Fitter",
+                    "awards": [
+                      "12 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 174,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 174
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 166,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 166
+                  },
+                  {
+                    "title": "Welding - Technical Diploma",
+                    "awards": [
+                      "64 weeks",
+                      "about $7,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/academics/academic-programs",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Welding",
+                    "awards": [
+                      "64 weeks",
+                      "about $9,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Welding Level 1",
+                    "awards": [
+                      "8 weeks",
+                      "about $600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://registration.xenegrade.com/sus/search.cfm",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Structural Welding",
+                    "awards": [
+                      "8 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 158,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 158
+                  },
+                  {
+                    "title": "Welding",
+                    "awards": [
+                      "60 weeks",
+                      "about $11,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 140,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 140
+                  },
+                  {
+                    "title": "Welding",
+                    "awards": [
+                      "18 weeks",
+                      "about $17,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 99
+                  }
+                ]
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 30
+                  },
+                  {
+                    "title": "NCCER Pipefitting Level 1",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Advanced Welding School, LLC",
+                "city": "Walker",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "GTAW PIPE EXOTIC WELDER",
+                    "awards": [
+                      "8 weeks",
+                      "about $12,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "COMBO WELDER III",
+                    "awards": [
+                      "32 weeks",
+                      "about $31,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu/academics/technical_education/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Welding Technical Diploma",
+                    "awards": [
+                      "40 weeks",
+                      "about $12,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "AWS Welding",
+                    "awards": [
+                      "20 weeks",
+                      "about $600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 35
+                  },
+                  {
+                    "title": "AWS Welding",
+                    "awards": [
+                      "8 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "IWELD INSTITUTE, LLC",
+                "city": "Houma",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Basic Welding",
+                    "awards": [
+                      "7 weeks",
+                      "about $8,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Chemical Plant Operators",
@@ -14823,7 +15471,170 @@ window.TOP_JOBS = {
           "subgroup": "Make (Plants & Production)",
           "education": 0,
           "openings": 1300,
-          "pay": 83900
+          "pay": 83900,
+          "pay_start": 64700,
+          "pay_top": 114000,
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Chemical Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Fast Track Process Technology",
+                    "awards": [
+                      "30 weeks",
+                      "about $15,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Instrumentation Level 3",
+                    "awards": [
+                      "25 weeks",
+                      "about $1,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Instrumentation level 2",
+                    "awards": [
+                      "31 weeks",
+                      "about $800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "ITI Technical College",
+                "city": "Baton Rouge",
+                "url": "http://www.iticollege.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Process Technology",
+                    "awards": [
+                      "96 weeks",
+                      "about $31,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/programs/process-technology/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Process Technology",
+                    "awards": [
+                      "72 weeks",
+                      "about $9,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "PTEC Xpress",
+                    "awards": [
+                      "16 weeks",
+                      "about $6,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Instrumentation",
+                    "awards": [
+                      "12 weeks",
+                      "about $3,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "New Orleans/Bayou Chapter Associated Builders & Contractors",
+                "city": "St. Rose",
+                "url": "http://www.abcbayou.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Instrumentation",
+                    "awards": [
+                      "16 weeks",
+                      "about $4,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Process Technology",
+                    "awards": [
+                      "16 weeks",
+                      "about $4,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Electricians",
@@ -14833,7 +15644,369 @@ window.TOP_JOBS = {
           "subgroup": "Build (Construction)",
           "education": 0,
           "openings": 1201,
-          "pay": 61500
+          "pay": 61500,
+          "pay_start": 48900,
+          "pay_top": 81800,
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 309,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 309
+                  },
+                  {
+                    "title": "Industrial Electrical Technology",
+                    "awards": [
+                      "60 weeks",
+                      "about $12,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 153,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 153
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 57
+                  },
+                  {
+                    "title": "NCCER Electrical Level 1 Plus",
+                    "awards": [
+                      "12 weeks",
+                      "about $3,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 57
+                  },
+                  {
+                    "title": "Electrical Construction TCA",
+                    "awards": [
+                      "6 weeks",
+                      "about $1,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 97,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 97
+                  },
+                  {
+                    "title": "Electrician Technician-Residential",
+                    "awards": [
+                      "10 weeks",
+                      "about $4,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 91,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 91
+                  },
+                  {
+                    "title": "Electrician Diploma",
+                    "awards": [
+                      "60 weeks",
+                      "about $8,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 70,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 70
+                  },
+                  {
+                    "title": "Electrician Technology",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 45,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 45
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Residential Electrician",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/academics/academic-programs",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Electrician-Industrial Electrician",
+                    "awards": [
+                      "64 weeks",
+                      "about $5,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "ITI Technical College",
+                "city": "Baton Rouge",
+                "url": "https://www.iticollege.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Electrical Technology",
+                    "awards": [
+                      "48 weeks",
+                      "about $15,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Electrical Level 3",
+                    "awards": [
+                      "31 weeks",
+                      "about $1,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Facilities Maintenance and Repair",
+                    "awards": [
+                      "23 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Electrical Level 2",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Electrical Level 1",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Carpenters",
@@ -14843,7 +16016,177 @@ window.TOP_JOBS = {
           "subgroup": "Build (Construction)",
           "education": 0,
           "openings": 966,
-          "pay": 49900
+          "pay": 49900,
+          "pay_start": 43700,
+          "pay_top": 69300,
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Carpentry/Carpenter",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 29
+                  },
+                  {
+                    "title": "Carpentry",
+                    "awards": [
+                      "60 weeks",
+                      "about $9,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Carpentry/Carpenter",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Carpenters Training Fund of Louisiana",
+                "city": "Metairie",
+                "url": "http://www.carpenterstfla.org",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CITF Pre-Apprenticeship",
+                    "awards": [
+                      "12 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "New Orleans/Bayou Chapter Associated Builders & Contractors",
+                "city": "St. Rose",
+                "url": "http://www.abcbayou.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Industrial/Form Carpentry",
+                    "awards": [
+                      "16 weeks",
+                      "about $4,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://catalog.northshorecollege.edu/programs-study/building-technology-specialist/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Building Technology Specialist (Technical Diploma)",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Core",
+                    "awards": [
+                      "8 weeks",
+                      "about $800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Facilities Maintenance and Repair",
+                    "awards": [
+                      "23 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/workforce-training/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Scaffolding & NCCER Core Combo",
+                    "awards": [
+                      "3 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "HVAC Residential",
+                    "awards": [
+                      "16 weeks",
+                      "about $4,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Inspectors, Testers, Sorters, Samplers, and Weighers",
@@ -14853,7 +16196,127 @@ window.TOP_JOBS = {
           "subgroup": "Safety & Inspection",
           "education": 0,
           "openings": 965,
-          "pay": 49500
+          "pay": 49500,
+          "pay_start": 37100,
+          "pay_top": 94400,
+          "training": {
+            "2": [
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Non Destructive Testing (Non-Credit)",
+                    "awards": [
+                      "22 weeks",
+                      "about $4,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Magnetic Particle Testing Levels 1 & 2(Non-Credit)",
+                    "awards": [
+                      "3 weeks",
+                      "about $400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Liquid Penetrant Testing Levels 1 & 2(Non-Credit)",
+                    "awards": [
+                      "3 weeks",
+                      "about $400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Opelousas Academy of Nondestructive Testing",
+                "city": "Opelousas",
+                "url": "http://www.mayoconsultingservicesllc.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Ultrasonic Testing Level I Training Course",
+                    "awards": [
+                      "1 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "SPRAT Rope Access Level III",
+                    "awards": [
+                      "1 weeks",
+                      "about $1,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "http://sowela.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Non Destructive Testing",
+                    "awards": [
+                      "14 weeks",
+                      "about $4,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of LA - Natchitoches",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/ensu/online-programs/quality-control/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Post Baccalaureate Certificate in Quality Control",
+                    "awards": [
+                      "48 weeks",
+                      "about $14,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Plumbers, Pipefitters, and Steamfitters",
@@ -14863,7 +16326,125 @@ window.TOP_JOBS = {
           "subgroup": "Build (Construction)",
           "education": 0,
           "openings": 901,
-          "pay": 63700
+          "pay": 63700,
+          "pay_start": 50800,
+          "pay_top": 79500,
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Plumbing Technology/Plumber",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Pipefitting Level 1",
+                    "awards": [
+                      "25 weeks",
+                      "about $800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CTC NCCER Pipefitting Level I",
+                    "awards": [
+                      "16 weeks",
+                      "about $4,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Pipefitting Level 3",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Pipefitting Level 1",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "http://www.dcc.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Skilled Craft Training- Pipefitting",
+                    "awards": [
+                      "12 weeks",
+                      "about $2,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/academics/index",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Plumbing Basic Training",
+                    "awards": [
+                      "16 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Automotive Service Technicians and Mechanics",
@@ -14873,7 +16454,249 @@ window.TOP_JOBS = {
           "subgroup": "Fix (Mechanics & Repair)",
           "education": 1,
           "openings": 786,
-          "pay": 46400
+          "pay": 46400,
+          "pay_start": 36900,
+          "pay_top": 77800,
+          "training": {
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 169,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 169
+                  },
+                  {
+                    "title": "Automotive Technology (Technical Diploma)",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 80,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 80
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 91,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 91
+                  },
+                  {
+                    "title": "Automotive Technician Diploma",
+                    "awards": [
+                      "60 weeks",
+                      "about $8,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 65
+                  },
+                  {
+                    "title": "Automotive Technology",
+                    "awards": [
+                      "104 weeks",
+                      "about $10,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 60,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 30
+                  },
+                  {
+                    "title": "Medium/Heavy Vehicle and Truck Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu/academics/programs/automotive_technology/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Automotive Technician",
+                    "awards": [
+                      "40 weeks",
+                      "about $12,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 59,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 59
+                  }
+                ]
+              },
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/academics/academic-programs",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Automotive Technology",
+                    "awards": [
+                      "64 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 54,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 54
+                  },
+                  {
+                    "title": "Automotive Technician Program",
+                    "awards": [
+                      "10 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Vehicle Maintenance and Repair Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 38
+                  },
+                  {
+                    "title": "Vehicle Maintance and Repair Technology",
+                    "awards": [
+                      "40 weeks",
+                      "about $12,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Diesel & Heavy Equipment Mechanics",
@@ -14884,7 +16707,249 @@ window.TOP_JOBS = {
           "subgroup": "Fix (Mechanics & Repair)",
           "education": 0,
           "openings": 773,
-          "pay": 61000
+          "pay": 61000,
+          "pay_start": 48200,
+          "pay_top": 80200,
+          "training": {
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Diesel Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 58
+                  },
+                  {
+                    "title": "Agriculture Equipment Technology Bootcamp",
+                    "awards": [
+                      "4 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Diesel Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 41
+                  },
+                  {
+                    "title": "Diesel Powered Equipment Technology",
+                    "awards": [
+                      "16 weeks",
+                      "about $8,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Diesel Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/academics/academic-programs",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Diesel Powered Equipment Technology",
+                    "awards": [
+                      "64 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Medium/Heavy Vehicle and Truck Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://mybrcc.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Practical Hydraulics and Hydraulic Safety",
+                    "awards": [
+                      "8 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Performance Testing Hydraulic Components and Troubleshooting Hydraulic Systems",
+                    "awards": [
+                      "8 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Diesel Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 23
+                  },
+                  {
+                    "title": "Diesel Power Equipment Technology",
+                    "awards": [
+                      "104 weeks",
+                      "about $9,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Diesel Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Diesel Powered Equipment Technology",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Cross Road CDL Academy LLC",
+                "city": "Harvey",
+                "url": "http://www.crossroadcdl.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL Training Class A PT TIME 600Hrs",
+                    "awards": [
+                      "30 weeks",
+                      "about $10,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CDL Training Class A",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Diesel Technology Level 1",
+                    "awards": [
+                      "78 weeks",
+                      "about $7,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Operating Engineers and Other Construction Equipment Operators",
@@ -14894,7 +16959,272 @@ window.TOP_JOBS = {
           "subgroup": "Build (Construction)",
           "education": 0,
           "openings": 665,
-          "pay": 51700
+          "pay": 51700,
+          "pay_start": 46400,
+          "pay_top": 75200,
+          "training": {
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Construction/Heavy Equipment/Earthmoving Equipment Operation",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 99
+                  }
+                ]
+              },
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "http://www.nwltc.edu/academic-programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Manufacturing Warehouse/Transportation Safety",
+                    "awards": [
+                      "8 weeks",
+                      "about $300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Heavy Equipment Vehicle Operator",
+                    "awards": [
+                      "32 weeks",
+                      "about $5,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "AAA Crane and Rigging",
+                "city": "Addis",
+                "url": "http://nccco.org",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Telescopic Boom Fixed Cab, Telescopic Boom Swing Cab & Lattice Boom Crawler- Nov",
+                    "awards": [
+                      "4 weeks",
+                      "about $10,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Signalperson & Rigger Level One Novice",
+                    "awards": [
+                      "1 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baker Gulf Coast industrial LLC",
+                "city": "Prairieville",
+                "url": "https://bakergci.com/pile-driving-apprenticeship-faqs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Pile Driver",
+                    "awards": [
+                      "156 weeks",
+                      "about $8,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Heavy Equipment Operator",
+                    "awards": [
+                      "18 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Mobile Crane Level 1",
+                    "awards": [
+                      "40 weeks",
+                      "about $600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/workforce-training/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCCO Mobile Crane Operator Training",
+                    "awards": [
+                      "4 weeks",
+                      "about $6,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCCO Signal Person/Rigger Training (Non-Credit)",
+                    "awards": [
+                      "2 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://fletcher.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Heavy Equipment Operator",
+                    "awards": [
+                      "3 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Forklift Operator Training",
+                    "awards": [
+                      "1 weeks",
+                      "about $200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://cltcc.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Heavy Equipment Operator Training",
+                    "awards": [
+                      "12 weeks",
+                      "about $4,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Heavy Equipment Operator Training-Workforce Training",
+                    "awards": [
+                      "9 weeks",
+                      "about $6,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Heavy Equipment Operator Level 3",
+                    "awards": [
+                      "5 weeks",
+                      "about $1,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Heavy Equipment Operator Level 1 Basics",
+                    "awards": [
+                      "4 weeks",
+                      "about $1,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Heavy Equipment Operation",
+                    "awards": [
+                      "7 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Mobile Crane Operator",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Industrial Machinery Mechanics",
@@ -14904,7 +17234,228 @@ window.TOP_JOBS = {
           "subgroup": "Fix (Mechanics & Repair)",
           "education": 0,
           "openings": 616,
-          "pay": 60300
+          "pay": 60300,
+          "pay_start": 47500,
+          "pay_top": 88500,
+          "training": {
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Maintenance Technician",
+                    "awards": [
+                      "72 weeks",
+                      "about $1,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/academics/academic-programs",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Industrial Maintenance Technology",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  },
+                  {
+                    "title": "Industrial/Agriculture Mechanics Technology",
+                    "awards": [
+                      "16 weeks",
+                      "about $6,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 14
+                  },
+                  {
+                    "title": "NCCER Millwright Level 4",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Millwright Level 3",
+                    "awards": [
+                      "25 weeks",
+                      "about $1,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Millwright Level 1",
+                    "awards": [
+                      "25 weeks",
+                      "about $800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "ITI Technical College",
+                "city": "Baton Rouge",
+                "url": "http://www.iticollege.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Instrument & Control Systems Technology",
+                    "awards": [
+                      "96 weeks",
+                      "about $31,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 13
+                  },
+                  {
+                    "title": "Industrial Maintenance Technology",
+                    "awards": [
+                      "104 weeks",
+                      "about $7,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Industrial Maintenance-Technical Diploma",
+                    "awards": [
+                      "16 weeks",
+                      "about $3,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Machinists",
@@ -14914,7 +17465,158 @@ window.TOP_JOBS = {
           "subgroup": "Make (Plants & Production)",
           "education": 0,
           "openings": 513,
-          "pay": 61100
+          "pay": 61100,
+          "pay_start": 49000,
+          "pay_top": 84900,
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 31,
+                "programs": [
+                  {
+                    "title": "Machine Tool Technology/Machinist",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 31
+                  },
+                  {
+                    "title": "MACHINE TOOL TECHNOLOGY",
+                    "awards": [
+                      "60 weeks",
+                      "about $10,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Machine Tool Technology/Machinist",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Machine Tool Technology Diploma",
+                    "awards": [
+                      "60 weeks",
+                      "about $6,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Machine Tool Technology/Machinist",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Machine Tool Technology/Machinist",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Machine Tool Technology",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Machine Tool Technology/Machinist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Skilled Craft Training- Industrial Maintenance",
+                    "awards": [
+                      "13 weeks",
+                      "about $3,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/academics/index",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Precision Machining",
+                    "awards": [
+                      "16 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Painters, Construction and Maintenance",
@@ -14924,7 +17626,10 @@ window.TOP_JOBS = {
           "subgroup": "Build (Construction)",
           "education": 0,
           "openings": 512,
-          "pay": 46400
+          "pay": 46400,
+          "pay_start": 39000,
+          "pay_top": 59300,
+          "training": {}
         },
         {
           "name": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
@@ -14934,7 +17639,441 @@ window.TOP_JOBS = {
           "subgroup": "Fix (Mechanics & Repair)",
           "education": 1,
           "openings": 508,
-          "pay": 58600
+          "pay": 58600,
+          "pay_start": 45000,
+          "pay_top": 78200,
+          "training": {
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 80,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 80
+                  },
+                  {
+                    "title": "Air Conditioning and Refrigeration",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 43,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 43
+                  },
+                  {
+                    "title": "Heating, Ventilation, and Air Conditioning CTS",
+                    "awards": [
+                      "32 weeks",
+                      "about $4,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 32,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 32
+                  },
+                  {
+                    "title": "HVAC/R Technician",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 75,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 75
+                  },
+                  {
+                    "title": "HVAC Technician - Residential/Commercial",
+                    "awards": [
+                      "30 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://www.ed2go.com/courses/construction-and-trades/trades/ctp/hvacr-technician-voucher-included",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "HVAC/R Technician (Voucher Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College - Lafayette",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Diploma in Heating, Ventilation And Air Conditioning",
+                    "awards": [
+                      "48 weeks",
+                      "about $21,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 74
+                  },
+                  {
+                    "title": "Technical Diploma in Air Conditioning and Refrigeration",
+                    "awards": [
+                      "104 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 57
+                  },
+                  {
+                    "title": "Air Conditioning and Refrigeration",
+                    "awards": [
+                      "48 weeks",
+                      "about $7,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 48,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 48
+                  }
+                ]
+              },
+              {
+                "name": "Remington College-Shreveport Campus",
+                "city": "Shreveport",
+                "url": "https://www.remingtoncollege.edu/locations/shreveport/",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 33
+                  }
+                ]
+              },
+              {
+                "name": "Ayers Career College",
+                "city": "Shreveport",
+                "url": "https://www.ayers.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Heating, Ventilation, Air Conditioning and Refrigeration Engineering Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 23
+                  },
+                  {
+                    "title": "Heating/AC/Refrigeration",
+                    "awards": [
+                      "36 weeks",
+                      "about $17,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "HVAC/R Technician (Voucher Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 38
+                  },
+                  {
+                    "title": "Air Conditioning and Refrigeration(HVAC)",
+                    "awards": [
+                      "60 weeks",
+                      "about $8,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              },
+              {
+                "name": "Fortis College-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.fortis.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 30
+                  },
+                  {
+                    "title": "Air Conditioning and Refrigeration Technology",
+                    "awards": [
+                      "56 weeks",
+                      "about $6,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "ITI Technical College",
+                "city": "Baton Rouge",
+                "url": "https://www.iticollege.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Heating, Ventilation, Air Conditioning and Refrigeration Engineering Technology/Technician",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 16
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "http://www.sowela.edu/hvac",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER HVAC Training",
+                    "awards": [
+                      "20 weeks",
+                      "about $5,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Miscellaneous Assemblers and Fabricators",
@@ -14944,7 +18083,10 @@ window.TOP_JOBS = {
           "subgroup": "Make (Plants & Production)",
           "education": 0,
           "openings": 405,
-          "pay": 45100
+          "pay": 45100,
+          "pay_start": null,
+          "pay_top": null,
+          "training": {}
         },
         {
           "name": "Occupational Health and Safety Specialists",
@@ -14954,7 +18096,200 @@ window.TOP_JOBS = {
           "subgroup": "Safety & Inspection",
           "education": 2,
           "openings": 260,
-          "pay": 89600
+          "pay": 89600,
+          "pay_start": 73700,
+          "pay_top": 132400,
+          "training": {
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Environmental Health",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 26
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "http://www.dcc.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "National Green Infrastructure Training",
+                    "awards": [
+                      "3 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Construction Site Safety Program (CSST) Training",
+                    "awards": [
+                      "2 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Occupational Safety and Health Technology/Technician",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 3,
+                "programs": [
+                  {
+                    "title": "Environmental Toxicology",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://registration.xenegrade.com/mybrcc/courseDisplay.cfm?schID=6478",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CSST - Field Safety",
+                    "awards": [
+                      "5 weeks",
+                      "about $400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CSST - Safety Technology",
+                    "awards": [
+                      "5 weeks",
+                      "about $400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "LSU Online & Continuing Education",
+                "city": "Baton Rouge",
+                "url": "https://online.lsu.edu/continuing-education/certificates/professional-development/certified-occupational-safety-specialist/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Occupational Safety Specialist",
+                    "awards": [
+                      "1 weeks",
+                      "about $1,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Occupational Safety and Health Technology/Technician",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Safety Management",
+                    "awards": [
+                      "128 weeks",
+                      "about $38,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Rock Bridge Training Institute",
+                "city": "Shreveport",
+                "url": "http://www.RockBridge100.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Personal Home Care Aide",
+                    "awards": [
+                      "20 weeks",
+                      "about $1,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/continuing-education",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Core",
+                    "awards": [
+                      "2 weeks",
+                      "about $600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Security and Fire Alarm Systems Installers",
@@ -14964,7 +18299,274 @@ window.TOP_JOBS = {
           "subgroup": "Fix (Mechanics & Repair)",
           "education": 0,
           "openings": 167,
-          "pay": 54700
+          "pay": 54700,
+          "pay_start": 44400,
+          "pay_top": 71600,
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 309,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 309
+                  },
+                  {
+                    "title": "Industrial Electrical Technology",
+                    "awards": [
+                      "60 weeks",
+                      "about $12,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 153,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 153
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 57
+                  }
+                ]
+              },
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 57
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 97,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 97
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 91,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 91
+                  },
+                  {
+                    "title": "Electrician Diploma",
+                    "awards": [
+                      "60 weeks",
+                      "about $8,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 70,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 70
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 45,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 45
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "ITI Technical College",
+                "city": "Baton Rouge",
+                "url": "https://www.iticollege.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Electrical Technology",
+                    "awards": [
+                      "48 weeks",
+                      "about $15,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Electrical Level 2",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Electrical Level 1",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Structural Iron and Steel Workers",
@@ -14974,7 +18576,10 @@ window.TOP_JOBS = {
           "subgroup": "Build (Construction)",
           "education": 0,
           "openings": 152,
-          "pay": 68800
+          "pay": 68800,
+          "pay_start": 51700,
+          "pay_top": 80600,
+          "training": {}
         },
         {
           "name": "Construction and Building Inspectors",
@@ -14984,7 +18589,40 @@ window.TOP_JOBS = {
           "subgroup": "Safety & Inspection",
           "education": 0,
           "openings": 145,
-          "pay": 68300
+          "pay": 68300,
+          "pay_start": 59700,
+          "pay_top": 95400,
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://careertraining.ed2go.com/delgadocc/training-programs/leed-program/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Leadership in Energy and Environmental Design (LEED)",
+                    "awards": [
+                      "12 weeks",
+                      "about $900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Home Inspection Certificate",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Boilermakers",
@@ -14994,7 +18632,10 @@ window.TOP_JOBS = {
           "subgroup": "Build (Construction)",
           "education": 0,
           "openings": 144,
-          "pay": 74000
+          "pay": 74000,
+          "pay_start": 65900,
+          "pay_top": 77300,
+          "training": {}
         },
         {
           "name": "Aircraft Mechanics and Service Technicians",
@@ -15004,7 +18645,168 @@ window.TOP_JOBS = {
           "subgroup": "Fix (Mechanics & Repair)",
           "education": 1,
           "openings": 125,
-          "pay": 79800
+          "pay": 79800,
+          "pay_start": 65200,
+          "pay_top": 107800,
+          "training": {
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 43,
+                "programs": [
+                  {
+                    "title": "Airframe Mechanics and Aircraft Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Aircraft Powerplant Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 17
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu/academics/transportation_technology/aviationmaintenance/airframemech.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Aviation Maintence Technology, CTS - Airframe",
+                    "awards": [
+                      "40 weeks",
+                      "about $12,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Aircraft Maintenance Technician, CTS: Airframe and Powerplant",
+                    "awards": [
+                      "80 weeks",
+                      "about $25,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 31,
+                "programs": [
+                  {
+                    "title": "Aircraft Powerplant Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Certificate (2\u20134 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 31
+                  },
+                  {
+                    "title": "Aviation Maintenance Technology",
+                    "awards": [
+                      "60 weeks",
+                      "about $13,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.susla.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Aircraft Powerplant Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Airframe/Powerplant Maintenance Technician",
+                    "awards": [
+                      "60 weeks",
+                      "about $8,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Aircraft Powerplant Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Aviation Maintenance",
+                    "awards": [
+                      "32 weeks",
+                      "about $13,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Agriculture Equipment Technology Bootcamp",
+                    "awards": [
+                      "4 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Chemical Technicians",
@@ -15014,7 +18816,60 @@ window.TOP_JOBS = {
           "subgroup": "Make (Plants & Production)",
           "education": 1,
           "openings": 119,
-          "pay": 85800
+          "pay": 85800,
+          "pay_start": 69600,
+          "pay_top": 112000,
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Chemical Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Fast Track Process Technology",
+                    "awards": [
+                      "30 weeks",
+                      "about $15,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/programs/process-technology/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Process Technology",
+                    "awards": [
+                      "72 weeks",
+                      "about $9,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Electrical Power-Line Installers and Repairers",
@@ -15024,7 +18879,191 @@ window.TOP_JOBS = {
           "subgroup": "Fix (Mechanics & Repair)",
           "education": 0,
           "openings": 118,
-          "pay": 76400
+          "pay": 76400,
+          "pay_start": 53400,
+          "pay_top": 118000,
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 69,
+                "programs": [
+                  {
+                    "title": "Electrical and Power Transmission Installation/Installer, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 69
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Electrical and Power Transmission Installation/Installer, General",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 58
+                  },
+                  {
+                    "title": "Electrical Line Technician (AAS)",
+                    "awards": [
+                      "80 weeks",
+                      "about $10,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "http://www.dcc.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Line Worker Training",
+                    "awards": [
+                      "25 weeks",
+                      "about $7,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://www.fletcher.edu/certified-line-worker-training-program/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Line Worker Training",
+                    "awards": [
+                      "16 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "GREENAPPLE LABS: Electrical Certifications  Wire Pathways",
+                    "awards": [
+                      "8 weeks",
+                      "about $400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "GREENAPPLE LABS: Electrical Certifications Conduit Bending",
+                    "awards": [
+                      "8 weeks",
+                      "about $400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://registration.xenegrade.com/sus/search.cfm",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Power Line Worker",
+                    "awards": [
+                      "16 weeks",
+                      "about $3,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/continuing-education",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Power Lineman",
+                    "awards": [
+                      "18 weeks",
+                      "about $11,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/workforce/index",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Line Locating",
+                    "awards": [
+                      "1 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Electrical Lineman*Does not include required CDL Licensure or CDL preparation.",
+                    "awards": [
+                      "16 weeks",
+                      "about $8,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Insulation Workers, Floor, Ceiling, and Wall",
@@ -15034,7 +19073,10 @@ window.TOP_JOBS = {
           "subgroup": "Build (Construction)",
           "education": 0,
           "openings": 105,
-          "pay": 47300
+          "pay": 47300,
+          "pay_start": 44700,
+          "pay_top": 62300,
+          "training": {}
         }
       ]
     },
@@ -15049,7 +19091,430 @@ window.TOP_JOBS = {
           "subgroup": "Nursing & Patient Care",
           "education": 1,
           "openings": 3015,
-          "pay": 30500
+          "pay": 30500,
+          "pay_start": 29100,
+          "pay_top": 37400,
+          "training": {
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 210,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 144
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 66
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              },
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/academics/academic-programs",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Patient Care Technician",
+                    "awards": [
+                      "32 weeks",
+                      "about $5,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certified Nursing Assistant (CNA)",
+                    "awards": [
+                      "7 weeks",
+                      "about $900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Orphic Training Solutions",
+                "city": "Shreveport",
+                "url": "http://orphicts.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Patient Care Technician",
+                    "awards": [
+                      "6 weeks",
+                      "about $600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 202,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 202
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 190,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 174
+                  },
+                  {
+                    "title": "Practical Nursing, Vocational Nursing and Nursing Assistants, Other",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 200,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 178
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 22
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 116,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 85
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 31
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Global Lab Training Center c/o Annette Jones",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "patient care technician",
+                    "awards": [
+                      "6 weeks",
+                      "about $900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 96,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 81
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              },
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 76,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 42
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 34
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 44,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 44
+                  },
+                  {
+                    "title": "Patient Care Technician with Certified Nurse Aide Training",
+                    "awards": [
+                      "8 weeks",
+                      "about $3,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Healthcare Training Institute",
+                "city": "Kenner",
+                "url": "https://healthcaretraininginstitutenola.net/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Practical Nursing, Vocational Nursing and Nursing Assistants, Other",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 33
+                  },
+                  {
+                    "title": "Practical Nursing, Vocational Nursing and Nursing Assistants, Other",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Nurse Assistant Technical Competency Area (TCA)",
+                    "awards": [
+                      "15 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Petra College",
+                "city": "Hammond",
+                "url": "https://www.petracollege.com/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Compass Career College",
+                "city": "Hammond",
+                "url": "https://www.compasscareercollege.net/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Nurse Aide Training",
+                    "awards": [
+                      "6 weeks",
+                      "about $1,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/workforce-solutions/allied_healthcare/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medication Attendant Certified CIP Code - 51390104",
+                    "awards": [
+                      "9 weeks",
+                      "about $4,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certified Nursing Aide",
+                    "awards": [
+                      "10 weeks",
+                      "about $1,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Registered Nurses",
@@ -15059,7 +19524,577 @@ window.TOP_JOBS = {
           "subgroup": "Nursing & Patient Care",
           "education": 2,
           "openings": 2776,
-          "pay": 80200
+          "pay": 80200,
+          "pay_start": 69000,
+          "pay_top": 104700,
+          "training": {
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 434,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 405
+                  },
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Nursing",
+                    "awards": [
+                      "18 weeks",
+                      "about $30,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "http://bpcc.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Nursing (R.N. Training) - Associate of Science",
+                    "awards": [
+                      "72 weeks",
+                      "about $13,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://ans.latech.edu/nursing/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Nursing",
+                    "awards": [
+                      "70 weeks",
+                      "about $28,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Louisiana State University Health Sciences Center-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.lsuhsc.edu/",
+                "grads": 314,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 242
+                  },
+                  {
+                    "title": "Nursing Science",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Chamberlain University-Louisiana",
+                "city": "Jefferson",
+                "url": "https://www.chamberlain.edu/",
+                "grads": 104,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 104
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 69,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              },
+              {
+                "name": "Herzing University-New Orleans",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 314,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 306
+                  },
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 6
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/academics/health-sciences/nursing/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Science in Nursing",
+                    "awards": [
+                      "64 weeks",
+                      "about $14,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/continuing-education",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "License Practical Nurse",
+                    "awards": [
+                      "80 weeks",
+                      "about $9,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Registered Nursing",
+                    "awards": [
+                      "80 weeks",
+                      "about $11,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 201,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 193
+                  },
+                  {
+                    "title": "Psychiatric/Mental Health Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 2
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 140,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 127
+                  },
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Master's degree",
+                      "Graduate certificate"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 133,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 111
+                  },
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/academics/nursing-and-allied-health/asnursing.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Nursing Associate of Science (AS)",
+                    "awards": [
+                      "60 weeks",
+                      "about $8,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 200,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 190
+                  },
+                  {
+                    "title": "Psychiatric/Mental Health Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 10
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of LA - Fort Polk",
+                "city": "Leesville",
+                "url": "https://nursing.nsula.edu/nursing-programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Nursing - Associate Degree",
+                    "awards": [
+                      "80 weeks",
+                      "about $23,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "http://www.sowela.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Nursing (RN)",
+                    "awards": [
+                      "60 weeks",
+                      "about $15,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 166,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 166
+                  },
+                  {
+                    "title": "Nursing",
+                    "awards": [
+                      "128 weeks",
+                      "about $38,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://fletcher.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Nursing Degree",
+                    "awards": [
+                      "60 weeks",
+                      "about $9,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 134,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 134
+                  },
+                  {
+                    "title": "Nursing",
+                    "awards": [
+                      "136 weeks",
+                      "about $38,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/academics/school-of-nursing-and-allied-health-sciences/registered-nursing",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "LPN to RN Bridge (Associate of Science in Nursing)",
+                    "awards": [
+                      "48 weeks",
+                      "about $10,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Associate of Science in Nursing",
+                    "awards": [
+                      "60 weeks",
+                      "about $10,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 91,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 91
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana College",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Bachelor of Science in Nursing",
+                    "awards": [
+                      "120 weeks",
+                      "about $70,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Accelerated Bachelor's of Science in Nursing",
+                    "awards": [
+                      "46 weeks",
+                      "about $43,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "https://lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Science in Nursing",
+                    "awards": [
+                      "80 weeks",
+                      "about $17,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Medical Assistants",
@@ -15069,7 +20104,631 @@ window.TOP_JOBS = {
           "subgroup": "Nursing & Patient Care",
           "education": 1,
           "openings": 1914,
-          "pay": 36300
+          "pay": 36300,
+          "pay_start": 32000,
+          "pay_top": 44500,
+          "training": {
+            "2": [
+              {
+                "name": "Fortis College-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.fortis.edu/",
+                "grads": 162,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 162
+                  }
+                ]
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 137,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 137
+                  },
+                  {
+                    "title": "Certified Medical Assistant Training",
+                    "awards": [
+                      "16 weeks",
+                      "about $2,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Medical Training College",
+                "city": "Baton Rouge",
+                "url": "https://www.mtcbr.com/",
+                "grads": 40,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 40
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "30 weeks",
+                      "about $15,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College-Baton Rouge Campus",
+                "city": "Baton Rouge",
+                "url": "https://www.remingtoncollege.edu/baton-rouge-career-college",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 33
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Remington College-Shreveport Campus",
+                "city": "Shreveport",
+                "url": "https://www.remingtoncollege.edu/locations/shreveport/",
+                "grads": 92,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 92
+                  }
+                ]
+              },
+              {
+                "name": "Ayers Career College",
+                "city": "Shreveport",
+                "url": "https://www.ayers.edu/",
+                "grads": 70,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 70
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "36 weeks",
+                      "about $17,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 39,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 39
+                  },
+                  {
+                    "title": "Medical Assistant - Technical Diploma",
+                    "awards": [
+                      "45 weeks",
+                      "about $8,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Joshua Career Institute",
+                "city": "Shreveport",
+                "url": "http://www.joshuaci.com/assets/uploads/1B 04Medical Office Assist.pdf",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Office Assistant Certificate (Online)",
+                    "awards": [
+                      "24 weeks",
+                      "about $5,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Medical Office Assistant Diploma (Online)",
+                    "awards": [
+                      "30 weeks",
+                      "about $7,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 81,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 81
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "64 weeks",
+                      "about $4,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Blue Cliff College-Metairie",
+                "city": "Metairie",
+                "url": "https://www.bluecliffcollege.edu/",
+                "grads": 75,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 75
+                  }
+                ]
+              },
+              {
+                "name": "Delta College Inc",
+                "city": "Covington",
+                "url": "https://www.deltacollege.com/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 38
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.unitechta.edu/",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 33
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 64,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 64
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 63,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 63
+                  }
+                ]
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 47,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 47
+                  },
+                  {
+                    "title": "Medical Assistant Certificate of Technical Studies (1 year)",
+                    "awards": [
+                      "40 weeks",
+                      "about $4,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
+                "url": "https://www.unitechta.edu/",
+                "grads": 53,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 53
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Clinical Medical Assistant Workforce Short-term (6 month accelerated program)",
+                    "awards": [
+                      "24 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Carter's Career Center LLC",
+                "city": "Monroe",
+                "url": "http://www.carterscareercenter.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "8 weeks",
+                      "about $2,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Blue Cliff College-Alexandria",
+                "city": "Alexandria",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 46,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 46
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 34
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/workforce-development/workforce-healthcare",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Clinical Medical Assistant",
+                    "awards": [
+                      "8 weeks",
+                      "about $1,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Patient Care Technician",
+                    "awards": [
+                      "32 weeks",
+                      "about $4,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Unitech Training Academy-Houma",
+                "city": "Houma",
+                "url": "https://www.unitechta.edu/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 41
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "20 weeks",
+                      "about $2,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "LaSalle Tech",
+                "city": "Houma",
+                "url": "https://lasalletech.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "Medical Education LLC",
+                "city": "Lake Charles",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "22 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "http://www.sowela.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Clinical Certified Medical Assistant",
+                    "awards": [
+                      "16 weeks",
+                      "about $4,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Licensed Practical and Licensed Vocational Nurses",
@@ -15079,7 +20738,466 @@ window.TOP_JOBS = {
           "subgroup": "Nursing & Patient Care",
           "education": 1,
           "openings": 1581,
-          "pay": 57500
+          "pay": 57500,
+          "pay_start": 49600,
+          "pay_top": 66200,
+          "training": {
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 180,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 180
+                  },
+                  {
+                    "title": "Practical Nursing",
+                    "awards": [
+                      "72 weeks",
+                      "about $9,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 143,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 143
+                  },
+                  {
+                    "title": "Registered Nursing",
+                    "awards": [
+                      "80 weeks",
+                      "about $11,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 41
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Practical Nursing, Vocational Nursing and Nursing Assistants, Other",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              },
+              {
+                "name": "Delta College of Arts & Tech-Lafayette",
+                "city": "Lafayette",
+                "url": "https://deltacollege.com/lafayette/programs/practical-nurse-lpn/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "LICENSED PRACTICAL NURSE",
+                    "awards": [
+                      "60 weeks",
+                      "about $31,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 112,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 112
+                  },
+                  {
+                    "title": "Practical Nursing",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 49,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 49
+                  },
+                  {
+                    "title": "Practical Nursing (LPN Program)",
+                    "awards": [
+                      "70 weeks",
+                      "about $9,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (2\u20134 years)"
+                    ],
+                    "grads": 37
+                  },
+                  {
+                    "title": "Practical Nursing TD",
+                    "awards": [
+                      "64 weeks",
+                      "about $10,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College Inc",
+                "city": "Covington",
+                "url": "https://www.deltacollege.com/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 96,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (2\u20134 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 96
+                  },
+                  {
+                    "title": "Practical Nursing",
+                    "awards": [
+                      "60 weeks",
+                      "about $13,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 89,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 89
+                  },
+                  {
+                    "title": "Practical Nursing",
+                    "awards": [
+                      "72 weeks",
+                      "about $8,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 88,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 88
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 53,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (2\u20134 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 53
+                  },
+                  {
+                    "title": "Practical Nursing - Technical Diploma",
+                    "awards": [
+                      "64 weeks",
+                      "about $10,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Shreveport - Cont. Ed",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/academics/undergraduate-programs/nursing-lpn-certification",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Licensed Practical Nurse Day Program",
+                    "awards": [
+                      "54 weeks",
+                      "about $14,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/academics/academic-programs",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Practical Nursing",
+                    "awards": [
+                      "64 weeks",
+                      "about $10,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Delta College of Arts & Technology",
+                "city": "Baton Rouge",
+                "url": "https://www.deltacollege.com/",
+                "grads": 85,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 85
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 32,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 32
+                  }
+                ]
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "Practical Nursing",
+                    "awards": [
+                      "60 weeks",
+                      "about $9,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Compass Career College",
+                "city": "Hammond",
+                "url": "https://www.compasscareercollege.net/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Practical Nurse",
+                    "awards": [
+                      "65 weeks",
+                      "about $29,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Practical Nursing, Vocational Nursing and Nursing Assistants, Other",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (2\u20134 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Practical Nursing Diploma",
+                    "awards": [
+                      "60 weeks",
+                      "about $9,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Substance Abuse, Behavioral Disorder, and Mental Health Counselors",
@@ -15089,7 +21207,10 @@ window.TOP_JOBS = {
           "subgroup": "Mental Health & Social Work",
           "education": 2,
           "openings": 696,
-          "pay": 37900
+          "pay": 37900,
+          "pay_start": null,
+          "pay_top": null,
+          "training": {}
         },
         {
           "name": "Pharmacy Technicians",
@@ -15099,7 +21220,539 @@ window.TOP_JOBS = {
           "subgroup": "Dental & Pharmacy",
           "education": 0,
           "openings": 644,
-          "pay": 44400
+          "pay": 44400,
+          "pay_start": 37700,
+          "pay_top": 52900,
+          "training": {
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 47,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 47
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 3,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/pharmacy-technician/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician (Voucher Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Fortis College-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.fortis.edu/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 41
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.unitechta.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "25 weeks",
+                      "about $15,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/workforce_solutions/allied_healthcare/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician - Non-Credit",
+                    "awards": [
+                      "12 weeks",
+                      "about $3,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "40 weeks",
+                      "about $2,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Fortis College",
+                "city": "Baton Rouge",
+                "url": "https://www.fortis.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
+                "url": "https://www.unitechta.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 34
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 13
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "32 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 28
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Pharmacy Technician Assistant",
+                    "awards": [
+                      "40 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certificate in Pharmacy Technology",
+                    "awards": [
+                      "48 weeks",
+                      "about $10,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.nsula.edu/ece/continuing-education/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician Training",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Ayers Career College",
+                "city": "Shreveport",
+                "url": "https://www.ayers.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "36 weeks",
+                      "about $17,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "Pharmacy Technician with Exam Voucher - Live Online - With Exam (PTHY1024E)",
+                    "awards": [
+                      "6 weeks",
+                      "about $1,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College-Shreveport Campus",
+                "city": "Shreveport",
+                "url": "https://www.remingtoncollege.edu/locations/shreveport/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Shreveport - Cont. Ed",
+                "city": "Shreveport",
+                "url": "https://lsus.edu2.com/product/990/pharmacy-technician",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician Certificate Program with Clinical Externship",
+                    "awards": [
+                      "12 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Pharmacy Technician w/ Externship",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 11
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.unitechta.edu/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College Inc",
+                "city": "Covington",
+                "url": "https://www.deltacollege.com/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Unitech Training Academy-Houma",
+                "city": "Houma",
+                "url": "https://www.unitechta.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://fletcher.edu/workforce",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Dental Assistants",
@@ -15109,7 +21762,405 @@ window.TOP_JOBS = {
           "subgroup": "Dental & Pharmacy",
           "education": 1,
           "openings": 588,
-          "pay": 44100
+          "pay": 44100,
+          "pay_start": 36600,
+          "pay_top": 49600,
+          "training": {
+            "1": [
+              {
+                "name": "Blue Cliff College-Metairie",
+                "city": "Metairie",
+                "url": "https://www.bluecliffcollege.edu/",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 33
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.unitechta.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 16
+                  },
+                  {
+                    "title": "Dental Assisting",
+                    "awards": [
+                      "24 weeks",
+                      "about $10,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College Inc",
+                "city": "Covington",
+                "url": "https://www.deltacollege.com/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Delta College-Slidell Campus",
+                "city": "Slidell",
+                "url": "https://deltacollege.com/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Dental Assisting",
+                    "awards": [
+                      "24 weeks",
+                      "about $10,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              },
+              {
+                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
+                "city": "New Iberia",
+                "url": "http://www.aoaadmissions.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "8 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Dental Orthodontic Assistant",
+                    "awards": [
+                      "4 weeks",
+                      "about $1,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Tech-Lafayette",
+                "city": "Lafayette",
+                "url": "https://deltacollege.com/lafayette/programs/dental-assistant/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "30 weeks",
+                      "about $15,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Dental Assisting",
+                    "awards": [
+                      "24 weeks",
+                      "about $10,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Unitech Training Academy-Houma",
+                "city": "Houma",
+                "url": "https://www.unitechta.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Dental Assisting",
+                    "awards": [
+                      "24 weeks",
+                      "about $10,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Unitech Training Academy-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.unitechta.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Dental Assisting",
+                    "awards": [
+                      "24 weeks",
+                      "about $10,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Medical Training College",
+                "city": "Baton Rouge",
+                "url": "https://www.mtcbr.com/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 14
+                  },
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "30 weeks",
+                      "about $15,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology",
+                "city": "Baton Rouge",
+                "url": "https://www.deltacollege.com/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              },
+              {
+                "name": "Delta College of Arts & Technology - Baton Rouge Campus",
+                "city": "Baton Rouge",
+                "url": "https://deltacollege.com/baton-rouge/programs/dental-assistant/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "30 weeks",
+                      "about $15,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "Medical Education LLC",
+                "city": "Lake Charles",
+                "url": "http://www.academyofacadiana.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "8 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana State University at Shreveport - Cont. Ed",
+                "city": "Shreveport",
+                "url": "https://careertraining.lsus.edu/training-programs/clinical-dental-assistant-vouchers-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Clinical Dental Assistant (Vouchers Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Rock Bridge Training Institute",
+                "city": "Shreveport",
+                "url": "http://www.RockBridge100.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assisting",
+                    "awards": [
+                      "27 weeks",
+                      "about $3,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Unitech Training Academy - West Monroe",
+                "city": "West Monroe",
+                "url": "https://unitechta.edu/dental-assistant/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "24 weeks",
+                      "about $10,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/12",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Expanded Duty Dental Assistant Course/EDDA",
+                    "awards": [
+                      "4 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Nurse Practitioners",
@@ -15119,7 +22170,186 @@ window.TOP_JOBS = {
           "subgroup": "Nursing & Patient Care",
           "education": 2,
           "openings": 403,
-          "pay": 125600
+          "pay": 125600,
+          "pay_start": 109800,
+          "pay_top": 159600,
+          "training": {
+            "1": [
+              {
+                "name": "Louisiana State University Health Sciences Center-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.lsuhsc.edu/",
+                "grads": 72,
+                "programs": [
+                  {
+                    "title": "Nursing Science",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 71
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 50,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 37
+                  },
+                  {
+                    "title": "Nursing Administration",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Geriatric Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Nursing Science",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Master's degree",
+                      "Graduate certificate"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Psychiatric/Mental Health Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Psychiatric/Mental Health Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Phlebotomists",
@@ -15129,7 +22359,505 @@ window.TOP_JOBS = {
           "subgroup": "Lab, Imaging & Health Tech",
           "education": 1,
           "openings": 392,
-          "pay": 36100
+          "pay": 36100,
+          "pay_start": 30900,
+          "pay_top": 47100,
+          "training": {
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 47,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 47
+                  },
+                  {
+                    "title": "Phlebotomy Technician Workforce",
+                    "awards": [
+                      "6 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Global Lab Training Center c/o Annette Jones",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Phlebotomy Technician",
+                    "awards": [
+                      "6 weeks",
+                      "about $1,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/43",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician Certification",
+                    "awards": [
+                      "8 weeks",
+                      "about $1,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 33
+                  },
+                  {
+                    "title": "Phlebotomy",
+                    "awards": [
+                      "16 weeks",
+                      "about $2,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Phlebotomy Training Program",
+                    "awards": [
+                      "5 weeks",
+                      "about $1,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Healthcare Training Institute",
+                "city": "Kenner",
+                "url": "https://healthcaretraininginstitutenola.net/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              },
+              {
+                "name": "Advance Nursing Training LLC",
+                "city": "New Orleans",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy",
+                    "awards": [
+                      "3 weeks",
+                      "about $900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 32,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 32
+                  },
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "6 weeks",
+                      "about $1,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.nsula.edu/ece/continuing-education/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "7 weeks",
+                      "about $1,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Phlebotomy",
+                    "awards": [
+                      "15 weeks",
+                      "about $2,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.susla.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Phlebotomy",
+                    "awards": [
+                      "15 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 16
+                  },
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "11 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "LifeShare Blood Center Phlebotomy School",
+                "city": "Shreveport",
+                "url": "http://www.lifeshare.org/phlebotomy-school",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy",
+                    "awards": [
+                      "6 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Shreveport - Cont. Ed",
+                "city": "Shreveport",
+                "url": "https://www.ce.lsus.edu/search.cfm",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician Program in-person",
+                    "awards": [
+                      "12 weeks",
+                      "about $1,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
+                "city": "New Iberia",
+                "url": "http://www.academyofacadiana.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "8 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Charity Institute of Careers, LLC",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician-Hybrid",
+                    "awards": [
+                      "20 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified-phlebotomy-technician-voucher-lab-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Phlebotomy Technician (Voucher + Lab Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Petra College",
+                "city": "Hammond",
+                "url": "https://www.petracollege.com/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              },
+              {
+                "name": "Allied Health Management",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "4 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy",
+                    "awards": [
+                      "7 weeks",
+                      "about $700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge School of Phlebotomy",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy",
+                    "awards": [
+                      "12 weeks",
+                      "about $1,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "Medical Education LLC",
+                "city": "Lake Charles",
+                "url": "http://www.academyofacadiana.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "8 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Physical Therapist Assistants",
@@ -15139,7 +22867,181 @@ window.TOP_JOBS = {
           "subgroup": "Therapy & Rehab",
           "education": 1,
           "openings": 268,
-          "pay": 65400
+          "pay": 65400,
+          "pay_start": 47000,
+          "pay_top": 81500,
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Physical Therapy Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Physical Therapy Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Certified Physical Therapy Aide",
+                    "awards": [
+                      "36 weeks",
+                      "about $2,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Shreveport - Cont. Ed",
+                "city": "Shreveport",
+                "url": "https://careertraining.lsus.edu/training-programs/certified-physical-therapy-aide-voucher-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Physical Therapy Aide (Voucher Included)",
+                    "awards": [
+                      "38 weeks",
+                      "about $2,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Physical Therapy Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 17
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at Baton Rouge - Continuing Education",
+                "city": "Baton Rouge",
+                "url": "https://www.careerstep.com/lp/partner/ap/suamc/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Physical Therapy Aide",
+                    "awards": [
+                      "35 weeks",
+                      "about $3,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Physical Therapy Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana College",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Physical Therapist Assistant",
+                    "awards": [
+                      "76 weeks",
+                      "about $40,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
+                "city": "New Iberia",
+                "url": "http://www.academyofacadiana.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Physical Therapy Technician",
+                    "awards": [
+                      "8 weeks",
+                      "about $2,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified-physical-therapy-aide-voucher-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Physical Therapy Aide (Voucher Included)",
+                    "awards": [
+                      "38 weeks",
+                      "about $2,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Clinical Laboratory Technologists and Technicians",
@@ -15149,7 +23051,10 @@ window.TOP_JOBS = {
           "subgroup": "Lab, Imaging & Health Tech",
           "education": 2,
           "openings": 258,
-          "pay": 54500
+          "pay": 54500,
+          "pay_start": null,
+          "pay_top": null,
+          "training": {}
         },
         {
           "name": "Social Workers (Healthcare & Mental Health)",
@@ -15160,7 +23065,220 @@ window.TOP_JOBS = {
           "subgroup": "Mental Health & Social Work",
           "education": 2,
           "openings": 244,
-          "pay": 55300
+          "pay": 55300,
+          "pay_start": 48800,
+          "pay_top": 76400,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 372,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 372
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 32,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 32
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at Baton Rouge - Continuing Education",
+                "city": "Baton Rouge",
+                "url": "https://www.careerstep.com/lp/partner/ap/suamc/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Mental Health Technician (Not available in CA)",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 185,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 185
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.suno.edu/",
+                "grads": 67,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 67
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 62,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 54
+                  },
+                  {
+                    "title": "Social Work, Other",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 43,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 43
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.nsula.edu/socialworkhome/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "128 weeks",
+                      "about $36,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Speech-Language Pathologists",
@@ -15170,7 +23288,233 @@ window.TOP_JOBS = {
           "subgroup": "Therapy & Rehab",
           "education": 2,
           "openings": 227,
-          "pay": 69600
+          "pay": 69600,
+          "pay_start": 60800,
+          "pay_top": 107600,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 107,
+                "programs": [
+                  {
+                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 107
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 72,
+                "programs": [
+                  {
+                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 39
+                  },
+                  {
+                    "title": "Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 33
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 44,
+                "programs": [
+                  {
+                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 44
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://sites01.lsu.edu/wp/comd/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Communication Disorders (BA)",
+                    "awards": [
+                      "120 weeks",
+                      "about $47,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 72,
+                "programs": [
+                  {
+                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 71
+                  },
+                  {
+                    "title": "Communication Disorders Sciences and Services, Other",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 1
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 43
+                  },
+                  {
+                    "title": "Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 15
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University Health Sciences Center-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsuhs.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 39,
+                "programs": [
+                  {
+                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 39
+                  },
+                  {
+                    "title": "Speech-Language Pathology (BS)",
+                    "awards": [
+                      "136 weeks",
+                      "about $38,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University Health Sciences Center-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.lsuhsc.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 17
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/allied-health-sciences/programs/health-sciences/communicative-disorders/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Communication Disorders",
+                    "awards": [
+                      "128 weeks",
+                      "about $38,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Medical Records Specialists",
@@ -15180,7 +23524,572 @@ window.TOP_JOBS = {
           "subgroup": "Lab, Imaging & Health Tech",
           "education": 1,
           "openings": 226,
-          "pay": 44600
+          "pay": 44600,
+          "pay_start": 36800,
+          "pay_top": 77100,
+          "training": {
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 168,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 168
+                  },
+                  {
+                    "title": "Medical Billing and Coding",
+                    "awards": [
+                      "36 weeks",
+                      "about $15,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 45,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 45
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 3,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
+                "city": "New Iberia",
+                "url": "http://www.academyofacadiana.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Insurance and Coding Specialist",
+                    "awards": [
+                      "4 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 134,
+                "programs": [
+                  {
+                    "title": "Health Information/Medical Records Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 134
+                  }
+                ]
+              },
+              {
+                "name": "Compass Career College",
+                "city": "Hammond",
+                "url": "https://www.compasscareercollege.net/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Medical Billing and Coding",
+                    "awards": [
+                      "48 weeks",
+                      "about $10,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "ITI Technical College",
+                "city": "Baton Rouge",
+                "url": "https://www.iticollege.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Medical Coding",
+                    "awards": [
+                      "48 weeks",
+                      "about $12,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://careertraining.ed2go.com/mybrcc.edu/training-programs/medical-coding-administrative-assistant/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CPC Certified Professional Coder & CCMA Certified Clinical Medical Assistant (Vouchers Included)",
+                    "awards": [
+                      "40 weeks",
+                      "about $8,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CBCS Certified Medical Administrative Assistant with Medical Billing and Coding (Vouchers Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 64,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 64
+                  },
+                  {
+                    "title": "Medical Coding Specialist",
+                    "awards": [
+                      "60 weeks",
+                      "about $4,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Health Information/Medical Records Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Blue Cliff College-Alexandria",
+                "city": "Alexandria",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 54,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 54
+                  }
+                ]
+              },
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/workforce-development/workforce-healthcare",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Electronic Health Records Specialist",
+                    "awards": [
+                      "12 weeks",
+                      "about $1,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Medical Billing & Coding",
+                    "awards": [
+                      "8 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.nsula.edu/ece/continuing-education/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Medical Administrative Assistant with Medical Billing and Coding  (Vouchers Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $5,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Health Information/Medical Records Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 29
+                  },
+                  {
+                    "title": "Certified Inpatient Coder (Voucher Included)",
+                    "awards": [
+                      "26 weeks",
+                      "about $2,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 14
+                  },
+                  {
+                    "title": "Paramedic Certificate of Technical Studies",
+                    "awards": [
+                      "16 weeks",
+                      "about $4,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Herzing University-New Orleans",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Health Information/Medical Records Administration/Administrator",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Delta College, Inc - Covington",
+                "city": "Covington",
+                "url": "https://deltacollege.com/covington/programs/medical-office-and-health-information-technician/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Office and Health Information Technician",
+                    "awards": [
+                      "30 weeks",
+                      "about $15,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Health Information/Medical Records Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Certified Medical Administrative Assistant with Medical Billing and Coding",
+                    "awards": [
+                      "16 weeks",
+                      "about $3,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Global Lab Training Center c/o Annette Jones",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Billing And Coding",
+                    "awards": [
+                      "6 weeks",
+                      "about $1,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/32",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Medical Administrative Assistant with Medical Billing and Coding (Vouchers Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certified Electronic Health Records Specialist + Medical Terminology",
+                    "awards": [
+                      "24 weeks",
+                      "about $2,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.susla.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Health Information/Medical Records Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Health Information Technology",
+                    "awards": [
+                      "60 weeks",
+                      "about $9,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Ayers Career College",
+                "city": "Shreveport",
+                "url": "https://ayers.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Office Professional",
+                    "awards": [
+                      "36 weeks",
+                      "about $17,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.medcerts.com/programs/healthcare/electronic-health-records-specialist-online-training",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Electronic Health Records Specialist",
+                    "awards": [
+                      "10 weeks",
+                      "about $2,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Medical Billing and Coding (Vouchers Included) (GES 1014)",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Joshua Career Institute",
+                "city": "Shreveport",
+                "url": "http://www.joshuaci.com/assets/uploads/1B 01HealthcareInfoTech.pdf",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Healthcare Information Technician Certificate (Online)",
+                    "awards": [
+                      "24 weeks",
+                      "about $5,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Medical Records Technician Certificate (Online)",
+                    "awards": [
+                      "24 weeks",
+                      "about $5,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "Medical Education LLC",
+                "city": "Lake Charles",
+                "url": "http://www.academyofacadiana.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Insurance and Coding Specialist",
+                    "awards": [
+                      "4 weeks",
+                      "about $1,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Pharmacists",
@@ -15190,7 +24099,45 @@ window.TOP_JOBS = {
           "subgroup": "Dental & Pharmacy",
           "education": 2,
           "openings": 216,
-          "pay": 132400
+          "pay": 132400,
+          "pay_start": 124600,
+          "pay_top": 156700,
+          "training": {
+            "1": [
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Pharmacy",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 99
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Pharmacy",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Radiologic Technologists and Technicians",
@@ -15200,7 +24147,294 @@ window.TOP_JOBS = {
           "subgroup": "Lab, Imaging & Health Tech",
           "education": 1,
           "openings": 210,
-          "pay": 63700
+          "pay": 63700,
+          "pay_start": 58400,
+          "pay_top": 82800,
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 48,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 48
+                  }
+                ]
+              },
+              {
+                "name": "University of Holy Cross",
+                "city": "New Orleans",
+                "url": "https://uhcno.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://www.lsue.edu/academics/radtech/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology",
+                    "awards": [
+                      "80 weeks",
+                      "about $11,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Fortis College-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.fortis.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 17
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge General Medical Center School of Nursing & School of Radiologic Technology",
+                "city": "Baton Rouge",
+                "url": "https://www.brgeneral.org/medical-education/school-of-nursing/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Certificate (2\u20134 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge General School of Nursing and Radiology",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Radiological Technology",
+                    "awards": [
+                      "80 weeks",
+                      "about $25,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Science in Radiologic Technology",
+                    "awards": [
+                      "104 weeks",
+                      "about $17,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://nursing.nsula.edu/allied-health-programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Radiologic Sciences",
+                    "awards": [
+                      "128 weeks",
+                      "about $36,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.susla.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Polysomnographic Technology",
+                    "awards": [
+                      "54 weeks",
+                      "about $9,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of LA - Natchitoches",
+                "city": "Natchitoches",
+                "url": "https://nursing.nsula.edu/allied-health-programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "BS in Radiologic Sciences",
+                    "awards": [
+                      "128 weeks",
+                      "about $36,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of LA - Shreveport",
+                "city": "Shreveport",
+                "url": "https://nursing.nsula.edu/allied-health-programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Radiologic Sciences",
+                    "awards": [
+                      "128 weeks",
+                      "about $36,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Radiologic Sciences, BS",
+                    "awards": [
+                      "120 weeks",
+                      "about $37,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Dental Hygienists",
@@ -15210,7 +24444,38 @@ window.TOP_JOBS = {
           "subgroup": "Dental & Pharmacy",
           "education": 1,
           "openings": 171,
-          "pay": 85200
+          "pay": 85200,
+          "pay_start": 79600,
+          "pay_top": 98300,
+          "training": {
+            "7": [
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.susla.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Dental Hygiene/Hygienist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Dental Hygiene",
+                    "awards": [
+                      "65 weeks",
+                      "about $8,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Respiratory Therapists",
@@ -15220,7 +24485,142 @@ window.TOP_JOBS = {
           "subgroup": "Therapy & Rehab",
           "education": 1,
           "openings": 157,
-          "pay": 75200
+          "pay": 75200,
+          "pay_start": 64400,
+          "pay_top": 91200,
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Respiratory Care Therapy/Therapist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Respiratory Care Therapy/Therapist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Respiratory Therapy - Associate of Applied Science",
+                    "awards": [
+                      "70 weeks",
+                      "about $12,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.susla.edu/",
+                "grads": 3,
+                "programs": [
+                  {
+                    "title": "Respiratory Care Therapy/Therapist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Respiratory Therapy",
+                    "awards": [
+                      "65 weeks",
+                      "about $14,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Respiratory Care Therapy/Therapist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://www.lsue.edu/academics/respiratory.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Respiratory Care",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Respiratory Care Therapy/Therapist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Cardiopulmonary Care Science Degree",
+                    "awards": [
+                      "60 weeks",
+                      "about $9,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Physical Therapists",
@@ -15230,7 +24630,80 @@ window.TOP_JOBS = {
           "subgroup": "Therapy & Rehab",
           "education": 2,
           "openings": 149,
-          "pay": 98500
+          "pay": 98500,
+          "pay_start": 77700,
+          "pay_top": 127600,
+          "training": {
+            "2": [
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Physical Therapy/Therapist",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana State University Health Sciences Center-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsuhs.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Physical Therapy/Therapist",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://careertraining.ed2go.com/bpcc/training-programs/certified-physical-therapy-aide-voucher-included",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Physical Therapy Aide",
+                    "awards": [
+                      "36 weeks",
+                      "about $2,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Louisiana State University Health Sciences Center-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.lsuhsc.edu/",
+                "grads": 32,
+                "programs": [
+                  {
+                    "title": "Physical Therapy/Therapist",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 32
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Occupational Therapists",
@@ -15240,7 +24713,62 @@ window.TOP_JOBS = {
           "subgroup": "Therapy & Rehab",
           "education": 2,
           "openings": 135,
-          "pay": 98500
+          "pay": 98500,
+          "pay_start": 72400,
+          "pay_top": 126600,
+          "training": {
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 44,
+                "programs": [
+                  {
+                    "title": "Occupational Therapy/Therapist",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 44
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Louisiana State University Health Sciences Center-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.lsuhsc.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Occupational Therapy/Therapist",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana State University Health Sciences Center-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsuhs.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Occupational Therapy/Therapist",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Surgical Technologists",
@@ -15250,7 +24778,330 @@ window.TOP_JOBS = {
           "subgroup": "Lab, Imaging & Health Tech",
           "education": 1,
           "openings": 132,
-          "pay": 57400
+          "pay": 57400,
+          "pay_start": 47400,
+          "pay_top": 74600,
+          "training": {
+            "1": [
+              {
+                "name": "Herzing University-New Orleans",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              },
+              {
+                "name": "Herzing University",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/healthcare/sterile-processing-program",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Diploma in Sterile Processing",
+                    "awards": [
+                      "32 weeks",
+                      "about $13,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "SURGICAL TECHNOLOGY (ASST)",
+                    "awards": [
+                      "80 weeks",
+                      "about $36,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Sterile Processing Technology/Technician",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Fortis College-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.fortis.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 17
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/academics/nursing-and-allied-health/assurgicaltech.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Surgical Technology - Associate Science",
+                    "awards": [
+                      "34 weeks",
+                      "about $6,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Fortis College",
+                "city": "Baton Rouge",
+                "url": "https://www.fortis.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Surgical Technology",
+                    "awards": [
+                      "84 weeks",
+                      "about $39,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Surgical Technology",
+                    "awards": [
+                      "70 weeks",
+                      "about $33,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Sterile Processing Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 9
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 14
+                  },
+                  {
+                    "title": "Surgical Technician - Associate of Applied Science",
+                    "awards": [
+                      "72 weeks",
+                      "about $10,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.susla.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Sterile Processing Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 6
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Sterile Processing Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Sterile Processing Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://www.lsue.edu/academics/surgtech/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Applied Science in Surgical Technology",
+                    "awards": [
+                      "64 weeks",
+                      "about $12,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Massage Therapists",
@@ -15260,7 +25111,273 @@ window.TOP_JOBS = {
           "subgroup": "Therapy & Rehab",
           "education": 1,
           "openings": 128,
-          "pay": 36500
+          "pay": 36500,
+          "pay_start": 23300,
+          "pay_top": 59700,
+          "training": {
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 33
+                  },
+                  {
+                    "title": "Massage Therapy",
+                    "awards": [
+                      "25 weeks",
+                      "about $11,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Blue Cliff College-Lafayette",
+                "city": "Lafayette",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Medical Training College",
+                "city": "Baton Rouge",
+                "url": "https://www.mtcbr.com/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 27
+                  },
+                  {
+                    "title": "Massage Therapy",
+                    "awards": [
+                      "40 weeks",
+                      "about $14,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Unitech Training Academy-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.unitechta.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Massage Therapy",
+                    "awards": [
+                      "25 weeks",
+                      "about $11,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Blue Cliff College-Metairie",
+                "city": "Metairie",
+                "url": "https://www.bluecliffcollege.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.unitechta.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 13
+                  },
+                  {
+                    "title": "Massage Therapy",
+                    "awards": [
+                      "25 weeks",
+                      "about $11,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College Inc",
+                "city": "Covington",
+                "url": "https://www.deltacollege.com/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
+                "url": "https://www.unitechta.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 16
+                  },
+                  {
+                    "title": "Massage Therapy",
+                    "awards": [
+                      "25 weeks",
+                      "about $11,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Massage Therapy",
+                    "awards": [
+                      "25 weeks",
+                      "about $11,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Blue Cliff College-Alexandria",
+                "city": "Alexandria",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Unitech Training Academy-Houma",
+                "city": "Houma",
+                "url": "https://www.unitechta.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Massage Therapy",
+                    "awards": [
+                      "25 weeks",
+                      "about $11,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Physician Assistants",
@@ -15270,7 +25387,113 @@ window.TOP_JOBS = {
           "subgroup": "Nursing & Patient Care",
           "education": 2,
           "openings": 122,
-          "pay": 128900
+          "pay": 128900,
+          "pay_start": 117100,
+          "pay_top": 162200,
+          "training": {
+            "1": [
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Physician Assistant",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 38
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University Health Sciences Center-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.lsuhsc.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Physician Assistant",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana State University Health Sciences Center-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsuhs.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Physician Assistant",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://education.latech.edu/academic-programs/kinesiology/1-undergraduate-programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Kinesiology and Health Science",
+                    "awards": [
+                      "120 weeks",
+                      "about $42,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Physician Assistant",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 29
+                  }
+                ]
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/wp-content/uploads/TD_Patient-Care-Technician.pdf",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Patient Care Technician",
+                    "awards": [
+                      "42 weeks",
+                      "about $6,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Occupational Therapy Assistants",
@@ -15280,7 +25503,72 @@ window.TOP_JOBS = {
           "subgroup": "Therapy & Rehab",
           "education": 1,
           "openings": 105,
-          "pay": 66100
+          "pay": 66100,
+          "pay_start": 60600,
+          "pay_top": 83200,
+          "training": {
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Occupational Therapist Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Occupational Therapist Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 14
+                  },
+                  {
+                    "title": "Occupational Therapy Assistant - Associate of Applied Science",
+                    "awards": [
+                      "72 weeks",
+                      "about $13,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Occupational Therapist Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 14
+                  }
+                ]
+              }
+            ]
+          }
         }
       ]
     },
@@ -15295,7 +25583,358 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 285,
-          "pay": 102800
+          "pay": 102800,
+          "pay_start": 82900,
+          "pay_top": 151800,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 242,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 185
+                  },
+                  {
+                    "title": "Computer Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 96,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 96
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  },
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu/academics/science_technology_engineering_and_math/computer_sciene/asltcomputerscience.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Computer Science Associate of Science",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 169,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 90
+                  },
+                  {
+                    "title": "Informatics",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 68
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 94,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 92
+                  },
+                  {
+                    "title": "Mathematics and Computer Science",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 2
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 26
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 63,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate"
+                    ],
+                    "grads": 63
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.suno.edu/",
+                "grads": 36,
+                "programs": [
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 36
+                  }
+                ]
+              },
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Computer Programming, Specific Applications",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Data Science, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://fletcher.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Full Stack Software Developer",
+                    "awards": [
+                      "15 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Computer User Support Specialists",
@@ -15305,7 +25944,293 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 1,
           "openings": 251,
-          "pay": 52400
+          "pay": 52400,
+          "pay_start": 45000,
+          "pay_top": 90600,
+          "training": {
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 62,
+                "programs": [
+                  {
+                    "title": "Computer Support Specialist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 62
+                  },
+                  {
+                    "title": "Fundamentals of IT",
+                    "awards": [
+                      "3 weeks",
+                      "about $1,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Joshua Career Institute",
+                "city": "Shreveport",
+                "url": "http://www.joshuaci.com/assets/uploads/4CTS.pdf",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CompTIA Specialist Certificate (Online)",
+                    "awards": [
+                      "27 weeks",
+                      "about $6,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Cisco Network Associate Certificate (Online)",
+                    "awards": [
+                      "27 weeks",
+                      "about $6,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Shreveport - Cont. Ed",
+                "city": "Shreveport",
+                "url": "https://careertraining.lsus.edu/training-programs/a-plus-certification-with-exam/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CompTIA A+ Certification Training (Vouchers Included)",
+                    "awards": [
+                      "26 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Computer Support Specialist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "IT Support Specialists",
+                    "awards": [
+                      "70 weeks",
+                      "about $34,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/42",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Help Desk Analyst: Tier 1 Support Specialist (Online)",
+                    "awards": [
+                      "24 weeks",
+                      "about $1,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Computer Support Specialist",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "IT Support Specialist",
+                    "awards": [
+                      "6 weeks",
+                      "about $1,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/comptia-certification-training-itf-a-plus-vouchers-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CompTIA Certification Training: ITF+ and A+ (Vouchers Included)",
+                    "awards": [
+                      "38 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CompTIA Certification Training: Network+, Security+ (Vouchers Included)",
+                    "awards": [
+                      "38 weeks",
+                      "about $3,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Goodwill Technical College",
+                "city": "New Orleans",
+                "url": "https://www.goodwilltechnicalcollege.edu/academics/programs",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "IT Support Specialist",
+                    "awards": [
+                      "15 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://catalog.northshorecollege.edu/programs-study/information-technology/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Information Technology (Technical Diploma)",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Spark Mindset",
+                "city": "New Orleans",
+                "url": "https://www.sparkmindset.com/high-school-apprenticeship",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Cybersecurity Pre-Apprenticeship Program",
+                    "awards": [
+                      "40 weeks",
+                      "about $1,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://careertraining.ed2go.com/mybrcc.edu/training-programs/comptia-certification-itil-v3/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Comp TIA A+ with ITIL Foundation Certification Training (Vouchers Included)",
+                    "awards": [
+                      "38 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CompTIA A+ Certification Training (Vouchers Included)",
+                    "awards": [
+                      "12 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Southern University at Baton Rouge - Continuing Education",
+                "city": "Baton Rouge",
+                "url": "https://www.careerstep.com/lp/partner/ap/suamc/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Computer Technician A+",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Civil Engineers",
@@ -15315,7 +26240,175 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 224,
-          "pay": 105400
+          "pay": 105400,
+          "pay_start": 78800,
+          "pay_top": 156600,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 173,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 105
+                  },
+                  {
+                    "title": "Construction Engineering",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 68
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/eng/cee/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Civil Engineering (BSCE)",
+                    "awards": [
+                      "120 weeks",
+                      "about $47,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Southern University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "http://www.subr.edu/subhome/19/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Civil Engineering",
+                    "awards": [
+                      "128 weeks",
+                      "about $40,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 38
+                  },
+                  {
+                    "title": "Civil Engineering",
+                    "awards": [
+                      "15 weeks",
+                      "about $41,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Civil Engineering",
+                    "awards": [
+                      "120 weeks",
+                      "about $46,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              },
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Water Resources Engineering",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Computer Systems Analysts",
@@ -15325,7 +26418,291 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 166,
-          "pay": 95700
+          "pay": 95700,
+          "pay_start": 78800,
+          "pay_top": 141800,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://careertraining.ed2go.com/mybrcc.edu/training-programs/linux-plus-certification-with-exam/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CompTIA Linux+",
+                    "awards": [
+                      "10 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Computer and Information Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Computer and Information Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Computer and Information Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Computer and Information Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Computer and Information Sciences, General",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://careertraining.ed2go.com/bpcc/training-programs/network-plus-a-plus-security-plus-certification-with-exam/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CompTIA Certification Training:  A+, Network+, Security+ (Vouchers Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $4,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Cyber Security (formally, Cyber Technology - Network Security Concentration) -AAS",
+                    "awards": [
+                      "60 weeks",
+                      "about $10,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Shreveport - Cont. Ed",
+                "city": "Shreveport",
+                "url": "https://careertraining.lsus.edu/training-programs/certified-network-defender-voucher-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Network Defender (CND) (Voucher Included)",
+                    "awards": [
+                      "26 weeks",
+                      "about $2,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/academics/academic-programs",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "64 weeks",
+                      "about $7,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=476&returnto=740",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Computer Information Technology",
+                    "awards": [
+                      "64 weeks",
+                      "about $9,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/admissions/index",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Health Information Technology",
+                    "awards": [
+                      "16 weeks",
+                      "about $3,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "32 weeks",
+                      "about $8,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "http://www.sowela.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Information Systems Technology",
+                    "awards": [
+                      "60 weeks",
+                      "about $14,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://cltcc.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Cloud Computing",
+                    "awards": [
+                      "48 weeks",
+                      "about $9,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Environmental Scientists and Specialists, Including Health",
@@ -15335,7 +26712,203 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 154,
-          "pay": 69800
+          "pay": 69800,
+          "pay_start": 58500,
+          "pay_top": 132800,
+          "training": {
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 55,
+                "programs": [
+                  {
+                    "title": "Environmental Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 29
+                  },
+                  {
+                    "title": "Environmental Health",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 26
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Environmental Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 49,
+                "programs": [
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 42
+                  },
+                  {
+                    "title": "Geography and Environmental Studies",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 3,
+                "programs": [
+                  {
+                    "title": "Environmental Toxicology",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Sustainability Studies",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/cce/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Environmental Management Systems (BS)",
+                    "awards": [
+                      "120 weeks",
+                      "about $47,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Toxicology",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "http://bpcc.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "General Science - Associate of Science",
+                    "awards": [
+                      "60 weeks",
+                      "about $10,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Industrial Engineers",
@@ -15345,7 +26918,133 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 149,
-          "pay": 122900
+          "pay": 122900,
+          "pay_start": 97500,
+          "pay_top": 173700,
+          "training": {
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 78,
+                "programs": [
+                  {
+                    "title": "Engineering/Industrial Management",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 64
+                  },
+                  {
+                    "title": "Systems Engineering",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 14
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 60,
+                "programs": [
+                  {
+                    "title": "Industrial Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 60
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/eng/mie/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Industrial Engineering (BSIE)",
+                    "awards": [
+                      "120 weeks",
+                      "about $47,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 44,
+                "programs": [
+                  {
+                    "title": "Industrial Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate"
+                    ],
+                    "grads": 25
+                  },
+                  {
+                    "title": "Engineering/Industrial Management",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Engineering/Industrial Management",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Engineering, BS",
+                    "awards": [
+                      "120 weeks",
+                      "about $35,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Architectural and Civil Drafters",
@@ -15355,7 +27054,293 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 1,
           "openings": 118,
-          "pay": 61000
+          "pay": 61000,
+          "pay_start": 48100,
+          "pay_top": 107100,
+          "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 67,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 67
+                  },
+                  {
+                    "title": "Drafting/Design Technology",
+                    "awards": [
+                      "32 weeks",
+                      "about $8,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 60,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 60
+                  },
+                  {
+                    "title": "Drafting and Design Technology",
+                    "awards": [
+                      "60 weeks",
+                      "about $13,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 55,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 43
+                  },
+                  {
+                    "title": "Architectural Engineering Technologies/Technicians",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "Drafting&Design Technology - CTS",
+                    "awards": [
+                      "32 weeks",
+                      "about $4,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 42,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 42
+                  },
+                  {
+                    "title": "Drafting & Design Technology",
+                    "awards": [
+                      "72 weeks",
+                      "about $8,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "ITI Technical College",
+                "city": "Baton Rouge",
+                "url": "https://www.iticollege.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Drafting & Design Technology",
+                    "awards": [
+                      "96 weeks",
+                      "about $31,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu/academics/technical_education/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Drafting & Design Technician",
+                    "awards": [
+                      "40 weeks",
+                      "about $12,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 39,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 39
+                  },
+                  {
+                    "title": "Drafting and Design Technology Degree",
+                    "awards": [
+                      "60 weeks",
+                      "about $10,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Drafting and Design Technology",
+                    "awards": [
+                      "104 weeks",
+                      "about $8,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Drafting and Design Technology",
+                    "awards": [
+                      "60 weeks",
+                      "about $10,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Mechanical Engineers",
@@ -15365,7 +27350,123 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 114,
-          "pay": 119500
+          "pay": 119500,
+          "pay_start": 81800,
+          "pay_top": 181600,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 161,
+                "programs": [
+                  {
+                    "title": "Mechanical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 161
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Mechanical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 83,
+                "programs": [
+                  {
+                    "title": "Mechanical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 83
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 70,
+                "programs": [
+                  {
+                    "title": "Mechanical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 70
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 46,
+                "programs": [
+                  {
+                    "title": "Mechanical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 46
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Mechanical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Mechanical Engineering, BSME",
+                    "awards": [
+                      "120 weeks",
+                      "about $35,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Surveyors",
@@ -15375,7 +27476,48 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 109,
-          "pay": 63100
+          "pay": 63100,
+          "pay_start": 48700,
+          "pay_top": 111800,
+          "training": {
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Surveying Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/continuing-education",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Civil Surveying & Mapping Technology",
+                    "awards": [
+                      "16 weeks",
+                      "about $8,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Architects, Except Landscape and Naval",
@@ -15385,7 +27527,102 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 107,
-          "pay": 79600
+          "pay": 79600,
+          "pay_start": 61100,
+          "pay_top": 154600,
+          "training": {
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Architecture",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Architecture",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Architectural Studies",
+                    "awards": [
+                      "120 weeks",
+                      "about $41,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Architecture",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 24
+                  },
+                  {
+                    "title": "BS-Architectural Studies",
+                    "awards": [
+                      "130 weeks",
+                      "about $49,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "http://design.lsu.edu/architecture/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Architecture (BAR)",
+                    "awards": [
+                      "150 weeks",
+                      "about $59,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Data Scientists",
@@ -15395,7 +27632,370 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 105,
-          "pay": 78800
+          "pay": 78800,
+          "pay_start": 63600,
+          "pay_top": 128200,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 776,
+                "programs": [
+                  {
+                    "title": "Management Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate"
+                    ],
+                    "grads": 442
+                  },
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 185
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 96,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 96
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  },
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 213,
+                "programs": [
+                  {
+                    "title": "Econometrics and Quantitative Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 63
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Doctoral degree"
+                    ],
+                    "grads": 32
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 76,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate"
+                    ],
+                    "grads": 63
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.suno.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 115,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 90
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 25
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 108,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 92
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 43
+                  },
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Computational and Applied Mathematics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 32,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 11
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ]
+          }
         }
       ]
     },
@@ -15410,7 +28010,350 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 1152,
-          "pay": 73800
+          "pay": 73800,
+          "pay_start": 60000,
+          "pay_top": 117100,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 153,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 153
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 61,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 61
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 86,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 86
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "http://lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Bachelor's of Science Degree in Accounting",
+                    "awards": [
+                      "128 weeks",
+                      "about $39,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 83,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 83
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 68,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 65
+                  },
+                  {
+                    "title": "Taxation",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 54,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 54
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/bookkeeping-certification/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Bookkeeper",
+                    "awards": [
+                      "26 weeks",
+                      "about $2,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 39,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 39
+                  },
+                  {
+                    "title": "Accounting, BS",
+                    "awards": [
+                      "120 weeks",
+                      "about $34,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Accounting and Business Law",
+                    "awards": [
+                      "128 weeks",
+                      "about $38,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Human Resources & Training Specialists",
@@ -15421,7 +28364,392 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 841,
-          "pay": 60300
+          "pay": 60300,
+          "pay_start": 48600,
+          "pay_top": 101900,
+          "training": {
+            "7": [
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 2235,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 2235
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 464,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 454
+                  },
+                  {
+                    "title": "Industrial and Organizational Psychology",
+                    "awards": [
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 119,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 90
+                  },
+                  {
+                    "title": "Adult and Continuing Education and Teaching",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 29
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 65
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 469,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Doctoral degree"
+                    ],
+                    "grads": 239
+                  },
+                  {
+                    "title": "Human Resources Development",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 218
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 266,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 266
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 122,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 122
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 440,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 440
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/human-resources-professional-payroll-practice-management/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Human Resources Professional with Payroll Practice and Management",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Human Resources Professional",
+                    "awards": [
+                      "38 weeks",
+                      "about $1,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 139,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 139
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 122,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 122
+                  },
+                  {
+                    "title": "Human Resources Professional",
+                    "awards": [
+                      "26 weeks",
+                      "about $2,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 114,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 114
+                  }
+                ]
+              },
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 109,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 109
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 99
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Human Resources",
+                    "awards": [
+                      "12 weeks",
+                      "about $1,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Marketing & Public Relations Specialists",
@@ -15432,7 +28760,353 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 655,
-          "pay": 59800
+          "pay": 59800,
+          "pay_start": 46500,
+          "pay_top": 109100,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 282,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 224
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 42
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 132,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 84
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 48
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/hss/cmst/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Communication Studies (BA)",
+                    "awards": [
+                      "120 weeks",
+                      "about $47,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 239,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 135
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 104
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 67,
+                "programs": [
+                  {
+                    "title": "Public Relations, Advertising, and Applied Communication",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 29
+                  },
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 95,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 52
+                  },
+                  {
+                    "title": "Public Relations, Advertising, and Applied Communication",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 29
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 72,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 60
+                  },
+                  {
+                    "title": "Apparel and Textile Marketing Management",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Communication, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 24
+                  },
+                  {
+                    "title": "Mass Communication, BS",
+                    "awards": [
+                      "120 weeks",
+                      "about $35,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Public Relations, Advertising, and Applied Communication",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Sports Communication",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Project Management Specialists",
@@ -15442,7 +29116,358 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 591,
-          "pay": 84800
+          "pay": 84800,
+          "pay_start": 66800,
+          "pay_top": 143800,
+          "training": {
+            "7": [
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 2235,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 2235
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 463,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 454
+                  },
+                  {
+                    "title": "Business/Commerce, General",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 9
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 91,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 90
+                  },
+                  {
+                    "title": "Project Management",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 65
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 440,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 440
+                  },
+                  {
+                    "title": "Professional Land & Resource Management",
+                    "awards": [
+                      "120 weeks",
+                      "about $41,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 266,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 266
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 239,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Doctoral degree"
+                    ],
+                    "grads": 239
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 122,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 122
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 193,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 109
+                  },
+                  {
+                    "title": "Business/Commerce, General",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 84
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 114,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 114
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 84,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 28
+                  },
+                  {
+                    "title": "Business/Commerce, General",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 56
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 139,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 139
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 122,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 122
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 99
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Business/Commerce, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Management Analysts",
@@ -15452,7 +29477,399 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 490,
-          "pay": 95500
+          "pay": 95500,
+          "pay_start": 73700,
+          "pay_top": 168000,
+          "training": {
+            "7": [
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 2242,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 2235
+                  },
+                  {
+                    "title": "Organizational Leadership",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 484,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 454
+                  },
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 90,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 90
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 65
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 720,
+                "programs": [
+                  {
+                    "title": "Management Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate"
+                    ],
+                    "grads": 442
+                  },
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Doctoral degree"
+                    ],
+                    "grads": 239
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 266,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 266
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 122,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 122
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 447,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 440
+                  },
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.lsue.edu/training-programs/certified-administrative-professional-with-microsoft-office-specialist-expert-vouchers-included/?Category=business",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Administrative Professional with Microsoft Office Specialist (MOS) Expert (Vouchers Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $3,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "The Complete Project Manager: CAPM and PMP Prep",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 242,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 109
+                  },
+                  {
+                    "title": "Business/Commerce, General",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 84
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 121,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 114
+                  },
+                  {
+                    "title": "Management Science",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 86,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 28
+                  },
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 139,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 139
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 122,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 122
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 99
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Business/Commerce, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Compliance Officers",
@@ -15462,7 +29879,142 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 335,
-          "pay": 70300
+          "pay": 70300,
+          "pay_start": 49100,
+          "pay_top": 120000,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 42,
+                "programs": [
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 42
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu/academics/business_and_social_science/aasconstruction.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Construction Management- Associate of Applied Science",
+                    "awards": [
+                      "64 weeks",
+                      "about $4,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Environmental Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 29
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Environmental Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  },
+                  {
+                    "title": "Professional Land & Resource Management",
+                    "awards": [
+                      "120 weeks",
+                      "about $41,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Sustainable Supply Chain Management",
+                    "awards": [
+                      "120 weeks",
+                      "about $42,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Buyers and Purchasing Agents",
@@ -15472,7 +30024,10 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 313,
-          "pay": 66300
+          "pay": 66300,
+          "pay_start": null,
+          "pay_top": null,
+          "training": {}
         },
         {
           "name": "Court, Municipal, and License Clerks",
@@ -15482,7 +30037,10 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 239,
-          "pay": 46600
+          "pay": 46600,
+          "pay_start": 37800,
+          "pay_top": 65300,
+          "training": {}
         },
         {
           "name": "Logisticians",
@@ -15492,7 +30050,361 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 209,
-          "pay": 75200
+          "pay": 75200,
+          "pay_start": 64100,
+          "pay_top": 129200,
+          "training": {
+            "7": [
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 2235,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 2235
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 481,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 454
+                  },
+                  {
+                    "title": "Logistics, Materials, and Supply Chain Management",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 27
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 90,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 90
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 65
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 440,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 440
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 291,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 266
+                  },
+                  {
+                    "title": "Logistics, Materials, and Supply Chain Management",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 239,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Doctoral degree"
+                    ],
+                    "grads": 239
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 122,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 122
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 139,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 139
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 122,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 122
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 114,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 114
+                  }
+                ]
+              },
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 109,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 109
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 99
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Logistics Technician",
+                    "awards": [
+                      "5 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Trucking Transportation Academy LLC",
+                "city": "Monroe",
+                "url": "http://www.truckingtransportationacademy.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Freight Dispatch Training",
+                    "awards": [
+                      "1 weeks",
+                      "about $400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Advertising Sales Agents",
@@ -15502,7 +30414,10 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 107,
-          "pay": 48800
+          "pay": 48800,
+          "pay_start": 33900,
+          "pay_top": 100800,
+          "training": {}
         },
         {
           "name": "Personal Financial Advisors",
@@ -15512,7 +30427,208 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 103,
-          "pay": 78200
+          "pay": 78200,
+          "pay_start": null,
+          "pay_top": null,
+          "training": {
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 357,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 357
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 51,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 51
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 162,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 162
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 14
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 72,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 72
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 54,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 54
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 42,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 42
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              }
+            ]
+          }
         }
       ]
     },
@@ -15528,7 +30644,578 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 5001,
-          "pay": 45500
+          "pay": 45500,
+          "pay_start": 39100,
+          "pay_top": 71700,
+          "training": {
+            "7": [
+              {
+                "name": "Diesel Driving Academy-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.dda.edu/",
+                "grads": 345,
+                "programs": [
+                  {
+                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 345
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Commercial Vehicle Operations (CVO)",
+                    "awards": [
+                      "8 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "DIESEL DRIVING ACADEMY,INC - SHREVEPORT",
+                "city": "Shreveport",
+                "url": "https://dda.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Advanced Tractor-Trailer Driver Training - Evening",
+                    "awards": [
+                      "30 weeks",
+                      "about $11,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Basic Tractor-Trailer Driver Training",
+                    "awards": [
+                      "4 weeks",
+                      "about $6,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Durham Transport Academy",
+                "city": "Shreveport",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL CLASS B CERTIFICATION",
+                    "awards": [
+                      "2 weeks",
+                      "about $3,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CDL CLASS A CERTIFICATION",
+                    "awards": [
+                      "4 weeks",
+                      "about $7,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Diesel Driving Academy-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.dda.edu/",
+                "grads": 337,
+                "programs": [
+                  {
+                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 337
+                  }
+                ]
+              },
+              {
+                "name": "ABCDL Truck Driving Academy,  LLC",
+                "city": "Hammond",
+                "url": "https://abcdltda.com/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Class A Automatic Refresher",
+                    "awards": [
+                      "1 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Class A Refresher",
+                    "awards": [
+                      "1 weeks",
+                      "about $2,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Commercial Driver's License (CDL)",
+                    "awards": [
+                      "6 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "CDL MENTORS OF BATON ROUGE TRUCK DRIVING SCHOOL",
+                "city": "Baton Rouge",
+                "url": "http://cdlmentorsbr.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL TRAINING A (HYBRID)",
+                    "awards": [
+                      "11 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              },
+              {
+                "name": "COASTAL COLLEGE TRUCK DRIVING-MONROE",
+                "city": "Calhoun",
+                "url": "http://coastatruckdriving.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Truck Driver Training Class B",
+                    "awards": [
+                      "2 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Truck Driver Training Class A",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Commercial Vehicle Operations",
+                    "awards": [
+                      "4 weeks",
+                      "about $6,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Commercial Drivers License (CDL)-Class A Tractor/Trailer",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "COASTAL COLLEGE TRUCK DRIVING-ALEX",
+                "city": "Alexandria",
+                "url": "http://www.coastaltruckdriving.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Truck Driver Training Class A",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/workforce-development/workforce-transportation-logistics",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Commercial Drivers License",
+                    "awards": [
+                      "6 weeks",
+                      "about $6,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Global Trucking Academy",
+                "city": "Marksville",
+                "url": "http://www.globaltruckingacademy.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Class A CDL License",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Class B CDL",
+                    "awards": [
+                      "2 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Coastal College Truck Driving- Harvey",
+                "city": "Harvey",
+                "url": "http://coastaltruckdriving.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Truck Driver Training Class A",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Truck Driver Training Class B",
+                    "awards": [
+                      "2 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Cooper's CDL Defensive Driving School",
+                "city": "New Orleans",
+                "url": "http://www.coopersdefensivedriving.bigcartel.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL Class B Training Course",
+                    "awards": [
+                      "3 weeks",
+                      "about $1,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Cross Road CDL Academy LLC",
+                "city": "Harvey",
+                "url": "http://www.crossroadcdl.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL Training Class A PT TIME 600Hrs",
+                    "awards": [
+                      "30 weeks",
+                      "about $10,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CDL Training Class A",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Commercial Driver's License Training Program",
+                    "awards": [
+                      "5 weeks",
+                      "about $5,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Advanced Truck Driving School & Safety Services, LLC",
+                "city": "New Iberia",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Class B to Class A CDL Upgrade Truck Driving Course",
+                    "awards": [
+                      "3 weeks",
+                      "about $4,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Class B CDL Entry-Level Truck Driving Course",
+                    "awards": [
+                      "2 weeks",
+                      "about $2,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "COASTAL COLLEGE TRUCK DRIVING-LAFAYETTE",
+                "city": "Opelousas",
+                "url": "http://coastatruckdriving.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Truck Driver Training Class A",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Truck Driver Training Class B",
+                    "awards": [
+                      "2 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://registration.xenegrade.com/solacc/searchResults.cfm?couID=17",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL Class A or B Training",
+                    "awards": [
+                      "7 weeks",
+                      "about $5,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Thomas Training & Development Ctr, Inc",
+                "city": "Franklin",
+                "url": "http://thomastrainingdevelopmentcenterdrivingcenter.org",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL TRUCK DRIVER TRAINING",
+                    "awards": [
+                      "15 weeks",
+                      "about $5,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "CDL Mentors LLC.",
+                "city": "Lake Charles",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Upgrade from B to A",
+                    "awards": [
+                      "3 weeks",
+                      "about $3,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CDL Training Class A (HYBRID)",
+                    "awards": [
+                      "4 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL Training Program",
+                    "awards": [
+                      "7 weeks",
+                      "about $6,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://fletcher.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Commercial Vehicle Operations",
+                    "awards": [
+                      "6 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Sailors and Marine Oilers",
@@ -15538,7 +31225,10 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 906,
-          "pay": 46600
+          "pay": 46600,
+          "pay_start": 37600,
+          "pay_top": 92400,
+          "training": {}
         },
         {
           "name": "Captains, Mates, and Pilots of Water Vessels",
@@ -15548,7 +31238,98 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 1,
           "openings": 713,
-          "pay": 117200
+          "pay": 117200,
+          "pay_start": 79800,
+          "pay_top": 206900,
+          "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/continuing-education",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Radar Observer Unlimited--USCG",
+                    "awards": [
+                      "1 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Basic TrainingUSCG",
+                    "awards": [
+                      "2 weeks",
+                      "about $900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "RelyOn Nutec USA LLC",
+                "city": "Houma",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "STCW Basic Safety Training (STCW BST)",
+                    "awards": [
+                      "1 weeks",
+                      "about $1,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Deckhand",
+                    "awards": [
+                      "1 weeks",
+                      "about $1,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Maritime Technology",
+                    "awards": [
+                      "48 weeks",
+                      "about $6,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Industrial Truck and Tractor Operators",
@@ -15558,7 +31339,31 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 628,
-          "pay": 49000
+          "pay": 49000,
+          "pay_start": 40900,
+          "pay_top": 61200,
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Forklift Operator Certificate Plus",
+                    "awards": [
+                      "6 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Pump Operators & Cargo Loaders",
@@ -15569,7 +31374,10 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 290,
-          "pay": 61800
+          "pay": 61800,
+          "pay_start": 59000,
+          "pay_top": 74200,
+          "training": {}
         },
         {
           "name": "Crane and Tower Operators",
@@ -15579,7 +31387,151 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 162,
-          "pay": 61200
+          "pay": 61200,
+          "pay_start": 52100,
+          "pay_top": 82600,
+          "training": {
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Construction/Heavy Equipment/Earthmoving Equipment Operation",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 99
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "AAA Crane and Rigging",
+                "city": "Addis",
+                "url": "http://nccco.org",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Telescopic Boom Fixed Cab, Telescopic Boom Swing Cab & Lattice Boom Crawler- Nov",
+                    "awards": [
+                      "4 weeks",
+                      "about $10,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Signalperson & Rigger Level One Novice",
+                    "awards": [
+                      "1 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Mobile Crane Level 1",
+                    "awards": [
+                      "40 weeks",
+                      "about $600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Mobile Crane Level 2",
+                    "awards": [
+                      "25 weeks",
+                      "about $600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/workforce-training/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCCO Signal Person/Rigger Training (Non-Credit)",
+                    "awards": [
+                      "2 weeks",
+                      "about $2,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://registration.xenegrade.com/nunez/searchResults.cfm?searchId=5",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Mobile Crane Operator",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://www.fletcher.edu/workforcesolutions",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Crane Operator Training-NCCCO",
+                    "awards": [
+                      "4 weeks",
+                      "about $5,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCCO Rigging 1",
+                    "awards": [
+                      "1 weeks",
+                      "about $1,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         }
       ]
     },
@@ -15597,7 +31549,504 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 3233,
-          "pay": 58400
+          "pay": 58400,
+          "pay_start": 49300,
+          "pay_top": 75700,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 1515,
+                "programs": [
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 440
+                  },
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 374
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 376,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 108
+                  },
+                  {
+                    "title": "Art/Art Studies, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 58
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 120,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 44
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Resource Center for Educators",
+                "city": "Baton Rouge",
+                "url": "https://lrce.org/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Louisiana Resource Center for Educators Teach! Program",
+                    "awards": [
+                      "104 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 620,
+                "programs": [
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate",
+                      "Master's degree"
+                    ],
+                    "grads": 167
+                  },
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 139
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 345,
+                "programs": [
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 88
+                  },
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 51
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 264,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 96
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 40
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 208,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 130
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 31
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 102,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 33
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 273,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 111
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 22
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 176,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 60
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate",
+                      "Master's degree"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 171,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 76
+                  },
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 31
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 61,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 32
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 203,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 51
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate",
+                      "Master's degree"
+                    ],
+                    "grads": 48
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 160,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 49
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 29
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 148,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 39
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 23
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 113,
+                "programs": [
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 43
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 31,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana College",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Elementary Education",
+                    "awards": [
+                      "76 weeks",
+                      "about $70,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Secondary Teacher Education",
+                    "awards": [
+                      "120 weeks",
+                      "about $70,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Elementary Education Alternate Program",
+                    "awards": [
+                      "32 weeks",
+                      "about $10,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Bachelor of Science in Elementary Education",
+                    "awards": [
+                      "128 weeks",
+                      "about $27,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Police and Sheriff's Patrol Officers",
@@ -15607,7 +32056,137 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 1158,
-          "pay": 48400
+          "pay": 48400,
+          "pay_start": 43100,
+          "pay_top": 69100,
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 36,
+                "programs": [
+                  {
+                    "title": "Criminal Justice/Police Science",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 36
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Criminal Justice/Police Science",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=514&returnto=740",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Public Protection & Safety - Criminal Justice",
+                    "awards": [
+                      "64 weeks",
+                      "about $11,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Criminal Justice/Police Science",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Criminal Justice Degree",
+                    "awards": [
+                      "60 weeks",
+                      "about $10,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Criminalistics and Criminal Science",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Medicolegal Death Investigation - Technical Diploma",
+                    "awards": [
+                      "48 weeks",
+                      "about $7,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu/academics/business_and_social_science/ascriminaljustice.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Criminal Justice Associate of Science",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Special Education Teachers",
@@ -15618,7 +32197,94 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 464,
-          "pay": 58900
+          "pay": 58900,
+          "pay_start": 50000,
+          "pay_top": 68300,
+          "training": {
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Special Education and Teaching, General",
+                    "awards": [
+                      "Graduate certificate",
+                      "Master's degree"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Education/Teaching of Individuals with Vision Impairments Including Blindness",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Special Education and Teaching, General",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Special Education and Teaching, General",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Resource Center for Educators",
+                "city": "Baton Rouge",
+                "url": "https://lrce.org/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Alternative Teacher Certification - Special Education 1-12",
+                    "awards": [
+                      "104 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Educational, Guidance, and Career Counselors and Advisors",
@@ -15628,7 +32294,194 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 423,
-          "pay": 61900
+          "pay": 61900,
+          "pay_start": 50800,
+          "pay_top": 87900,
+          "training": {
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 36,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 36
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              },
+              {
+                "name": "University of Holy Cross",
+                "city": "New Orleans",
+                "url": "https://uhcno.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "TRINITY CHRISTIAN UNIVERSITY",
+                "city": "Marrero",
+                "url": "http://www.trinitychristianuniversity.info",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Faith Base Alcohol/Drug Counseling",
+                    "awards": [
+                      "120 weeks",
+                      "about $23,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 12
+                  },
+                  {
+                    "title": "Counselor Education",
+                    "awards": [
+                      "64 weeks",
+                      "about $16,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "College Student Counseling and Personnel Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Firefighters",
@@ -15638,7 +32491,99 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 1,
           "openings": 385,
-          "pay": 33100
+          "pay": 33100,
+          "pay_start": 27500,
+          "pay_top": 56700,
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Fire Prevention and Safety Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Fire Science/Fire-fighting",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Fire Science/Fire-fighting",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://www.lsue.edu/academics/protection-safety/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Fire and Emergency Services",
+                    "awards": [
+                      "64 weeks",
+                      "about $9,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "http://bpcc.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Fire Science - Associate of Applied Science",
+                    "awards": [
+                      "64 weeks",
+                      "about $10,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Fire Science - Certificate of Technical Studies",
+                    "awards": [
+                      "32 weeks",
+                      "about $5,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Preschool Teachers, Except Special Education",
@@ -15648,7 +32593,186 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 1,
           "openings": 321,
-          "pay": 38000
+          "pay": 38000,
+          "pay_start": 29700,
+          "pay_top": 60000,
+          "training": {
+            "7": [
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.susla.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Child Development",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://education.latech.edu/academic-programs/department-of-curriculum-instruction-and-leadership/1-undergraduate-programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Early Childhood Education - Grades PK-3",
+                    "awards": [
+                      "130 weeks",
+                      "about $46,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of LA - Natchitoches",
+                "city": "Natchitoches",
+                "url": "https://education.nsula.edu/program-offerings/undergraduate-plans-of-study/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Child and Family Studies",
+                    "awards": [
+                      "128 weeks",
+                      "about $36,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Early Childhood Education (Pre-K - Grade 3)",
+                    "awards": [
+                      "128 weeks",
+                      "about $36,800"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Teacher Education, Multiple Levels",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Early Childhood Education and Teaching",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/chse/education/research_and_outreach/earlychildhoodprogramatlsu.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Early Childhood Education Gr PK-3 (BS)",
+                    "awards": [
+                      "120 weeks",
+                      "about $47,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://curriculum.louisiana.edu/programs/undergraduate/early-childhood-education",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Early Childhood Education Grades PK-3",
+                    "awards": [
+                      "120 weeks",
+                      "about $41,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Art or Music Education Grades K-12",
+                    "awards": [
+                      "15 weeks",
+                      "about $41,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Elite Teachers Institute",
+                "city": "New Orleans",
+                "url": "https://www.eliteteachersinstitute.com/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Child Development Associate (CDA) / Early Childhood Ancillary Certificate Program",
+                    "awards": [
+                      "26 weeks",
+                      "about $5,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/academics/school-of-liberal-arts/care-and-development-of-young-children/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Applied Science Degree in the Care and Development of Young Childre",
+                    "awards": [
+                      "60 weeks",
+                      "about $8,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Instructional Coordinators",
@@ -15658,7 +32782,257 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 216,
-          "pay": 63100
+          "pay": 63100,
+          "pay_start": 57200,
+          "pay_top": 98300,
+          "training": {
+            "7": [
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 204,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 204
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 3,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 61,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 61
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 12
+                  },
+                  {
+                    "title": "Educational/Instructional Technology",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 11
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/chse/slhrd/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Leadership & Human Resource Development (BS)",
+                    "awards": [
+                      "120 weeks",
+                      "about $47,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Curriculum & Instruction",
+                    "awards": [
+                      "64 weeks",
+                      "about $16,100"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "University of Holy Cross",
+                "city": "New Orleans",
+                "url": "https://uhcno.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Librarians and Media Collections Specialists",
@@ -15668,7 +33042,69 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 185,
-          "pay": 60700
+          "pay": 60700,
+          "pay_start": 51600,
+          "pay_top": 78200,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 194,
+                "programs": [
+                  {
+                    "title": "Library and Information Science",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 180
+                  },
+                  {
+                    "title": "Educational/Instructional Technology",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "School Librarian/School Library Media Specialist",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "School Librarian/School Library Media Specialist",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ]
+          }
         }
       ]
     },
@@ -15683,7 +33119,337 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 1,
           "openings": 573,
-          "pay": 60300
+          "pay": 60300,
+          "pay_start": 47500,
+          "pay_top": 78200,
+          "training": {
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Legal Assistant/Paralegal",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Paralegal Studies AA",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Legal Assistant/Paralegal",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Certified Paralegal (Voucher Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Legal Assistant/Paralegal",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Notary Public Preparatory Course-WF",
+                    "awards": [
+                      "16 weeks",
+                      "about $700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Loyola University",
+                "city": "New Orleans",
+                "url": "https://pacs.loyno.edu/certificates/paralegal-certificate-online",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Paralegal Certificate Program",
+                    "awards": [
+                      "24 weeks",
+                      "about $6,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Notary Public Preparatory",
+                    "awards": [
+                      "16 weeks",
+                      "about $700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Legal Assistant/Paralegal",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu/academics/business_and_social_science/aasparalegal.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Paralegal Studies (Associate of Applied Science)",
+                    "awards": [
+                      "64 weeks",
+                      "about $8,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "LSU Online & Continuing Education",
+                "city": "Baton Rouge",
+                "url": "https://online.lsu.edu/continuing-education/professional-development/certificate-programs/paralegal-studies-certificate/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Paralegal Studies Certificate Program",
+                    "awards": [
+                      "28 weeks",
+                      "about $5,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Remington College-Shreveport Campus",
+                "city": "Shreveport",
+                "url": "https://www.remingtoncollege.edu/locations/shreveport/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Legal Assistant/Paralegal",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/workforce-development/notary-public-exam-preparation",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Notary Public Exam Prep Online Course",
+                    "awards": [
+                      "15 weeks",
+                      "about $500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Joshua Career Institute",
+                "city": "Shreveport",
+                "url": "http://www.joshuaci.com/assets/uploads/1A 06Legal Assistant.pdf",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Legal Assistant Certificate (Online)",
+                    "awards": [
+                      "24 weeks",
+                      "about $5,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Legal Assistant Diploma (Online)",
+                    "awards": [
+                      "30 weeks",
+                      "about $7,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Shreveport - Cont. Ed",
+                "city": "Shreveport",
+                "url": "https://careertraining.lsus.edu/training-programs/certified-paralegal-voucher-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Paralegal (Voucher Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/40",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Paralegal (Voucher Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified-paralegal-voucher-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Paralegal (Voucher Included)",
+                    "awards": [
+                      "52 weeks",
+                      "about $2,700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Lafayette - Cont Ed",
+                "city": "Lafayette",
+                "url": "https://www.legalstudies.com/product/university-of-louisiana-lafayette-paralegal-certificate-course/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Paralegal Certificate Course",
+                    "awards": [
+                      "14 weeks",
+                      "about $1,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Advanced Paralegal",
+                    "awards": [
+                      "42 weeks",
+                      "about $3,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "6": [
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://cjhss.nsula.edu/degree-programs/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NDP in Prelaw and Paralegal Studies (Certificate)",
+                    "awards": [
+                      "192 weeks",
+                      "about $18,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Lawyers",
@@ -15693,7 +33459,133 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 399,
-          "pay": 104100
+          "pay": 104100,
+          "pay_start": 76500,
+          "pay_top": 227200,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 247,
+                "programs": [
+                  {
+                    "title": "Tax Law/Taxation",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 23
+                  },
+                  {
+                    "title": "Advanced Legal Research/Studies, General",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 247,
+                "programs": [
+                  {
+                    "title": "Law",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 247
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/hss/cmst/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Communication Studies (BA)",
+                    "awards": [
+                      "120 weeks",
+                      "about $47,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 241,
+                "programs": [
+                  {
+                    "title": "Legal Research and Advanced Professional Studies, Other",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Advanced Legal Research/Studies, General",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 194,
+                "programs": [
+                  {
+                    "title": "Energy, Environment, and Natural Resources Law",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "American/U.S. Law/Legal Studies/Jurisprudence",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University",
+                "city": "New Orleans",
+                "url": "https://pacs.loyno.edu/notary-public-preparatory",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Notary Public Preparatory",
+                    "awards": [
+                      "16 weeks",
+                      "about $700"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Pest Control Workers",
@@ -15703,7 +33595,10 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 278,
-          "pay": 44600
+          "pay": 44600,
+          "pay_start": 35700,
+          "pay_top": 58200,
+          "training": {}
         },
         {
           "name": "Commercial Pilots",
@@ -15713,7 +33608,10 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 1,
           "openings": 110,
-          "pay": 95900
+          "pay": 95900,
+          "pay_start": 63300,
+          "pay_top": 169400,
+          "training": {}
         }
       ]
     },
@@ -15728,7 +33626,223 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 116,
-          "pay": 49900
+          "pay": 49900,
+          "pay_start": 42600,
+          "pay_top": 76300,
+          "training": {
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 40,
+                "programs": [
+                  {
+                    "title": "Design and Visual Communications, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 40
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Design and Visual Communications, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://careertraining.ed2go.com/delgadocc/training-programs/graphic-design-photoshop-software-included",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Graphic Design with Photoshop",
+                    "awards": [
+                      "36 weeks",
+                      "about $2,200"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Graphic Design",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Digital Arts",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "http://bpcc.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Multimedia Specialist - Certificate of Technical Studies",
+                    "awards": [
+                      "30 weeks",
+                      "about $4,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Engineering Graphics - Certificate of Technical Studies",
+                    "awards": [
+                      "30 weeks",
+                      "about $4,900"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Industrial and Product Design",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 16
+                  },
+                  {
+                    "title": "Industrial Design",
+                    "awards": [
+                      "120 weeks",
+                      "about $41,400"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Digital Media Design",
+                    "awards": [
+                      "16 weeks",
+                      "about $8,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "http://www.sowela.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Digital Arts and Communications",
+                    "awards": [
+                      "60 weeks",
+                      "about $13,300"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://thewallsproject.org",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Futures Fund Coding Boot Camp",
+                    "awards": [
+                      "20 weeks",
+                      "about $4,500"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology - Baton Rouge Campus",
+                "city": "Baton Rouge",
+                "url": "https://deltacollege.com/baton-rouge/programs/graphic-design/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Graphic Design Associate in Occupational Studies",
+                    "awards": [
+                      "66 weeks",
+                      "about $28,000"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ]
+          }
         },
         {
           "name": "Writers and Authors",
@@ -15738,7 +33852,355 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 2,
           "openings": 102,
-          "pay": 89500
+          "pay": 89500,
+          "pay_start": 55900,
+          "pay_top": 114800,
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 370,
+                "programs": [
+                  {
+                    "title": "Mass Communication/Media Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 322
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 42
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 48,
+                "programs": [
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 48
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Mass Communication/Media Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/manship/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Mass Communication (BAMC)",
+                    "awards": [
+                      "120 weeks",
+                      "about $47,600"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 104,
+                "programs": [
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 104
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 51,
+                "programs": [
+                  {
+                    "title": "Journalism",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Creative Writing",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Mass Communication/Media Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Creative Writing",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 14
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 40,
+                "programs": [
+                  {
+                    "title": "Journalism",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 30
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 4
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 27
+                  },
+                  {
+                    "title": "Professional, Technical, Business, and Scientific Writing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Mass Communication/Media Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Mass Communication/Media Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Mass Communication/Media Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 14
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Mass Communication/Media Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  },
+                  {
+                    "title": "Creative Writing",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Communication, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 7
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Mass Communication/Media Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Journalism",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Photographers",
@@ -15748,7 +34210,45 @@ window.TOP_JOBS = {
           "subgroup": null,
           "education": 0,
           "openings": 102,
-          "pay": 36800
+          "pay": 36800,
+          "pay_start": 26200,
+          "pay_top": 70300,
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Photography",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Digital Arts",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
+          }
         }
       ]
     }

@@ -118,9 +118,16 @@ def build_groups(occ: pd.DataFrame, proj: pd.DataFrame, wages: dict, first: list
             pay_w.append(w)
         total = sum(opens)
         pay = sum(o * w for o, w in zip(opens, pay_w)) / total if total else None
+
+        def weighted(key):
+            pairs = [(o, wages.get(c, {}).get(key)) for o, c in zip(opens, codes)]
+            pairs = [(o, w) for o, w in pairs if w]
+            return int(round(sum(o * w for o, w in pairs) / sum(o for o, _ in pairs), -2)) if pairs else None
+
         rows.append({"name": r.occupation, "soc": codes, "group": r.group, "subgroup": r.subgroup or None,
                      "education": EDU_ORDER.index(r.education), "openings": int(round(total)),
-                     "pay": int(round(pay, -2)) if pay else None})
+                     "pay": int(round(pay, -2)) if pay else None,
+                     "pay_start": weighted("start"), "pay_top": weighted("top")})
     groups = {}
     for row in rows:
         groups.setdefault(row.pop("group"), []).append(row)
@@ -194,11 +201,11 @@ def main() -> None:
     occ = pd.read_csv(HERE / "occupations.csv", dtype=str).fillna("")
     all_codes = sorted({c for v in occ["soc_codes"] for c in split_codes(v)} | set(spot_codes))
     proj = load_projections()
-    wages, wage_year = load_wages(all_codes, spot_codes)
+    wages, wage_year = load_wages(all_codes, all_codes)
     if wages is None:  # BLS API refused: use cached BLS values, then O*NET for missing starting pay
         cache = json.loads(WAGE_CACHE.read_text()) if WAGE_CACHE.exists() else {"year": "", "wages": {}}
         wages, wage_year = {c: dict(v) for c, v in cache["wages"].items()}, cache["year"]
-        missing = [c for c in spot_codes if not {"start", "top"} <= set(wages.get(c, {}))]
+        missing = [c for c in all_codes if not {"start", "top"} <= set(wages.get(c, {}))]
         missing += [c for c in all_codes if "typical" not in wages.get(c, {}) and c not in missing]
         for c in missing:
             o = onet_wages(c)
@@ -245,7 +252,14 @@ def main() -> None:
     # Louisiana programs for each spotlight job (federal college data), grouped by LA Works region
     import training_data
     try:
-        content["training_source"] = training_data.build(jobs, content["regions"])
+        careers = [c for g in content["groups"] for c in g["careers"]]
+        for c in careers:  # award levels from the sheet's "Education to Start"
+            c["codes"], c["awards"] = c["soc"], [["cert", "assoc"], ["cert", "assoc"], ["bach", "grad"]][c["education"]]
+        content["training_source"] = training_data.build(jobs + careers, content["regions"])
+        for c in careers:  # keep the browse list light: top providers and programs per region
+            c["training"] = {rid: [{**x, "programs": x["programs"][:2]} for x in lst[:4]]
+                             for rid, lst in c.get("training", {}).items()}
+            c.pop("codes", None); c.pop("awards", None)
     except Exception as e:  # keep the previous build's programs if the download fails
         print(f"Training data unavailable ({e}); keeping the previous build's programs")
         prev_tr = {tuple(j.get("codes", [])): j.get("training") for s in (prev or {}).get("sectors", []) for j in s["jobs"]}
