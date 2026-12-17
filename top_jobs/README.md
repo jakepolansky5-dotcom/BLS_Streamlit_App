@@ -16,7 +16,7 @@ Open `index.html` in a browser. No server or build step is needed to view it.
 - **CMS (WordPress, Drupal, etc.):** most strip `<script>` from pasted HTML, so upload the file (or ask whoever runs
   the site to) and use the iframe, rather than pasting the code into a page body.
 
-It needs internet access for fonts (Google Fonts); everything else is in the file.
+Everything is in the file: data, logo and the web fonts (trimmed to Latin and compressed; needs `pip install fonttools brotli` to build, or pass `--no-fonts` to load fonts from Google instead). It works offline. Only the outside links (videos, schools, sources) need the internet.
 
 ## Publishing on Streamlit Community Cloud
 
