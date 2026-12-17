@@ -16,7 +16,8 @@
           "path_short": "Paid apprenticeship",
           "train_at": [
             "apprenticeship",
-            "college"
+            "college",
+            "preapp"
           ],
           "look_for": "carpentry or construction",
           "videos": [
@@ -50,7 +51,8 @@
           "path": "Take a welding program at a community or technical college. Many take less than a year.",
           "path_short": "Technical college certificate",
           "train_at": [
-            "college"
+            "college",
+            "preapp"
           ],
           "look_for": "welding",
           "videos": [
@@ -85,7 +87,8 @@
           "path_short": "Paid apprenticeship",
           "train_at": [
             "apprenticeship",
-            "college"
+            "college",
+            "preapp"
           ],
           "look_for": "electrical",
           "videos": [
@@ -164,7 +167,8 @@
           "path_short": "Paid apprenticeship",
           "train_at": [
             "apprenticeship",
-            "college"
+            "college",
+            "preapp"
           ],
           "look_for": "plumbing or pipefitting",
           "videos": [
@@ -691,7 +695,8 @@
           "path": "Finish high school, then earn a commercial driver's license (CDL) in a training program that takes a few weeks.",
           "path_short": "CDL training (a few weeks)",
           "train_at": [
-            "college"
+            "college",
+            "preapp"
           ],
           "look_for": "commercial driving (CDL)",
           "videos": [
@@ -1314,6 +1319,10 @@
     },
     "academy": {
       "text": "Ask your local police department or sheriff's office about its training academy."
+    },
+    "preapp": {
+      "label": "Pre-apprenticeship programs (Louisiana Works)",
+      "url": "https://www.laworks.net/Apprenticeship/APP_AvailablePreApprenticeships.asp"
     }
   }
 }

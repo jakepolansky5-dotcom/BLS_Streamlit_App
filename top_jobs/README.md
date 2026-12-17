@@ -91,7 +91,7 @@ that actually awarded a matching program, from U.S. Department of Education IPED
 cached in `.cache/`). Programs come from the federal CIP–SOC crosswalk for the job's SOC code(s), kept only at the
 award levels in the job's `awards` (cert, assoc, bach, grad) in `content.json`. Each school shows its programs, award
 levels, and how many students finished. If a region has none, the page shows top programs from other regions.
-Apprenticeships, academies and non-credit courses aren't in IPEDS, so jobs keep their statewide links (`train_at`).
+It also adds programs from Louisiana's Eligible Training Provider List (state-approved training: non-credit courses, private schools, workforce programs), from the U.S. DOL bulk file at trainingproviderresults.gov, matched by the occupation codes each program lists and placed in regions by city (`CITY_PARISH` in `training_data.py`; the build prints any city it can't place). Apprenticeship and pre-apprenticeship links are added per job via `train_at`.
 
 ## Middle & high school prep
 

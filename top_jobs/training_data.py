@@ -23,6 +23,22 @@ CACHE = HERE / ".cache"
 IPEDS = "https://nces.ed.gov/ipeds/datacenter/data/{name}.zip"
 XWALK = "https://nces.ed.gov/ipeds/cipcode/Files/CIP2020_SOC2018_Crosswalk.xlsx"
 YEARS = (2024, 2023)  # newest first; the first year that downloads is used
+ETP = "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx"  # U.S. DOL, state Eligible Training Provider lists
+
+# Parish for each Louisiana city that appears in the training-provider data (extend as new cities appear)
+CITY_PARISH = {
+    "addis": "West Baton Rouge", "alexandria": "Rapides", "baker": "East Baton Rouge", "baton rouge": "East Baton Rouge",
+    "bossier city": "Bossier", "calhoun": "Ouachita", "chalmette": "St. Bernard", "covington": "St. Tammany",
+    "denham springs": "Livingston", "eunice": "St. Landry", "franklin": "St. Mary", "gonzales": "Ascension",
+    "grambling": "Lincoln", "greensburg": "St. Helena", "gretna": "Jefferson", "hammond": "Tangipahoa", "harvey": "Jefferson",
+    "houma": "Terrebonne", "kenner": "Jefferson", "kentwood": "Tangipahoa", "lacombe": "St. Tammany", "lafayette": "Lafayette",
+    "lake charles": "Calcasieu", "laplace": "St. John the Baptist", "leesville": "Vernon", "livonia": "Pointe Coupee",
+    "marksville": "Avoyelles", "marrero": "Jefferson", "metairie": "Jefferson", "minden": "Webster", "monroe": "Ouachita",
+    "natchitoches": "Natchitoches", "new iberia": "Iberia", "new orleans": "Orleans", "olla": "LaSalle",
+    "opelousas": "St. Landry", "pineville": "Rapides", "prairieville": "Ascension", "ruston": "Lincoln",
+    "schriever": "Terrebonne", "shreveport": "Caddo", "slidell": "St. Tammany", "st. rose": "St. Charles",
+    "thibodaux": "Lafourche", "walker": "Livingston", "west monroe": "Ouachita", "winnsboro": "Franklin",
+}
 
 # IPEDS award levels, grouped the way the site talks about them
 AWARD_GROUP = {20: "cert", 21: "cert", 1: "cert", 2: "cert", 4: "cert", 3: "assoc", 5: "bach",
@@ -126,6 +142,76 @@ def build(jobs: list[dict], regions: list[dict]) -> dict:
                 training.setdefault(region, []).append(s)
         job["training"] = training
 
-    return {"year": f"{year - 1}–{str(year)[2:]}",
+    etp_info = add_approved_programs(jobs, regions)
+
+    return {"year": f"{year - 1}–{str(year)[2:]}", "approved": etp_info,
             "label": f"U.S. Department of Education, IPEDS Completions {year - 1}–{str(year)[2:]} and CIP–SOC crosswalk",
             "url": "https://nces.ed.gov/ipeds/"}
+
+
+def _norm_name(n: str) -> str:
+    return "".join(ch for ch in str(n).lower() if ch.isalnum())
+
+
+def _num(v):
+    try:
+        f = float(v)
+        return f if f > 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
+def load_approved() -> pd.DataFrame:
+    """Louisiana's Eligible Training Provider List programs (WIOA-approved), from the U.S. DOL bulk file."""
+    import openpyxl
+    blob = _get(ETP, "ETP_DownloadPrograms.xlsx")
+    if not blob:
+        raise RuntimeError("Could not download the training provider file")
+    wb = openpyxl.load_workbook(io.BytesIO(blob), read_only=True)
+    rows = wb[wb.sheetnames[0]].iter_rows(values_only=True)
+    hdr = next(rows)
+    keep = [dict(zip(hdr, r)) for r in rows]
+    df = pd.DataFrame(keep)
+    return df[(df["reportingstate"] == "LA") & (df["state"].astype(str).str.strip() == "LA")]
+
+
+def add_approved_programs(jobs: list[dict], regions: list[dict]) -> dict:
+    """Merge state-approved training programs (non-credit courses, private schools, college workforce programs)
+    into each job's training list, matched by the occupation codes each program lists."""
+    try:
+        etp = load_approved()
+    except Exception as e:  # noqa: BLE001
+        print(f"Approved training programs unavailable ({e})")
+        return {}
+    parish_region = {_norm_parish(p): r["id"] for r in regions for p in r["parishes"]}
+    soc_cols = ["d117_program_soc_occupation_1", "d118_program_soc_occupation_2", "d119_program_soc_occupation_3"]
+    etp = etp.copy()
+    etp["socs"] = etp[soc_cols].apply(lambda r: {str(v)[:7] for v in r if v and str(v) != "nan"}, axis=1)
+    etp["region"] = etp["city"].map(lambda c: parish_region.get(_norm_parish(CITY_PARISH.get(str(c).strip().lower(), ""))))
+    unmapped = sorted(set(etp.loc[etp["region"].isna(), "city"].astype(str)))
+    if unmapped:
+        print("  Cities with no parish yet (add to CITY_PARISH):", ", ".join(unmapped))
+    for job in jobs:
+        codes = set(job["codes"])
+        hits = etp[etp["socs"].map(lambda s: bool(s & codes)) & etp["region"].notna()]
+        for r in hits.itertuples():
+            region_list = job.setdefault("training", {}).setdefault(r.region, [])
+            key = _norm_name(r.d101_eligible_training_provider)
+            school = next((x for x in region_list if _norm_name(x["name"]) == key), None)
+            if school is None:
+                url = str(r.d107_program_url or "").strip()
+                school = {"name": str(r.d101_eligible_training_provider).strip(), "city": str(r.city).strip().title(),
+                          "url": url if url.startswith("http") else "", "grads": 0, "programs": []}
+                region_list.append(school)
+            title = str(r.d105_program_name).strip()
+            if any(p["title"].lower() == title.lower() for p in school["programs"]):
+                continue
+            weeks, hours, cost = _num(r.d114_program_length_weeks), _num(r.d113_program_length_hours), _num(r.d111_non_wioa_tuition_cost)
+            length = f"{int(weeks)} weeks" if weeks else (f"{int(hours)} hours" if hours else "")
+            school["programs"].append({"title": title, "awards": [x for x in [length, f"about ${int(round(cost, -2)):,}" if cost else ""] if x],
+                                       "grads": 0, "approved": True})
+            school["approved"] = True
+        for region_list in job.get("training", {}).values():
+            region_list.sort(key=lambda x: (-x["grads"], x["name"]))
+    return {"label": "Louisiana Eligible Training Provider List (via U.S. Department of Labor, TrainingProviderResults.gov)",
+            "url": "https://www.trainingproviderresults.gov/"}

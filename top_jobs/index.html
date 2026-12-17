@@ -61,7 +61,7 @@ body {
 }
 h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; text-wrap: balance; margin: 0; }
 a { color: var(--brand); }
-a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
 
 /* utility face: labels, numbers, buttons */
 .eyebrow, .glance th, .glance .pay, .demand, .demand-sub, .chip, .near-toggle, .toggle, .control-label, .clist-head,
@@ -90,6 +90,26 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid
 }
 .jump .soon { color: var(--muted); font-weight: 400; }
 .jump .soon .dot { background: transparent; color: var(--muted); border: 2px dashed var(--line); }
+
+/* region picker + category buttons (top of page) */
+.region-bar { display: grid; gap: .6rem; padding: 1rem 1.1rem; background: var(--tint); border: 1px solid var(--line); border-left: 5px solid var(--gold); border-radius: 12px; }
+.region-q { margin: 0; font-family: var(--font-ui); font-weight: 700; display: flex; align-items: center; gap: .45rem; }
+.region-q svg { width: 1.15rem; height: 1.15rem; color: var(--green); flex: none; }
+.region-bar .near-parishes { margin: 0; }
+.cats { display: grid; gap: .45rem; }
+.cats-label { margin: 0; font-family: var(--font-ui); font-weight: 700; font-size: var(--step--1); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.jump button {
+  display: inline-flex; align-items: center; gap: .55rem; padding: .45rem .9rem .45rem .45rem; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: var(--bg);
+  font-family: var(--font-ui); font-size: 1rem; font-weight: 700;
+}
+.jump button:hover { border-color: var(--brand); }
+.jump button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+.jump button[aria-pressed="true"] .dot { background: var(--gold); color: var(--navy); }
+.pick-prompt { padding-block: 2.5rem; color: var(--muted); font-size: var(--step-1); }
+.pick-prompt p { margin: 0; max-width: 60ch; }
+.tag-approved { justify-self: start; font-family: var(--font-ui); font-size: .7rem; font-weight: 700; padding: .05rem .45rem; border-radius: 999px; background: var(--gold-soft); color: var(--navy); }
+.near-hint button { font: inherit; font-weight: 700; color: var(--brand); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 
 /* ---------- sector ---------- */
 .sector { padding-block: 3rem; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
@@ -127,8 +147,8 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid
 .chip { display: inline-block; margin-top: .35rem; padding: .12rem .6rem; border-radius: 999px; background: var(--coral); color: var(--navy); font-size: var(--step--1); font-weight: 700; }
 
 /* job grid: label column + one column per job, rows aligned with subgrid */
-.track { display: grid; gap: 0 1.1rem; grid-template-rows: repeat(5, auto); }
-.row-labels, .job { display: grid; grid-row: 1 / span 5; grid-template-rows: subgrid; }
+.track { display: grid; gap: 0 1.1rem; grid-template-rows: repeat(4, auto); }
+.row-labels, .job { display: grid; grid-row: 1 / span 4; grid-template-rows: subgrid; }
 .row-labels { grid-column: 1; }
 .job { grid-column: var(--col); }
 .cell.spacer, .row-label.spacer { padding: 0; border: 0; }
@@ -302,14 +322,19 @@ footer p { margin: 0; max-width: 85ch; }
     <img class="brand-logo" src="logo.png" alt="Louisiana Works" onerror="this.remove()">
     <p class="eyebrow">Louisiana · Jobs with a big future</p>
     <h1>Welcome to <span>LA Top Jobs!</span></h1>
-    <p class="lead">Over the next 10 years, Louisiana will need lots of people in these jobs. They pay well, and you can start training for many of them right after high school. Find one that sounds interesting, watch what the work is really like, and see where you can train near home.</p>
-    <ul class="jump" id="jump" aria-label="Jump to a focus area"></ul>
+    <p class="lead">Over the next ten years, some jobs in Louisiana will need more workers than others. We call these “in-demand” jobs, and some of them pay more than others. That’s where this tool comes in: <b>Top Jobs</b> are jobs that will be both in demand and offer good wages to our state’s students.</p>
+    <div class="region-bar" id="region-bar"></div>
+    <div class="cats">
+      <p class="cats-label">Choose a category to see its top jobs</p>
+      <ul class="jump" id="jump" aria-label="Job categories"></ul>
+    </div>
   </div>
 </header>
 
 <main>
+  <div class="wrap pick-prompt" id="pick-prompt"><p>Pick a category above to see its top jobs, what the work is like, how to get ready, and where to train near you.</p></div>
   <div id="sectors"></div>
-  <section id="all-careers" class="browse" aria-labelledby="browse-title">
+  <section id="all-careers" class="browse" aria-labelledby="browse-title" hidden>
     <div class="wrap">
       <div class="browse-head">
         <p class="eyebrow">Every career group</p>
@@ -354,7 +379,6 @@ footer p { margin: 0; max-width: 85ch; }
   let regionId = null;
   try { regionId = localStorage.getItem("latj-region"); } catch (e) { /* storage blocked */ }
   if (!regions.some((r) => r.id === regionId)) regionId = null;
-  const openNear = new Set();
   const region = () => regions.find((r) => r.id === regionId);
   const PIN = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
   const CHEV = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
@@ -362,16 +386,17 @@ footer p { margin: 0; max-width: 85ch; }
 
   const MAX_SCHOOLS = 3;
   const schoolHtml = (x, where) => `<li class="school-card">
-      <a class="school-name" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>
+      ${x.url ? `<a class="school-name" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>` : `<b class="school-name">${esc(x.name)}</b>`}
       <span class="school-city">${esc(x.city)}${where ? ` · ${esc(where)} region` : ""}</span>
       <ul class="progs">${x.programs.slice(0, 2).map((pg) => `<li><b>${esc(pg.title)}</b><span>${esc(pg.awards.join(" · "))}</span></li>`).join("")}
         ${x.programs.length > 2 ? `<li class="more-progs">+ ${x.programs.length - 2} more program${x.programs.length > 3 ? "s" : ""}</li>` : ""}</ul>
-      <span class="grads">${x.grads.toLocaleString("en-US")} finished in ${esc((data.training_source || {}).year || "the latest year")}</span>
+      ${x.grads ? `<span class="grads">${x.grads.toLocaleString("en-US")} finished college programs in ${esc((data.training_source || {}).year || "the latest year")}</span>` : ""}
+      ${x.approved ? `<span class="tag-approved">State-approved training</span>` : ""}
     </li>`;
 
   function trainingHtml(j, s) {
     const r = region();
-    if (!r) return `<p class="near-hint">Choose your region with <b>Find training near me</b> to see programs near you.</p>`;
+    if (!r) return `<p class="near-hint"><button type="button" data-goto-region>Choose your region</button> at the top of the page to see programs near you.</p>`;
     const sw = data.statewide_training || {};
     const local = (j.training || {})[r.id] || [];
     let html = `<p class="train-where">${esc(r.name)} region</p>`;
@@ -384,8 +409,8 @@ footer p { margin: 0; max-width: 85ch; }
     } else {
       const elsewhere = regions.filter((x) => x.id !== r.id)
         .flatMap((x) => ((j.training || {})[x.id] || []).map((sc) => ({ ...sc, regionName: x.name })))
-        .sort((a, b) => b.grads - a.grads).slice(0, 2);
-      html += `<p class="none-here">No college program for this job in the ${esc(r.name)} region in the latest federal data.</p>`;
+        .sort((a, b) => b.grads - a.grads || b.programs.length - a.programs.length).slice(0, 2);
+      html += `<p class="none-here">No listed program for this job in the ${esc(r.name)} region yet.</p>`;
       if (elsewhere.length) html += `<p class="train-where">Programs in other regions</p><ul class="schools">${elsewhere.map((x) => schoolHtml(x, x.regionName)).join("")}</ul>`;
     }
     const extras = (j.train_at || []).filter((t) => sw[t]).map((t) => sw[t].url
@@ -401,23 +426,19 @@ footer p { margin: 0; max-width: 85ch; }
     return `<dl class="prep">${rows.filter(([, v]) => v).map(([kk, v]) => `<dt>${kk}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
   };
 
-  function nearHtml(s) {
-    const r = region(), open = openNear.has(s.id);
-    const label = r ? `Training near me: ${esc(r.name)} region · Change` : "Find training near me";
-    return `<button type="button" class="near-toggle" data-near="${esc(s.id)}" aria-expanded="${open}" aria-controls="nearp-${esc(s.id)}">${PIN}<span>${label}</span>${CHEV}</button>
-      <div class="near-panel" id="nearp-${esc(s.id)}" ${open ? "" : "hidden"}>
-        <p class="near-q">Which part of Louisiana do you live in?</p>
-        <div class="chips" role="group" aria-label="Louisiana regions">
-          ${regions.map((x) => `<button type="button" class="toggle" data-region="${esc(x.id)}" aria-pressed="${x.id === regionId}">${esc(x.name)}</button>`).join("")}
-        </div>
-        <label class="parish-pick">Not sure? Pick your parish:
-          <select id="parish-${esc(s.id)}" data-parish>
-            <option value="">Choose a parish</option>
-            ${allParishes.map((p) => `<option value="${esc(p)}">${esc(p)}</option>`).join("")}
-          </select>
-        </label>
-        ${r ? `<p class="near-parishes">The ${esc(r.name)} region includes ${esc(r.parishes.join(", "))} parishes.</p>` : ""}
-      </div>`;
+  function regionBarHtml() {
+    const r = region();
+    return `<p class="region-q">${PIN}${r ? `Showing training near the ${esc(r.name)} region` : "Where do you live? Pick your region to see training near you."}</p>
+      <div class="chips" role="group" aria-label="Louisiana regions">
+        ${regions.map((x) => `<button type="button" class="toggle" data-region="${esc(x.id)}" aria-pressed="${x.id === regionId}">${esc(x.name)}</button>`).join("")}
+      </div>
+      <label class="parish-pick">Not sure? Pick your parish:
+        <select id="parish-pick" data-parish>
+          <option value="">Choose a parish</option>
+          ${allParishes.map((p) => `<option value="${esc(p)}">${esc(p)}</option>`).join("")}
+        </select>
+      </label>
+      ${r ? `<p class="near-parishes">The ${esc(r.name)} region includes ${esc(r.parishes.join(", "))} parishes.</p>` : ""}`;
   }
 
   function setRegion(id) {
@@ -425,8 +446,21 @@ footer p { margin: 0; max-width: 85ch; }
     try { localStorage.setItem("latj-region", id); } catch (e) { /* storage blocked */ }
     data.sectors.filter((s) => s.status === "live").forEach((s) => {
       s.jobs.forEach((j) => { const el = document.getElementById("train-" + j.anchor); if (el) el.innerHTML = trainingHtml(j, s); });
-      const n = document.getElementById("near-" + s.id); if (n) n.innerHTML = nearHtml(s);
     });
+    document.getElementById("region-bar").innerHTML = regionBarHtml();
+  }
+
+  // ---------- categories: one section at a time ----------
+  const CATS = data.sectors.filter((s) => s.status === "live").map((s) => s.id).concat("all-careers");
+  function showCategory(id, scroll = true) {
+    CATS.forEach((c) => { const el = document.getElementById(c); if (el) el.hidden = c !== id; });
+    document.getElementById("pick-prompt").hidden = true;
+    document.querySelectorAll("#jump [data-cat]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.cat === id)));
+    const el = document.getElementById(id);
+    if (scroll && el) {
+      const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      el.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+    }
   }
 
   // In-page links (the category buttons, "Watch the video"): scroll here instead of navigating, because
@@ -437,6 +471,8 @@ footer p { margin: 0; max-width: 85ch; }
     const target = document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1)));
     if (!target) return;
     e.preventDefault();
+    const cat = target.closest("#sectors > section, #all-careers");
+    if (cat && cat.hidden) showCategory(cat.id, false);
     const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
     if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
@@ -444,10 +480,14 @@ footer p { margin: 0; max-width: 85ch; }
   });
 
   // jump links
-  document.getElementById("jump").innerHTML = data.sectors.map((s, i) => s.status === "live"
-    ? `<li><a href="#${esc(s.id)}"><span class="dot">${i + 1}</span>${esc(s.name)}</a></li>`
-    : `<li class="soon"><a href="#${esc(s.id)}" class="soon"><span class="dot">${i + 1}</span>Coming soon</a></li>`).join("")
-    + `<li><a href="#all-careers"><span class="dot">+</span>All careers</a></li>`;
+  document.getElementById("jump").innerHTML = data.sectors.filter((s) => s.status === "live").map((s, i) =>
+    `<li><button type="button" data-cat="${esc(s.id)}" aria-pressed="false" aria-controls="${esc(s.id)}"><span class="dot">${i + 1}</span>${esc(s.name)}</button></li>`).join("")
+    + `<li><button type="button" data-cat="all-careers" aria-pressed="false" aria-controls="all-careers"><span class="dot">+</span>All careers</button></li>`;
+  document.getElementById("jump").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-cat]");
+    if (b) showCategory(b.dataset.cat);
+  });
+  document.getElementById("region-bar").innerHTML = regionBarHtml();
 
   // sectors
   document.getElementById("sectors").innerHTML = data.sectors.map((s, i) => {
@@ -479,9 +519,8 @@ footer p { margin: 0; max-width: 85ch; }
         <div class="row-labels" aria-hidden="true">
           <div class="row-label">What is a…</div>
           <div class="row-label">What's it like to be a…</div>
-          <div class="row-label spacer"></div>
-          <div class="row-label">Training near you</div>
           <div class="row-label">Get ready in middle &amp; high school</div>
+          <div class="row-label">Training near you</div>
         </div>
         ${s.jobs.map((j, ji) => `
         <article class="job" id="${esc(j.anchor)}" style="--col:${ji + 2}" aria-label="${esc(j.name)}">
@@ -499,20 +538,18 @@ footer p { margin: 0; max-width: 85ch; }
             </a>
             ${more.length ? `<p class="more-vids">More: ${more.map((m) => `<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.source === "CareerOneStop" ? "CareerOneStop" : m.title)}</a>`).join(" · ")}</p>` : ""}`; })()}
           </div>
-          <div class="cell spacer" aria-hidden="true"></div>
-          <div class="cell training">
-            <span class="cell-label">Training near you</span>
-            <div id="train-${esc(j.anchor)}" aria-live="polite">${trainingHtml(j, s)}</div>
-          </div>
           <div class="cell prep-cell">
             <span class="cell-label">Get ready in middle &amp; high school</span>
             ${prepHtml(j)}
           </div>
+          <div class="cell training">
+            <span class="cell-label">Training near you</span>
+            <div id="train-${esc(j.anchor)}" aria-live="polite">${trainingHtml(j, s)}</div>
+          </div>
         </article>`).join("")}
-        <div class="near" id="near-${esc(s.id)}">${nearHtml(s)}</div>
       </div>`;
 
-    return `<section id="${esc(s.id)}" class="sector">
+    return `<section id="${esc(s.id)}" class="sector" hidden>
       <div class="wrap">
         <div class="sector-head">
           <div class="big-num" aria-hidden="true">${i + 1}</div>
@@ -523,32 +560,27 @@ footer p { margin: 0; max-width: 85ch; }
       </div></section>`;
   }).join("");
 
-  // training-near-me interactions
-  const sectorsEl = document.getElementById("sectors");
-  sectorsEl.addEventListener("click", (e) => {
-    const t = e.target.closest("[data-near]");
-    if (t) {
-      const sid = t.dataset.near;
-      openNear.has(sid) ? openNear.delete(sid) : openNear.add(sid);
-      const n = document.getElementById("near-" + sid);
-      n.innerHTML = nearHtml(data.sectors.find((s) => s.id === sid));
-      n.querySelector("[data-near]").focus();
-      return;
-    }
+  // region picker (top of page)
+  const regionBar = document.getElementById("region-bar");
+  regionBar.addEventListener("click", (e) => {
     const b = e.target.closest("[data-region]");
-    if (b) {
-      const sid = b.closest(".near").id.slice(5);
-      setRegion(b.dataset.region);
-      document.querySelector(`#near-${sid} [data-region="${b.dataset.region}"]`).focus();
-    }
+    if (!b) return;
+    setRegion(b.dataset.region);
+    regionBar.querySelector(`[data-region="${b.dataset.region}"]`).focus();
   });
-  sectorsEl.addEventListener("change", (e) => {
+  regionBar.addEventListener("change", (e) => {
     const sel = e.target.closest("[data-parish]");
     if (!sel || !sel.value) return;
-    const sid = sel.closest(".near").id.slice(5), parish = sel.value;
+    const parish = sel.value;
     setRegion(parishToRegion[parish]);
-    const again = document.getElementById("parish-" + sid);
+    const again = document.getElementById("parish-pick");
     again.value = parish; again.focus();
+  });
+  document.getElementById("sectors").addEventListener("click", (e) => {
+    if (!e.target.closest("[data-goto-region]")) return;
+    const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    regionBar.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "center" });
+    const first = regionBar.querySelector("[data-region]"); if (first) first.focus({ preventScroll: true });
   });
 
   // ---------- browse all careers ----------
@@ -633,11 +665,11 @@ footer p { margin: 0; max-width: 85ch; }
 
   const src = data.sources;
   document.getElementById("sources").innerHTML = `
-    <p class="demo-note"><strong>Demo version.</strong> "Find training near me" shows programs Louisiana schools reported to the U.S. Department of Education, grouped by Louisiana Works region (Regional Labor Market Area). Videos open in a new tab on PBS, the Michigan Learning Channel, or CareerOneStop.</p>
+    <p class="demo-note"><strong>Demo version.</strong> Training near you shows college programs reported to the U.S. Department of Education and training approved on Louisiana's Eligible Training Provider List, grouped by Louisiana Works region (Regional Labor Market Area). Videos open in a new tab on PBS, the Michigan Learning Channel, or CareerOneStop.</p>
     <p><strong>Where the numbers come from.</strong> Job demand: <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.projections)}</a>. "Very high demand" means at least 1,000 openings a year statewide, "High demand" at least 400, and every other job here is marked "In demand." "Growing fast" means the job is expected to grow 10% or more by 2034.</p>
     <p>Pay: <a href="${esc(src.wages_url)}" target="_blank" rel="noopener">${esc(src.wages)}</a>. Starting pay is what the lower-paid quarter of Louisiana workers in each job earn (25th percentile); typical pay is the middle (median); "at the top" is what the highest-paid 10% earn (90th percentile). Statewide figures; most come straight from the BLS data service, and some from <a href="https://www.onetonline.org/" target="_blank" rel="noopener">O*NET OnLine</a>, which republishes the same BLS figures. They are estimates of what current workers earn, not guaranteed first-year pay.</p>
     <p>In "Browse all in-demand careers," careers that combine several job codes (like K–12 teachers) add up the openings of every code, and their pay is an average weighted by openings. Each career shows the least school you need to start.</p>
-    <p>Training programs: ${data.training_source ? `<a href="${esc(data.training_source.url)}" target="_blank" rel="noopener">${esc(data.training_source.label)}</a>` : "U.S. Department of Education IPEDS"}. Each school is listed if it awarded a program that the federal crosswalk links to the job, at the levels that job needs, with the number of students who finished. Apprenticeships, academies, and short non-credit courses are not in this data. Check with each school for current offerings.</p>
+    <p>Training near you combines two sources. College programs: ${data.training_source ? `<a href="${esc(data.training_source.url)}" target="_blank" rel="noopener">${esc(data.training_source.label)}</a>` : "U.S. Department of Education IPEDS"}; a school is listed if it awarded a program the federal crosswalk links to the job, at the levels that job needs, with how many students finished. State-approved training: ${(data.training_source || {}).approved && data.training_source.approved.url ? `<a href="${esc(data.training_source.approved.url)}" target="_blank" rel="noopener">${esc(data.training_source.approved.label)}</a>` : "Louisiana's Eligible Training Provider List"}, which adds non-credit courses, private training schools, and workforce programs, matched by the occupations each program lists, with length and cost where reported. Check with each provider for current offerings.</p>
     <p>Want to see every job? Explore the full forecasts and <a href="https://www.laworks.net/Stars/default.aspx" target="_blank" rel="noopener">Louisiana Star Jobs</a> on LA Works.</p>`;
 })();
 </script>
