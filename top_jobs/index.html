@@ -161,7 +161,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .glance td.jobname { font-weight: 700; font-size: var(--step-1); font-family: var(--font-body); white-space: nowrap; }
 .glance .pay { font-weight: 700; font-size: var(--step-1); white-space: nowrap; }
 .glance .pay small { display: block; font-weight: 400; font-size: var(--step--1); color: var(--muted); }
-.pay-stats { display: flex; flex-wrap: wrap; gap: .25rem 1.4rem; }
+.pay-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .25rem 1rem; max-width: 22rem; }
 .pay-stat { display: block; line-height: 1.25; }
 .pay-stat small { white-space: nowrap; }
 
@@ -340,7 +340,8 @@ footer p { margin: 0; max-width: 85ch; }
   .glance thead { display: none; }
   .glance, .glance tbody { display: block; }
   .glance tr { display: grid; grid-template-columns: minmax(0, 1fr); gap: .6rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
-  .pay-stats { flex-wrap: nowrap; gap: 1.1rem; }
+  .pay-stats { gap: .25rem .75rem; }
+  .pay-stat small { white-space: normal; }
   .glance .pay { white-space: normal; }
   .glance td { border: 0; padding: 0; }
   .glance td.jobname { grid-column: 1 / -1; white-space: normal; }
