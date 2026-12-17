@@ -114,6 +114,9 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid
 .glance td.jobname { font-weight: 700; font-size: var(--step-1); font-family: var(--font-display); white-space: nowrap; }
 .glance .pay { font-weight: 700; font-size: var(--step-1); white-space: nowrap; }
 .glance .pay small { display: block; font-weight: 400; font-size: var(--step--1); color: var(--muted); }
+.pay-stats { display: flex; flex-wrap: wrap; gap: .25rem 1.4rem; }
+.pay-stat { display: block; line-height: 1.25; }
+.pay-stat small { white-space: nowrap; }
 
 .demand { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; white-space: nowrap; }
 .bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 18px; }
@@ -283,7 +286,8 @@ footer p { margin: 0; max-width: 85ch; }
 @media (max-width: 600px) {
   .glance thead { display: none; }
   .glance, .glance tbody { display: block; }
-  .glance tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .35rem 1rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
+  .glance tr { display: grid; grid-template-columns: minmax(0, 1fr); gap: .6rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
+  .pay-stats { flex-wrap: nowrap; gap: 1.1rem; }
   .glance .pay { white-space: normal; }
   .glance td { border: 0; padding: 0; }
   .glance td.jobname { grid-column: 1 / -1; white-space: normal; }
@@ -458,7 +462,8 @@ footer p { margin: 0; max-width: 85ch; }
         <tbody>${s.jobs.map((j) => `
           <tr>
             <td class="jobname">${esc(j.plural)}</td>
-            <td class="pay">${j.pay_start ? `${k(j.pay_start)}<small>a year to start · ${k(j.pay_typical)} typical${j.pay_top ? ` · ${k(j.pay_top)} at the top` : ""}</small>` : `${k(j.pay_typical)}<small>typical pay a year</small>`}</td>
+            <td class="pay"><div class="pay-stats">${[[j.pay_start, "a year to start"], [j.pay_typical, j.pay_start ? "typical" : "typical pay a year"], [j.pay_top, "at the top"]]
+              .filter(([v]) => v).map(([v, lbl]) => `<span class="pay-stat">${k(v)}<small>${lbl}</small></span>`).join("")}</div></td>
             <td>${demandHtml(j)}</td>
             <td class="how">${esc(j.path_short)}</td>
           </tr>`).join("")}
