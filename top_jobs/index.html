@@ -117,6 +117,8 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .tag-approved { justify-self: start; font-family: var(--font-ui); font-size: .7rem; font-weight: 700; padding: .05rem .45rem; border-radius: 999px; background: var(--gold-soft); color: var(--navy); }
 .near-hint button { font: inherit; font-weight: 700; color: var(--brand); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 
+.mini-region { display: none; gap: .3rem; margin-bottom: .75rem; padding: .6rem .7rem; background: var(--tint); border-left: 4px solid var(--gold); border-radius: 8px; font-family: var(--font-ui); font-weight: 700; font-size: .85rem; color: var(--ink); }
+.mini-region select { font: inherit; font-weight: 400; font-size: 1rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .45rem .5rem; width: 100%; }
 .region-row { grid-row: 4; grid-column: 1 / -1; padding-block: 1rem .25rem; border-top: 1px solid var(--line); position: relative; z-index: 1; }
 .browse .region-bar { margin-bottom: 1.25rem; }
 .jump button { padding: .5rem 1.05rem; }
@@ -323,7 +325,9 @@ footer p { margin: 0; max-width: 85ch; }
   .row-labels { display: none; }
   .job { grid-row: auto; display: grid; grid-template-rows: none; gap: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .25rem 1rem; }
   .cell.spacer { display: none; }
-  .region-row { grid-row: auto; order: -1; border-top: 0; padding-block: 0 .25rem; }
+  .region-row { display: none; }
+  .mini-region { display: grid !important; }
+  .mini-region + .train-where { display: none; }
   .job { grid-column: auto; }
   .near { grid-row: auto; order: -1; border-top: 0; padding-block: 0 .25rem; }
   .cell:first-child { border-top: 0; }
@@ -424,7 +428,22 @@ footer p { margin: 0; max-width: 85ch; }
       ${x.approved ? `<span class="tag-approved">State-approved training</span>` : ""}
     </li>`;
 
+  // compact region picker shown inside each job card on phones (the full picker row is hidden there)
+  const miniRegionHtml = (id) => {
+    const r = region();
+    return `<label class="mini-region" for="mr-${esc(id)}"><span>Your region</span>
+      <select id="mr-${esc(id)}" data-mini-region>
+        <option value="">${r ? "Change region" : "Choose your region"}</option>
+        <optgroup label="Regions">${regions.map((x) => `<option value="r:${esc(x.id)}"${r && x.id === r.id ? " selected" : ""}>${esc(x.name)}</option>`).join("")}</optgroup>
+        <optgroup label="Or pick your parish">${allParishes.map((p) => `<option value="p:${esc(p)}">${esc(p)}</option>`).join("")}</optgroup>
+      </select></label>`;
+  };
+
   function trainingHtml(j, s) {
+    return miniRegionHtml(j.anchor) + trainingBody(j, s);
+  }
+
+  function trainingBody(j, s) {
     const r = region();
     if (!r) return `<p class="near-hint"><button type="button" data-goto-region>Choose your region</button> to see programs near you.</p>`;
     const sw = data.statewide_training || {};
@@ -613,6 +632,13 @@ footer p { margin: 0; max-width: 85ch; }
     }
   });
   document.addEventListener("change", (e) => {
+    const mini = e.target.closest("[data-mini-region]");
+    if (mini && mini.value) {
+      const [kind, val] = [mini.value.slice(0, 1), mini.value.slice(2)], id = mini.id;
+      setRegion(kind === "r" ? val : parishToRegion[val]);
+      const again = document.getElementById(id); if (again) again.focus();
+      return;
+    }
     const sel = e.target.closest(".region-bar [data-parish]");
     if (!sel || !sel.value) return;
     const uid = sel.closest(".region-bar").dataset.uid, parish = sel.value;
