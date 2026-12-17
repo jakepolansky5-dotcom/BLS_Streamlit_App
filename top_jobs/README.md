@@ -84,6 +84,20 @@ and universities are in `content.json` under `regions`. Each job's `train_at` sa
 (`college`, `university`, `apprenticeship`, `onjob`, `academy`) and `look_for` says which program to ask about.
 The choice is remembered in the browser. Schools are listed by type, not by verified program, so check each one.
 
+## Training programs (data-driven)
+
+`training_data.py` (run by `build_data.py`) lists, for each spotlight job and LA Works region, the Louisiana schools
+that actually awarded a matching program, from U.S. Department of Education IPEDS Completions (latest year; downloads
+cached in `.cache/`). Programs come from the federal CIP–SOC crosswalk for the job's SOC code(s), kept only at the
+award levels in the job's `awards` (cert, assoc, bach, grad) in `content.json`. Each school shows its programs, award
+levels, and how many students finished. If a region has none, the page shows top programs from other regions.
+Apprenticeships, academies and non-credit courses aren't in IPEDS, so jobs keep their statewide links (`train_at`).
+
+## Middle & high school prep
+
+Each spotlight job's `prep` in `content.json` (skills, classes, talk_to, try) fills the "Get ready in middle & high
+school" row.
+
 ## When BLS is unavailable
 
 The free BLS API allows a limited number of requests per day without a key. The build tries v2, then v1, and saves

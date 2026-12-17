@@ -31,6 +31,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Measuring and fractions, reading plans, and using hand and power tools safely.",
+            "classes": "Geometry, shop or drafting, and your school's Jump Start construction courses (like NCCER Core).",
+            "talk_to": "A carpenter or builder, your career and technical education (CTE) teacher, and apprenticeship program coordinators.",
+            "try": "Build a small project like a shelf or birdhouse, or enter SkillsUSA carpentry contests."
+          },
           "codes": [
             "47-2031"
           ],
@@ -40,6 +50,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 43730,
           "pay_typical": 49920,
+          "pay_top": 69310,
           "_lmi": {
             "titles": [
               "Carpenters"
@@ -47,6 +58,43 @@ window.TOP_JOBS = {
             "emp_2024": 12298,
             "emp_2034": 12974,
             "growth_pct": 5.5
+          },
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Carpentry/Carpenter",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 29
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Carpentry/Carpenter",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -72,6 +120,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Steady hands, attention to detail, reading blueprints, and safety habits.",
+            "classes": "Jump Start welding courses, shop or metals, algebra, and geometry.",
+            "talk_to": "A welder at a shipyard, plant, or fabrication shop, and your counselor about dual enrollment in welding.",
+            "try": "Join SkillsUSA welding contests or a summer welding camp at a community college."
+          },
           "codes": [
             "51-4121"
           ],
@@ -81,6 +139,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 50680,
           "pay_typical": 62250,
+          "pay_top": 81750,
           "_lmi": {
             "titles": [
               "Welders, Cutters, Solderers, and Brazers"
@@ -88,6 +147,220 @@ window.TOP_JOBS = {
             "emp_2024": 13321,
             "emp_2034": 14145,
             "growth_pct": 6.2
+          },
+          "training": {
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 409,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 409
+                  }
+                ]
+              },
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 65
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 47,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 47
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 334,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 334
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 175,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 175
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 174,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 174
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 166,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 166
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 158,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 158
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 140,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 140
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 99
+                  }
+                ]
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -119,6 +392,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Math, problem solving, and following safety rules and building codes.",
+            "classes": "Algebra, physics, and Jump Start electrical or construction courses.",
+            "talk_to": "A licensed electrician and the people who run electrical apprenticeships near you (ask what's on their entry test).",
+            "try": "Build simple circuits with a kit, or try SkillsUSA electrical wiring contests."
+          },
           "codes": [
             "47-2111"
           ],
@@ -128,6 +411,7 @@ window.TOP_JOBS = {
           "growing_fast": true,
           "pay_start": 48910,
           "pay_typical": 61540,
+          "pay_top": 81810,
           "_lmi": {
             "titles": [
               "Electricians"
@@ -135,6 +419,214 @@ window.TOP_JOBS = {
             "emp_2024": 11917,
             "emp_2034": 13200,
             "growth_pct": 10.8
+          },
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 309,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 309
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 153,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 153
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 57
+                  }
+                ]
+              },
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 57
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 97,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 97
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 91,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 91
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 70,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 70
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 45,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 45
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "ITI Technical College",
+                "city": "Baton Rouge",
+                "url": "https://www.iticollege.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -165,6 +657,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Figuring out how machines work, troubleshooting, and mechanical reasoning.",
+            "classes": "Physics, algebra, and Jump Start manufacturing or industrial maintenance courses.",
+            "talk_to": "A maintenance tech at a local plant; ask about plant tours or job shadowing.",
+            "try": "Fix bikes or small engines, or join a robotics team."
+          },
           "codes": [
             "49-9041"
           ],
@@ -174,6 +676,7 @@ window.TOP_JOBS = {
           "growing_fast": true,
           "pay_start": 47470,
           "pay_typical": 60260,
+          "pay_top": 88490,
           "_lmi": {
             "titles": [
               "Industrial Machinery Mechanics"
@@ -181,6 +684,112 @@ window.TOP_JOBS = {
             "emp_2024": 6023,
             "emp_2034": 6914,
             "growth_pct": 14.8
+          },
+          "training": {
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 14
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -212,6 +821,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Measuring, math, problem solving, and talking with customers.",
+            "classes": "Algebra, geometry, and Jump Start construction courses (like NCCER Core).",
+            "talk_to": "A plumber or pipefitter, and plumbing or pipefitting apprenticeship coordinators.",
+            "try": "Help an adult with simple repairs at home, or try SkillsUSA plumbing contests."
+          },
           "codes": [
             "47-2152"
           ],
@@ -221,6 +840,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 50750,
           "pay_typical": 63680,
+          "pay_top": 79540,
           "_lmi": {
             "titles": [
               "Plumbers, Pipefitters, and Steamfitters"
@@ -228,6 +848,26 @@ window.TOP_JOBS = {
             "emp_2024": 10049,
             "emp_2034": 10679,
             "growth_pct": 6.3
+          },
+          "training": {
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Plumbing Technology/Plumber",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              }
+            ]
           }
         }
       ],
@@ -263,6 +903,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Caring for people, staying calm under pressure, science, and clear communication.",
+            "classes": "Biology, chemistry, anatomy, and Jump Start health science courses; ask about dual enrollment.",
+            "talk_to": "A nurse (your school nurse is a great start); ask about shadowing at a hospital.",
+            "try": "Join HOSA, earn a CNA certificate in high school if your school offers it, or volunteer at a hospital."
+          },
           "codes": [
             "29-1141"
           ],
@@ -272,6 +922,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 69040,
           "pay_typical": 80230,
+          "pay_top": 104740,
           "_lmi": {
             "titles": [
               "Registered Nurses"
@@ -279,6 +930,431 @@ window.TOP_JOBS = {
             "emp_2024": 49294,
             "emp_2034": 51930,
             "growth_pct": 5.3
+          },
+          "training": {
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 419,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)",
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 419
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 87,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 87
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 77,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 77
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.susla.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 287,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 287
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University Health Sciences Center-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.lsuhsc.edu/",
+                "grads": 238,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 238
+                  }
+                ]
+              },
+              {
+                "name": "Chamberlain University-Louisiana",
+                "city": "Jefferson",
+                "url": "https://www.chamberlain.edu/",
+                "grads": 104,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 104
+                  }
+                ]
+              },
+              {
+                "name": "Herzing University-New Orleans",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              },
+              {
+                "name": "University of Holy Cross",
+                "city": "New Orleans",
+                "url": "https://uhcno.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 268,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 268
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 76,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 76
+                  }
+                ]
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 64,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 64
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 171,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)",
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 171
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 157,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 157
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 127,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 127
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 111,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 111
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 100,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 100
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 149,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 149
+                  }
+                ]
+              },
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 49,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 49
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 126,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 126
+                  }
+                ]
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 107,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 107
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -304,6 +1380,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "grad"
+          ],
+          "prep": {
+            "skills": "Science, careful decision-making, leadership, and empathy.",
+            "classes": "Biology, chemistry, statistics, and advanced or dual-enrollment science.",
+            "talk_to": "A nurse practitioner at a clinic or your family's health provider.",
+            "try": "Join HOSA, volunteer in health care, and remember most NPs start as registered nurses."
+          },
           "codes": [
             "29-1171"
           ],
@@ -313,6 +1398,7 @@ window.TOP_JOBS = {
           "growing_fast": true,
           "pay_start": 109850,
           "pay_typical": 125600,
+          "pay_top": 159570,
           "_lmi": {
             "titles": [
               "Nurse Practitioners"
@@ -320,6 +1406,204 @@ window.TOP_JOBS = {
             "emp_2024": 4629,
             "emp_2034": 6296,
             "growth_pct": 36.0
+          },
+          "training": {
+            "1": [
+              {
+                "name": "Louisiana State University Health Sciences Center-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.lsuhsc.edu/",
+                "grads": 72,
+                "programs": [
+                  {
+                    "title": "Nursing Science",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 71
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 50,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 37
+                  },
+                  {
+                    "title": "Nursing Administration",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Geriatric Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 26
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Nursing Science",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Master's degree",
+                      "Graduate certificate"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Psychiatric/Mental Health Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Psychiatric/Mental Health Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate",
+                      "Doctoral degree"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -350,6 +1634,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Patience, kindness, teamwork, and clear communication.",
+            "classes": "Health science and biology; some high schools offer CNA certification through Jump Start.",
+            "talk_to": "A CNA at a nursing home or hospital, and your school's health science teacher.",
+            "try": "Volunteer at a senior center, or get CPR certified."
+          },
           "codes": [
             "31-1131"
           ],
@@ -359,6 +1652,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 29070,
           "pay_typical": 30510,
+          "pay_top": 37390,
           "_lmi": {
             "titles": [
               "Nursing Assistants"
@@ -366,6 +1660,304 @@ window.TOP_JOBS = {
             "emp_2024": 21481,
             "emp_2034": 21813,
             "growth_pct": 1.5
+          },
+          "training": {
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical Community College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/",
+                "grads": 210,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 144
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 66
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 202,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 202
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 190,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 174
+                  },
+                  {
+                    "title": "Practical Nursing, Vocational Nursing and Nursing Assistants, Other",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 200,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 178
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 116,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 85
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 31
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://www.nunez.edu/",
+                "grads": 96,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 81
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              },
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 76,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 42
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              },
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 44,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 44
+                  }
+                ]
+              },
+              {
+                "name": "Healthcare Training Institute",
+                "city": "Kenner",
+                "url": "https://healthcaretraininginstitutenola.net/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Practical Nursing, Vocational Nursing and Nursing Assistants, Other",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 33
+                  },
+                  {
+                    "title": "Practical Nursing, Vocational Nursing and Nursing Assistants, Other",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 26
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Petra College",
+                "city": "Hammond",
+                "url": "https://www.petracollege.com/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Compass Career College",
+                "city": "Hammond",
+                "url": "https://www.compasscareercollege.net/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -391,6 +1983,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Organization, communication, computer skills, and basic patient care.",
+            "classes": "Health science, biology, medical terminology, and keyboarding.",
+            "talk_to": "A medical assistant at a doctor's office, and your counselor about dual enrollment.",
+            "try": "Join HOSA, or get CPR and first aid certified."
+          },
           "codes": [
             "31-9092"
           ],
@@ -400,6 +2002,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 32020,
           "pay_typical": 36320,
+          "pay_top": 44460,
           "_lmi": {
             "titles": [
               "Medical Assistants"
@@ -407,6 +2010,538 @@ window.TOP_JOBS = {
             "emp_2024": 14368,
             "emp_2034": 15690,
             "growth_pct": 9.2
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Fortis College-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.fortis.edu/",
+                "grads": 162,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 162
+                  }
+                ]
+              },
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 137,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 137
+                  }
+                ]
+              },
+              {
+                "name": "Medical Training College",
+                "city": "Baton Rouge",
+                "url": "https://www.mtcbr.com/",
+                "grads": 40,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 40
+                  }
+                ]
+              },
+              {
+                "name": "Remington College-Baton Rouge Campus",
+                "city": "Baton Rouge",
+                "url": "https://www.remingtoncollege.edu/baton-rouge-career-college",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 33
+                  }
+                ]
+              },
+              {
+                "name": "Delta College of Arts & Technology",
+                "city": "Baton Rouge",
+                "url": "https://www.deltacollege.com/",
+                "grads": 31,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 31
+                  }
+                ]
+              },
+              {
+                "name": "Compass Career College",
+                "city": "Hammond",
+                "url": "https://www.compasscareercollege.net/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.unitechta.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Petra College",
+                "city": "Hammond",
+                "url": "https://www.petracollege.com/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Remington College-Shreveport Campus",
+                "city": "Shreveport",
+                "url": "https://www.remingtoncollege.edu/locations/shreveport/",
+                "grads": 92,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 92
+                  }
+                ]
+              },
+              {
+                "name": "Ayers Career College",
+                "city": "Shreveport",
+                "url": "https://www.ayers.edu/",
+                "grads": 70,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 70
+                  }
+                ]
+              },
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 39,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 39
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Northshore Technical Community College",
+                "city": "Lacombe",
+                "url": "https://northshorecollege.edu/",
+                "grads": 81,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 81
+                  }
+                ]
+              },
+              {
+                "name": "Blue Cliff College-Metairie",
+                "city": "Metairie",
+                "url": "https://www.bluecliffcollege.edu/",
+                "grads": 75,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 75
+                  }
+                ]
+              },
+              {
+                "name": "Delta College Inc",
+                "city": "Covington",
+                "url": "https://www.deltacollege.com/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 38
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.unitechta.edu/",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 33
+                  }
+                ]
+              },
+              {
+                "name": "Delta College-Slidell Campus",
+                "city": "Slidell",
+                "url": "https://deltacollege.com/",
+                "grads": 31,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 31
+                  }
+                ]
+              },
+              {
+                "name": "Healthcare Training Institute",
+                "city": "Kenner",
+                "url": "https://healthcaretraininginstitutenola.net/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Herzing University-New Orleans",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 64,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 64
+                  }
+                ]
+              },
+              {
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 63,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 63
+                  }
+                ]
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 47,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 47
+                  }
+                ]
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              },
+              {
+                "name": "Blue Cliff College-Lafayette",
+                "city": "Lafayette",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
+                "url": "https://www.unitechta.edu/",
+                "grads": 53,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 53
+                  }
+                ]
+              },
+              {
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Blue Cliff College-Alexandria",
+                "city": "Alexandria",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 46,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 46
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Unitech Training Academy-Houma",
+                "city": "Houma",
+                "url": "https://www.unitechta.edu/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 41
+                  }
+                ]
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "LaSalle Tech",
+                "city": "Houma",
+                "url": "https://lasalletech.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
           }
         }
       ],
@@ -442,6 +2577,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Problem solving, logical thinking, sticking with hard problems, and teamwork.",
+            "classes": "As much math as you can, plus computer science (AP Computer Science if offered).",
+            "talk_to": "A software developer, and your computer science teacher.",
+            "try": "Learn with Code.org or Scratch, then Python; build a website or game; join a coding club."
+          },
           "codes": [
             "15-1252"
           ],
@@ -451,6 +2595,7 @@ window.TOP_JOBS = {
           "growing_fast": true,
           "pay_start": 82930,
           "pay_typical": 102800,
+          "pay_top": 151780,
           "_lmi": {
             "titles": [
               "Software Developers"
@@ -458,6 +2603,289 @@ window.TOP_JOBS = {
             "emp_2024": 3953,
             "emp_2034": 4706,
             "growth_pct": 19.0
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 173,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 155
+                  },
+                  {
+                    "title": "Computer Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 57,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  },
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 86,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 50
+                  },
+                  {
+                    "title": "Informatics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 36
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 68,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 68
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 41
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Data Science, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.suno.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              },
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Computer Programming, Specific Applications",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -478,6 +2906,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Troubleshooting, patience, and explaining tech in plain words.",
+            "classes": "Computer science and Jump Start IT courses that lead to industry certifications.",
+            "talk_to": "Your school or district's IT staff.",
+            "try": "Help family set up devices, or build or repair a computer."
+          },
           "codes": [
             "15-1232"
           ],
@@ -487,6 +2925,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 45050,
           "pay_typical": 52440,
+          "pay_top": 90610,
           "_lmi": {
             "titles": [
               "Computer User Support Specialists"
@@ -494,6 +2933,59 @@ window.TOP_JOBS = {
             "emp_2024": 4089,
             "emp_2034": 4105,
             "growth_pct": 0.4
+          },
+          "training": {
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 62,
+                "programs": [
+                  {
+                    "title": "Computer Support Specialist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 62
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Computer Support Specialist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Computer Support Specialist",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -524,6 +3016,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Math, physics, design, and teamwork.",
+            "classes": "Algebra through calculus, physics, and drafting or engineering courses.",
+            "talk_to": "An engineer at your parish public works office or a local engineering firm.",
+            "try": "Try bridge-building contests, Science Olympiad, or build a model levee for a science fair."
+          },
           "codes": [
             "17-2051"
           ],
@@ -533,6 +3034,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 78770,
           "pay_typical": 105380,
+          "pay_top": 156610,
           "_lmi": {
             "titles": [
               "Civil Engineers"
@@ -540,6 +3042,91 @@ window.TOP_JOBS = {
             "emp_2024": 3323,
             "emp_2034": 3574,
             "growth_pct": 7.6
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 77,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 77
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 38
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -565,6 +3152,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Problem solving, understanding how businesses work, and explaining tech.",
+            "classes": "Computer science, statistics, and business classes.",
+            "talk_to": "IT staff at a company, hospital, or your school district.",
+            "try": "Build a spreadsheet or database project, or compete in FBLA technology events."
+          },
           "codes": [
             "15-1211"
           ],
@@ -574,6 +3170,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 78760,
           "pay_typical": 95660,
+          "pay_top": 141840,
           "_lmi": {
             "titles": [
               "Computer Systems Analysts"
@@ -581,6 +3178,87 @@ window.TOP_JOBS = {
             "emp_2024": 2561,
             "emp_2034": 2768,
             "growth_pct": 8.1
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Computer and Information Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Computer and Information Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              },
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Computer and Information Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Computer and Information Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -606,6 +3284,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Curiosity, collecting data, and writing up what you find.",
+            "classes": "Biology, chemistry, environmental or earth science, and statistics.",
+            "talk_to": "A scientist at a state agency, coastal restoration group, or university.",
+            "try": "Test local water quality, join a citizen science project, or enter the science fair."
+          },
           "codes": [
             "19-2041"
           ],
@@ -615,6 +3302,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 58500,
           "pay_typical": 69820,
+          "pay_top": 132810,
           "_lmi": {
             "titles": [
               "Environmental Scientists and Specialists, Including Health"
@@ -622,6 +3310,115 @@ window.TOP_JOBS = {
             "emp_2024": 1664,
             "emp_2034": 1715,
             "growth_pct": 3.1
+          },
+          "training": {
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Environmental Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 29
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Environmental Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Toxicology",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Environmental Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ]
           }
         }
       ]
@@ -651,6 +3448,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Math, organization, attention to detail, and honesty.",
+            "classes": "Algebra, accounting, personal finance, business, and spreadsheets.",
+            "talk_to": "An accountant or CPA, or the person who handles your school's money.",
+            "try": "Keep a budget, serve as a club treasurer, or try FBLA accounting events."
+          },
           "codes": [
             "13-2011"
           ],
@@ -660,6 +3466,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 59960,
           "pay_typical": 73810,
+          "pay_top": 117110,
           "_lmi": {
             "titles": [
               "Accountants and Auditors"
@@ -667,6 +3474,324 @@ window.TOP_JOBS = {
             "emp_2024": 14375,
             "emp_2034": 15205,
             "growth_pct": 5.8
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 109,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 109
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 61,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 61
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 86,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 86
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 60,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 60
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              },
+              {
+                "name": "Centenary College of Louisiana",
+                "city": "Shreveport",
+                "url": "https://www.centenary.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 51,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 51
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "University of Holy Cross",
+                "city": "New Orleans",
+                "url": "https://uhcno.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Herzing University-New Orleans",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 40,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 40
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 39,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 39
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -692,6 +3817,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Listening, communication, fairness, and organization.",
+            "classes": "English, psychology, business, and speech.",
+            "talk_to": "A human resources manager at a local employer.",
+            "try": "Help recruit members or plan training for a club; join FBLA."
+          },
           "codes": [
             "13-1071",
             "13-1151"
@@ -702,6 +3836,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 48622,
           "pay_typical": 60302,
+          "pay_top": 101896,
           "_lmi": {
             "titles": [
               "Human Resources Specialists",
@@ -710,6 +3845,376 @@ window.TOP_JOBS = {
             "emp_2024": 9538,
             "emp_2034": 10155,
             "growth_pct": 6.5
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 265,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 237
+                  },
+                  {
+                    "title": "Human Resources Development",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 196,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 196
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 56,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 56
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 128,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 128
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 109,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 109
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 56,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 56
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.suno.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "University of Holy Cross",
+                "city": "New Orleans",
+                "url": "https://uhcno.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Herzing University-New Orleans",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 93,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 93
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 90,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 90
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 88,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 88
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 78,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 78
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 65
+                  }
+                ]
+              },
+              {
+                "name": "Centenary College of Louisiana",
+                "city": "Shreveport",
+                "url": "https://www.centenary.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 84,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 84
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 58
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -730,6 +4235,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Creativity, writing, and understanding what people want.",
+            "classes": "English, business or marketing, graphic design, and statistics.",
+            "talk_to": "Someone who does marketing for a local business or nonprofit.",
+            "try": "Run social media for a club or event, or join DECA."
+          },
           "codes": [
             "13-1161",
             "27-3031"
@@ -740,6 +4254,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 46462,
           "pay_typical": 59837,
+          "pay_top": 109116,
           "_lmi": {
             "titles": [
               "Market Research Analysts and Marketing Specialists",
@@ -748,6 +4263,342 @@ window.TOP_JOBS = {
             "emp_2024": 7221,
             "emp_2034": 7636,
             "growth_pct": 5.7
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 274,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 224
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  },
+                  {
+                    "title": "Business Analytics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 132,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 84
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 48
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 239,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 135
+                  },
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 104
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 53,
+                "programs": [
+                  {
+                    "title": "Public Relations, Advertising, and Applied Communication",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 29
+                  },
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 37,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 37
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 81,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 52
+                  },
+                  {
+                    "title": "Public Relations, Advertising, and Applied Communication",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 29
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 68,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 60
+                  },
+                  {
+                    "title": "Apparel and Textile Marketing Management",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Centenary College of Louisiana",
+                "city": "Shreveport",
+                "url": "https://www.centenary.edu/",
+                "grads": 3,
+                "programs": [
+                  {
+                    "title": "Communication, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 31,
+                "programs": [
+                  {
+                    "title": "Communication, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 24
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Speech Communication and Rhetoric",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Public Relations, Advertising, and Applied Communication",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Sports Communication",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -768,6 +4619,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Planning, leadership, communication, and staying organized.",
+            "classes": "Business, math, English, and any class with big group projects.",
+            "talk_to": "A project manager at a construction company, plant, or hospital.",
+            "try": "Lead a club project or event with a budget and a timeline."
+          },
           "codes": [
             "13-1082"
           ],
@@ -777,6 +4637,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 66800,
           "pay_typical": 84850,
+          "pay_top": 143780,
           "_lmi": {
             "titles": [
               "Project Management Specialists"
@@ -784,6 +4645,383 @@ window.TOP_JOBS = {
             "emp_2024": 7554,
             "emp_2034": 8172,
             "growth_pct": 8.2
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 237,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 237
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 196,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 196
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 56,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 56
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 128,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 128
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 109,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 109
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 56,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 56
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.suno.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "Herzing University-New Orleans",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/",
+                "grads": 3,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Project Management",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "University of Holy Cross",
+                "city": "New Orleans",
+                "url": "https://uhcno.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 93,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 93
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 90,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 90
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 88,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 88
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 78,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 78
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 65
+                  }
+                ]
+              },
+              {
+                "name": "Centenary College of Louisiana",
+                "city": "Shreveport",
+                "url": "https://www.centenary.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 84,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 84
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Business/Commerce, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 58
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -804,6 +5042,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Breaking down problems, using data, and presenting ideas.",
+            "classes": "Math and statistics, economics, business, and speech.",
+            "talk_to": "A business consultant or manager.",
+            "try": "Try DECA or FBLA case competitions, or Junior Achievement."
+          },
           "codes": [
             "13-1111"
           ],
@@ -813,6 +5060,7 @@ window.TOP_JOBS = {
           "growing_fast": true,
           "pay_start": 73730,
           "pay_typical": 95540,
+          "pay_top": 167980,
           "_lmi": {
             "titles": [
               "Management Analysts"
@@ -820,6 +5068,432 @@ window.TOP_JOBS = {
             "emp_2024": 5216,
             "emp_2034": 5777,
             "growth_pct": 10.8
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 363,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 237
+                  },
+                  {
+                    "title": "Management Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 87
+                  },
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  },
+                  {
+                    "title": "Business Analytics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 196,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 196
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 56,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 56
+                  }
+                ]
+              },
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 135,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 128
+                  },
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 109,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 109
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 56,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 56
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  },
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.suno.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              },
+              {
+                "name": "University of Holy Cross",
+                "city": "New Orleans",
+                "url": "https://uhcno.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Organizational Leadership",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Herzing University-New Orleans",
+                "city": "Metairie",
+                "url": "https://www.herzing.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 93,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 93
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 90,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 90
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 88,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 88
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 88,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 78
+                  },
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 65
+                  }
+                ]
+              },
+              {
+                "name": "Centenary College of Louisiana",
+                "city": "Shreveport",
+                "url": "https://www.centenary.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 84,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 84
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Business/Commerce, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 58
+                  }
+                ]
+              }
+            ]
           }
         }
       ]
@@ -854,6 +5528,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Safe driving, responsibility, time management, and reading maps.",
+            "classes": "Driver's ed, math, and Jump Start transportation or logistics courses if offered.",
+            "talk_to": "A truck driver, a trucking company recruiter, or a CDL instructor.",
+            "try": "Keep a clean driving record. You can drive trucks in Louisiana at 18 and across state lines at 21."
+          },
           "codes": [
             "53-3032",
             "53-3033"
@@ -864,6 +5547,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 39129,
           "pay_typical": 45500,
+          "pay_top": 71687,
           "_lmi": {
             "titles": [
               "Heavy and Tractor-Trailer Truck Drivers",
@@ -872,6 +5556,61 @@ window.TOP_JOBS = {
             "emp_2024": 44352,
             "emp_2034": 48026,
             "growth_pct": 8.3
+          },
+          "training": {
+            "7": [
+              {
+                "name": "Diesel Driving Academy-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.dda.edu/",
+                "grads": 345,
+                "programs": [
+                  {
+                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 345
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Diesel Driving Academy-Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.dda.edu/",
+                "grads": 337,
+                "programs": [
+                  {
+                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 337
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -903,6 +5642,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Teamwork, strength and fitness, safety, and swimming.",
+            "classes": "PE, shop or maintenance courses, and math.",
+            "talk_to": "A deckhand or someone at a towboat or tugboat company near you.",
+            "try": "Become a strong swimmer and take Louisiana's boater education course."
+          },
           "codes": [
             "53-5011"
           ],
@@ -912,6 +5661,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 37570,
           "pay_typical": 46610,
+          "pay_top": 92420,
           "_lmi": {
             "titles": [
               "Sailors and Marine Oilers"
@@ -919,7 +5669,8 @@ window.TOP_JOBS = {
             "emp_2024": 7184,
             "emp_2034": 7611,
             "growth_pct": 5.9
-          }
+          },
+          "training": {}
         },
         {
           "soc": "53-5021",
@@ -949,6 +5700,17 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Leadership, navigation, understanding weather, and making calm decisions.",
+            "classes": "Math, earth science (weather), and physics.",
+            "talk_to": "A towboat captain or river pilot.",
+            "try": "Take Louisiana's boater education course and look for summer jobs around boats or marinas."
+          },
           "codes": [
             "53-5021"
           ],
@@ -958,6 +5720,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 79830,
           "pay_typical": 117160,
+          "pay_top": 206860,
           "_lmi": {
             "titles": [
               "Captains, Mates, and Pilots of Water Vessels"
@@ -965,7 +5728,8 @@ window.TOP_JOBS = {
             "emp_2024": 6395,
             "emp_2034": 6642,
             "growth_pct": 3.9
-          }
+          },
+          "training": {}
         },
         {
           "soc": "53-7051",
@@ -986,6 +5750,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Safety, focus, teamwork, and showing up on time.",
+            "classes": "Shop, manufacturing or logistics courses, and math.",
+            "talk_to": "A warehouse or distribution center supervisor.",
+            "try": "Get a part-time job that builds reliability. You must be 18 to drive a forklift at work."
+          },
           "codes": [
             "53-7051"
           ],
@@ -995,6 +5768,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 40880,
           "pay_typical": 48950,
+          "pay_top": 61230,
           "_lmi": {
             "titles": [
               "Industrial Truck and Tractor Operators"
@@ -1002,7 +5776,8 @@ window.TOP_JOBS = {
             "emp_2024": 6556,
             "emp_2034": 6605,
             "growth_pct": 0.7
-          }
+          },
+          "training": {}
         },
         {
           "soc": "53-7072, 53-7121",
@@ -1021,6 +5796,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Following safety rules, stamina, and teamwork.",
+            "classes": "Shop, basic chemistry, and math.",
+            "talk_to": "Someone who works at a port, rail yard, or terminal; watch for port job fairs.",
+            "try": "Get a part-time job that builds a record of showing up and working safely."
+          },
           "codes": [
             "53-7072",
             "53-7121"
@@ -1031,6 +5815,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 59039,
           "pay_typical": 61844,
+          "pay_top": 74215,
           "_lmi": {
             "titles": [
               "Pump Operators, Except Wellhead Pumpers",
@@ -1039,7 +5824,8 @@ window.TOP_JOBS = {
             "emp_2024": 2607,
             "emp_2034": 2628,
             "growth_pct": 0.8
-          }
+          },
+          "training": {}
         }
       ]
     },
@@ -1078,6 +5864,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Explaining ideas, patience, organization, and speaking in front of a group.",
+            "classes": "The subjects you love, English, psychology, and any Jump Start or dual-enrollment teaching courses.",
+            "talk_to": "Your favorite teacher. Ask what they love about the job and how they got there.",
+            "try": "Tutor younger students, join Educators Rising, or work as a camp counselor."
+          },
           "codes": [
             "25-2012",
             "25-2021",
@@ -1090,6 +5885,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 49336,
           "pay_typical": 58410,
+          "pay_top": 75689,
           "_lmi": {
             "titles": [
               "Kindergarten Teachers, Except Special Education",
@@ -1100,6 +5896,1627 @@ window.TOP_JOBS = {
             "emp_2024": 45543,
             "emp_2034": 46339,
             "growth_pct": 1.7
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 1340,
+                "programs": [
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 404
+                  },
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 360
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 204
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 79
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 69
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 47
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 39
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  },
+                  {
+                    "title": "Music Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Early Childhood Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "Physics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  },
+                  {
+                    "title": "Economics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  },
+                  {
+                    "title": "French Language and Literature",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Spanish Language and Literature",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              },
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 344,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 96
+                  },
+                  {
+                    "title": "Art/Art Studies, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 58
+                  },
+                  {
+                    "title": "Early Childhood Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 31
+                  },
+                  {
+                    "title": "Family and Consumer Sciences/Human Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 31
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 27
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 24
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Social Studies Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Junior High/Intermediate/Middle School Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Foreign Languages and Literatures, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "English/Language Arts Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Physics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Southern University and A & M College",
+                "city": "Baton Rouge",
+                "url": "https://www.subr.edu/",
+                "grads": 104,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 37
+                  },
+                  {
+                    "title": "Family and Consumer Sciences/Human Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 16
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 540,
+                "programs": [
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 162
+                  },
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 128
+                  },
+                  {
+                    "title": "Art/Art Studies, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 45
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 37
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 32
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 28
+                  },
+                  {
+                    "title": "Early Childhood Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Teacher Education, Multiple Levels",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Foreign Languages and Literatures, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Junior High/Intermediate/Middle School Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Physics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 254,
+                "programs": [
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 87
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 29
+                  },
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 29
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 28
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Kindergarten/Preschool Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  },
+                  {
+                    "title": "Social Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Spanish Language and Literature",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Classics and Classical Languages, Literatures, and Linguistics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Physics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "French Language and Literature",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Russian Language and Literature",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Xavier University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://www.xula.edu/",
+                "grads": 205,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 130
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 31
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Physics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Art/Art Studies, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Junior High/Intermediate/Middle School Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "English/Language Arts Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Music Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 181,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 83
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 23
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 12
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 12
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Physics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Foreign Languages and Literatures, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 98,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 33
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Music Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Spanish Language and Literature",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Economics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Dillard University",
+                "city": "New Orleans",
+                "url": "https://www.dillard.edu/",
+                "grads": 53,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Art/Art Studies, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Physics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Southern University at New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.suno.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "University of Holy Cross",
+                "city": "New Orleans",
+                "url": "https://uhcno.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Biology Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 225,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 104
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "Early Childhood Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 12
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Physics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Foreign Languages and Literatures, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Grambling State University",
+                "city": "Grambling",
+                "url": "https://www.gram.edu/",
+                "grads": 153,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 76
+                  },
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 31
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 119,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 60
+                  },
+                  {
+                    "title": "Music Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Early Childhood Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Physical Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Shreveport",
+                "city": "Shreveport",
+                "url": "https://www.lsus.edu/",
+                "grads": 51,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Early Childhood Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Centenary College of Louisiana",
+                "city": "Shreveport",
+                "url": "https://www.centenary.edu/",
+                "grads": 47,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "French Language and Literature",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Economics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Art/Art Studies, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 153,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 49
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 28
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 12
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 146,
+                "programs": [
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 43
+                  },
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 34
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 12
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Foreign Languages and Literatures, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 131,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 39
+                  },
+                  {
+                    "title": "Art/Art Studies, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Early Childhood Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Political Science and Government, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 113,
+                "programs": [
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 43
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 30
+                  },
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 5
+                  },
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 31,
+                "programs": [
+                  {
+                    "title": "Biology/Biological Sciences, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  },
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "History, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "Social Studies Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Mathematics Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Music Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Foreign Languages and Literatures, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "English Language and Literature, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "English/Language Arts Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "Music, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1126,6 +7543,17 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Communication, staying calm, physical fitness, and good judgment.",
+            "classes": "English, civics or government, psychology, and Spanish.",
+            "talk_to": "Your school resource officer or a local officer.",
+            "try": "Join a Law Enforcement Exploring post, and keep a clean record for the background check."
+          },
           "codes": [
             "33-3051"
           ],
@@ -1135,6 +7563,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 43090,
           "pay_typical": 48380,
+          "pay_top": 69140,
           "_lmi": {
             "titles": [
               "Police and Sheriff's Patrol Officers"
@@ -1142,6 +7571,76 @@ window.TOP_JOBS = {
             "emp_2024": 14920,
             "emp_2034": 15470,
             "growth_pct": 3.7
+          },
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 36,
+                "programs": [
+                  {
+                    "title": "Criminal Justice/Police Science",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 36
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Criminal Justice/Police Science",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Criminal Justice/Police Science",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Bossier Parish Community College",
+                "city": "Bossier City",
+                "url": "https://www.bpcc.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Criminalistics and Criminal Science",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1162,6 +7661,17 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "bach",
+            "grad"
+          ],
+          "prep": {
+            "skills": "Patience, creativity, and understanding that people learn in different ways.",
+            "classes": "Psychology, child development, and English.",
+            "talk_to": "A special education teacher at your school.",
+            "try": "Join a peer buddy program, volunteer with Special Olympics, or join Educators Rising."
+          },
           "codes": [
             "25-2052",
             "25-2058"
@@ -1172,6 +7682,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 50037,
           "pay_typical": 58940,
+          "pay_top": 64460,
           "_lmi": {
             "titles": [
               "Special Education Teachers, Kindergarten and Elementary School",
@@ -1180,6 +7691,90 @@ window.TOP_JOBS = {
             "emp_2024": 6450,
             "emp_2034": 6566,
             "growth_pct": 1.8
+          },
+          "training": {
+            "6": [
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Special Education and Teaching, General",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Special Education and Teaching, General",
+                    "awards": [
+                      "Graduate certificate",
+                      "Master's degree"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 9,
+                "programs": [
+                  {
+                    "title": "Education/Teaching of Individuals with Vision Impairments Including Blindness",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 9
+                  }
+                ]
+              }
+            ],
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Special Education and Teaching, General",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Special Education and Teaching, General",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1205,6 +7800,15 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "grad"
+          ],
+          "prep": {
+            "skills": "Listening, empathy, keeping things private, and problem solving.",
+            "classes": "Psychology, sociology, and English.",
+            "talk_to": "Your school counselor. Ask how they got into counseling.",
+            "try": "Become a peer mentor or volunteer with youth programs."
+          },
           "codes": [
             "21-1012"
           ],
@@ -1214,6 +7818,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 50770,
           "pay_typical": 61870,
+          "pay_top": 87940,
           "_lmi": {
             "titles": [
               "Educational, Guidance, and Career Counselors and Advisors"
@@ -1221,6 +7826,148 @@ window.TOP_JOBS = {
             "emp_2024": 4820,
             "emp_2034": 5179,
             "growth_pct": 7.4
+          },
+          "training": {
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 36,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 36
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 20,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 20
+                  }
+                ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwestern State University of Louisiana",
+                "city": "Natchitoches",
+                "url": "https://www.nsula.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "College Student Counseling and Personnel Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 5,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 5
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1246,6 +7993,16 @@ window.TOP_JOBS = {
               "source": "CareerOneStop"
             }
           ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Physical fitness, teamwork, staying calm, and first aid.",
+            "classes": "PE, health science, and chemistry.",
+            "talk_to": "Firefighters at your local station (many welcome visits).",
+            "try": "Join a Fire Exploring or junior firefighter program, and get CPR certified."
+          },
           "codes": [
             "33-2011"
           ],
@@ -1255,6 +8012,7 @@ window.TOP_JOBS = {
           "growing_fast": false,
           "pay_start": 27510,
           "pay_typical": 33120,
+          "pay_top": 56670,
           "_lmi": {
             "titles": [
               "Firefighters"
@@ -1262,6 +8020,49 @@ window.TOP_JOBS = {
             "emp_2024": 4867,
             "emp_2034": 5054,
             "growth_pct": 3.8
+          },
+          "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Fire Prevention and Safety Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 9
+                  },
+                  {
+                    "title": "Fire Science/Fire-fighting",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Fire Science/Fire-fighting",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              }
+            ]
           }
         }
       ]
@@ -2516,11 +9317,16 @@ window.TOP_JOBS = {
     "Certificate or 2-year degree",
     "4-year degree or more"
   ],
+  "training_source": {
+    "year": "2023\u201324",
+    "label": "U.S. Department of Education, IPEDS Completions 2023\u201324 and CIP\u2013SOC crosswalk",
+    "url": "https://nces.ed.gov/ipeds/"
+  },
   "sources": {
     "projections": "Louisiana Works, Long-Term Occupational Projections 2024-2034 (statewide)",
     "projections_url": "https://www.laworks.net/LaborMarketInfo/LMI_OccAllProj.asp?years=20242034",
     "wages": "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, Louisiana, May 2025",
     "wages_url": "https://www.bls.gov/oes/current/oes_la.htm",
-    "built": "2026-12-14"
+    "built": "2026-12-17"
   }
 };

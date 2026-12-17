@@ -1,5 +1,5 @@
 {
-  "_readme": "Kid-friendly copy for LA Top Jobs. Edit words here, then run `python top_jobs/build_data.py` to merge in the latest LA Works forecasts and BLS wages. Numbers are NOT typed here; the build script fills them in from the official files. Each focus area's `group` names its group in occupations.csv; `soc` may list several codes (comma-separated), which are combined. Training near you: `regions` (LA Works RLMAs, parishes, public colleges/universities) and each job's `train_at` / `look_for`.",
+  "_readme": "Kid-friendly copy for LA Top Jobs. Edit words here, then run `python top_jobs/build_data.py` to merge in the latest LA Works forecasts and BLS wages. Numbers are NOT typed here; the build script fills them in from the official files. Each focus area's `group` names its group in occupations.csv; `soc` may list several codes (comma-separated), which are combined. Training near you: `regions` (LA Works RLMAs, parishes, public colleges/universities) and each job's `train_at` / `look_for`. `awards` limits Training near you to those award levels (cert, assoc, bach, grad); `prep` fills the middle/high school row.",
   "sectors": [
     {
       "id": "trades",
@@ -30,7 +30,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Measuring and fractions, reading plans, and using hand and power tools safely.",
+            "classes": "Geometry, shop or drafting, and your school's Jump Start construction courses (like NCCER Core).",
+            "talk_to": "A carpenter or builder, your career and technical education (CTE) teacher, and apprenticeship program coordinators.",
+            "try": "Build a small project like a shelf or birdhouse, or enter SkillsUSA carpentry contests."
+          }
         },
         {
           "soc": "51-4121",
@@ -54,7 +64,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Steady hands, attention to detail, reading blueprints, and safety habits.",
+            "classes": "Jump Start welding courses, shop or metals, algebra, and geometry.",
+            "talk_to": "A welder at a shipyard, plant, or fabrication shop, and your counselor about dual enrollment in welding.",
+            "try": "Join SkillsUSA welding contests or a summer welding camp at a community college."
+          }
         },
         {
           "soc": "47-2111",
@@ -84,7 +104,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Math, problem solving, and following safety rules and building codes.",
+            "classes": "Algebra, physics, and Jump Start electrical or construction courses.",
+            "talk_to": "A licensed electrician and the people who run electrical apprenticeships near you (ask what's on their entry test).",
+            "try": "Build simple circuits with a kit, or try SkillsUSA electrical wiring contests."
+          }
         },
         {
           "soc": "49-9041",
@@ -113,7 +143,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Figuring out how machines work, troubleshooting, and mechanical reasoning.",
+            "classes": "Physics, algebra, and Jump Start manufacturing or industrial maintenance courses.",
+            "talk_to": "A maintenance tech at a local plant; ask about plant tours or job shadowing.",
+            "try": "Fix bikes or small engines, or join a robotics team."
+          }
         },
         {
           "soc": "47-2152",
@@ -143,7 +183,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Measuring, math, problem solving, and talking with customers.",
+            "classes": "Algebra, geometry, and Jump Start construction courses (like NCCER Core).",
+            "talk_to": "A plumber or pipefitter, and plumbing or pipefitting apprenticeship coordinators.",
+            "try": "Help an adult with simple repairs at home, or try SkillsUSA plumbing contests."
+          }
         }
       ],
       "group": "Skilled Trades & Related"
@@ -177,7 +227,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Caring for people, staying calm under pressure, science, and clear communication.",
+            "classes": "Biology, chemistry, anatomy, and Jump Start health science courses; ask about dual enrollment.",
+            "talk_to": "A nurse (your school nurse is a great start); ask about shadowing at a hospital.",
+            "try": "Join HOSA, earn a CNA certificate in high school if your school offers it, or volunteer at a hospital."
+          }
         },
         {
           "soc": "29-1171",
@@ -201,7 +261,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "grad"
+          ],
+          "prep": {
+            "skills": "Science, careful decision-making, leadership, and empathy.",
+            "classes": "Biology, chemistry, statistics, and advanced or dual-enrollment science.",
+            "talk_to": "A nurse practitioner at a clinic or your family's health provider.",
+            "try": "Join HOSA, volunteer in health care, and remember most NPs start as registered nurses."
+          }
         },
         {
           "soc": "31-1131",
@@ -230,7 +299,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Patience, kindness, teamwork, and clear communication.",
+            "classes": "Health science and biology; some high schools offer CNA certification through Jump Start.",
+            "talk_to": "A CNA at a nursing home or hospital, and your school's health science teacher.",
+            "try": "Volunteer at a senior center, or get CPR certified."
+          }
         },
         {
           "soc": "31-9092",
@@ -254,7 +332,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Organization, communication, computer skills, and basic patient care.",
+            "classes": "Health science, biology, medical terminology, and keyboarding.",
+            "talk_to": "A medical assistant at a doctor's office, and your counselor about dual enrollment.",
+            "try": "Join HOSA, or get CPR and first aid certified."
+          }
         }
       ],
       "group": "Healthcare"
@@ -288,7 +376,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Problem solving, logical thinking, sticking with hard problems, and teamwork.",
+            "classes": "As much math as you can, plus computer science (AP Computer Science if offered).",
+            "talk_to": "A software developer, and your computer science teacher.",
+            "try": "Learn with Code.org or Scratch, then Python; build a website or game; join a coding club."
+          }
         },
         {
           "soc": "15-1232",
@@ -307,7 +404,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Troubleshooting, patience, and explaining tech in plain words.",
+            "classes": "Computer science and Jump Start IT courses that lead to industry certifications.",
+            "talk_to": "Your school or district's IT staff.",
+            "try": "Help family set up devices, or build or repair a computer."
+          }
         },
         {
           "soc": "17-2051",
@@ -336,7 +443,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Math, physics, design, and teamwork.",
+            "classes": "Algebra through calculus, physics, and drafting or engineering courses.",
+            "talk_to": "An engineer at your parish public works office or a local engineering firm.",
+            "try": "Try bridge-building contests, Science Olympiad, or build a model levee for a science fair."
+          }
         },
         {
           "soc": "15-1211",
@@ -360,7 +476,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Problem solving, understanding how businesses work, and explaining tech.",
+            "classes": "Computer science, statistics, and business classes.",
+            "talk_to": "IT staff at a company, hospital, or your school district.",
+            "try": "Build a spreadsheet or database project, or compete in FBLA technology events."
+          }
         },
         {
           "soc": "19-2041",
@@ -384,7 +509,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Curiosity, collecting data, and writing up what you find.",
+            "classes": "Biology, chemistry, environmental or earth science, and statistics.",
+            "talk_to": "A scientist at a state agency, coastal restoration group, or university.",
+            "try": "Test local water quality, join a citizen science project, or enter the science fair."
+          }
         }
       ]
     },
@@ -412,7 +546,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Math, organization, attention to detail, and honesty.",
+            "classes": "Algebra, accounting, personal finance, business, and spreadsheets.",
+            "talk_to": "An accountant or CPA, or the person who handles your school's money.",
+            "try": "Keep a budget, serve as a club treasurer, or try FBLA accounting events."
+          }
         },
         {
           "soc": "13-1071, 13-1151",
@@ -436,7 +579,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Listening, communication, fairness, and organization.",
+            "classes": "English, psychology, business, and speech.",
+            "talk_to": "A human resources manager at a local employer.",
+            "try": "Help recruit members or plan training for a club; join FBLA."
+          }
         },
         {
           "soc": "13-1161, 27-3031",
@@ -455,7 +607,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Creativity, writing, and understanding what people want.",
+            "classes": "English, business or marketing, graphic design, and statistics.",
+            "talk_to": "Someone who does marketing for a local business or nonprofit.",
+            "try": "Run social media for a club or event, or join DECA."
+          }
         },
         {
           "soc": "13-1082",
@@ -474,7 +635,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Planning, leadership, communication, and staying organized.",
+            "classes": "Business, math, English, and any class with big group projects.",
+            "talk_to": "A project manager at a construction company, plant, or hospital.",
+            "try": "Lead a club project or event with a budget and a timeline."
+          }
         },
         {
           "soc": "13-1111",
@@ -493,7 +663,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Breaking down problems, using data, and presenting ideas.",
+            "classes": "Math and statistics, economics, business, and speech.",
+            "talk_to": "A business consultant or manager.",
+            "try": "Try DECA or FBLA case competitions, or Junior Achievement."
+          }
         }
       ]
     },
@@ -526,7 +705,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Safe driving, responsibility, time management, and reading maps.",
+            "classes": "Driver's ed, math, and Jump Start transportation or logistics courses if offered.",
+            "talk_to": "A truck driver, a trucking company recruiter, or a CDL instructor.",
+            "try": "Keep a clean driving record. You can drive trucks in Louisiana at 18 and across state lines at 21."
+          }
         },
         {
           "soc": "53-5011",
@@ -556,7 +744,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Teamwork, strength and fitness, safety, and swimming.",
+            "classes": "PE, shop or maintenance courses, and math.",
+            "talk_to": "A deckhand or someone at a towboat or tugboat company near you.",
+            "try": "Become a strong swimmer and take Louisiana's boater education course."
+          }
         },
         {
           "soc": "53-5021",
@@ -585,7 +783,18 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Leadership, navigation, understanding weather, and making calm decisions.",
+            "classes": "Math, earth science (weather), and physics.",
+            "talk_to": "A towboat captain or river pilot.",
+            "try": "Take Louisiana's boater education course and look for summer jobs around boats or marinas."
+          }
         },
         {
           "soc": "53-7051",
@@ -605,7 +814,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Safety, focus, teamwork, and showing up on time.",
+            "classes": "Shop, manufacturing or logistics courses, and math.",
+            "talk_to": "A warehouse or distribution center supervisor.",
+            "try": "Get a part-time job that builds reliability. You must be 18 to drive a forklift at work."
+          }
         },
         {
           "soc": "53-7072, 53-7121",
@@ -623,7 +841,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Following safety rules, stamina, and teamwork.",
+            "classes": "Shop, basic chemistry, and math.",
+            "talk_to": "Someone who works at a port, rail yard, or terminal; watch for port job fairs.",
+            "try": "Get a part-time job that builds a record of showing up and working safely."
+          }
         }
       ]
     },
@@ -661,7 +888,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Explaining ideas, patience, organization, and speaking in front of a group.",
+            "classes": "The subjects you love, English, psychology, and any Jump Start or dual-enrollment teaching courses.",
+            "talk_to": "Your favorite teacher. Ask what they love about the job and how they got there.",
+            "try": "Tutor younger students, join Educators Rising, or work as a camp counselor."
+          }
         },
         {
           "soc": "33-3051",
@@ -686,7 +922,18 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Communication, staying calm, physical fitness, and good judgment.",
+            "classes": "English, civics or government, psychology, and Spanish.",
+            "talk_to": "Your school resource officer or a local officer.",
+            "try": "Join a Law Enforcement Exploring post, and keep a clean record for the background check."
+          }
         },
         {
           "soc": "25-2052, 25-2058",
@@ -705,7 +952,18 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "bach",
+            "grad"
+          ],
+          "prep": {
+            "skills": "Patience, creativity, and understanding that people learn in different ways.",
+            "classes": "Psychology, child development, and English.",
+            "talk_to": "A special education teacher at your school.",
+            "try": "Join a peer buddy program, volunteer with Special Olympics, or join Educators Rising."
+          }
         },
         {
           "soc": "21-1012",
@@ -729,7 +987,16 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "grad"
+          ],
+          "prep": {
+            "skills": "Listening, empathy, keeping things private, and problem solving.",
+            "classes": "Psychology, sociology, and English.",
+            "talk_to": "Your school counselor. Ask how they got into counseling.",
+            "try": "Become a peer mentor or volunteer with youth programs."
+          }
         },
         {
           "soc": "33-2011",
@@ -753,7 +1020,17 @@
               "title": "Career video",
               "source": "CareerOneStop"
             }
-          ]
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Physical fitness, teamwork, staying calm, and first aid.",
+            "classes": "PE, health science, and chemistry.",
+            "talk_to": "Firefighters at your local station (many welcome visits).",
+            "try": "Join a Fire Exploring or junior firefighter program, and get CPR certified."
+          }
         }
       ]
     }

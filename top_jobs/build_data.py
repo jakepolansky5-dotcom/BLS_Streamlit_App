@@ -62,6 +62,8 @@ def load_wages(socs: list[str], start_socs: list[str]) -> tuple[dict, str]:
     ids = {f"OEUS2200000000000{s.replace('-', '')}13": (s, "13") for s in socs if "typical" not in out[s]}
     ids.update({f"OEUS2200000000000{s.replace('-', '')}12": (s, "12")
                 for s in start_socs if "start" not in out[s]})
+    ids.update({f"OEUS2200000000000{s.replace('-', '')}15": (s, "15")
+                for s in start_socs if "top" not in out[s]})
     year = cache["year"]
     keys = list(ids)
     use_v1 = False
@@ -87,7 +89,7 @@ def load_wages(socs: list[str], start_socs: list[str]) -> tuple[dict, str]:
             soc, d = ids[ser["seriesID"]]
             latest = ser["data"][0]
             year = max(year, latest["year"])
-            out[soc]["start" if d == "12" else "typical"] = int(float(latest["value"]))
+            out[soc][{"12": "start", "13": "typical", "15": "top"}[d]] = int(float(latest["value"]))
         cache["wages"].update(out)
         cache["year"] = year
         WAGE_CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True) + "\n")
@@ -146,6 +148,7 @@ def spotlight_numbers(codes: list[str], proj: pd.DataFrame, wages: dict) -> dict
         "growing_fast": growth >= FAST_GROWTH,
         "pay_start": weighted("start"),
         "pay_typical": weighted("typical"),
+        "pay_top": weighted("top"),
         # kept for staff reference only; the page does not show these
         "_lmi": {"titles": [p["title"] for p in rows], "emp_2024": int(sum(float(p["emp_base"]) for p in rows)),
                  "emp_2034": int(sum(float(p["emp_proj"]) for p in rows)), "growth_pct": round(growth * 100, 1)},
@@ -172,7 +175,8 @@ def onet_wages(soc: str) -> dict:
         y = re.search(r"Bureau of Labor Statistics (\d{4}) wage data", text)
         if m:
             num = lambda v: int(v.replace(",", ""))
-            return {"start": num(m.group(2)), "typical": num(m.group(3)), "year": y.group(1) if y else ""}
+            return {"start": num(m.group(2)), "typical": num(m.group(3)), "top": num(m.group(5)),
+                    "year": y.group(1) if y else ""}
     return {}
 
 
@@ -194,12 +198,13 @@ def main() -> None:
     if wages is None:  # BLS API refused: use cached BLS values, then O*NET for missing starting pay
         cache = json.loads(WAGE_CACHE.read_text()) if WAGE_CACHE.exists() else {"year": "", "wages": {}}
         wages, wage_year = {c: dict(v) for c, v in cache["wages"].items()}, cache["year"]
-        missing = [c for c in spot_codes if "start" not in wages.get(c, {})]
+        missing = [c for c in spot_codes if not {"start", "top"} <= set(wages.get(c, {}))]
         missing += [c for c in all_codes if "typical" not in wages.get(c, {}) and c not in missing]
         for c in missing:
             o = onet_wages(c)
             if o and (not wage_year or o["year"] == wage_year):
-                wages.setdefault(c, {}).update({k: o[k] for k in ("start", "typical")})
+                have = wages.setdefault(c, {})
+                have.update({k: o[k] for k in ("start", "typical", "top") if k not in have})
                 print(f"  {c}: from O*NET (BLS {o['year']})")
             else:
                 print(f"  {c}: no O*NET wages for {wage_year or 'the same year'}")
@@ -237,6 +242,17 @@ def main() -> None:
         print("No starting pay yet for:", ", ".join(missing))
 
     content.pop("_readme", None)
+    # Louisiana programs for each spotlight job (federal college data), grouped by LA Works region
+    import training_data
+    try:
+        content["training_source"] = training_data.build(jobs, content["regions"])
+    except Exception as e:  # keep the previous build's programs if the download fails
+        print(f"Training data unavailable ({e}); keeping the previous build's programs")
+        prev_tr = {tuple(j.get("codes", [])): j.get("training") for s in (prev or {}).get("sectors", []) for j in s["jobs"]}
+        for job in jobs:
+            job["training"] = prev_tr.get(tuple(job["codes"])) or {}
+        content["training_source"] = (prev or {}).get("training_source")
+
     content["sources"] = {
         "projections": f"Louisiana Works, Long-Term Occupational Projections {PROJ_YEARS[:4]}-{PROJ_YEARS[4:]} (statewide)",
         "projections_url": PROJ_PAGE,
