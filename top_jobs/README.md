@@ -28,14 +28,21 @@ picks it up on the next push. Test locally with `streamlit run top_jobs_app.py`.
 
 ## Branding
 
-Styled to the Louisiana Works brand guide: navy `#04345c` (text, buttons), green `#0c9162` (accents, demand bars),
+Styled to the Louisiana Works Style Guide (rev. 9/15/26). Type roles: Nexa Heavy for headlines and H1 (web: Montserrat),
+DIN Next for subheads and body (web: Roboto, Microsoft: Bahnschrift), Noto Serif for accents (Microsoft: Georgia Pro).
+Green text uses Accessible Green `#005e3d`; Accent Green fills. Agency name: "Louisiana Works", or "LA Works" when
+shortened (never LW, LWC or LAW). Tagline "Your future works here." and mission "Your success is our mission."
+are from the guide.
+
+Earlier brand notes: navy `#04345c` (text, buttons), green `#0c9162` (accents, demand bars),
 gold `#ffc107` (play buttons, number rings), coral `#ff6f61` ("Growing fast"), gray `#d3d3d3` (lines). Fonts: Noto Serif
 for headings (alt Georgia Pro), Nexa for body text (alt Arial), DIN Next for labels and numbers (alt Bahnschrift).
 Noto Serif loads from Google Fonts; Nexa and DIN Next are licensed fonts, so visitors see Arial / Bahnschrift unless
 they have them installed or a web license is added (`@font-face` in `index.html`).
 
-**Logo:** save the official logo as `top_jobs/logo.svg` or `top_jobs/logo.png`. It appears at the top of the page
-(the Streamlit app embeds it automatically; for `index.html` opened directly, name it `logo.png`).
+**Logo:** `top_jobs/logo.svg` is the horizontal Louisiana Works logo, exported unaltered (vector) from the
+Louisiana Works Style Guide (rev. 9/15/26), page 11, full color on white. The page, the one-file build and the Streamlit
+app all use it. Per the guide, don't recolor, distort, add effects, or crowd it.
 
 ## Files
 

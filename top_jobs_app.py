@@ -31,7 +31,7 @@ def page_html(index_mtime: float, data_mtime: float) -> str:
         f = SITE / name
         if f.exists():
             uri = f"data:{mime};base64," + base64.b64encode(f.read_bytes()).decode()
-            html = html.replace('src="logo.png"', f'src="{uri}"')
+            html = html.replace('src="logo.svg"', f'src="{uri}"').replace('src="logo.png"', f'src="{uri}"')
             break
     return html
 

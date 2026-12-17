@@ -7,34 +7,37 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
 /* Layout: one long page; each focus area = big numbered marker + summary list + a job-by-row grid (columns = jobs, rows = what / video / training), collapsing to one card per job on phones. */
-/* Louisiana Works brand: navy, green, gold, coral, gray. One light theme, as in the brand guide. */
+/* Louisiana Works Style Guide (rev. 9/15/26): primary + secondary palette, type roles below. One light theme. */
 :root {
-  --navy: #04345c;
-  --green: #0c9162;
-  --gold: #ffc107;
-  --coral: #ff6f61;
-  --gray: #d3d3d3;
+  --navy: #04345c;          /* Navy Blue */
+  --green: #0c9162;         /* Accent Green: fills, bars, large text */
+  --green-text: #005e3d;    /* Accessible Green: small green text */
+  --gold: #ffc107;          /* Sunburst Yellow */
+  --coral: #ff6f61;         /* Accent Coral */
+  --gray: #d3d3d3;          /* Light Grey */
+  --navy-50: #8299a8;       /* 50% Navy Blue */
 
   --bg: #ffffff;
   --surface: #ffffff;
-  --tint: #f3f6f9;        /* pale navy wash for alternating sections */
+  --tint: #f2f5f8;          /* pale navy wash for panels and alternating sections */
   --ink: var(--navy);
-  --muted: #4a6580;       /* navy-gray for secondary text (6:1 on white) */
+  --muted: #5d7284;         /* 80% Navy Blue: secondary text (5:1 on white) */
   --line: var(--gray);
   --brand: var(--navy);
   --brand-ink: #ffffff;
   --gold-soft: #fff3cd;
   --good: var(--green);
   --on-navy: #ffffff;
-  --on-navy-muted: #c9d6e3;
+  --on-navy-muted: #d6e0e8;
 
-  /* Brand fonts, each with the alternative from the guide */
-  --font-display: "Noto Serif", "Georgia Pro", Georgia, serif;      /* headings */
-  --font-body: "Nexa", Arial, sans-serif;                            /* running text */
-  --font-ui: "DIN Next", "DIN Next LT Pro", Bahnschrift, "DIN Alternate", Arial, sans-serif; /* labels, numbers, buttons */
+  /* Type roles from the guide, each falling back to its listed web and Microsoft substitutes */
+  --font-display: "Nexa Heavy", "Nexa", Montserrat, Arial, sans-serif;               /* headlines, H1 */
+  --font-body: "DIN Next", "DIN Next LT Pro", Roboto, Bahnschrift, Arial, sans-serif; /* subheads, H2, body copy */
+  --font-ui: var(--font-body);
+  --font-accent: "Noto Serif", "Georgia Pro", Georgia, serif;                        /* accents, secondary copy */
 
   --step--1: 0.875rem;
   --step-0: 1.0625rem;
@@ -59,7 +62,8 @@ body {
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
-h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; text-wrap: balance; margin: 0; }
+h1, h2 { font-family: var(--font-display); font-weight: 800; line-height: 1.1; text-wrap: balance; margin: 0; }
+h3, h4 { font-family: var(--font-body); font-weight: 700; line-height: 1.2; text-wrap: balance; margin: 0; }
 a { color: var(--brand); }
 a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
 
@@ -71,11 +75,13 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 
 /* ---------- header ---------- */
 .hero { padding-block: 2.5rem 2rem; border-bottom: 5px solid var(--green); background: var(--surface); }
-.brand-logo { display: block; height: 64px; width: auto; max-width: 100%; }
+.brand-logo { display: block; height: 56px; width: auto; max-width: 100%; margin-bottom: 1rem; } /* clear space kept around the mark */
+@media (max-width: 600px) { .brand-logo { height: 40px; } }
 .hero .wrap { display: grid; gap: 1.25rem; }
 .eyebrow { justify-self: start; font-size: var(--step--1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--on-navy); background: var(--navy); padding: .4rem .8rem; margin: 0; }
 .hero h1 { font-size: var(--step-3); font-weight: 800; }
 .hero h1 span { color: var(--green); }
+.tagline { margin: -.35rem 0 0; font-family: var(--font-accent); font-style: italic; font-size: var(--step-1); color: var(--green-text); }
 .hero p.lead { max-width: 62ch; margin: 0; font-size: var(--step-1); line-height: 1.45; }
 .jump { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .5rem; padding: 0; list-style: none; }
 .jump a {
@@ -122,7 +128,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 }
 #sectors > .sector:nth-child(even) .big-num { box-shadow: 0 0 0 5px var(--tint), 0 0 0 9px var(--gold); }
 .sector-head h2 { font-size: var(--step-2); font-weight: 800; }
-.sector-head p { margin: .3rem 0 0; color: var(--muted); max-width: 60ch; }
+.sector-head p { margin: .3rem 0 0; color: var(--muted); max-width: 60ch; font-family: var(--font-accent); font-style: italic; }
 
 /* summary list: the "at a glance" rows from the mockup */
 .glance { width: 100%; border-collapse: collapse; margin-bottom: 2.25rem; font-variant-numeric: tabular-nums; }
@@ -131,7 +137,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .src-note b { color: var(--ink); }
 .glance th { text-align: left; font-size: var(--step--1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 0 1rem .5rem 0; border-bottom: 3px solid var(--green); }
 .glance td { padding: .85rem 1rem .85rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-.glance td.jobname { font-weight: 700; font-size: var(--step-1); font-family: var(--font-display); white-space: nowrap; }
+.glance td.jobname { font-weight: 700; font-size: var(--step-1); font-family: var(--font-body); white-space: nowrap; }
 .glance .pay { font-weight: 700; font-size: var(--step-1); white-space: nowrap; }
 .glance .pay small { display: block; font-weight: 400; font-size: var(--step--1); color: var(--muted); }
 .pay-stats { display: flex; flex-wrap: wrap; gap: .25rem 1.4rem; }
@@ -175,10 +181,10 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .training .ask { margin: .55rem 0 0; font-size: var(--step--1); color: var(--muted); }
 .training .ask b { color: var(--ink); }
 .training .kind { display: block; font-size: .75rem; color: var(--muted); }
-.row-label { font-family: var(--font-display); font-weight: 600; font-size: var(--step-1); line-height: 1.15; padding-block: 1rem; border-top: 1px solid var(--line); }
+.row-label { font-family: var(--font-body); font-weight: 700; color: var(--green-text); font-size: var(--step-1); line-height: 1.15; padding-block: 1rem; border-top: 1px solid var(--line); }
 .cell { padding-block: 1rem; border-top: 1px solid var(--line); min-width: 0; }
 .cell-label { display: none; }
-.what b { font-family: var(--font-display); font-size: var(--step-1); display: block; margin-bottom: .2rem; }
+.what b { font-family: var(--font-body); font-weight: 700; font-size: var(--step-1); display: block; margin-bottom: .2rem; }
 .what p { margin: 0; font-size: .97rem; }
 
 .video {
@@ -208,7 +214,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .school-card { display: grid; gap: .15rem; padding: .55rem .65rem; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 8px; background: var(--surface); }
 .school-name { font-weight: 700; font-size: .9rem; line-height: 1.25; }
 .school-city, .grads { font-family: var(--font-ui); font-size: .75rem; color: var(--muted); }
-.grads { color: var(--green); font-weight: 700; }
+.grads { color: var(--green-text); font-weight: 700; }
 .progs { list-style: none; margin: .2rem 0 0; padding: 0; display: grid; gap: .25rem; font-size: .8rem; line-height: 1.3; }
 .progs b { display: block; font-weight: 600; }
 .progs span { color: var(--muted); font-family: var(--font-ui); font-size: .75rem; }
@@ -218,7 +224,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .more-schools .schools { margin-top: .5rem; }
 .none-here { margin: 0 0 .5rem; font-size: .85rem; color: var(--muted); }
 .prep { margin: 0; display: grid; gap: .15rem; font-size: .88rem; line-height: 1.4; }
-.prep dt { font-family: var(--font-ui); font-weight: 700; font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--green); margin-top: .45rem; }
+.prep dt { font-family: var(--font-ui); font-weight: 700; font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--green-text); margin-top: .45rem; }
 .prep dt:first-child { margin-top: 0; }
 .prep dd { margin: 0; }
 
@@ -250,7 +256,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .toggle[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
 
 .clist { list-style: none; margin: .6rem 0 0; padding: 0; }
-.sub-h { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; margin: 1.2rem 0 .1rem; color: var(--green); }
+.sub-h { font-family: var(--font-body); font-weight: 700; font-size: 1.15rem; margin: 1.2rem 0 .1rem; color: var(--green-text); }
 .crow { display: grid; grid-template-columns: minmax(0, 1fr) 8.5rem 4.5rem; gap: .25rem 1rem; align-items: center; padding-block: .65rem; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
 .crow .nm { font-weight: 700; line-height: 1.3; min-width: 0; }
 .crow .meta { display: flex; flex-wrap: wrap; gap: .35rem .5rem; align-items: center; margin-top: .25rem; font-weight: 400; }
@@ -281,7 +287,10 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 }
 .paym { display: none; font-size: .8rem; font-weight: 700; }
 
-footer { padding-block: 2.5rem 3rem; background: var(--navy); color: var(--on-navy-muted); font-size: var(--step--1); border-top: 5px solid var(--gold); }
+footer { padding-block: 2.5rem 3rem; background: linear-gradient(100deg, var(--navy) 0%, #0b4a63 55%, #0a7a58 100%); color: var(--on-navy-muted); font-size: var(--step--1); border-top: 5px solid var(--gold); }
+footer .wrap.foot-brand { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1.5rem; padding-bottom: .9rem; margin-bottom: .3rem; border-bottom: 1px solid rgba(255,255,255,.25); }
+.foot-brand .mission { font-family: var(--font-accent); font-style: italic; font-size: var(--step-1); color: var(--on-navy); margin: 0; }
+.foot-brand a { font-family: var(--font-body); font-weight: 700; letter-spacing: .08em; color: var(--gold); text-decoration: none; }
 footer a { color: var(--on-navy); }
 footer strong { color: var(--on-navy); }
 footer .wrap { display: grid; gap: .6rem; max-width: 1180px; }
@@ -319,9 +328,9 @@ footer p { margin: 0; max-width: 85ch; }
 
 <header class="hero">
   <div class="wrap">
-    <img class="brand-logo" src="logo.png" alt="Louisiana Works" onerror="this.remove()">
-    <p class="eyebrow">Louisiana · Jobs with a big future</p>
+    <img class="brand-logo" src="logo.svg" alt="Louisiana Works" onerror="this.remove()">
     <h1>Welcome to <span>LA Top Jobs!</span></h1>
+    <p class="tagline">Your future works here.</p>
     <p class="lead">Over the next ten years, some jobs in Louisiana will need more workers than others. We call these “in-demand” jobs, and many of them offer good wages. That’s where this tool comes in: <b>Top Jobs</b> are jobs that will be both in demand and offer good wages to Louisiana’s students.</p>
     <div class="region-bar" id="region-bar"></div>
     <div class="cats">
@@ -347,6 +356,7 @@ footer p { margin: 0; max-width: 85ch; }
 </main>
 
 <footer>
+  <div class="wrap foot-brand"><p class="mission">Your success is our mission.</p><a href="https://www.laworks.net/" target="_blank" rel="noopener">LAWORKS.NET</a></div>
   <div class="wrap" id="sources"></div>
 </footer>
 
@@ -390,7 +400,7 @@ footer p { margin: 0; max-width: 85ch; }
       <span class="school-city">${esc(x.city)}${where ? ` · ${esc(where)} region` : ""}</span>
       <ul class="progs">${x.programs.slice(0, 2).map((pg) => `<li><b>${esc(pg.title)}</b><span>${esc(pg.awards.join(" · "))}</span></li>`).join("")}
         ${x.programs.length > 2 ? `<li class="more-progs">+ ${x.programs.length - 2} more program${x.programs.length > 3 ? "s" : ""}</li>` : ""}</ul>
-      ${x.grads ? `<span class="grads">${x.grads.toLocaleString("en-US")} finished college programs in ${esc((data.training_source || {}).year || "the latest year")}</span>` : ""}
+      ${x.grads ? `<span class="grads">${x.grads.toLocaleString("en-US")} students finished in ${esc((data.training_source || {}).year || "the latest year")}</span>` : ""}
       ${x.approved ? `<span class="tag-approved">State-approved training</span>` : ""}
     </li>`;
 
