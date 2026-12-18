@@ -28,6 +28,12 @@ PROJ_PAGE = "https://www.laworks.net/LaborMarketInfo/LMI_OccAllProj.asp?years=" 
 BLS_API = "https://api.bls.gov/publicAPI/v2/timeseries/data/"
 BLS_API_V1 = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
 
+REGION_URL = "https://www.laworks.net/Downloads/LMI/" + PROJ_YEARS + "Occupations_AllProjRLMA{n}.xlsx"
+# "In demand in your region": one of the region's REGION_TOP_N jobs with the most openings, or the region has
+# at least REGION_SHARE of its fair share of the job's statewide openings (its share of all openings) and at
+# least REGION_MIN_OPENINGS openings a year there.
+REGION_TOP_N, REGION_SHARE, REGION_MIN_OPENINGS = 100, 0.9, 15
+
 # Plain-language demand labels. Thresholds are average job openings per year, statewide.
 DEMAND_LEVELS = [(1000, "Very high demand"), (400, "High demand"), (0, "In demand")]
 FAST_GROWTH = 0.10  # 10-year growth at or above this earns a "Growing fast" tag
@@ -194,6 +200,43 @@ def load_previous() -> dict | None:
     return json.loads(f.read_text().split("= ", 1)[1].rstrip().rstrip(";"))
 
 
+def load_regional(regions: list[dict]) -> dict:
+    """Openings per year by occupation for each LA Works region (RLMA), from the LA Works regional projections."""
+    cache = HERE / ".cache" / "rlma"
+    cache.mkdir(parents=True, exist_ok=True)
+    out = {}
+    for r in regions:
+        f = cache / f"r{r['id']}.xlsx"
+        if not f.exists():
+            resp = requests.get(REGION_URL.format(n=r["id"]), timeout=120)
+            resp.raise_for_status()
+            f.write_bytes(resp.content)
+        title = str(pd.read_excel(f, header=None, nrows=2).iloc[1, 0])
+        if not title.lower().startswith(r["name"].lower()):
+            raise SystemExit(f"Region file {f.name} is '{title}', expected {r['name']}")
+        df = pd.read_excel(f, header=5)
+        soc = df.iloc[:, 0].astype(str).str.strip()
+        keep = soc.str.match(r"^\d\d-\d{4}$") & ~soc.str.endswith("0000")
+        out[r["id"]] = dict(zip(soc[keep], pd.to_numeric(df.iloc[:, 11][keep], errors="coerce").fillna(0) / 10))
+    return out
+
+
+def regional_demand(codes: list[str], reg: dict) -> dict:
+    """Openings per year in each region and the regions where the job counts as in demand."""
+    totals = {rid: sum(v.values()) for rid, v in reg.items()}
+    grand = sum(totals.values())
+    statewide = sum(reg[rid].get(c, 0) for rid in reg for c in codes)
+    openings, hot = {}, []
+    for rid, occ in reg.items():
+        o = sum(occ.get(c, 0) for c in codes)
+        rank = 1 + sum(1 for v in occ.values() if v > o)
+        fair = statewide * totals[rid] / grand if grand else 0
+        openings[rid] = round(o)
+        if o > 0 and (rank <= REGION_TOP_N or (o >= REGION_MIN_OPENINGS and fair and o / fair >= REGION_SHARE)):
+            hot.append(rid)
+    return {"region_openings": openings, "hot_regions": hot}
+
+
 def main() -> None:
     content = json.loads((HERE / "content.json").read_text())
     jobs = [j for s in content["sectors"] for j in s["jobs"]]
@@ -251,6 +294,13 @@ def main() -> None:
         if stale:
             job["pay_start"] = prev_start.get(tuple(codes))
             job["pay_typical"] = prev_pay.get(tuple(codes), job["pay_typical"])
+    # Regional demand (LA Works regional projections): openings per region and where each job is in demand
+    reg = load_regional(content["regions"])
+    for job in jobs:
+        job.update(regional_demand(job["codes"], reg))
+    for g in content["groups"]:
+        for c in g["careers"]:
+            c.update(regional_demand(c["soc"], reg))
     # "How to get there" for every career: featured jobs' text where the codes match, else career_paths.json
     paths = json.loads((HERE / "career_paths.json").read_text()) if (HERE / "career_paths.json").exists() else {}
     spot_path = {frozenset(j["codes"]): (j.get("path"), j.get("path_source")) for j in jobs}
@@ -300,6 +350,8 @@ def main() -> None:
     content["sources"] = {
         "projections": f"Louisiana Works, Long-Term Occupational Projections {PROJ_YEARS[:4]}-{PROJ_YEARS[4:]} (statewide)",
         "projections_url": PROJ_PAGE,
+        "regional": f"Louisiana Works, Long-Term Occupational Projections {PROJ_YEARS[:4]}-{PROJ_YEARS[4:]} (by region)",
+        "regional_rule": {"top_n": REGION_TOP_N, "share": REGION_SHARE, "min_openings": REGION_MIN_OPENINGS},
         "wages": f"U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, Louisiana, May {wage_year}",
         "wages_url": "https://www.bls.gov/oes/current/oes_la.htm",
         "built": date.today().isoformat(),

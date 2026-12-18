@@ -91,6 +91,20 @@ and universities are in `content.json` under `regions`. Each job's `train_at` sa
 (`college`, `university`, `apprenticeship`, `onjob`, `academy`) and `look_for` says which program to ask about.
 The choice is remembered in the browser. Schools are listed by type, not by verified program, so check each one.
 
+## Regional demand ("In demand in your region")
+
+The "Your region" picker under the sector buttons (shared with every other region picker) filters each sector's
+top jobs to the ones in demand in that region, adds an "In demand in X region" badge to them (and to careers in
+All careers), and offers "Show all for Louisiana". Pay, demand labels and openings shown stay statewide.
+
+Data: LA Works 2024–2034 projections for each Regional Labor Market Area
+(`20242034Occupations_AllProjRLMA1.xlsx` … `RLMA8.xlsx`, cached in `.cache/rlma`). `build_data.py` adds
+`region_openings` and `hot_regions` to every job and career. A job is in demand in a region if it is one of the
+region's 100 jobs with the most openings, or the region has at least 90% of its fair share of the job's statewide
+openings (the region's share of all openings) and at least 15 openings a year. Change `REGION_TOP_N`,
+`REGION_SHARE` and `REGION_MIN_OPENINGS` in `build_data.py` to tune it. If no top job in a sector qualifies in a
+region, the sector shows its statewide list with a note.
+
 ## Training programs (data-driven)
 
 `training_data.py` (run by `build_data.py`) lists, for each spotlight job and LA Works region, the Louisiana schools
