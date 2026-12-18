@@ -163,7 +163,8 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .src-note b { color: var(--ink); }
 .glance th { text-align: left; font-size: var(--step--1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 0 1rem .5rem 0; border-bottom: 3px solid var(--green); }
 .glance td { padding: .85rem 1rem .85rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-.glance td.jobname { font-weight: 700; font-size: var(--step-1); font-family: var(--font-body); white-space: nowrap; }
+.glance td.jobname { font-weight: 700; font-size: var(--step-1); font-family: var(--font-body); min-width: 9rem; max-width: 16rem; }
+.glance td.pay { min-width: 13.5rem; }
 .glance .pay { font-weight: 700; font-size: var(--step-1); white-space: nowrap; }
 .glance .pay small { display: block; font-weight: 400; font-size: var(--step--1); color: var(--muted); }
 .pay-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .25rem 1rem; max-width: 22rem; }
@@ -358,9 +359,9 @@ footer p { margin: 0; max-width: 85ch; }
 .jrow { cursor: pointer; }
 .jrow:hover td { background: var(--tint); }
 .jrow.open td { border-bottom-color: transparent; background: var(--tint); }
-.job-toggle { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: .4rem; font: inherit; color: var(--green-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.job-toggle { all: unset; cursor: pointer; display: inline; line-height: 1.25; font: inherit; color: var(--green-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .job-toggle:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
-.job-toggle .chev { width: 1.1rem; height: 1.1rem; flex: none; transition: transform .15s ease; }
+.job-toggle .chev { width: 1.1rem; height: 1.1rem; margin-left: .3rem; vertical-align: -.15em; transition: transform .15s ease; }
 .job-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
 @media (prefers-reduced-motion: reduce) { .job-toggle .chev { transition: none; } }
 .glance td:first-child { padding-left: .6rem; }
