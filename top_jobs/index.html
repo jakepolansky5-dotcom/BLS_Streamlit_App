@@ -407,6 +407,8 @@ footer p { margin: 0; max-width: 85ch; }
 .map-parish select { font: inherit; font-weight: 400; font-size: .92rem; max-width: 100%; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .4rem .5rem; max-width: 100%; }
 .map-parishes { display: none; }
 @media (max-width: 480px) { .map-pick { grid-template-columns: 6.5rem minmax(0, 1fr); gap: .5rem .8rem; } }
+@media (max-width: 380px) { .map-pick { grid-template-columns: 5rem minmax(0, 1fr); padding: .6rem .7rem; } }
+.map-parish, .map-parish select { width: 100%; min-width: 0; }
 .reg-filter { margin: 0 0 .35rem; padding: .55rem .75rem; background: var(--tint); border-left: 4px solid var(--gold); border-radius: 8px; font-size: .92rem; font-family: var(--font-ui); }
 .map-side .linkish { font-size: .85rem; }
 .linkish { all: unset; cursor: pointer; color: var(--green-text); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
@@ -430,14 +432,11 @@ footer p { margin: 0; max-width: 85ch; }
 .byreg-table .yes svg { width: 1rem; height: 1rem; }
 .byreg-table .cnt { font-weight: 700; white-space: nowrap; }
 .byreg-table .of { font-weight: 400; color: var(--muted); }
-.top-tag { display: inline-block; margin-left: .25rem; padding: 0 .4rem; border-radius: 999px; background: var(--gold); color: var(--navy); font-family: var(--font-ui); font-size: .68rem; font-weight: 700; vertical-align: .1em; white-space: nowrap; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.byreg-table .ab { display: none; }
-.byreg-legend { display: none; margin: .75rem 0 0; font-size: .8rem; color: var(--muted); gap: .3rem .9rem; flex-wrap: wrap; }
 @media (max-width: 900px) {
-  .byreg-table .full { display: none; }
-  .byreg-table .ab { display: inline; }
-  .byreg-legend { display: flex; }
+  /* narrow screens: full region names turned sideways so all 8 columns fit */
+  .byreg-table thead th.rc { vertical-align: bottom; padding: .5rem .1rem; }
+  .byreg-table thead th.rc .full { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; display: inline-block; text-transform: none; letter-spacing: 0; font-size: .78rem; }
   .byreg-table th[scope="row"], .byreg-table th.cn { min-width: 9rem; max-width: 11rem; }
   .byreg-table .of { display: none; }
   .byreg-table th, .byreg-table td { padding: .45rem .3rem; }
@@ -450,8 +449,7 @@ footer p { margin: 0; max-width: 85ch; }
   .byreg-table .yes svg { width: .8rem; height: .8rem; }
   .byreg-table thead th { font-size: .66rem; letter-spacing: 0; }
   .byreg-table .grp-row th { font-size: .9rem; }
-  .top-tag { display: table; margin: .15rem 0 0; }
-}
+  }
 </style>
 </head>
 <body>
@@ -838,9 +836,6 @@ footer p { margin: 0; max-width: 85ch; }
   });
 
   // ---------- jobs by region: every career, every region ----------
-  const SHORT = { "New Orleans": "NO", "Baton Rouge": "BR", "Houma": "HO", "Lafayette": "LF", "Lake Charles": "LC", "Alexandria": "AX", "Shreveport": "SH", "Monroe": "MO" };
-  const short = (x) => SHORT[x.name] || x.name.slice(0, 2).toUpperCase();
-  const featuredCodes = new Set(data.sectors.flatMap((s) => s.jobs.map((j) => (j.codes || [j.soc]).slice().sort().join(","))));
   let byRegGroup = "", byRegOpen = false;
   const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   function renderByRegion() {
@@ -848,10 +843,10 @@ footer p { margin: 0; max-width: 85ch; }
     el.dataset.ready = "1";
     const r = region(), rule = data.sources.regional_rule;
     const groups = data.groups.filter((g) => !byRegGroup || g.name === byRegGroup);
-    const head = regions.map((x) => `<th scope="col" class="rc${r && r.id === x.id ? " here" : ""}" title="${esc(x.name)} region"><span class="full">${esc(x.name)}</span><span class="ab" aria-hidden="true">${short(x)}</span></th>`).join("");
+    const head = regions.map((x) => `<th scope="col" class="rc${r && r.id === x.id ? " here" : ""}" title="${esc(x.name)} region"><span class="full">${esc(x.name)}</span></th>`).join("");
     const body = groups.map((g) => `<tr class="grp-row"><th scope="rowgroup" colspan="${regions.length + 2}">${esc(g.name)}</th></tr>` + g.careers.map((c) => {
-      const hot = c.hot_regions || [], feat = featuredCodes.has(c.soc.slice().sort().join(","));
-      return `<tr><th scope="row">${esc(c.name)}${feat ? ' <span class="top-tag">Top job</span>' : ""}</th>
+      const hot = c.hot_regions || [];
+      return `<tr><th scope="row">${esc(c.name)}</th>
         ${regions.map((x) => `<td class="rc${r && r.id === x.id ? " here" : ""}">${hot.includes(x.id) ? `<span class="yes">${CHECK}<span class="sr">In demand in ${esc(x.name)}</span></span>` : `<span class="sr">Not in demand in ${esc(x.name)}</span>`}</td>`).join("")}
         <td class="cnt">${hot.length}<span class="of"> of ${regions.length}</span></td></tr>`;
     }).join("")).join("");
@@ -866,7 +861,7 @@ footer p { margin: 0; max-width: 85ch; }
       <div class="byreg-scroll" tabindex="0" role="region" aria-label="Careers and the regions where they are in demand">
         <table class="byreg-table"><thead><tr><th scope="col" class="cn">Career</th>${head}<th scope="col" class="cnt">Regions</th></tr></thead><tbody>${body}</tbody></table>
       </div>
-      <p class="byreg-legend">${regions.map((x) => `<span><b>${short(x)}</b> ${esc(x.name)}</span>`).join("")}</p>`;
+`;
     el.innerHTML = `<div class="wrap">
       <div class="browse-head">
         <p class="eyebrow">Every career, every region</p>
