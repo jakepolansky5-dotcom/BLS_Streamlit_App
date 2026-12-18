@@ -381,8 +381,27 @@ footer p { margin: 0; max-width: 85ch; }
   .jrow:hover td, .jrow.open td { background: none; }
 }
 .ada-note { margin-top: .4rem; padding-top: .8rem; border-top: 1px solid rgba(255,255,255,.25); }
-.top-region { margin-top: 1.1rem; }
-.map-pick { display: grid; grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); gap: 1.25rem 2rem; align-items: center; }
+.pickers { display: grid; gap: 1.25rem; }
+.map-pick { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: 1.25rem 2rem; align-items: center; }
+@media (min-width: 980px) {
+  /* desktop: intro, sectors and region text on the left; the map on the right */
+  .hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 25rem); column-gap: 3rem; }
+  .hero .wrap > * { grid-column: 1 / -1; }
+  .hero .wrap > p.lead { grid-column: 1; grid-row: 4; }
+  .pickers, .top-region, .map-pick { display: contents; }
+  .hero .cats { grid-column: 1; grid-row: 5; }
+  .hero .map-side { grid-column: 1; grid-row: 6; grid-template-columns: auto minmax(0, 1fr); align-items: end; column-gap: 1.25rem; }
+  .map-side .cats-label, .map-status, .map-parishes { grid-column: 1 / -1; }
+  .map-side [data-open-byreg] { justify-self: start; margin-bottom: .55rem; }
+  .hero .la-map { grid-column: 2; grid-row: 4 / 7; align-self: center; }
+  .map-status { max-width: 46ch; }
+}
+.byreg-toggle { display: inline-flex; align-items: center; gap: .45rem; font: inherit; font-family: var(--font-ui); font-weight: 700; color: var(--brand-ink, #fff); background: var(--navy); border: 0; border-radius: 999px; padding: .6rem 1.1rem; cursor: pointer; margin-bottom: 1rem; }
+.byreg-toggle:hover { background: var(--green); }
+.byreg-toggle:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.byreg-toggle .chev { width: 1.1rem; height: 1.1rem; transition: transform .15s ease; }
+.byreg-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .byreg-toggle .chev { transition: none; } }
 .la-map { width: 100%; height: auto; display: block; }
 .la-map .rg { fill: #dbe5ee; stroke: var(--surface); stroke-width: 2.5; cursor: pointer; transition: fill .15s ease; }
 .la-map .rg:hover { fill: #b9cfe0; }
@@ -454,9 +473,11 @@ footer p { margin: 0; max-width: 85ch; }
     <h1>Welcome to <span>Louisiana’s Top Jobs</span></h1>
     <p class="tagline">Your future works here.</p>
     <p class="lead"><b>Top Jobs</b> are those that both offer good wages and will be in-demand during the next decade. If you’re a current student in Louisiana and considering what you want to do after high school, take some time to explore the jobs on this site.</p>
-    <div class="cats">
-      <p class="cats-label">Choose a sector to see its top jobs</p>
-      <ul class="jump" id="jump" aria-label="Sectors"></ul>
+    <div class="pickers">
+      <div class="cats">
+        <p class="cats-label">Choose a sector to see its top jobs</p>
+        <ul class="jump" id="jump" aria-label="Sectors"></ul>
+      </div>
       <div class="top-region" id="top-region"></div>
     </div>
   </div>
@@ -465,7 +486,6 @@ footer p { margin: 0; max-width: 85ch; }
 <main>
   <div class="wrap pick-prompt" id="pick-prompt"><p>Pick a sector above to see its top jobs, what the work is like, how to get ready, and where to train near you.</p></div>
   <div id="sectors"></div>
-  <section id="by-region" class="browse byreg" aria-labelledby="byreg-title" hidden></section>
   <section id="all-careers" class="browse" aria-labelledby="browse-title" hidden>
     <div class="wrap">
       <div class="browse-head">
@@ -477,6 +497,7 @@ footer p { margin: 0; max-width: 85ch; }
       <div class="groups" id="groups"></div>
     </div>
   </section>
+  <section id="by-region" class="browse byreg" aria-labelledby="byreg-title"></section>
 </main>
 
 <footer>
@@ -600,14 +621,15 @@ footer p { margin: 0; max-width: 85ch; }
     return `<div class="map-pick">${map}
       <div class="map-side">
         <p class="cats-label">${PIN}Find top jobs in your region</p>
-        <p class="map-status" aria-live="polite">${r ? `Showing the top jobs in demand in the <b>${esc(r.name)}</b> region.` : `${MAP ? "Tap your region on the map" : "Choose your region"} to see the top jobs in demand near you.`}</p>
-        <label class="map-parish" for="top-region-select">Not sure? Pick your parish
+        <p class="map-status" aria-live="polite">${r ? `Top jobs for the <b>${esc(r.name)}</b> region.` : `Statewide: top jobs for all of Louisiana. ${MAP ? "Tap your region on the map" : "Choose your region"} to see the ones most in demand near you.`}</p>
+        <label class="map-parish" for="top-region-select">Region or parish
           <select id="top-region-select" data-mini-region>
-            <option value="">${r ? "Change region" : "Choose a parish or region"}</option>
-            <optgroup label="Parishes">${allParishes.map((p) => `<option value="p:${esc(p)}">${esc(p)}</option>`).join("")}</optgroup>
+            <option value="all"${r ? "" : " selected"}>Statewide (all of Louisiana)</option>
             <optgroup label="Regions">${regions.map((x) => `<option value="r:${esc(x.id)}"${r && x.id === r.id ? " selected" : ""}>${esc(x.name)}</option>`).join("")}</optgroup>
+            <optgroup label="Parishes">${allParishes.map((p) => `<option value="p:${esc(p)}">${esc(p)}</option>`).join("")}</optgroup>
           </select></label>
-        ${r ? `<p class="map-parishes">Includes ${esc(r.parishes.join(", "))} parishes.</p><button type="button" class="linkish" data-clear-region>Show all of Louisiana</button>` : ""}
+        ${r ? `<p class="map-parishes">The ${esc(r.name)} region includes ${esc(r.parishes.join(", "))} parishes.</p>` : ""}
+        <button type="button" class="linkish" data-open-byreg>See every job by region</button>
       </div></div>`;
   };
   function applyRegion() {
@@ -626,12 +648,10 @@ footer p { margin: 0; max-width: 85ch; }
       const none = r && !hot.length;
       sec.querySelectorAll(".glance-scroll, .glance-hint, .glance-scroll + .src-note").forEach((el) => { el.hidden = none; });
       if (!note) return;
-      if (!r) note.innerHTML = `<button type="button" class="linkish" data-goto-top-region>Pick your region on the map</button> to see which of these jobs are in demand near you.`;
-      else if (none) note.innerHTML = `None of the top jobs in this sector are in demand in the ${esc(r.name)} region. Try another sector, or see <button type="button" class="linkish" data-cat-link="by-region">Jobs by region</button>.`;
-      else if (hot.length === s.jobs.length) note.innerHTML = `All ${hot.length} of these top jobs are in demand in the ${esc(r.name)} region.`;
-      else note.innerHTML = `Showing the ${hot.length} top jobs in this sector that are in demand in the ${esc(r.name)} region.`;
+      note.hidden = !none;
+      note.innerHTML = none ? `None of this sector's jobs are among the most in demand in the ${esc(r.name)} region. Choose Statewide above, or <button type="button" class="linkish" data-open-byreg>see every job by region</button>.` : "";
     });
-    const br = document.getElementById("by-region"); if (br && br.dataset.ready) renderByRegion();
+    const br = document.getElementById("by-region"); if (br && br.dataset.ready && byRegOpen) renderByRegion();
   }
 
   function setRegion(id) {
@@ -646,11 +666,10 @@ footer p { margin: 0; max-width: 85ch; }
   }
 
   // ---------- categories: one section at a time ----------
-  const CATS = data.sectors.filter((s) => s.status === "live").map((s) => s.id).concat("all-careers", "by-region");
+  const CATS = data.sectors.filter((s) => s.status === "live").map((s) => s.id).concat("all-careers");
   function showCategory(id, scroll = true) {
     CATS.forEach((c) => { const el = document.getElementById(c); if (el) el.hidden = c !== id; });
     document.getElementById("pick-prompt").hidden = true;
-    if (id === "by-region") renderByRegion();
     document.querySelectorAll("#jump [data-cat]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.cat === id)));
     const el = document.getElementById(id);
     if (scroll && el) {
@@ -680,8 +699,7 @@ footer p { margin: 0; max-width: 85ch; }
   // jump links
   document.getElementById("jump").innerHTML = data.sectors.filter((s) => s.status === "live").map((s, i) =>
     `<li><button type="button" data-cat="${esc(s.id)}" aria-pressed="false" aria-controls="${esc(s.id)}">${esc(s.name)}</button></li>`).join("")
-    + `<li><button type="button" data-cat="all-careers" aria-pressed="false" aria-controls="all-careers">All careers</button></li>`
-    + `<li><button type="button" data-cat="by-region" aria-pressed="false" aria-controls="by-region">Jobs by region</button></li>`;
+    + `<li><button type="button" data-cat="all-careers" aria-pressed="false" aria-controls="all-careers">All careers</button></li>`;
   document.getElementById("jump").addEventListener("click", (e) => {
     const b = e.target.closest("[data-cat]");
     if (b) showCategory(b.dataset.cat);
@@ -726,7 +744,7 @@ footer p { margin: 0; max-width: 85ch; }
         <div><h2>${esc(s.name)}</h2><p style="margin:.2rem 0 0">Coming soon</p></div></section>`;
     }
     const glance = `
-      <p class="reg-filter" data-sector="${esc(s.id)}" aria-live="polite"></p>
+      <p class="reg-filter" data-sector="${esc(s.id)}" aria-live="polite" hidden></p>
       <p class="glance-hint">Click a job to see what it's like, how to get ready, and where to train.</p>
       <div class="glance-scroll"><table class="glance">
         <thead><tr><th scope="col">Job</th><th scope="col">Annual pay</th><th scope="col">Demand in Louisiana</th><th scope="col" class="how">How to get there</th></tr></thead>
@@ -777,7 +795,6 @@ footer p { margin: 0; max-width: 85ch; }
   document.addEventListener("click", (e) => {
     const rg = e.target.closest("[data-map-region]");
     if (rg) { pickMapRegion(rg.dataset.mapRegion); return; }
-    if (e.target.closest("[data-clear-region]")) { setRegion(null); const m = document.querySelector("[data-map-region]"); if (m) m.focus({ preventScroll: true }); return; }
     const link = e.target.closest("[data-cat-link]");
     if (link) { showCategory(link.dataset.catLink); return; }
     if (e.target.closest("[data-goto-top-region]")) {
@@ -816,6 +833,7 @@ footer p { margin: 0; max-width: 85ch; }
   });
   document.addEventListener("change", (e) => {
     const mini = e.target.closest("[data-mini-region]");
+    if (mini && mini.value === "all") { setRegion(null); const again = document.getElementById(mini.id); if (again) again.focus(); return; }
     if (mini && mini.value) {
       const [kind, val] = [mini.value.slice(0, 1), mini.value.slice(2)], id = mini.id;
       setRegion(kind === "r" ? val : parishToRegion[val]);
@@ -834,7 +852,7 @@ footer p { margin: 0; max-width: 85ch; }
   const SHORT = { "New Orleans": "NO", "Baton Rouge": "BR", "Houma": "HO", "Lafayette": "LF", "Lake Charles": "LC", "Alexandria": "AX", "Shreveport": "SH", "Monroe": "MO" };
   const short = (x) => SHORT[x.name] || x.name.slice(0, 2).toUpperCase();
   const featuredCodes = new Set(data.sectors.flatMap((s) => s.jobs.map((j) => (j.codes || [j.soc]).slice().sort().join(","))));
-  let byRegGroup = "";
+  let byRegGroup = "", byRegOpen = false;
   const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   function renderByRegion() {
     const el = document.getElementById("by-region"); if (!el) return;
@@ -848,15 +866,10 @@ footer p { margin: 0; max-width: 85ch; }
         ${regions.map((x) => `<td class="rc${r && r.id === x.id ? " here" : ""}">${hot.includes(x.id) ? `<span class="yes">${CHECK}<span class="sr">In demand in ${esc(x.name)}</span></span>` : `<span class="sr">Not in demand in ${esc(x.name)}</span>`}</td>`).join("")}
         <td class="cnt">${hot.length}<span class="of"> of ${regions.length}</span></td></tr>`;
     }).join("")).join("");
-    el.innerHTML = `<div class="wrap">
-      <div class="browse-head">
-        <p class="eyebrow">Every career, every region</p>
-        <h2 id="byreg-title">Jobs in demand by region</h2>
-        <p>A check means the career is in demand in that Louisiana Works region: it is one of the region's ${rule.top_n} jobs with the most openings, or the region has at least its fair share of the job's openings (${Math.round(rule.share * 100)}% or more of what the region's size would predict) and at least ${rule.min_openings} openings a year. Source: <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">${esc(data.sources.regional)}</a>.</p>
-      </div>
+    const table = !byRegOpen ? "" : `
       <div class="byreg-controls">
-        <div class="chips" role="group" aria-label="Filter by career group">
-          <button type="button" class="toggle" data-byreg-group="" aria-pressed="${!byRegGroup}">All groups</button>
+        <div class="chips" role="group" aria-label="Filter by sector">
+          <button type="button" class="toggle" data-byreg-group="" aria-pressed="${!byRegGroup}">All sectors</button>
           ${data.groups.map((g) => `<button type="button" class="toggle" data-byreg-group="${esc(g.name)}" aria-pressed="${byRegGroup === g.name}">${esc(g.name)}</button>`).join("")}
         </div>
         <button type="button" class="dl-btn" data-byreg-download>Download as a spreadsheet (CSV)</button>
@@ -864,9 +877,18 @@ footer p { margin: 0; max-width: 85ch; }
       <div class="byreg-scroll" tabindex="0" role="region" aria-label="Careers and the regions where they are in demand">
         <table class="byreg-table"><thead><tr><th scope="col" class="cn">Career</th>${head}<th scope="col" class="cnt">Regions</th></tr></thead><tbody>${body}</tbody></table>
       </div>
-      <p class="byreg-legend">${regions.map((x) => `<span><b>${short(x)}</b> ${esc(x.name)}</span>`).join("")}</p>
+      <p class="byreg-legend">${regions.map((x) => `<span><b>${short(x)}</b> ${esc(x.name)}</span>`).join("")}</p>`;
+    el.innerHTML = `<div class="wrap">
+      <div class="browse-head">
+        <p class="eyebrow">Every career, every region</p>
+        <h2 id="byreg-title">Jobs in demand by region</h2>
+        <p>A check means the career is in demand in that Louisiana Works region: it is one of the region's ${rule.top_n} jobs with the most openings, or the region has at least its fair share of the job's openings (${Math.round(rule.share * 100)}% or more of what the region's size would predict) and at least ${rule.min_openings} openings a year. Source: <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">${esc(data.sources.regional)}</a>.</p>
+      </div>
+      <button type="button" class="byreg-toggle" data-byreg-toggle aria-expanded="${byRegOpen}" aria-controls="byreg-body">${byRegOpen ? "Hide the table" : "Show every job by region"}${CHEV}</button>
+      <div id="byreg-body">${table}</div>
     </div>`;
   }
+  renderByRegion();
   function byRegionCsv() {
     const q = (v) => `"${String(v).replace(/"/g, '""')}"`;
     const rows = [["Group", "Career", "SOC code(s)", ...regions.map((x) => x.name + " region"), "Number of regions", "Openings per year (statewide)"]];
@@ -875,6 +897,15 @@ footer p { margin: 0; max-width: 85ch; }
   }
   document.addEventListener("click", (e) => {
     const g = e.target.closest("[data-byreg-group]");
+    if (e.target.closest("[data-byreg-toggle]")) { byRegOpen = !byRegOpen; renderByRegion(); const t = document.querySelector("[data-byreg-toggle]"); if (t) t.focus(); return; }
+    if (e.target.closest("[data-open-byreg]")) {
+      byRegOpen = true; renderByRegion();
+      const sec = document.getElementById("by-region");
+      const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      sec.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+      const t = sec.querySelector("[data-byreg-toggle]"); if (t) t.focus({ preventScroll: true });
+      return;
+    }
     if (g) { byRegGroup = g.dataset.byregGroup; renderByRegion(); const again = document.querySelector(`[data-byreg-group="${CSS.escape(byRegGroup)}"]`); if (again) again.focus(); return; }
     if (e.target.closest("[data-byreg-download]")) {
       const blob = new Blob(["\ufeff" + byRegionCsv()], { type: "text/csv;charset=utf-8" });
