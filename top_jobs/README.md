@@ -114,6 +114,15 @@ OnLine where the Handbook has no page (cargo loaders, chemical plant operators, 
 theirs in `content.json` (`path`, `path_source`); the other careers are in `career_paths.json`. Each was checked
 against its source page on 12/18/2026.
 
+## Which programs count for each career
+
+`program_rules.json` decides which training programs appear under each career, for both sources (college programs and
+state-approved programs): the program codes (CIP) that directly prepare for the job, general "fallback" codes shown
+only where a region has nothing specific (e.g. business administration for supply chain planners), and title words to
+include or exclude for state-approved programs, whose own job codes are often too broad (e.g. process technology belongs
+to plant operators, not chemical lab technicians). Reviewed career by career on 12/18/2026; edit the file and rebuild to
+adjust.
+
 ## Middle & high school prep
 
 Each spotlight job's `prep` in `content.json` (skills, classes, talk_to, try) fills the "Get ready in middle & high

@@ -1,0 +1,860 @@
+{
+ "_readme": "Which training programs count for each career (Training near you). 'cips' = program codes (CIP 2020; a prefix like '13.12' matches every code that starts with it) that directly prepare for the job. 'fallback_cips' are shown only when a region has no 'cips' program (e.g. a general business degree). For state-approved programs, 'include_titles' adds programs whose name contains one of these words even if their code differs, and 'exclude_titles' removes programs whose name contains one of these words. Careers with no entry show no programs (only the statewide links).",
+ "Accountants": {
+  "cips": [
+   "52.0301",
+   "52.0303",
+   "52.0304",
+   "52.0305",
+   "52.1601"
+  ],
+  "exclude_titles": [
+   "Office Administration",
+   "Accounts Payable"
+  ]
+ },
+ "Project Managers": {
+  "cips": [
+   "52.0211"
+  ],
+  "fallback_cips": [
+   "52.0201",
+   "52.0101"
+  ],
+  "include_titles": [
+   "Project Management",
+   "Project Manager",
+   "Project+"
+  ],
+  "exclude_titles": [
+   "Six Sigma"
+  ]
+ },
+ "Business Consultants": {
+  "cips": [
+   "52.1301",
+   "52.0601",
+   "52.0213",
+   "30.7102"
+  ],
+  "fallback_cips": [
+   "52.0201",
+   "52.0101"
+  ],
+  "exclude_titles": [
+   "Administrative",
+   "Project Manag",
+   "Administrative Professional"
+  ]
+ },
+ "Human Resources & Training Specialists": {
+  "cips": [
+   "52.1001",
+   "52.1005",
+   "52.1099",
+   "13.1201",
+   "13.0501"
+  ],
+  "fallback_cips": [
+   "52.0201"
+  ],
+  "exclude_titles": [
+   "Administrative Professional"
+  ]
+ },
+ "Marketing & Communications Specialists": {
+  "cips": [
+   "52.1401",
+   "09.0900",
+   "09.0902",
+   "09.0903",
+   "52.0501",
+   "09.0102",
+   "09.0101",
+   "09.0100"
+  ]
+ },
+ "Supply Chain Planners": {
+  "cips": [
+   "52.0203",
+   "52.0205"
+  ],
+  "fallback_cips": [
+   "52.0201"
+  ],
+  "exclude_titles": [
+   "Dispatch",
+   "Six Sigma",
+   "Administrative Professional"
+  ]
+ },
+ "Financial Advisors": {
+  "cips": [
+   "52.0801",
+   "52.0804"
+  ]
+ },
+ "Compliance Officers": {
+  "cips": [],
+  "fallback_cips": [
+   "52.0201"
+  ],
+  "exclude_titles": [
+   "Administrative Professional"
+  ]
+ },
+ "Software Developers": {
+  "cips": [
+   "11.0701",
+   "11.0201",
+   "11.0202",
+   "14.0903",
+   "14.0901",
+   "11.0104",
+   "30.0801"
+  ],
+  "include_titles": [
+   "Software Develop",
+   "Full Stack",
+   "JavaScript"
+  ],
+  "exclude_titles": [
+   "Network"
+  ]
+ },
+ "Data Scientists": {
+  "cips": [
+   "30.7001",
+   "30.7101",
+   "27.0501",
+   "27.0101",
+   "27.0301",
+   "27.0304",
+   "11.0701",
+   "52.1302",
+   "30.0801"
+  ]
+ },
+ "Industrial Engineers": {
+  "cips": [
+   "14.3501",
+   "14.2701"
+  ]
+ },
+ "Civil Engineers": {
+  "cips": [
+   "14.0801",
+   "14.0805",
+   "14.3301"
+  ]
+ },
+ "Mechanical Engineers": {
+  "cips": [
+   "14.1901"
+  ]
+ },
+ "Business Technology Analysts": {
+  "cips": [
+   "11.0501",
+   "11.0401",
+   "11.0101",
+   "11.0103"
+  ],
+  "exclude_titles": [
+   "CompTIA",
+   "A+",
+   "Network",
+   "Cyber",
+   "Security",
+   "Linux",
+   "CASP",
+   "Health Information",
+   "Cloud",
+   "Technician"
+  ]
+ },
+ "Architects": {
+  "cips": [
+   "04.0201",
+   "04.9999"
+  ]
+ },
+ "Land Surveyors": {
+  "cips": [
+   "15.1102",
+   "14.3801"
+  ]
+ },
+ "Drafters (Building & Road Plans)": {
+  "cips": [
+   "15.1301",
+   "15.1302",
+   "15.1303"
+  ]
+ },
+ "Environmental Scientists": {
+  "cips": [
+   "03.0104",
+   "03.0103",
+   "51.2202"
+  ]
+ },
+ "Computer Support Techs (IT Help Desk)": {
+  "cips": [
+   "11.1006",
+   "11.0901",
+   "15.1201"
+  ],
+  "include_titles": [
+   "A+",
+   "Help Desk",
+   "IT Support"
+  ],
+  "exclude_titles": [
+   "CASP",
+   "Cloud"
+  ]
+ },
+ "Electricians": {
+  "cips": [
+   "46.0302"
+  ],
+  "include_titles": [
+   "Electrician"
+  ],
+  "exclude_titles": [
+   "Instrument",
+   "Facilities Maintenance",
+   "Line",
+   "Engineering",
+   "Air Conditioning",
+   "GREENAPPLE"
+  ]
+ },
+ "Building Maintenance Technicians": {
+  "cips": [
+   "46.0401",
+   "47.0000"
+  ],
+  "include_titles": [
+   "Building Maintenance",
+   "Property",
+   "Apartment",
+   "Maintenance Program"
+  ],
+  "exclude_titles": [
+   "Aircraft",
+   "Airframe",
+   "Electrician",
+   "Pipeline",
+   "Air Conditioning",
+   "Millwright",
+   "Fiber Optic"
+  ]
+ },
+ "Industrial Machinery Mechanics": {
+  "cips": [
+   "47.0303"
+  ],
+  "exclude_titles": [
+   "Instrument",
+   "MACHINE TOOL",
+   "GWO"
+  ]
+ },
+ "Plant Operators": {
+  "cips": [
+   "41.0303",
+   "41.0301"
+  ],
+  "include_titles": [
+   "Process Tech",
+   "Process Operat",
+   "PTEC"
+  ],
+  "exclude_titles": [
+   "Instrument",
+   "Laborator",
+   "Manufacturing",
+   "NCCER Core",
+   "Oil and Gas",
+   "Petroleum"
+  ]
+ },
+ "Welders": {
+  "cips": [
+   "48.0508"
+  ],
+  "exclude_titles": [
+   "Pipefitting",
+   "Non-Destructive",
+   "NDT"
+  ]
+ },
+ "Carpenters": {
+  "cips": [
+   "46.0201"
+  ],
+  "include_titles": [
+   "Carpentry",
+   "NCCER Core",
+   "Pre-Apprenticeship"
+  ],
+  "exclude_titles": [
+   "HVAC",
+   "Facilities Maintenance",
+   "Building Technology"
+  ]
+ },
+ "Plumbers & Pipefitters": {
+  "cips": [
+   "46.0502",
+   "46.0503"
+  ],
+  "include_titles": [
+   "Pipefitting",
+   "Plumbing"
+  ]
+ },
+ "Heating & Air Conditioning (HVAC) Techs": {
+  "cips": [
+   "47.0201",
+   "15.0501"
+  ]
+ },
+ "Quality Inspectors": {
+  "cips": [
+   "15.0702",
+   "15.0703",
+   "41.0204",
+   "15.0799"
+  ],
+  "exclude_titles": [
+   "Rope Access",
+   "Radiation Safety",
+   "NCCER Core"
+  ]
+ },
+ "Workplace Safety Specialists": {
+  "cips": [
+   "15.0701",
+   "51.2206"
+  ],
+  "exclude_titles": [
+   "Home Care",
+   "NCCER Core",
+   "Green Infrastructure"
+  ]
+ },
+ "Heavy Equipment Operators": {
+  "cips": [
+   "49.0202"
+  ],
+  "exclude_titles": [
+   "Forklift",
+   "Warehouse",
+   "Crane",
+   "Locator"
+  ]
+ },
+ "Painters": {
+  "cips": []
+ },
+ "Diesel Mechanics": {
+  "cips": [
+   "47.0605",
+   "47.0613",
+   "47.0699"
+  ],
+  "exclude_titles": [
+   "CDL",
+   "Agricultur"
+  ]
+ },
+ "Auto Mechanics": {
+  "cips": [
+   "47.0604",
+   "47.0600"
+  ]
+ },
+ "Machinists": {
+  "cips": [
+   "48.0501"
+  ],
+  "include_titles": [
+   "Machine Tool",
+   "Machining"
+  ],
+  "exclude_titles": [
+   "Industrial Maintenance"
+  ]
+ },
+ "Ironworkers": {
+  "cips": []
+ },
+ "Alarm System Installers": {
+  "cips": [
+   "47.0103",
+   "47.0110"
+  ]
+ },
+ "Factory Assemblers": {
+  "cips": []
+ },
+ "Aircraft Mechanics": {
+  "cips": [
+   "47.0607",
+   "47.0608"
+  ],
+  "exclude_titles": [
+   "Agricultur",
+   "Power Plant Operations"
+  ]
+ },
+ "Chemical Lab Technicians": {
+  "cips": [
+   "41.0399",
+   "41.0101"
+  ],
+  "include_titles": [
+   "Chemical Laboratory"
+  ],
+  "exclude_titles": [
+   "Process",
+   "Medical"
+  ]
+ },
+ "Insulation Installers": {
+  "cips": []
+ },
+ "Power Line Workers": {
+  "cips": [
+   "46.0301",
+   "46.0303",
+   "46.0399"
+  ],
+  "exclude_titles": [
+   "GREENAPPLE",
+   "Line Locating"
+  ]
+ },
+ "Building Inspectors": {
+  "cips": [
+   "46.0403"
+  ],
+  "exclude_titles": [
+   "LEED"
+  ]
+ },
+ "Boilermakers (Tank & Boiler Builders)": {
+  "cips": []
+ },
+ "Registered Nurses": {
+  "cips": [
+   "51.3801"
+  ],
+  "exclude_titles": [
+   "Practical Nurs",
+   "License Practical",
+   "Licensed Practical"
+  ]
+ },
+ "Nurse Practitioners": {
+  "cips": [
+   "51.3805",
+   "51.3818",
+   "51.3810",
+   "51.3821",
+   "51.3809",
+   "51.3811",
+   "51.3812",
+   "51.3813",
+   "51.3814"
+  ]
+ },
+ "Medical Assistants": {
+  "cips": [
+   "51.0801"
+  ],
+  "include_titles": [
+   "Medical Assistant",
+   "Medical Assisting"
+  ],
+  "exclude_titles": [
+   "Administrative",
+   "Billing",
+   "Coding",
+   "Office Manager",
+   "Secretar",
+   "Patient Care",
+   "Phlebotomy Dual"
+  ]
+ },
+ "Mental Health Counselors": {
+  "cips": [
+   "51.1501",
+   "51.1508",
+   "42.2803"
+  ],
+  "exclude_titles": [
+   "School",
+   "Tech"
+  ]
+ },
+ "Speech Therapists": {
+  "cips": [
+   "51.0203",
+   "51.0204"
+  ]
+ },
+ "Pharmacy Technicians": {
+  "cips": [
+   "51.0805"
+  ]
+ },
+ "Nursing Assistants (CNAs)": {
+  "cips": [
+   "51.3902",
+   "51.2601"
+  ],
+  "include_titles": [
+   "Nurse Aide",
+   "Nursing Assistant",
+   "Nursing Aide",
+   "CNA",
+   "Patient Care Tech"
+  ],
+  "exclude_titles": [
+   "Medication Attendant",
+   "EKG Technician"
+  ]
+ },
+ "Respiratory (Breathing) Therapists": {
+  "cips": [
+   "51.0908"
+  ]
+ },
+ "Physical Therapist Assistants": {
+  "cips": [
+   "51.0806"
+  ],
+  "exclude_titles": [
+   "Aide",
+   "Technician"
+  ]
+ },
+ "Health Records Specialists": {
+  "cips": [
+   "51.0707",
+   "51.0706",
+   "51.0713",
+   "51.0714",
+   "51.0710",
+   "51.2706"
+  ],
+  "exclude_titles": [
+   "Paramedic",
+   "Clinical Medical Assistant",
+   "Medical Secretar",
+   "CCMA"
+  ]
+ },
+ "Licensed Practical Nurses (LPNs)": {
+  "cips": [
+   "51.3901"
+  ],
+  "include_titles": [
+   "Practical Nurs",
+   "Practical Nurse",
+   "LICENSED PRACTICAL",
+   "License Pratical",
+   "Licensed Practicing"
+  ],
+  "exclude_titles": [
+   "Registered Nursing",
+   "Nursing Aide"
+  ]
+ },
+ "Occupational Therapists": {
+  "cips": [
+   "51.2306"
+  ]
+ },
+ "Physical Therapists": {
+  "cips": [
+   "51.2308"
+  ],
+  "exclude_titles": [
+   "Aide"
+  ]
+ },
+ "Physician Assistants": {
+  "cips": [
+   "51.0912"
+  ]
+ },
+ "Pharmacists": {
+  "cips": [
+   "51.2001"
+  ]
+ },
+ "X-Ray Techs": {
+  "cips": [
+   "51.0911",
+   "51.0907"
+  ]
+ },
+ "Occupational Therapy Assistants": {
+  "cips": [
+   "51.0803"
+  ]
+ },
+ "Phlebotomists (Blood Draw Techs)": {
+  "cips": [
+   "51.1009"
+  ],
+  "include_titles": [
+   "Phlebotomy"
+  ],
+  "exclude_titles": [
+   "Patient Care"
+  ]
+ },
+ "Surgical Techs": {
+  "cips": [
+   "51.0909"
+  ],
+  "exclude_titles": [
+   "Sterile"
+  ]
+ },
+ "Social Workers": {
+  "cips": [
+   "44.0701",
+   "44.0799"
+  ]
+ },
+ "Massage Therapists": {
+  "cips": [
+   "51.3501"
+  ]
+ },
+ "Dental Assistants": {
+  "cips": [
+   "51.0601"
+  ]
+ },
+ "Medical Lab Techs": {
+  "cips": [
+   "51.1005",
+   "51.1004"
+  ],
+  "exclude_titles": [
+   "Phlebotomy"
+  ]
+ },
+ "Dental Hygienists": {
+  "cips": [
+   "51.0602"
+  ]
+ },
+ "Teachers (K–12)": {
+  "cips": [
+   "13.12",
+   "13.13",
+   "13.1206",
+   "13.0101"
+  ],
+  "exclude_titles": [
+   "Birth to Five",
+   "Preschool",
+   "Kinesiology"
+  ]
+ },
+ "Special Education Teachers": {
+  "cips": [
+   "13.10"
+  ],
+  "exclude_titles": [
+   "Birth to Five"
+  ]
+ },
+ "Preschool Teachers": {
+  "cips": [
+   "13.1210",
+   "13.1209",
+   "19.0706",
+   "19.0709"
+  ],
+  "exclude_titles": [
+   "Art or Music"
+  ]
+ },
+ "School & Career Counselors": {
+  "cips": [
+   "13.1101"
+  ]
+ },
+ "Curriculum Coordinators": {
+  "cips": [
+   "13.0301",
+   "13.0501"
+  ]
+ },
+ "Librarians": {
+  "cips": [
+   "25.0101",
+   "25.0102",
+   "13.1334"
+  ]
+ },
+ "Police Officers & Sheriff's Deputies": {
+  "cips": [
+   "43.0107"
+  ]
+ },
+ "Firefighters": {
+  "cips": [
+   "43.0203",
+   "43.0202",
+   "43.0201"
+  ]
+ },
+ "Truck Drivers": {
+  "cips": [
+   "49.0205",
+   "49.0299"
+  ],
+  "exclude_titles": [
+   "Dispatch",
+   "Fleet Management"
+  ]
+ },
+ "Deckhands": {
+  "cips": [
+   "49.0309"
+  ],
+  "include_titles": [
+   "Deckhand",
+   "Able Seaman",
+   "STCW",
+   "USCG"
+  ],
+  "exclude_titles": [
+   "Radar",
+   "OUPV",
+   "Uninspected",
+   "EMT"
+  ]
+ },
+ "Boat Captains & River Pilots": {
+  "cips": [
+   "49.0309"
+  ],
+  "include_titles": [
+   "OUPV",
+   "Uninspected Vessel",
+   "Radar",
+   "Tank Barge",
+   "Maritime Technology"
+  ],
+  "exclude_titles": [
+   "Diver",
+   "Structural Fitter"
+  ]
+ },
+ "Crane Operators": {
+  "cips": [
+   "49.0206"
+  ]
+ },
+ "Forklift Operators": {
+  "cips": [
+   "49.0209"
+  ],
+  "include_titles": [
+   "Forklift"
+  ]
+ },
+ "Port & Cargo Loaders": {
+  "cips": []
+ },
+ "Graphic Designers": {
+  "cips": [
+   "50.0409",
+   "50.0402",
+   "50.0401",
+   "11.0803",
+   "50.0102"
+  ],
+  "exclude_titles": [
+   "Engineering Graphics",
+   "Coding"
+  ]
+ },
+ "Writers": {
+  "cips": [
+   "23.1302",
+   "23.1303",
+   "09.0401",
+   "09.0102"
+  ],
+  "exclude_titles": [
+   "Criminal Justice"
+  ]
+ },
+ "Photographers": {
+  "cips": [
+   "50.0605"
+  ],
+  "fallback_cips": [
+   "50.0102"
+  ],
+  "exclude_titles": [
+   "Animation"
+  ]
+ },
+ "Lawyers": {
+  "cips": [
+   "22.0101"
+  ],
+  "exclude_titles": [
+   "Notary"
+  ]
+ },
+ "Paralegals": {
+  "cips": [
+   "22.0302"
+  ],
+  "exclude_titles": [
+   "Notary",
+   "Ministry"
+  ]
+ },
+ "Pest Control Technicians": {
+  "cips": []
+ },
+ "Commercial Pilots": {
+  "cips": [
+   "49.0102"
+  ]
+ },
+ "Business Buyers": {
+  "cips": [
+   "52.0202"
+  ],
+  "fallback_cips": [
+   "52.0201"
+  ],
+  "exclude_titles": [
+   "Six Sigma",
+   "Administrative Professional"
+  ]
+ },
+ "Court & City Clerks": {
+  "cips": []
+ },
+ "Ad Sales Reps": {
+  "cips": []
+ }
+}

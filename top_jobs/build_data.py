@@ -272,13 +272,24 @@ def main() -> None:
     import training_data
     try:
         careers = [c for g in content["groups"] for c in g["careers"]]
+        # which programs count for each career: program_rules.json (keyed by career title)
+        rules = json.loads((HERE / "program_rules.json").read_text())
+        name_by_codes = {frozenset(c["soc"]): c["name"] for c in careers}
         for c in careers:  # award levels from the sheet's "Education to Start"
             c["codes"], c["awards"] = c["soc"], [["cert", "assoc"], ["cert", "assoc"], ["bach", "grad"]][c["education"]]
+            c["rule"] = rules.get(c["name"])
+        for j in jobs:
+            j["rule"] = rules.get(name_by_codes.get(frozenset(j["codes"]), ""))
+        missing_rules = [c["name"] for c in careers if c["rule"] is None]
+        if missing_rules:
+            print("Careers with no program rule (no programs shown):", ", ".join(missing_rules))
         content["training_source"] = training_data.build(jobs + careers, content["regions"])
         for c in careers:  # keep the browse list light: top providers and programs per region
             c["training"] = {rid: [{**x, "programs": x["programs"][:2]} for x in lst[:4]]
                              for rid, lst in c.get("training", {}).items()}
-            c.pop("codes", None); c.pop("awards", None)
+            c.pop("codes", None); c.pop("awards", None); c.pop("rule", None)
+        for j in jobs:
+            j.pop("rule", None)
     except Exception as e:  # keep the previous build's programs if the download fails
         print(f"Training data unavailable ({e}); keeping the previous build's programs")
         prev_tr = {tuple(j.get("codes", [])): j.get("training") for s in (prev or {}).get("sectors", []) for j in s["jobs"]}

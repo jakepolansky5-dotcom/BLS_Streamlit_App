@@ -432,5 +432,19 @@
    "url": "https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm#tab-4",
    "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
   }
+ },
+ "Environmental Scientists": {
+  "path": "Earn a 4-year degree in environmental science, biology, or chemistry.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Firefighters": {
+  "path": "Finish high school, go through fire academy training, and become an EMT (emergency medical technician).",
+  "source": {
+   "url": "https://www.bls.gov/ooh/protective-service/firefighters.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
  }
 }

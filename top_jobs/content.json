@@ -544,40 +544,45 @@
           }
         },
         {
-          "soc": "19-2041",
-          "name": "Environmental Scientist",
-          "plural": "Environmental Scientists",
-          "what": "protect people and nature. They test air, water, and soil for pollution and find ways to clean it up.",
-          "path": "Earn a 4-year degree in environmental science, biology, or chemistry.",
-          "path_short": "4-year degree",
-          "train_at": [
-            "university"
-          ],
-          "look_for": "environmental science",
+          "soc": "17-2112",
+          "name": "Industrial Engineer",
+          "plural": "Industrial Engineers",
+          "what": "find better ways to make things in factories and plants.",
+          "path": "Earn a 4-year degree in industrial engineering or a related field. Some engineers later earn a state engineering license.",
+          "path_short": "4-year engineering degree",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/architecture-and-engineering/industrial-engineers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "videos": [
             {
-              "url": "https://www.pbs.org/video/soil-scientist-iwpyk0/",
-              "title": "A day as a soil scientist",
+              "url": "https://www.pbs.org/video/ropery-control-engineer-roj2zq/",
+              "title": "A day as a control engineer",
               "source": "PBS · Careers That Work"
             },
             {
-              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=19204100",
+              "url": "https://www.pbs.org/video/engineer-socjlh/",
+              "title": "A day as a design engineer",
+              "source": "PBS · Careers That Work"
+            },
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=17211200",
               "title": "Career video",
               "source": "CareerOneStop"
             }
           ],
+          "train_at": [
+            "university"
+          ],
+          "look_for": "industrial engineering",
           "awards": [
             "bach"
           ],
           "prep": {
-            "skills": "Curiosity, collecting data, and writing up what you find.",
-            "classes": "Biology, chemistry, earth or environmental science, and math.",
-            "talk_to": "A scientist who works for the state, a group that protects the coast, or a university.",
-            "try": "Test water near you with a simple kit, or keep a nature journal of the plants and animals you see."
-          },
-          "path_source": {
-            "url": "https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm#tab-4",
-            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+            "skills": "Math, science, solving problems, and finding better ways to do things.",
+            "classes": "As much math as you can (algebra and beyond), physics, and chemistry.",
+            "talk_to": "An engineer at a local plant or factory. Ask if you can take a tour.",
+            "try": "Time how long a task takes at home, like packing lunch, then find a faster way to do it."
           }
         }
       ]
@@ -1112,44 +1117,6 @@
           },
           "path_source": {
             "url": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm#tab-4",
-            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
-          }
-        },
-        {
-          "soc": "33-2011",
-          "name": "Firefighter",
-          "plural": "Firefighters",
-          "what": "put out fires, rescue people, and give emergency medical care.",
-          "path": "Finish high school, go through fire academy training, and become an EMT (emergency medical technician).",
-          "path_short": "Fire academy + EMT",
-          "train_at": [
-            "college"
-          ],
-          "look_for": "fire science or EMT",
-          "videos": [
-            {
-              "url": "https://www.pbs.org/video/firefighter-3slrqy/",
-              "title": "A day as a firefighter",
-              "source": "PBS · Careers That Work"
-            },
-            {
-              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=33201100",
-              "title": "Career video",
-              "source": "CareerOneStop"
-            }
-          ],
-          "awards": [
-            "cert",
-            "assoc"
-          ],
-          "prep": {
-            "skills": "Staying fit, teamwork, staying calm, and first aid.",
-            "classes": "PE, health science, and chemistry.",
-            "talk_to": "Firefighters at your local fire station. Many are happy to have visitors.",
-            "try": "Take a CPR and first aid class, and ask your local fire station about youth programs."
-          },
-          "path_source": {
-            "url": "https://www.bls.gov/ooh/protective-service/firefighters.htm#tab-4",
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           }
         }

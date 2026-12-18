@@ -95,8 +95,22 @@ def load(year_hint: tuple = YEARS):
     return y, comp, hd, xwalk
 
 
+def _cip_in(cip: str, codes) -> bool:
+    """True if `cip` equals one of `codes` or starts with one given as a prefix (e.g. '13.12')."""
+    return any(cip == c or (len(c) < 7 and cip.startswith(c)) for c in codes or [])
+
+
+def _title_has(title: str, words) -> bool:
+    t = str(title).lower()
+    return any(w.lower() in t for w in words or [])
+
+
 def build(jobs: list[dict], regions: list[dict]) -> dict:
-    """Adds job['training'] = {region_id: [school, ...]} and returns source info."""
+    """Adds job['training'] = {region_id: [school, ...]} and returns source info.
+
+    Each job carries job['rule'] from program_rules.json: the program codes (CIP) that directly prepare for it,
+    general 'fallback' codes shown only where a region has no direct program, and title words to include/exclude
+    for state-approved programs. No rule means no programs."""
     year, comp, hd, xwalk = load()
     hd = hd[(hd["STABBR"] == "LA") & (hd.get("CYACTIVE", 1) == 1)]
     parish_region = {_norm_parish(p): r["id"] for r in regions for p in r["parishes"]}
@@ -112,22 +126,41 @@ def build(jobs: list[dict], regions: list[dict]) -> dict:
     comp["cip"] = comp["CIPCODE"].map(_cip)
     xwalk["cip"] = xwalk["CIP2020Code"].map(_cip)
     cip_title = dict(zip(xwalk["cip"], xwalk["CIP2020Title"].str.rstrip(".")))
+    try:
+        etp = load_approved().copy()
+        etp["cip"] = etp["d110_cip_code"].map(_cip)
+        etp["region"] = etp["city"].map(lambda c: parish_region.get(_norm_parish(CITY_PARISH.get(str(c).strip().lower(), ""))))
+        unmapped = sorted(set(etp.loc[etp["region"].isna(), "city"].astype(str)))
+        if unmapped:
+            print("  Cities with no parish yet (add to CITY_PARISH):", ", ".join(unmapped))
+        etp = etp[etp["region"].notna()]
+        etp_info = {"label": "Louisiana Eligible Training Provider List (via U.S. Department of Labor, TrainingProviderResults.gov)",
+                    "url": "https://www.trainingproviderresults.gov/"}
+    except Exception as e:  # noqa: BLE001
+        print(f"Approved training programs unavailable ({e})")
+        etp, etp_info = None, {}
 
     for job in jobs:
-        codes = job["codes"]
-        cips = set(xwalk.loc[xwalk["SOC2018Code"].isin(codes), "cip"])
+        rule = job.get("rule") or {}
+        prim, fall = rule.get("cips") or [], rule.get("fallback_cips") or []
         allowed = set(job.get("awards") or AWARD_GROUP.values())
-        rows = comp[comp["cip"].isin(cips) & comp["AWLEVEL"].map(lambda a: AWARD_GROUP.get(a) in allowed)]
-        by_school: dict = {}
-        for r in rows.itertuples():
-            s = by_school.setdefault(r.UNITID, {**schools[r.UNITID], "grads": 0, "programs": []})
-            s["grads"] += int(r.CTOTALT)
-            s["programs"].append({"title": cip_title.get(r.cip, r.cip), "award": AWARD_LABEL.get(r.AWLEVEL, "Award"),
-                                  "order": AWARD_ORDER.index(r.AWLEVEL) if r.AWLEVEL in AWARD_ORDER else 99,
-                                  "grads": int(r.CTOTALT)})
-        training: dict = {}
-        for s in sorted(by_school.values(), key=lambda s: -s["grads"]):
-            # one line per program title, listing each award level it is offered at (shortest first)
+        tiers = {"primary": {}, "fallback": {}}  # tier -> unitid/name key -> school
+
+        def school_for(tier, key, base):
+            return tiers[tier].setdefault(key, {**base, "grads": 0, "programs": []})
+
+        ok_award = comp["AWLEVEL"].map(lambda a: AWARD_GROUP.get(a) in allowed)
+        for tier, codes in (("primary", prim), ("fallback", fall)):
+            if not codes:
+                continue
+            rows = comp[ok_award & comp["cip"].map(lambda c: _cip_in(c, codes))]
+            for r in rows.itertuples():
+                s = school_for(tier, r.UNITID, schools[r.UNITID])
+                s["grads"] += int(r.CTOTALT)
+                s["programs"].append({"title": cip_title.get(r.cip, r.cip), "award": AWARD_LABEL.get(r.AWLEVEL, "Award"),
+                                      "order": AWARD_ORDER.index(r.AWLEVEL) if r.AWLEVEL in AWARD_ORDER else 99,
+                                      "grads": int(r.CTOTALT)})
+        for s in [x for t in tiers.values() for x in t.values()]:
             merged: dict = {}
             for p in sorted(s["programs"], key=lambda p: p["order"]):
                 m = merged.setdefault(p["title"], {"title": p["title"], "awards": [], "grads": 0, "order": p["order"]})
@@ -137,15 +170,47 @@ def build(jobs: list[dict], regions: list[dict]) -> dict:
             s["programs"] = sorted(merged.values(), key=lambda m: (m["order"], -m["grads"]))
             for m in s["programs"]:
                 m.pop("order")
-            region = s.pop("region")
-            if region:
-                training.setdefault(region, []).append(s)
+
+        if etp is not None and (prim or fall or rule.get("include_titles")):
+            for r in etp.itertuples():
+                title = str(r.d105_program_name).strip()
+                if _title_has(title, rule.get("exclude_titles")):
+                    continue
+                if _cip_in(r.cip, prim) or _title_has(title, rule.get("include_titles")):
+                    tier = "primary"
+                elif _cip_in(r.cip, fall):
+                    tier = "fallback"
+                else:
+                    continue
+                key = "etp:" + _norm_name(r.d101_eligible_training_provider)
+                # merge with the same school's college programs when the names match
+                match = next((k for k, v in tiers[tier].items() if _norm_name(v["name"]) == key[4:]), key)
+                url = str(r.d107_program_url or "").strip()
+                s = school_for(tier, match, {"name": str(r.d101_eligible_training_provider).strip(),
+                                             "city": str(r.city).strip().title(), "region": r.region,
+                                             "url": url if url.startswith("http") else ""})
+                if any(p["title"].lower() == title.lower() for p in s["programs"]):
+                    continue
+                weeks, hours, cost = _num(r.d114_program_length_weeks), _num(r.d113_program_length_hours), _num(r.d111_non_wioa_tuition_cost)
+                length = f"{int(weeks)} weeks" if weeks else (f"{int(hours)} hours" if hours else "")
+                s["programs"].append({"title": title, "awards": [x for x in [length, f"about ${int(round(cost, -2)):,}" if cost else ""] if x],
+                                      "grads": 0, "approved": True})
+                s["approved"] = True
+
+        by_region = {"primary": {}, "fallback": {}}
+        for tier, t in tiers.items():
+            for s in t.values():
+                region = s.pop("region", None)
+                if region and s["programs"]:
+                    by_region[tier].setdefault(region, []).append(s)
+        training = {}
+        for rid in set(by_region["primary"]) | set(by_region["fallback"]):
+            lst = by_region["primary"].get(rid) or by_region["fallback"].get(rid, [])
+            training[rid] = sorted(lst, key=lambda x: (-x["grads"], -len(x["programs"]), x["name"]))
         job["training"] = training
 
-    etp_info = add_approved_programs(jobs, regions)
-
     return {"year": f"{year - 1}–{str(year)[2:]}", "approved": etp_info,
-            "label": f"U.S. Department of Education, IPEDS Completions {year - 1}–{str(year)[2:]} and CIP–SOC crosswalk",
+            "label": f"U.S. Department of Education, IPEDS Completions {year - 1}–{str(year)[2:]}",
             "url": "https://nces.ed.gov/ipeds/"}
 
 
@@ -173,45 +238,3 @@ def load_approved() -> pd.DataFrame:
     keep = [dict(zip(hdr, r)) for r in rows]
     df = pd.DataFrame(keep)
     return df[(df["reportingstate"] == "LA") & (df["state"].astype(str).str.strip() == "LA")]
-
-
-def add_approved_programs(jobs: list[dict], regions: list[dict]) -> dict:
-    """Merge state-approved training programs (non-credit courses, private schools, college workforce programs)
-    into each job's training list, matched by the occupation codes each program lists."""
-    try:
-        etp = load_approved()
-    except Exception as e:  # noqa: BLE001
-        print(f"Approved training programs unavailable ({e})")
-        return {}
-    parish_region = {_norm_parish(p): r["id"] for r in regions for p in r["parishes"]}
-    soc_cols = ["d117_program_soc_occupation_1", "d118_program_soc_occupation_2", "d119_program_soc_occupation_3"]
-    etp = etp.copy()
-    etp["socs"] = etp[soc_cols].apply(lambda r: {str(v)[:7] for v in r if v and str(v) != "nan"}, axis=1)
-    etp["region"] = etp["city"].map(lambda c: parish_region.get(_norm_parish(CITY_PARISH.get(str(c).strip().lower(), ""))))
-    unmapped = sorted(set(etp.loc[etp["region"].isna(), "city"].astype(str)))
-    if unmapped:
-        print("  Cities with no parish yet (add to CITY_PARISH):", ", ".join(unmapped))
-    for job in jobs:
-        codes = set(job["codes"])
-        hits = etp[etp["socs"].map(lambda s: bool(s & codes)) & etp["region"].notna()]
-        for r in hits.itertuples():
-            region_list = job.setdefault("training", {}).setdefault(r.region, [])
-            key = _norm_name(r.d101_eligible_training_provider)
-            school = next((x for x in region_list if _norm_name(x["name"]) == key), None)
-            if school is None:
-                url = str(r.d107_program_url or "").strip()
-                school = {"name": str(r.d101_eligible_training_provider).strip(), "city": str(r.city).strip().title(),
-                          "url": url if url.startswith("http") else "", "grads": 0, "programs": []}
-                region_list.append(school)
-            title = str(r.d105_program_name).strip()
-            if any(p["title"].lower() == title.lower() for p in school["programs"]):
-                continue
-            weeks, hours, cost = _num(r.d114_program_length_weeks), _num(r.d113_program_length_hours), _num(r.d111_non_wioa_tuition_cost)
-            length = f"{int(weeks)} weeks" if weeks else (f"{int(hours)} hours" if hours else "")
-            school["programs"].append({"title": title, "awards": [x for x in [length, f"about ${int(round(cost, -2)):,}" if cost else ""] if x],
-                                       "grads": 0, "approved": True})
-            school["approved"] = True
-        for region_list in job.get("training", {}).values():
-            region_list.sort(key=lambda x: (-x["grads"], x["name"]))
-    return {"label": "Louisiana Eligible Training Provider List (via U.S. Department of Labor, TrainingProviderResults.gov)",
-            "url": "https://www.trainingproviderresults.gov/"}
