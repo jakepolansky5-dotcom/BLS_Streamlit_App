@@ -12,8 +12,8 @@ window.TOP_JOBS = {
           "name": "Carpenter",
           "plural": "Carpenters",
           "what": "build and repair homes, businesses, and other buildings using wood and other materials. They make structures safe and sturdy.",
-          "path": "Finish high school, then join a paid apprenticeship. You earn money while you learn.",
-          "path_short": "Paid apprenticeship",
+          "path": "Most carpenters learn in a paid apprenticeship after high school, earning money while they learn. Where available, you can also start with a carpentry or construction certificate at a community or technical college, sometimes while still in high school.",
+          "path_short": "Apprenticeship or college certificate",
           "train_at": [
             "apprenticeship",
             "college",
@@ -40,7 +40,11 @@ window.TOP_JOBS = {
             "skills": "Measuring, fractions, reading building plans, and using tools safely.",
             "classes": "Geometry, shop or drafting, and your school's Jump Start career classes in construction.",
             "talk_to": "A carpenter or builder, your career teacher, and the people who run carpentry apprenticeships near you.",
-            "try": "Build a small project like a shelf or birdhouse, or join a SkillsUSA carpentry contest."
+            "try": "Build a small project at home, like a shelf or birdhouse, with an adult's help."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/carpenters.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "47-2031"
@@ -280,7 +284,11 @@ window.TOP_JOBS = {
             "skills": "Steady hands, careful work, reading building plans, and staying safe.",
             "classes": "Your school's Jump Start career classes in welding, shop, algebra, and geometry.",
             "talk_to": "A welder at a shipyard, plant, or metal shop, and your counselor about college classes you can take in high school (dual enrollment).",
-            "try": "Join a SkillsUSA welding contest or a summer welding camp at a community college."
+            "try": "Notice how metal things around you are joined, and ask a nearby community college about summer camps or tours."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "51-4121"
@@ -1089,8 +1097,8 @@ window.TOP_JOBS = {
           "name": "Electrician",
           "plural": "Electricians",
           "what": "install and repair the wiring and equipment that bring electricity to homes, schools, and businesses, so the lights stay on safely.",
-          "path": "Finish high school, then join a paid apprenticeship (about 4 years). You earn money while you learn.",
-          "path_short": "Paid apprenticeship",
+          "path": "Most electricians learn in a paid apprenticeship (4 or 5 years), earning money while they learn. Some start at a technical college with an electrical program, sometimes while still in high school. Most states require electricians to get a license.",
+          "path_short": "Apprenticeship or technical college",
           "train_at": [
             "apprenticeship",
             "college",
@@ -1122,7 +1130,11 @@ window.TOP_JOBS = {
             "skills": "Math, solving problems, and following safety rules.",
             "classes": "Algebra, physics, and your school's Jump Start career classes in electrical or construction work.",
             "talk_to": "A licensed electrician, and the people who run electrician apprenticeships near you. Ask what's on their entry test.",
-            "try": "Build simple circuits with a kit, or try a SkillsUSA wiring contest."
+            "try": "Build simple circuits with a battery kit to see how electricity flows."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "47-2111"
@@ -1657,7 +1669,11 @@ window.TOP_JOBS = {
             "skills": "Figuring out how machines work, finding what's broken, and fixing it.",
             "classes": "Physics, algebra, and your school's Jump Start career classes in making things or fixing machines.",
             "talk_to": "A mechanic at a local plant. Ask if you can tour the plant or follow them for a day.",
-            "try": "Fix bikes or small engines, or join a robotics team."
+            "try": "Take apart and fix old bikes, toys, or small engines with an adult's help."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "49-9041"
@@ -2020,8 +2036,8 @@ window.TOP_JOBS = {
           "name": "Plumber",
           "plural": "Plumbers",
           "what": "install and fix the pipes that carry water and gas in homes, businesses, and factories.",
-          "path": "Finish high school, then join a paid apprenticeship. You earn money while you learn.",
-          "path_short": "Paid apprenticeship",
+          "path": "Most plumbers learn in a paid apprenticeship (4 or 5 years), earning money while they learn. Where available, you can also start with a plumbing or pipefitting certificate at a community or technical college. Most states require plumbers to get a license.",
+          "path_short": "Apprenticeship or college certificate",
           "train_at": [
             "apprenticeship",
             "college",
@@ -2053,7 +2069,11 @@ window.TOP_JOBS = {
             "skills": "Measuring, math, solving problems, and talking with customers.",
             "classes": "Algebra, geometry, and your school's Jump Start career classes in construction.",
             "talk_to": "A plumber or pipefitter, and the people who run plumbing apprenticeships near you.",
-            "try": "Help an adult fix things at home, or try a SkillsUSA plumbing contest."
+            "try": "Help an adult fix a leaky faucet or a clogged drain at home."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "47-2152"
@@ -2268,7 +2288,11 @@ window.TOP_JOBS = {
             "skills": "Caring for people, staying calm in tough moments, science, and speaking clearly.",
             "classes": "Biology, chemistry, anatomy (how the body works), and your school's Jump Start career classes in health. Ask about college classes you can take in high school (dual enrollment).",
             "talk_to": "A nurse. Your school nurse is a great start. Ask if you can follow a nurse at a hospital for a day.",
-            "try": "Join HOSA (a club for future health workers), earn a nursing assistant certificate if your school offers it, or volunteer at a hospital."
+            "try": "Volunteer at a hospital or nursing home, and earn a nursing assistant certificate if your school offers it."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "29-1141"
@@ -3112,8 +3136,8 @@ window.TOP_JOBS = {
           "name": "Nurse Practitioner",
           "plural": "Nurse Practitioners",
           "what": "are nurses with extra training. They can examine patients, figure out what is wrong, and prescribe medicine.",
-          "path": "Become a registered nurse first, then earn a master's degree in nursing.",
-          "path_short": "Nursing degree + graduate degree",
+          "path": "Become a registered nurse first, then earn a master's degree in nursing and pass a national certification test.",
+          "path_short": "Nursing degree + master's",
           "train_at": [
             "university"
           ],
@@ -3137,7 +3161,11 @@ window.TOP_JOBS = {
             "skills": "Science, making careful choices, leading others, and caring about how people feel.",
             "classes": "Biology, chemistry, and math, plus advanced science or college classes in high school if you can.",
             "talk_to": "A nurse practitioner at a clinic, or the person who gives you checkups.",
-            "try": "Join HOSA (a club for future health workers) and volunteer in health care. Most nurse practitioners start out as nurses."
+            "try": "Volunteer where people get care, like a clinic or nursing home. Most nurse practitioners start out as nurses."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "29-1171"
@@ -3393,6 +3421,10 @@ window.TOP_JOBS = {
             "classes": "Health science and biology. Some high schools let you earn your nursing assistant certificate through your school's Jump Start career classes.",
             "talk_to": "A nursing assistant at a nursing home or hospital, and your school's health science teacher.",
             "try": "Volunteer at a senior center, or take a CPR class."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/nursing-assistants.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "31-1131"
@@ -4218,8 +4250,8 @@ window.TOP_JOBS = {
           "name": "Medical Assistant",
           "plural": "Medical Assistants",
           "what": "keep doctors' offices running. They check patients in, take vital signs, and help doctors during exams.",
-          "path": "Earn a certificate from a community or technical college. It usually takes about a year.",
-          "path_short": "College certificate (about 1 year)",
+          "path": "Earn a certificate from a community or technical college, which takes 1 to 2 years. Some people start with a high school diploma and learn on the job.",
+          "path_short": "College certificate (1\u20132 years)",
           "train_at": [
             "college"
           ],
@@ -4244,7 +4276,11 @@ window.TOP_JOBS = {
             "skills": "Staying organized, talking with people, using computers, and basic patient care.",
             "classes": "Health science, biology, typing, and medical words if your school teaches them.",
             "talk_to": "A medical assistant at a doctor's office, and your counselor about college classes you can take in high school (dual enrollment).",
-            "try": "Join HOSA (a club for future health workers), or take a CPR and first aid class."
+            "try": "Take a CPR and first aid class, and practice keeping careful notes."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/medical-assistants.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "31-9092"
@@ -5927,7 +5963,11 @@ window.TOP_JOBS = {
             "skills": "Solving puzzles, thinking step by step, sticking with hard problems, and teamwork.",
             "classes": "As much math as you can, plus computer science (AP Computer Science if your school has it).",
             "talk_to": "A software developer, and your computer science teacher.",
-            "try": "Learn to code for free with Code.org or Scratch, then try Python. Build a website or game, or join a coding club."
+            "try": "Try free online coding lessons, then build a simple website or game."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "15-1252"
@@ -6412,7 +6452,7 @@ window.TOP_JOBS = {
           "name": "Computer Support Specialist",
           "plural": "Computer Support Specialists",
           "what": "help people when their computers, phones, or networks stop working. They find the problem and fix it.",
-          "path": "Earn a certificate or 2-year degree in computer support (IT). Passing tech tests, called certifications, helps you get hired.",
+          "path": "Earn a certificate or 2-year degree in computer support (IT). Some start with a high school diploma plus tech certifications, which are tests that prove your skills.",
           "path_short": "Certificate or 2-year degree",
           "train_at": [
             "college"
@@ -6433,7 +6473,11 @@ window.TOP_JOBS = {
             "skills": "Finding and fixing tech problems, patience, and explaining tech in plain words.",
             "classes": "Computer science and your school's Jump Start career classes in computers, which can help you earn tech certificates.",
             "talk_to": "The people who fix computers at your school or district.",
-            "try": "Help your family set up phones and computers, or build or fix a computer."
+            "try": "Help your family set up phones and computers, or fix up an old computer."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "15-1232"
@@ -6846,7 +6890,11 @@ window.TOP_JOBS = {
             "skills": "Math, physics, design, and teamwork.",
             "classes": "As much math as you can (algebra and beyond), physics, and drafting or engineering classes.",
             "talk_to": "An engineer at your parish public works office or a local engineering company.",
-            "try": "Try a bridge-building contest or Science Olympiad, or build a model levee for the science fair."
+            "try": "Build a model bridge or levee from craft sticks and test how much weight it can hold."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "17-2051"
@@ -7039,7 +7087,11 @@ window.TOP_JOBS = {
             "skills": "Solving problems, understanding how businesses work, and explaining tech.",
             "classes": "Computer science, math, and business classes.",
             "talk_to": "The computer team at a company, hospital, or your school district.",
-            "try": "Make a spreadsheet or database project, or try FBLA tech contests."
+            "try": "Make a spreadsheet to track something you care about, like a budget or sports stats."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "15-1211"
@@ -7441,7 +7493,11 @@ window.TOP_JOBS = {
             "skills": "Curiosity, collecting data, and writing up what you find.",
             "classes": "Biology, chemistry, earth or environmental science, and math.",
             "talk_to": "A scientist who works for the state, a group that protects the coast, or a university.",
-            "try": "Test water quality near you, join a science project in your community, or enter the science fair."
+            "try": "Test water near you with a simple kit, or keep a nature journal of the plants and animals you see."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "19-2041"
@@ -7642,7 +7698,11 @@ window.TOP_JOBS = {
             "skills": "Math, staying organized, paying attention to details, and honesty.",
             "classes": "Algebra, accounting, personal finance, business, and spreadsheets.",
             "talk_to": "An accountant, or the person who handles money for your school.",
-            "try": "Keep a budget, be the treasurer of a club, or try FBLA accounting contests."
+            "try": "Keep a budget for your own money, or help track the money for a school event."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "13-2011"
@@ -8158,7 +8218,11 @@ window.TOP_JOBS = {
             "skills": "Listening, speaking clearly, being fair, and staying organized.",
             "classes": "English, psychology (how people think and act), business, and speech.",
             "talk_to": "The person who hires workers at a local business.",
-            "try": "Help a club sign up new members or plan a training, or join FBLA."
+            "try": "Help plan a class event, or teach a younger student a new skill."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "13-1071",
@@ -8695,7 +8759,11 @@ window.TOP_JOBS = {
             "skills": "Creativity, writing, and understanding what people want.",
             "classes": "English, business or marketing, graphic design, and math.",
             "talk_to": "Someone who does marketing for a local business or group.",
-            "try": "Run social media for a club or event, or join DECA."
+            "try": "Make a poster or social media post for a school or community event."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "13-1161",
@@ -9153,7 +9221,11 @@ window.TOP_JOBS = {
             "skills": "Planning, leading a team, speaking clearly, and staying organized.",
             "classes": "Business, math, English, and any class with big group projects.",
             "talk_to": "A project manager at a construction company, plant, or hospital.",
-            "try": "Lead a club project or event with a budget and a timeline."
+            "try": "Plan a project or event with a timeline and a budget, and see it through."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "13-1082"
@@ -9649,8 +9721,8 @@ window.TOP_JOBS = {
           "name": "Management Analyst",
           "plural": "Management Analysts",
           "what": "study how a business works and suggest ways to save money and work smarter.",
-          "path": "Earn a 4-year degree in business or a related field.",
-          "path_short": "4-year degree",
+          "path": "Earn a 4-year degree, then gain a few years of work experience before taking on this job.",
+          "path_short": "4-year degree + work experience",
           "train_at": [
             "university"
           ],
@@ -9669,7 +9741,11 @@ window.TOP_JOBS = {
             "skills": "Breaking big problems into small parts, using numbers, and sharing ideas.",
             "classes": "Math, economics, business, and speech.",
             "talk_to": "A business owner or manager.",
-            "try": "Try DECA or FBLA case contests, or Junior Achievement."
+            "try": "Pick a problem at school, like a long lunch line, and write down ideas to fix it."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/management-analysts.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "13-1111"
@@ -10196,8 +10272,8 @@ window.TOP_JOBS = {
           "name": "Truck Driver",
           "plural": "Truck Drivers",
           "what": "deliver goods across town or across the country. Long-haul drivers carry big loads in tractor-trailers.",
-          "path": "Finish high school, then earn a commercial driver's license (CDL) in a training program that takes a few weeks.",
-          "path_short": "CDL training (a few weeks)",
+          "path": "Finish high school, then go to a truck-driving school (usually a few months) and earn a commercial driver's license (CDL).",
+          "path_short": "Truck-driving school + CDL",
           "train_at": [
             "college",
             "preapp"
@@ -10223,6 +10299,10 @@ window.TOP_JOBS = {
             "classes": "Driver's ed, math, and transportation classes if your school offers them.",
             "talk_to": "A truck driver, a trucking company, or a teacher at a truck-driving school.",
             "try": "Keep a clean driving record. In Louisiana you can drive a truck at 18, and across state lines at 21."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/heavy-and-tractor-trailer-truck-drivers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "53-3032",
@@ -11143,8 +11223,8 @@ window.TOP_JOBS = {
           "name": "Deckhand",
           "plural": "Sailors & Deckhands",
           "what": "work on boats, barges, and ships. They help steer, keep watch, tie up the boat, and keep the engines running.",
-          "path": "Start after high school. You learn on the job and get a mariner card from the U.S. Coast Guard.",
-          "path_short": "On-the-job + Coast Guard credential",
+          "path": "Start after high school, or even without a diploma. You learn on the job. Moving up to higher jobs on the boat takes U.S. Coast Guard training and a mariner credential.",
+          "path_short": "On-the-job training",
           "train_at": [
             "onjob",
             "college"
@@ -11177,6 +11257,10 @@ window.TOP_JOBS = {
             "talk_to": "A deckhand, or someone at a towboat or tugboat company near you.",
             "try": "Become a strong swimmer and take Louisiana's boater safety course."
           },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "codes": [
             "53-5011"
           ],
@@ -11203,8 +11287,8 @@ window.TOP_JOBS = {
           "name": "Boat Captain",
           "plural": "Boat Captains & Pilots",
           "what": "steer and command boats and ships, like tugboats pushing barges up the Mississippi River.",
-          "path": "Work your way up from deckhand, take boat training classes, and earn a captain's license from the U.S. Coast Guard.",
-          "path_short": "Maritime training + license",
+          "path": "Work your way up from deckhand. It takes years on the water, Coast Guard\u2013approved training, and a captain's license from the U.S. Coast Guard.",
+          "path_short": "Years on the water + license",
           "train_at": [
             "college"
           ],
@@ -11236,6 +11320,10 @@ window.TOP_JOBS = {
             "classes": "Math, earth science (weather), and physics.",
             "talk_to": "A towboat captain or river pilot.",
             "try": "Take Louisiana's boater safety course, and look for summer jobs around boats or marinas."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "53-5021"
@@ -11401,6 +11489,10 @@ window.TOP_JOBS = {
             "talk_to": "A manager at a warehouse or shipping center.",
             "try": "Get a part-time job that shows you're dependable. You must be 18 to drive a forklift at work."
           },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/material-moving-machine-operators.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "codes": [
             "53-7051"
           ],
@@ -11469,6 +11561,10 @@ window.TOP_JOBS = {
             "talk_to": "Someone who works at a port, rail yard, or shipping dock. Look for port job fairs.",
             "try": "Get a part-time job that shows you show up and work safely."
           },
+          "path_source": {
+            "url": "https://www.onetonline.org/link/summary/53-7121.00",
+            "label": "O*NET OnLine (U.S. Department of Labor)"
+          },
           "codes": [
             "53-7072",
             "53-7121"
@@ -11536,7 +11632,11 @@ window.TOP_JOBS = {
             "skills": "Explaining ideas, patience, staying organized, and speaking in front of a group.",
             "classes": "The subjects you love, English, psychology, and any teaching classes, including college classes you can take in high school (dual enrollment).",
             "talk_to": "Your favorite teacher. Ask what they love about the job and how they got there.",
-            "try": "Tutor younger students, join Educators Rising (a club for future teachers), or work as a camp counselor."
+            "try": "Tutor younger students, or help out at a summer camp or day care."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "25-2012",
@@ -13835,8 +13935,8 @@ window.TOP_JOBS = {
           "name": "Police Officer",
           "plural": "Police Officers",
           "what": "protect people and keep communities safe. They answer calls, patrol neighborhoods, and help in emergencies.",
-          "path": "Finish high school, then complete police academy training.",
-          "path_short": "Police academy",
+          "path": "Finish high school (some departments want college), then complete police academy training. Most departments hire people who are at least 21.",
+          "path_short": "Police academy (usually 21+)",
           "train_at": [
             "academy",
             "college"
@@ -13863,7 +13963,11 @@ window.TOP_JOBS = {
             "skills": "Talking with people, staying calm, staying fit, and making good choices.",
             "classes": "English, civics (how government works), psychology, and Spanish.",
             "talk_to": "Your school resource officer or a local police officer.",
-            "try": "Join a Law Enforcement Exploring program, and keep a clean record. Police check your background before hiring."
+            "try": "Keep a clean record, since police check your background before hiring. Ask if your local department has a youth program."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/protective-service/police-and-detectives.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "33-3051"
@@ -14040,7 +14144,11 @@ window.TOP_JOBS = {
             "skills": "Patience, creativity, and knowing that people learn in different ways.",
             "classes": "Psychology, child development, and English.",
             "talk_to": "A special education teacher at your school.",
-            "try": "Be a peer buddy, volunteer with Special Olympics, or join Educators Rising (a club for future teachers)."
+            "try": "Help a classmate who learns differently, or volunteer with kids who have disabilities."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "25-2052",
@@ -14196,7 +14304,11 @@ window.TOP_JOBS = {
             "skills": "Listening, caring about how people feel, keeping secrets safe, and solving problems.",
             "classes": "Psychology, sociology (how groups of people live together), and English.",
             "talk_to": "Your school counselor. Ask how they became a counselor.",
-            "try": "Be a peer mentor, or volunteer with kids' programs."
+            "try": "Be someone your friends can talk to, and volunteer with younger kids."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "21-1012"
@@ -14419,7 +14531,11 @@ window.TOP_JOBS = {
             "skills": "Staying fit, teamwork, staying calm, and first aid.",
             "classes": "PE, health science, and chemistry.",
             "talk_to": "Firefighters at your local fire station. Many are happy to have visitors.",
-            "try": "Join a Fire Exploring or junior firefighter program, and take a CPR class."
+            "try": "Take a CPR and first aid class, and ask your local fire station about youth programs."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/protective-service/firefighters.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "codes": [
             "33-2011"
@@ -34392,6 +34508,6 @@ window.TOP_JOBS = {
     "projections_url": "https://www.laworks.net/LaborMarketInfo/LMI_OccAllProj.asp?years=20242034",
     "wages": "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, Louisiana, May 2025",
     "wages_url": "https://www.bls.gov/oes/current/oes_la.htm",
-    "built": "2026-12-17"
+    "built": "2026-12-18"
   }
 };
