@@ -76,7 +76,7 @@ When LA Works publishes a new projection cycle, change `PROJ_YEARS` in `build_da
 
 ## Focus areas
 
-Six focus areas, in this order: Skilled Trades, Healthcare, Tech & Engineering, Business, Transportation,
+Six focus areas, in this order: Skilled Trades, Healthcare, Science, Tech, and Engineering, Business, Transportation,
 Teaching & Public Service. Each is a `sector` in `content.json` with a `group` that names its group in
 `occupations.csv` (this also sets the order of "Browse all in-demand careers"). Spotlight jobs are listed by SOC
 code; a job can list several codes (`"25-2012, 25-2021"`), which are combined: openings add up and pay is an

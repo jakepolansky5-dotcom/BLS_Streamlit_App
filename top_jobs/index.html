@@ -318,8 +318,6 @@ footer a { color: var(--on-navy); }
 footer strong { color: var(--on-navy); }
 footer .wrap { display: grid; gap: .6rem; max-width: 1180px; }
 footer p { margin: 0; max-width: 85ch; }
-.demo-note { background: var(--gold-soft); color: var(--navy) !important; border-radius: 10px; padding: .7rem .9rem; }
-.demo-note strong { color: var(--navy); }
 
 /* phones and small tablets: one card per job */
 @media (max-width: 860px) {
@@ -382,6 +380,7 @@ footer p { margin: 0; max-width: 85ch; }
   .glance td:first-child { padding-left: 0; }
   .jrow:hover td, .jrow.open td { background: none; }
 }
+.ada-note { margin-top: .4rem; padding-top: .8rem; border-top: 1px solid rgba(255,255,255,.25); }
 </style>
 </head>
 <body>
@@ -814,13 +813,13 @@ footer p { margin: 0; max-width: 85ch; }
 
   const src = data.sources;
   document.getElementById("sources").innerHTML = `
-    <p class="demo-note"><strong>Demo version.</strong> Training near you shows college programs reported to the U.S. Department of Education and training approved on Louisiana's Eligible Training Provider List, grouped by Louisiana Works region (Regional Labor Market Area). Videos open in a new tab on PBS, the Michigan Learning Channel, or CareerOneStop.</p>
     <p><strong>Where the numbers come from.</strong> Job demand: <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.projections)}</a>. "Very high demand" means at least 1,000 openings a year statewide, "High demand" at least 400, and every other job here is marked "In demand." "Growing fast" means the job is expected to grow 10% or more by 2034.</p>
     <p>Pay: <a href="${esc(src.wages_url)}" target="_blank" rel="noopener">${esc(src.wages)}</a>. Starting pay is what the lower-paid quarter of Louisiana workers in each job earn (25th percentile); typical pay is the middle (median); "at the top" is what the highest-paid 10% earn (90th percentile). Statewide figures; most come straight from the BLS data service, and some from <a href="https://www.onetonline.org/" target="_blank" rel="noopener">O*NET OnLine</a>, which republishes the same BLS figures. They are estimates of what current workers earn, not guaranteed first-year pay.</p>
     <p>In "Browse all in-demand careers," careers that combine several job codes (like K–12 teachers) add up the openings of every code, and their pay is an average weighted by openings. Each career shows the least school you need to start.</p>
     <p>Training near you combines two sources. College programs: ${data.training_source ? `<a href="${esc(data.training_source.url)}" target="_blank" rel="noopener">${esc(data.training_source.label)}</a>` : "U.S. Department of Education IPEDS"}; a school is listed if it awarded a program the federal crosswalk links to the job, at the levels that job needs. State-approved training: ${(data.training_source || {}).approved && data.training_source.approved.url ? `<a href="${esc(data.training_source.approved.url)}" target="_blank" rel="noopener">${esc(data.training_source.approved.label)}</a>` : "Louisiana's Eligible Training Provider List"}, which adds non-credit courses, private training schools, and workforce programs, matched by the occupations each program lists, with program length where reported. Check with each provider for current offerings.</p>
     <p>"How to get there" is a plain-language summary. Each one links to the U.S. Bureau of Labor Statistics' Occupational Outlook Handbook (or O*NET OnLine) page that explains that path in more detail.</p>
-    <p>Want to see every job? Explore the full forecasts and <a href="https://www.laworks.net/Stars/default.aspx" target="_blank" rel="noopener">Louisiana Star Jobs</a> on LA Works.</p>`;
+    <p>Want to see every job? Explore the full forecasts and <a href="https://www.laworks.net/Stars/default.aspx" target="_blank" rel="noopener">Louisiana Star Jobs</a> on LA Works.</p>
+    <p class="ada-note"><strong>Accessibility.</strong> Louisiana Works is an Equal Opportunity Employer/Program. Auxiliary aids and services are available upon request to individuals with disabilities. TDD: (800) 259-5154. Read the <a href="https://www.laworks.net/Disclaimer.asp" target="_blank" rel="noopener">Louisiana Works Accessibility Statement</a>.</p>`;
 })();
 </script>
 </body>
