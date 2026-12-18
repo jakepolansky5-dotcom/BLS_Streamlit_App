@@ -106,6 +106,14 @@ It also adds programs from Louisiana's Eligible Training Provider List (state-ap
 what the job is, then how it helps people or Louisiana. All careers dropdowns show it, and each featured job uses the
 same text. Written for K-12 readers: everyday words, short sentences, and terms like CDL or EMT spelled out.
 
+## How to get there (sources)
+
+Every career's "How to get there" is a plain-language summary of its official source, with a "Learn more about this
+path" link: the U.S. Bureau of Labor Statistics Occupational Outlook Handbook "How to Become One" section, or O*NET
+OnLine where the Handbook has no page (cargo loaders, chemical plant operators, alarm installers). Featured jobs keep
+theirs in `content.json` (`path`, `path_source`); the other careers are in `career_paths.json`. Each was checked
+against its source page on 12/18/2026.
+
 ## Middle & high school prep
 
 Each spotlight job's `prep` in `content.json` (skills, classes, talk_to, try) fills the "Get ready in middle & high

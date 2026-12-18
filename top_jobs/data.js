@@ -14951,6 +14951,11 @@ window.TOP_JOBS = {
           "pay_start": 35400,
           "pay_top": 75900,
           "description": "Building maintenance techs fix many things in buildings, like pipes, wiring, and machines. They keep schools, apartments, and workplaces safe and working.",
+          "path": "Finish high school, then learn on the job from skilled workers. Some jobs need special licenses or certifications.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/general-maintenance-and-repair-workers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -15159,6 +15164,11 @@ window.TOP_JOBS = {
           "pay_start": 50700,
           "pay_top": 81800,
           "description": "Welders use heat to join pieces of metal together. They help build and fix ships, pipelines, bridges, and buildings.",
+          "path": "Take a welding program at a community or technical college. Many take less than a year.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -15622,6 +15632,11 @@ window.TOP_JOBS = {
           "pay_start": 64700,
           "pay_top": 114000,
           "description": "Plant operators run and watch the equipment that makes chemicals, fuels, and plastics. They follow strict safety steps to protect workers and nearby towns.",
+          "path": "Finish high school, then learn on the job. Training can take from a few days to a year.",
+          "path_source": {
+            "url": "https://www.onetonline.org/link/summary/51-8091.00",
+            "label": "O*NET OnLine (U.S. Department of Labor)"
+          },
           "training": {
             "5": [
               {
@@ -15796,6 +15811,11 @@ window.TOP_JOBS = {
           "pay_start": 48900,
           "pay_top": 81800,
           "description": "Electricians put in and fix the wiring that brings power to homes, schools, and businesses. They keep the lights on and help prevent fires.",
+          "path": "Most electricians learn in a paid apprenticeship (4 or 5 years), earning money while they learn. Some start at a technical college with an electrical program, sometimes while still in high school. Most states require electricians to get a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "5": [
               {
@@ -16169,6 +16189,11 @@ window.TOP_JOBS = {
           "pay_start": 43700,
           "pay_top": 69300,
           "description": "Carpenters build and fix homes and buildings using wood and other materials. They help families and businesses have safe, strong places to live and work.",
+          "path": "Most carpenters learn in a paid apprenticeship after high school, earning money while they learn. Where available, you can also start with a carpentry or construction certificate at a community or technical college, sometimes while still in high school.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/carpenters.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "5": [
               {
@@ -16350,6 +16375,11 @@ window.TOP_JOBS = {
           "pay_start": 37100,
           "pay_top": 94400,
           "description": "Inspectors check products and materials to make sure they are made right. They help make sure the things people buy are safe and work well.",
+          "path": "Finish high school, then learn on the job for one month to a year.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/production/quality-control-inspectors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -16481,6 +16511,11 @@ window.TOP_JOBS = {
           "pay_start": 50800,
           "pay_top": 79500,
           "description": "Plumbers and pipefitters put in and fix the pipes that carry water, gas, and steam. They help homes have clean water and keep plants and hospitals running.",
+          "path": "Most plumbers learn in a paid apprenticeship (4 or 5 years), earning money while they learn. Where available, you can also start with a plumbing or pipefitting certificate at a community or technical college. Most states require plumbers to get a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "5": [
               {
@@ -16610,6 +16645,11 @@ window.TOP_JOBS = {
           "pay_start": 36900,
           "pay_top": 77800,
           "description": "Auto mechanics find and fix problems with cars and trucks. They help people get to school, work, and home safely.",
+          "path": "Most finish an automotive technology program at a community or technical college, then keep learning on the job. Some start with a high school diploma.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -16864,6 +16904,11 @@ window.TOP_JOBS = {
           "pay_start": 48200,
           "pay_top": 80200,
           "description": "Diesel mechanics fix trucks, buses, and big machines like bulldozers. They keep goods moving and building projects on track.",
+          "path": "Finish high school. Many employers prefer a diesel or heavy equipment program at a community or technical college (1 to 2 years), and you keep learning on the job.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/diesel-service-technicians-and-mechanics.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "3": [
               {
@@ -17117,6 +17162,11 @@ window.TOP_JOBS = {
           "pay_start": 46400,
           "pay_top": 75200,
           "description": "Equipment operators drive bulldozers, diggers, and other big machines on job sites. They help build roads, levees, and buildings.",
+          "path": "Finish high school, then learn on the job or in a 3- or 4-year apprenticeship. Some jobs need a commercial driver's license (CDL).",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -17393,6 +17443,11 @@ window.TOP_JOBS = {
           "pay_start": 47500,
           "pay_top": 88500,
           "description": "Industrial mechanics fix and take care of the big machines in factories and plants. They keep work moving so products get made.",
+          "path": "Take a machine repair program at a technical college, then keep learning on the job.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -17625,6 +17680,11 @@ window.TOP_JOBS = {
           "pay_start": 49000,
           "pay_top": 84900,
           "description": "Machinists use machines to cut and shape metal into exact parts. Those parts go into cars, airplanes, medical tools, and more.",
+          "path": "Finish high school, then learn on the job or in an apprenticeship. Some take a certificate or 2-year program first.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "5": [
               {
@@ -17787,6 +17847,11 @@ window.TOP_JOBS = {
           "pay_start": 39000,
           "pay_top": 59300,
           "description": "Painters get walls, buildings, and bridges ready and paint them. Their work protects buildings from weather and makes places look good.",
+          "path": "No diploma is required. Most painters learn on the job, and some join a 3- or 4-year apprenticeship.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/painters-construction-and-maintenance.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -17801,6 +17866,11 @@ window.TOP_JOBS = {
           "pay_start": 45000,
           "pay_top": 78200,
           "description": "Heating and air conditioning techs put in and fix the systems that keep buildings cool or warm. In Louisiana's heat, they help keep people safe and comfortable.",
+          "path": "Take a heating and air conditioning program at a technical college (6 months to 2 years), or learn in an apprenticeship. You need an EPA certification to handle refrigerants.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -18246,6 +18316,11 @@ window.TOP_JOBS = {
           "pay_start": 36600,
           "pay_top": 73900,
           "description": "Assemblers put parts together to build products like machines, electronics, and vehicles. They help factories make the things people use.",
+          "path": "Finish high school, then learn on the job for several months.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -18260,6 +18335,11 @@ window.TOP_JOBS = {
           "pay_start": 73700,
           "pay_top": 132400,
           "description": "Safety specialists look for dangers at work and help fix them. They help workers get home safe every day.",
+          "path": "Earn a 4-year degree in workplace safety or a related field. Many employers prefer workers who are certified.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/occupational-health-and-safety-specialists-and-technicians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -18464,6 +18544,11 @@ window.TOP_JOBS = {
           "pay_start": 44400,
           "pay_top": 71600,
           "description": "Alarm installers put in and fix security and fire alarms. They help protect people and buildings from fires and break-ins.",
+          "path": "Most train for one or two years, on the job and with experienced workers. Some go to a technical school or join an apprenticeship.",
+          "path_source": {
+            "url": "https://www.onetonline.org/link/summary/49-2098.00",
+            "label": "O*NET OnLine (U.S. Department of Labor)"
+          },
           "training": {
             "5": [
               {
@@ -18742,6 +18827,11 @@ window.TOP_JOBS = {
           "pay_start": 51700,
           "pay_top": 80600,
           "description": "Ironworkers put up the steel frames of buildings and bridges. Their work holds up places where people live, work, and travel.",
+          "path": "Finish high school, then join a 3- or 4-year paid apprenticeship.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/structural-iron-and-steel-workers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -18756,6 +18846,11 @@ window.TOP_JOBS = {
           "pay_start": 59700,
           "pay_top": 95400,
           "description": "Building inspectors check that new buildings, roads, and repairs follow safety rules. They help make sure buildings are safe to live and work in.",
+          "path": "Finish high school and gain experience working in a construction trade. Many states require a license or certification.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/construction-and-building-inspectors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -18800,6 +18895,11 @@ window.TOP_JOBS = {
           "pay_start": 65900,
           "pay_top": 77300,
           "description": "Boilermakers build and fix large tanks and boilers that hold liquids and gases. They help power plants and refineries run safely.",
+          "path": "Finish high school, then join a paid apprenticeship, which usually lasts 4 years.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/boilermakers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -18814,6 +18914,11 @@ window.TOP_JOBS = {
           "pay_start": 65200,
           "pay_top": 107800,
           "description": "Aircraft mechanics check and fix airplanes and helicopters. They help keep everyone who flies safe.",
+          "path": "Finish an FAA-approved aviation maintenance program, or train in the military. Most aircraft mechanics earn an FAA certificate.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/aircraft-and-avionics-equipment-mechanics-and-technicians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -18986,6 +19091,11 @@ window.TOP_JOBS = {
           "pay_start": 69600,
           "pay_top": 112000,
           "description": "Chemical techs run tests in labs to help scientists and plants make products safely. Their checks help make sure chemicals and fuels are made right.",
+          "path": "Earn a 2-year degree in chemical technology or a related science, then keep learning on the job.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/life-physical-and-social-science/chemical-technicians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "5": [
               {
@@ -19050,6 +19160,11 @@ window.TOP_JOBS = {
           "pay_start": 53400,
           "pay_top": 118000,
           "description": "Line workers build and fix the power lines that carry electricity. After storms, they work to get the power back on for whole towns.",
+          "path": "Finish high school, then learn in an apprenticeship that can last up to 3 years. Some take a 1-year certificate or 2-year degree at a community college first.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/line-installers-and-repairers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "5": [
               {
@@ -19245,6 +19360,11 @@ window.TOP_JOBS = {
           "pay_start": 44700,
           "pay_top": 62300,
           "description": "Insulation installers put a special layer in walls, floors, and ceilings. It keeps buildings warm in winter and cool in summer, which saves energy.",
+          "path": "Most floor, ceiling, and wall insulators learn on the job; no diploma is required. Insulators who work on pipes and machinery often do a 4- to 5-year apprenticeship.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/construction-and-extraction/insulation-workers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         }
       ]
@@ -19264,6 +19384,11 @@ window.TOP_JOBS = {
           "pay_start": 29100,
           "pay_top": 37400,
           "description": "Nursing assistants help patients with everyday needs like eating, bathing, and moving around. They give people comfort and care when they need it most.",
+          "path": "Finish a short, state-approved training program (a few weeks) and pass a skills test.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/nursing-assistants.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -19698,6 +19823,11 @@ window.TOP_JOBS = {
           "pay_start": 69000,
           "pay_top": 104700,
           "description": "Nurses care for patients in hospitals, clinics, and schools. They give medicine, watch how patients are doing, and help people get well.",
+          "path": "Earn a nursing degree (2 or 4 years) and pass the state nursing exam.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -20279,6 +20409,11 @@ window.TOP_JOBS = {
           "pay_start": 32000,
           "pay_top": 44500,
           "description": "Medical assistants check patients in, take their temperature and blood pressure, and help doctors during exams. They help doctors' offices run smoothly.",
+          "path": "Earn a certificate from a community or technical college, which takes 1 to 2 years. Some people start with a high school diploma and learn on the job.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/medical-assistants.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -20914,6 +21049,11 @@ window.TOP_JOBS = {
           "pay_start": 49600,
           "pay_top": 66200,
           "description": "Practical nurses care for patients by checking their health, giving some medicines, and helping with daily care. They work closely with nurses and doctors.",
+          "path": "Finish a state-approved practical nursing program (about 1 year), then pass a test to get your license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "6": [
               {
@@ -21384,6 +21524,11 @@ window.TOP_JOBS = {
           "pay_start": 34000,
           "pay_top": 65700,
           "description": "These counselors talk with people who are dealing with stress, addiction, or mental health problems. They help people heal and get their lives back on track.",
+          "path": "Substance abuse counselors often need a 4-year degree. Mental health counselors need a master's degree and a state license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -21398,6 +21543,11 @@ window.TOP_JOBS = {
           "pay_start": 37700,
           "pay_top": 52900,
           "description": "Pharmacy techs help pharmacists count, measure, and package medicine. They help make sure people get the right medicine safely.",
+          "path": "Finish high school, then learn on the job or in a training program, usually in less than a year. Some states and employers require certification.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "4": [
               {
@@ -21941,6 +22091,11 @@ window.TOP_JOBS = {
           "pay_start": 36600,
           "pay_top": 49600,
           "description": "Dental assistants help dentists during checkups and keep tools clean. They help patients feel at ease and keep their smiles healthy.",
+          "path": "Many finish a dental assisting program, often about a year. In some states you can learn on the job.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/dental-assistants.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -22350,6 +22505,11 @@ window.TOP_JOBS = {
           "pay_start": 109800,
           "pay_top": 159600,
           "description": "Nurse practitioners are nurses with extra training. They can examine patients and give them medicine, which helps more people, even in small towns, get care.",
+          "path": "Become a registered nurse first, then earn a master's degree in nursing and pass a national certification test.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -22540,6 +22700,11 @@ window.TOP_JOBS = {
           "pay_start": 30900,
           "pay_top": 47100,
           "description": "Phlebotomists take blood for tests and blood drives. Their careful work helps doctors find illnesses and helps blood banks save lives.",
+          "path": "Most finish a certificate program, usually in less than a year. Some employers hire high school graduates and train them.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/phlebotomists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "8": [
               {
@@ -23049,6 +23214,11 @@ window.TOP_JOBS = {
           "pay_start": 47000,
           "pay_top": 81500,
           "description": "Physical therapist assistants help patients exercise and get stronger after an injury or surgery. They help people walk, move, and do what they love again.",
+          "path": "Earn a 2-year degree from an approved physical therapist assistant program. Every state requires a license or certification.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/physical-therapist-assistants-and-aides.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -23234,6 +23404,11 @@ window.TOP_JOBS = {
           "pay_start": 39900,
           "pay_top": 84700,
           "description": "Lab techs test blood and other samples to look for sickness. Doctors use their results to decide how to treat patients.",
+          "path": "Lab technologists usually need a 4-year degree; lab technicians may need a 2-year degree. Some states require a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -23249,6 +23424,11 @@ window.TOP_JOBS = {
           "pay_start": 48800,
           "pay_top": 76400,
           "description": "Social workers help people and families through hard times, like illness or mental health struggles. They connect people to the care and support they need.",
+          "path": "Earn a 4-year degree in social work. Clinical social workers need a master's degree, years of supervised work, and a state license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/community-and-social-service/social-workers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -23473,6 +23653,11 @@ window.TOP_JOBS = {
           "pay_start": 60800,
           "pay_top": 107600,
           "description": "Speech therapists help people who have trouble talking, understanding, or swallowing. They help kids and adults talk with the people around them.",
+          "path": "Earn a 4-year degree, then a master's degree in speech-language pathology. Every state requires a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/speech-language-pathologists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -23710,6 +23895,11 @@ window.TOP_JOBS = {
           "pay_start": 36800,
           "pay_top": 77100,
           "description": "Health records specialists keep patients' health information neat, correct, and private. Doctors and nurses count on these records to give good care.",
+          "path": "Most earn a certificate from a community or technical college. Some employers prefer workers who are certified.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/medical-records-and-health-information-technicians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "4": [
               {
@@ -24286,6 +24476,11 @@ window.TOP_JOBS = {
           "pay_start": 124600,
           "pay_top": 156700,
           "description": "Pharmacists give out medicine and explain how to take it safely. They help people stay healthy and avoid harmful mix-ups.",
+          "path": "Take college classes, then earn a Doctor of Pharmacy degree (usually 4 years) and pass tests to get your license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/pharmacists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -24335,6 +24530,11 @@ window.TOP_JOBS = {
           "pay_start": 58400,
           "pay_top": 82800,
           "description": "X-ray techs take pictures of the inside of the body. Doctors use these pictures to find out what is wrong and how to help.",
+          "path": "Earn a 2-year degree in radiologic technology. Most states require a license or certification.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/radiologic-technologists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -24633,6 +24833,11 @@ window.TOP_JOBS = {
           "pay_start": 79600,
           "pay_top": 98300,
           "description": "Dental hygienists clean teeth and teach people how to care for their mouths. They help stop cavities and gum disease before they start.",
+          "path": "Earn a degree in dental hygiene (programs often take 3 years), then pass tests to get your license. Every state requires one.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/dental-hygienists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -24675,6 +24880,11 @@ window.TOP_JOBS = {
           "pay_start": 64400,
           "pay_top": 91200,
           "description": "Respiratory therapists help people who have trouble breathing, from newborn babies to grandparents. In an emergency, they can help save a life.",
+          "path": "Earn a 2-year degree in respiratory therapy. Every state except Alaska requires a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -24821,6 +25031,11 @@ window.TOP_JOBS = {
           "pay_start": 77700,
           "pay_top": 127600,
           "description": "Physical therapists help people heal from injuries and move without pain. They help patients get back to school, work, and sports.",
+          "path": "Earn a 4-year degree, then a 3-year Doctor of Physical Therapy degree. Every state requires a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -24905,6 +25120,11 @@ window.TOP_JOBS = {
           "pay_start": 72400,
           "pay_top": 126600,
           "description": "Occupational therapists help people who are hurt, sick, or have a disability learn to do everyday things again, like getting dressed or cooking. They help people take care of themselves.",
+          "path": "Earn a 4-year degree, then a master's degree in occupational therapy. Every state requires a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "8": [
               {
@@ -24971,6 +25191,11 @@ window.TOP_JOBS = {
           "pay_start": 47400,
           "pay_top": 74600,
           "description": "Surgical techs get the operating room ready and hand tools to doctors during surgery. They help operations go safely and smoothly.",
+          "path": "Earn a certificate or 2-year degree from an accredited surgical tech program. Many employers want you to be certified.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -25305,6 +25530,11 @@ window.TOP_JOBS = {
           "pay_start": 23300,
           "pay_top": 59700,
           "description": "Massage therapists use their hands to relax muscles and ease pain. They help people feel better and heal from injuries.",
+          "path": "Finish high school, then complete a massage therapy program, which can take several months or longer. Most states require a license or registration.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/massage-therapists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "4": [
               {
@@ -25582,6 +25812,11 @@ window.TOP_JOBS = {
           "pay_start": 117100,
           "pay_top": 162200,
           "description": "Physician assistants examine patients, figure out what is wrong, and treat them, working with doctors. They help more people see a health care provider sooner.",
+          "path": "Earn a 4-year degree, then a master's degree from a physician assistant program. Every state requires a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/physician-assistants.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -25699,6 +25934,11 @@ window.TOP_JOBS = {
           "pay_start": 60600,
           "pay_top": 83200,
           "description": "These assistants help patients practice everyday tasks, like getting dressed or cooking, so they can do more on their own. They work with occupational therapists.",
+          "path": "Earn a 2-year degree from an occupational therapy assistant program, including several months of hands-on practice. Most states require a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "8": [
               {
@@ -25780,6 +26020,11 @@ window.TOP_JOBS = {
           "pay_start": 82900,
           "pay_top": 151800,
           "description": "Software developers write the code that makes apps, websites, and games work. Their programs help people learn, work, shop, and stay in touch.",
+          "path": "Earn a 4-year degree in computer science or a related field.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -26142,6 +26387,11 @@ window.TOP_JOBS = {
           "pay_start": 45000,
           "pay_top": 90600,
           "description": "Computer support techs help people when their computers, phones, or networks stop working. They keep schools, offices, and hospitals running.",
+          "path": "Earn a certificate or 2-year degree in computer support (IT). Some start with a high school diploma plus tech certifications, which are tests that prove your skills.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -26439,6 +26689,11 @@ window.TOP_JOBS = {
           "pay_start": 78800,
           "pay_top": 156600,
           "description": "Civil engineers design roads, bridges, levees, and water systems. They help keep towns safe and connected, even during storms and floods.",
+          "path": "Earn a 4-year engineering degree. Many go on to earn a state engineering license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -26618,6 +26873,11 @@ window.TOP_JOBS = {
           "pay_start": 78800,
           "pay_top": 141800,
           "description": "Business technology analysts study how a business uses computers and find ways to make them work better. They help people get their work done faster, with fewer problems.",
+          "path": "Earn a 4-year degree in computer science or a related field.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -26913,6 +27173,11 @@ window.TOP_JOBS = {
           "pay_start": 58500,
           "pay_top": 132800,
           "description": "Environmental scientists test air, water, and soil to find and clean up pollution. They help protect people's health and Louisiana's wetlands and coast.",
+          "path": "Earn a 4-year degree in environmental science, biology, or chemistry.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -27120,6 +27385,11 @@ window.TOP_JOBS = {
           "pay_start": 97500,
           "pay_top": 173700,
           "description": "Industrial engineers find better ways to make things in factories and plants. They help cut waste, save time, and keep workers safe.",
+          "path": "Earn a 4-year degree in industrial engineering or a related field. Some engineers later earn a state engineering license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/architecture-and-engineering/industrial-engineers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "4": [
               {
@@ -27257,6 +27527,11 @@ window.TOP_JOBS = {
           "pay_start": 48100,
           "pay_top": 107100,
           "description": "Drafters turn ideas from engineers and architects into detailed drawings, often on a computer. Builders follow these drawings to build roads, bridges, and buildings.",
+          "path": "Earn a 2-year degree or certificate in drafting at a community or technical college.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/architecture-and-engineering/drafters.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "4": [
               {
@@ -27554,6 +27829,11 @@ window.TOP_JOBS = {
           "pay_start": 81800,
           "pay_top": 181600,
           "description": "Mechanical engineers design machines, like engines, air conditioners, and tools doctors use. Their work powers things people use every day.",
+          "path": "Earn a 4-year degree in mechanical engineering. Engineers who sell their services to the public must have a state license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -27681,6 +27961,11 @@ window.TOP_JOBS = {
           "pay_start": 48700,
           "pay_top": 111800,
           "description": "Surveyors measure land to find exact property lines and the shape of the ground. Builders and landowners use their measurements to plan safely.",
+          "path": "Earn a 4-year degree in surveying or a related field, then work for several years under a licensed surveyor. Every state requires a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/architecture-and-engineering/surveyors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "3": [
               {
@@ -27733,6 +28018,11 @@ window.TOP_JOBS = {
           "pay_start": 61100,
           "pay_top": 154600,
           "description": "Architects design buildings like homes, schools, and hospitals. They make sure buildings are safe, useful, and nice places to be.",
+          "path": "Earn a degree in architecture (often 5 years), work about 3 years in a paid internship, and pass a test to get a state license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/architecture-and-engineering/architects.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -27839,6 +28129,11 @@ window.TOP_JOBS = {
           "pay_start": 63600,
           "pay_top": 128200,
           "description": "Data scientists look for patterns in large amounts of information. What they find helps hospitals, businesses, and governments make smarter choices.",
+          "path": "Earn at least a 4-year degree in math, statistics, computer science, or a related field. Some jobs want a master's degree.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/math/data-scientists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -28218,6 +28513,11 @@ window.TOP_JOBS = {
           "pay_start": 60000,
           "pay_top": 117100,
           "description": "Accountants keep track of money for businesses, families, and governments. They make sure the numbers add up and taxes get paid, so people can trust where money goes.",
+          "path": "Earn a 4-year degree in accounting. Many then pass a big test to become a CPA (Certified Public Accountant).",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -28573,6 +28873,11 @@ window.TOP_JOBS = {
           "pay_start": 48600,
           "pay_top": 101900,
           "description": "These workers hire new people and teach workers the skills they need. They help people find jobs and help workplaces treat everyone fairly.",
+          "path": "Earn a 4-year degree in business, human resources, or a related field.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -28970,6 +29275,11 @@ window.TOP_JOBS = {
           "pay_start": 46500,
           "pay_top": 109100,
           "description": "Marketing and public relations workers help people learn about products, businesses, and good causes. They write messages, plan ads, and share news with the public.",
+          "path": "Earn a 4-year degree in marketing, communications, or business.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -29327,6 +29637,11 @@ window.TOP_JOBS = {
           "pay_start": 66800,
           "pay_top": 143800,
           "description": "Project managers plan big jobs and keep teams on time and on budget. They help things like new buildings, apps, and events get done the right way.",
+          "path": "Earn a 4-year degree, then build experience leading projects. Certifications can help.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -29689,6 +30004,11 @@ window.TOP_JOBS = {
           "pay_start": 73700,
           "pay_top": 168000,
           "description": "Business consultants study how a business works and find ways to make it run better. Their ideas help companies save money and keep people working.",
+          "path": "Earn a 4-year degree, then gain a few years of work experience before taking on this job.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/management-analysts.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -30092,6 +30412,11 @@ window.TOP_JOBS = {
           "pay_start": 49100,
           "pay_top": 120000,
           "description": "Compliance officers make sure businesses follow the rules and laws. They help keep workers, customers, and the public safe and treated fairly.",
+          "path": "Earn a 4-year degree, then learn the rules for your field on the job.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/compliance-officers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -30238,6 +30563,11 @@ window.TOP_JOBS = {
           "pay_start": 55600,
           "pay_top": 112400,
           "description": "Buyers pick and order the supplies a business needs. They look for good things at fair prices, which helps keep shelves full and costs down.",
+          "path": "Most buyers have a 4-year degree, though some jobs hire people with a high school diploma. New buyers learn on the job for a few months.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/purchasing-managers-buyers-and-purchasing-agents.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -30252,6 +30582,11 @@ window.TOP_JOBS = {
           "pay_start": 37800,
           "pay_top": 65300,
           "description": "Clerks keep public records, like court papers and licenses, neat and correct. They help people get things done at city hall and the courthouse.",
+          "path": "Finish high school, then learn on the job. Training usually takes a few weeks, and clerks who work for the government may train for several months.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/office-and-administrative-support/information-clerks.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -30266,6 +30601,11 @@ window.TOP_JOBS = {
           "pay_start": 64100,
           "pay_top": 129200,
           "description": "Supply chain planners plan how things get from one place to another, like food to stores or parts to factories. They help people get what they need on time.",
+          "path": "Earn a 4-year degree. Certification isn't required, but it can help you stand out.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/logisticians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -30631,6 +30971,11 @@ window.TOP_JOBS = {
           "pay_start": 33900,
           "pay_top": 100800,
           "description": "Ad sales reps sell space for ads on TV, radio, websites, and signs. They help local businesses find new customers.",
+          "path": "Finish high school; some employers prefer a 4-year degree. You learn on the job from experienced salespeople.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/sales/advertising-sales-agents.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -30645,6 +30990,11 @@ window.TOP_JOBS = {
           "pay_start": null,
           "pay_top": null,
           "description": "Financial advisors help people plan how to save and spend money. They help families get ready for big goals like college, a home, or retiring.",
+          "path": "Earn a 4-year degree, then train on the job, usually for more than a year. Advisors also pass tests to get licensed to sell certain investments.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -30863,6 +31213,11 @@ window.TOP_JOBS = {
           "pay_start": 39100,
           "pay_top": 71700,
           "description": "Truck drivers deliver goods across town or across the country. Most of the things in stores ride on a truck for part of their trip.",
+          "path": "Finish high school, then go to a truck-driving school (usually a few months) and earn a commercial driver's license (CDL).",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/heavy-and-tractor-trailer-truck-drivers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -31445,6 +31800,11 @@ window.TOP_JOBS = {
           "pay_start": 37600,
           "pay_top": 92400,
           "description": "Deckhands work on boats, barges, and ships. They help steer, keep watch, and keep engines running to move goods along Louisiana's rivers and coast.",
+          "path": "Start after high school, or even without a diploma. You learn on the job. Moving up to higher jobs on the boat takes U.S. Coast Guard training and a mariner credential.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -31459,6 +31819,11 @@ window.TOP_JOBS = {
           "pay_start": 79800,
           "pay_top": 206900,
           "description": "Captains and river pilots steer and command boats and ships, like tugboats pushing barges up the Mississippi River. They help keep Louisiana's ports busy.",
+          "path": "Work your way up from deckhand. It takes years on the water, Coast Guard\u2013approved training, and a captain's license from the U.S. Coast Guard.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "4": [
               {
@@ -31561,6 +31926,11 @@ window.TOP_JOBS = {
           "pay_start": 40900,
           "pay_top": 61200,
           "description": "Forklift operators move heavy materials around warehouses, plants, and ports. They help get products where they need to go.",
+          "path": "Start after high school. Most training happens on the job, often with a short safety certification.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/material-moving-machine-operators.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -31597,6 +31967,11 @@ window.TOP_JOBS = {
           "pay_start": 59000,
           "pay_top": 74200,
           "description": "These workers load and unload ships, trucks, and rail cars, and run pumps that move liquids like oil. They help keep supplies moving.",
+          "path": "Start after high school and learn on the job.",
+          "path_source": {
+            "url": "https://www.onetonline.org/link/summary/53-7121.00",
+            "label": "O*NET OnLine (U.S. Department of Labor)"
+          },
           "training": {}
         },
         {
@@ -31611,6 +31986,11 @@ window.TOP_JOBS = {
           "pay_start": 52100,
           "pay_top": 82600,
           "description": "Crane operators use giant cranes to lift heavy loads at ports, plants, and building sites. They help load ships and build tall buildings safely.",
+          "path": "Finish high school, then learn on the job, which can take several months. Some states and cities require a crane license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/material-moving-machine-operators.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -31774,6 +32154,11 @@ window.TOP_JOBS = {
           "pay_start": 49300,
           "pay_top": 75700,
           "description": "Teachers help kids learn reading, math, science, and more, from kindergarten through high school. They help students grow and get ready for the future.",
+          "path": "Earn a 4-year degree and a Louisiana teaching certificate.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -32282,6 +32667,11 @@ window.TOP_JOBS = {
           "pay_start": 43100,
           "pay_top": 69100,
           "description": "Police officers protect people and keep towns safe. They answer calls for help, patrol neighborhoods, and help in emergencies.",
+          "path": "Finish high school (some departments want college), then complete police academy training. Most departments hire people who are at least 21.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/protective-service/police-and-detectives.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -32424,6 +32814,11 @@ window.TOP_JOBS = {
           "pay_start": 50000,
           "pay_top": 68300,
           "description": "Special education teachers work with students who learn in different ways. They change lessons so every student can succeed.",
+          "path": "Earn a 4-year degree and a special education teaching certificate.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -32522,6 +32917,11 @@ window.TOP_JOBS = {
           "pay_start": 50800,
           "pay_top": 87900,
           "description": "School and career counselors help students with schoolwork, plans after high school, and personal problems. They help people find a path that fits them.",
+          "path": "Earn a 4-year degree, then a master's degree in counseling.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -32720,6 +33120,11 @@ window.TOP_JOBS = {
           "pay_start": 27500,
           "pay_top": 56700,
           "description": "Firefighters put out fires, rescue people, and give emergency medical care. They are often the first to help when something goes wrong.",
+          "path": "Finish high school, go through fire academy training, and become an EMT (emergency medical technician).",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/protective-service/firefighters.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -32823,6 +33228,11 @@ window.TOP_JOBS = {
           "pay_start": 29700,
           "pay_top": 60000,
           "description": "Preschool teachers help young children learn through play, stories, and songs. They help kids get ready for kindergarten.",
+          "path": "Earn at least a 2-year degree in early childhood education. Public schools usually require a 4-year degree and a teaching license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/education-training-and-library/preschool-teachers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -33013,6 +33423,11 @@ window.TOP_JOBS = {
           "pay_start": 57200,
           "pay_top": 98300,
           "description": "Curriculum coordinators help schools decide what to teach and how to teach it. They help teachers get better so students learn more.",
+          "path": "Earn a master's degree in education and gain years of teaching experience. Public schools may require a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/education-training-and-library/instructional-coordinators.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "7": [
               {
@@ -33274,6 +33689,11 @@ window.TOP_JOBS = {
           "pay_start": 51600,
           "pay_top": 78200,
           "description": "Librarians help people find books and information, online and on the shelf. They help everyone in a town keep learning.",
+          "path": "Most earn a master's degree in library science. School librarians usually need a teaching certificate.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/education-training-and-library/librarians.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -33352,6 +33772,11 @@ window.TOP_JOBS = {
           "pay_start": 47500,
           "pay_top": 78200,
           "description": "Paralegals help lawyers by looking up laws, keeping files in order, and getting papers ready. They help cases move forward.",
+          "path": "Earn a 2-year degree or certificate in paralegal studies. Some employers hire people with a high school diploma and train them.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -33693,6 +34118,11 @@ window.TOP_JOBS = {
           "pay_start": 76500,
           "pay_top": 227200,
           "description": "Lawyers give people advice about the law and speak for them in court. They help protect people's rights and settle arguments fairly.",
+          "path": "Earn a 4-year degree, then a 3-year law degree, and pass the bar exam to get a state license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/legal/lawyers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -33830,6 +34260,11 @@ window.TOP_JOBS = {
           "pay_start": 35700,
           "pay_top": 58200,
           "description": "Pest control techs get rid of bugs, mice, and other pests in homes and businesses. They help protect people's health and homes.",
+          "path": "Finish high school, then train on the job, usually for less than 3 months. Most states require a license.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/pest-control-workers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         },
         {
@@ -33844,6 +34279,11 @@ window.TOP_JOBS = {
           "pay_start": 63300,
           "pay_top": 169400,
           "description": "Commercial pilots fly planes and helicopters for things like cargo, tours, medical trips, and spraying crops. They help move people and supplies safely.",
+          "path": "Complete flight training and earn a commercial pilot certificate from the FAA. Some employers prefer a college degree.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {}
         }
       ]
@@ -33863,6 +34303,11 @@ window.TOP_JOBS = {
           "pay_start": 42600,
           "pay_top": 76300,
           "description": "Graphic designers create the look of logos, posters, websites, and ads. They help businesses and good causes share their message clearly.",
+          "path": "Earn a 4-year degree in graphic design or a related art field.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {
@@ -34090,6 +34535,11 @@ window.TOP_JOBS = {
           "pay_start": 55900,
           "pay_top": 114800,
           "description": "Writers create books, articles, scripts, and websites. Their words inform, teach, and entertain people.",
+          "path": "Most writing jobs require a 4-year degree in English, communications, or journalism. Writers build their skills through lots of practice on the job.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "2": [
               {
@@ -34449,6 +34899,11 @@ window.TOP_JOBS = {
           "pay_start": 26200,
           "pay_top": 70300,
           "description": "Photographers take pictures of people, events, and products. Their photos help tell stories and save important moments.",
+          "path": "Finish high school. Photography classes or a certificate can help, and many start as an assistant to learn on the job.",
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/media-and-communication/photographers.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          },
           "training": {
             "1": [
               {

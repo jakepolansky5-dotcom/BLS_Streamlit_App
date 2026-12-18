@@ -1,0 +1,436 @@
+{
+ "Supply Chain Planners": {
+  "path": "Earn a 4-year degree. Certification isn't required, but it can help you stand out.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/business-and-financial/logisticians.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Business Buyers": {
+  "path": "Most buyers have a 4-year degree, though some jobs hire people with a high school diploma. New buyers learn on the job for a few months.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/business-and-financial/purchasing-managers-buyers-and-purchasing-agents.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Court & City Clerks": {
+  "path": "Finish high school, then learn on the job. Training usually takes a few weeks, and clerks who work for the government may train for several months.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/office-and-administrative-support/information-clerks.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Financial Advisors": {
+  "path": "Earn a 4-year degree, then train on the job, usually for more than a year. Advisors also pass tests to get licensed to sell certain investments.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Compliance Officers": {
+  "path": "Earn a 4-year degree, then learn the rules for your field on the job.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/business-and-financial/compliance-officers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Ad Sales Reps": {
+  "path": "Finish high school; some employers prefer a 4-year degree. You learn on the job from experienced salespeople.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/sales/advertising-sales-agents.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Data Scientists": {
+  "path": "Earn at least a 4-year degree in math, statistics, computer science, or a related field. Some jobs want a master's degree.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/math/data-scientists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Industrial Engineers": {
+  "path": "Earn a 4-year degree in industrial engineering or a related field. Some engineers later earn a state engineering license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/architecture-and-engineering/industrial-engineers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Mechanical Engineers": {
+  "path": "Earn a 4-year degree in mechanical engineering. Engineers who sell their services to the public must have a state license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Architects": {
+  "path": "Earn a degree in architecture (often 5 years), work about 3 years in a paid internship, and pass a test to get a state license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/architecture-and-engineering/architects.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Land Surveyors": {
+  "path": "Earn a 4-year degree in surveying or a related field, then work for several years under a licensed surveyor. Every state requires a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/architecture-and-engineering/surveyors.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Drafters (Building & Road Plans)": {
+  "path": "Earn a 2-year degree or certificate in drafting at a community or technical college.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/architecture-and-engineering/drafters.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Building Maintenance Technicians": {
+  "path": "Finish high school, then learn on the job from skilled workers. Some jobs need special licenses or certifications.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/general-maintenance-and-repair-workers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Plant Operators": {
+  "path": "Finish high school, then learn on the job. Training can take from a few days to a year.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/51-8091.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Heating & Air Conditioning (HVAC) Techs": {
+  "path": "Take a heating and air conditioning program at a technical college (6 months to 2 years), or learn in an apprenticeship. You need an EPA certification to handle refrigerants.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Quality Inspectors": {
+  "path": "Finish high school, then learn on the job for one month to a year.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/production/quality-control-inspectors.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Workplace Safety Specialists": {
+  "path": "Earn a 4-year degree in workplace safety or a related field. Many employers prefer workers who are certified.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/occupational-health-and-safety-specialists-and-technicians.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Heavy Equipment Operators": {
+  "path": "Finish high school, then learn on the job or in a 3- or 4-year apprenticeship. Some jobs need a commercial driver's license (CDL).",
+  "source": {
+   "url": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Painters": {
+  "path": "No diploma is required. Most painters learn on the job, and some join a 3- or 4-year apprenticeship.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/construction-and-extraction/painters-construction-and-maintenance.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Diesel Mechanics": {
+  "path": "Finish high school. Many employers prefer a diesel or heavy equipment program at a community or technical college (1 to 2 years), and you keep learning on the job.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/diesel-service-technicians-and-mechanics.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Auto Mechanics": {
+  "path": "Most finish an automotive technology program at a community or technical college, then keep learning on the job. Some start with a high school diploma.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Machinists": {
+  "path": "Finish high school, then learn on the job or in an apprenticeship. Some take a certificate or 2-year program first.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Ironworkers": {
+  "path": "Finish high school, then join a 3- or 4-year paid apprenticeship.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/construction-and-extraction/structural-iron-and-steel-workers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Alarm System Installers": {
+  "path": "Most train for one or two years, on the job and with experienced workers. Some go to a technical school or join an apprenticeship.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/49-2098.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Factory Assemblers": {
+  "path": "Finish high school, then learn on the job for several months.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Aircraft Mechanics": {
+  "path": "Finish an FAA-approved aviation maintenance program, or train in the military. Most aircraft mechanics earn an FAA certificate.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/aircraft-and-avionics-equipment-mechanics-and-technicians.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Chemical Lab Technicians": {
+  "path": "Earn a 2-year degree in chemical technology or a related science, then keep learning on the job.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/life-physical-and-social-science/chemical-technicians.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Insulation Installers": {
+  "path": "Most floor, ceiling, and wall insulators learn on the job; no diploma is required. Insulators who work on pipes and machinery often do a 4- to 5-year apprenticeship.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/construction-and-extraction/insulation-workers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Power Line Workers": {
+  "path": "Finish high school, then learn in an apprenticeship that can last up to 3 years. Some take a 1-year certificate or 2-year degree at a community college first.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/line-installers-and-repairers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Building Inspectors": {
+  "path": "Finish high school and gain experience working in a construction trade. Many states require a license or certification.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/construction-and-extraction/construction-and-building-inspectors.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Boilermakers (Tank & Boiler Builders)": {
+  "path": "Finish high school, then join a paid apprenticeship, which usually lasts 4 years.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/construction-and-extraction/boilermakers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Mental Health Counselors": {
+  "path": "Substance abuse counselors often need a 4-year degree. Mental health counselors need a master's degree and a state license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Speech Therapists": {
+  "path": "Earn a 4-year degree, then a master's degree in speech-language pathology. Every state requires a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/speech-language-pathologists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Pharmacy Technicians": {
+  "path": "Finish high school, then learn on the job or in a training program, usually in less than a year. Some states and employers require certification.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Respiratory (Breathing) Therapists": {
+  "path": "Earn a 2-year degree in respiratory therapy. Every state except Alaska requires a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Physical Therapist Assistants": {
+  "path": "Earn a 2-year degree from an approved physical therapist assistant program. Every state requires a license or certification.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/physical-therapist-assistants-and-aides.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Health Records Specialists": {
+  "path": "Most earn a certificate from a community or technical college. Some employers prefer workers who are certified.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/medical-records-and-health-information-technicians.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Licensed Practical Nurses (LPNs)": {
+  "path": "Finish a state-approved practical nursing program (about 1 year), then pass a test to get your license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Occupational Therapists": {
+  "path": "Earn a 4-year degree, then a master's degree in occupational therapy. Every state requires a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Physical Therapists": {
+  "path": "Earn a 4-year degree, then a 3-year Doctor of Physical Therapy degree. Every state requires a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Physician Assistants": {
+  "path": "Earn a 4-year degree, then a master's degree from a physician assistant program. Every state requires a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/physician-assistants.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Pharmacists": {
+  "path": "Take college classes, then earn a Doctor of Pharmacy degree (usually 4 years) and pass tests to get your license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/pharmacists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "X-Ray Techs": {
+  "path": "Earn a 2-year degree in radiologic technology. Most states require a license or certification.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/radiologic-technologists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Occupational Therapy Assistants": {
+  "path": "Earn a 2-year degree from an occupational therapy assistant program, including several months of hands-on practice. Most states require a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Phlebotomists (Blood Draw Techs)": {
+  "path": "Most finish a certificate program, usually in less than a year. Some employers hire high school graduates and train them.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/phlebotomists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Surgical Techs": {
+  "path": "Earn a certificate or 2-year degree from an accredited surgical tech program. Many employers want you to be certified.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Social Workers": {
+  "path": "Earn a 4-year degree in social work. Clinical social workers need a master's degree, years of supervised work, and a state license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/community-and-social-service/social-workers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Massage Therapists": {
+  "path": "Finish high school, then complete a massage therapy program, which can take several months or longer. Most states require a license or registration.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/massage-therapists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Dental Assistants": {
+  "path": "Many finish a dental assisting program, often about a year. In some states you can learn on the job.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/dental-assistants.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Medical Lab Techs": {
+  "path": "Lab technologists usually need a 4-year degree; lab technicians may need a 2-year degree. Some states require a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Dental Hygienists": {
+  "path": "Earn a degree in dental hygiene (programs often take 3 years), then pass tests to get your license. Every state requires one.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/healthcare/dental-hygienists.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Preschool Teachers": {
+  "path": "Earn at least a 2-year degree in early childhood education. Public schools usually require a 4-year degree and a teaching license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/education-training-and-library/preschool-teachers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Curriculum Coordinators": {
+  "path": "Earn a master's degree in education and gain years of teaching experience. Public schools may require a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/education-training-and-library/instructional-coordinators.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Librarians": {
+  "path": "Most earn a master's degree in library science. School librarians usually need a teaching certificate.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/education-training-and-library/librarians.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Crane Operators": {
+  "path": "Finish high school, then learn on the job, which can take several months. Some states and cities require a crane license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/transportation-and-material-moving/material-moving-machine-operators.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Graphic Designers": {
+  "path": "Earn a 4-year degree in graphic design or a related art field.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Writers": {
+  "path": "Most writing jobs require a 4-year degree in English, communications, or journalism. Writers build their skills through lots of practice on the job.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Photographers": {
+  "path": "Finish high school. Photography classes or a certificate can help, and many start as an assistant to learn on the job.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/media-and-communication/photographers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Lawyers": {
+  "path": "Earn a 4-year degree, then a 3-year law degree, and pass the bar exam to get a state license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/legal/lawyers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Paralegals": {
+  "path": "Earn a 2-year degree or certificate in paralegal studies. Some employers hire people with a high school diploma and train them.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Pest Control Technicians": {
+  "path": "Finish high school, then train on the job, usually for less than 3 months. Most states require a license.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/pest-control-workers.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ },
+ "Commercial Pilots": {
+  "path": "Complete flight training and earn a commercial pilot certificate from the FAA. Some employers prefer a college degree.",
+  "source": {
+   "url": "https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm#tab-4",
+   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+  }
+ }
+}
