@@ -84,9 +84,9 @@ openings-weighted average. To add a focus area, add a sector with `"status": "li
 
 ## Training near me
 
-Under the videos in each focus area, "Find training near me" lets a student pick one of the 8 Louisiana Works
-Regional Labor Market Areas (or their parish). Each job's "Training near you" cell then lists matching schools in
-that region. The region list, parishes (from the LA Works projections page) and public community/technical colleges
+In each focus area, a student clicks a job in the summary table to open its details: "What is a…", "What's it
+like?", "Get ready in middle & high school" and "Training near you". The training section has a dropdown to pick one
+of the 8 Louisiana Works Regional Labor Market Areas (or their parish), then lists matching programs in that region. The region list, parishes (from the LA Works projections page) and public community/technical colleges
 and universities are in `content.json` under `regions`. Each job's `train_at` says what kind of training fits
 (`college`, `university`, `apprenticeship`, `onjob`, `academy`) and `look_for` says which program to ask about.
 The choice is remembered in the browser. Schools are listed by type, not by verified program, so check each one.
@@ -126,7 +126,7 @@ adjust.
 ## Middle & high school prep
 
 Each spotlight job's `prep` in `content.json` (skills, classes, talk_to, try) fills the "Get ready in middle & high
-school" row.
+school" section of each job's dropdown.
 
 ## When BLS is unavailable
 
