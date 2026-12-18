@@ -348,6 +348,38 @@ footer p { margin: 0; max-width: 85ch; }
   .glance td.jobname { grid-column: 1 / -1; white-space: normal; }
   .demand { white-space: normal; }
 }
+
+/* job dropdowns in the summary table */
+.glance-hint { margin: 0 0 .5rem; font-size: var(--step--1); color: var(--muted); font-family: var(--font-ui); }
+.jrow { cursor: pointer; }
+.jrow:hover td { background: var(--tint); }
+.jrow.open td { border-bottom-color: transparent; background: var(--tint); }
+.job-toggle { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: .4rem; font: inherit; color: var(--green-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.job-toggle:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+.job-toggle .chev { width: 1.1rem; height: 1.1rem; flex: none; transition: transform .15s ease; }
+.job-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .job-toggle .chev { transition: none; } }
+.glance td:first-child { padding-left: .6rem; }
+.glance .jdetail > td { padding: 0 0 1.25rem; background: var(--tint); }
+.job-detail { width: 0; min-width: calc(100% - 1.2rem); box-sizing: border-box; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; padding: .25rem 1rem .5rem; margin: 0 .6rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.job-detail .cell-label { display: block; font-size: var(--step--1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: .4rem; }
+.job-detail .cell:nth-child(-n+2) { border-top: 0; }
+.job-detail .mini-region { display: grid; }
+.job-detail .video { max-width: 24rem; }
+.job-detail .what p:first-of-type { margin-top: 0; }
+.job-detail .mini-region + .train-where { display: none; }
+@media (max-width: 860px) {
+  .job-detail { grid-template-columns: minmax(0, 1fr); }
+  .job-detail .cell:nth-child(2) { border-top: 1px solid var(--line); }
+}
+@media (max-width: 600px) {
+  .glance tr.jdetail { display: block; padding: 0 0 1rem; }
+  .glance tr.jdetail[hidden] { display: none; }
+  .glance .jdetail > td { display: block; padding: 0; background: none; }
+  .job-detail { margin: 0; min-width: 100%; padding: .25rem .85rem .5rem; }
+  .glance td:first-child { padding-left: 0; }
+  .jrow:hover td, .jrow.open td { background: none; }
+}
 </style>
 </head>
 <body>
@@ -523,6 +555,8 @@ footer p { margin: 0; max-width: 85ch; }
     e.preventDefault();
     const cat = target.closest("#sectors > section, #all-careers");
     if (cat && cat.hidden) showCategory(cat.id, false);
+    const det = target.closest(".jdetail");
+    if (det && det.hidden) setJobOpen(det.id.slice(2), true);
     const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
     if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
@@ -539,45 +573,12 @@ footer p { margin: 0; max-width: 85ch; }
   });
   document.querySelectorAll(".region-bar[data-uid]").forEach((el) => { el.innerHTML = regionBarHtml(el.dataset.uid); });
 
-  // sectors
-  document.getElementById("sectors").innerHTML = data.sectors.map((s, i) => {
-    if (s.status !== "live") {
-      return `<section id="${esc(s.id)}" class="wrap soon-card" aria-label="Focus area ${i + 1}, coming soon">
-        <div class="big-num" aria-hidden="true">${i + 1}</div>
-        <div><h2>${esc(s.name)}</h2><p style="margin:.2rem 0 0">Coming soon</p></div></section>`;
-    }
-    const glance = `
-      <div class="glance-scroll"><table class="glance">
-        <thead><tr><th scope="col">Job</th><th scope="col">Annual pay</th><th scope="col">Demand in Louisiana</th><th scope="col" class="how">How to get there</th></tr></thead>
-        <tbody>${s.jobs.map((j) => `
-          <tr>
-            <td class="jobname">${esc(j.plural)}</td>
-            <td class="pay"><div class="pay-stats">${[[j.pay_start, "to start"], [j.pay_typical, "typical"], [j.pay_top, "at the top"]]
-              .filter(([v]) => v).map(([v, lbl]) => `<span class="pay-stat">${k(v)}<small>${lbl}</small></span>`).join("")}</div></td>
-            <td>${demandHtml(j)}</td>
-            <td class="how">${esc(j.path_short)}</td>
-          </tr>`).join("")}
-        </tbody></table></div>
-      <p class="src-note"><b>Where the pay comes from:</b> what workers in these jobs earn in Louisiana, from the
-        <a href="${esc(data.sources.wages_url)}" target="_blank" rel="noopener">U.S. Bureau of Labor Statistics</a> (${esc(data.sources.wages.replace(/^.*Louisiana, /, ""))}).
-        <b>To start</b> is what the lower-paid quarter of workers earn (25th percentile). <b>Typical</b> is the middle: half earn more, half earn less (median). <b>At the top</b> is what the highest-paid 10% earn (90th percentile).
-        Job openings come from <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">Louisiana Works' 2024–2034 job forecasts</a>.</p>`;
-
-    const cols = s.jobs.length;
-    const track = `
-      <div class="track" style="grid-template-columns: minmax(7rem, 9rem) repeat(${cols}, minmax(0, 1fr));">
-        <div class="row-labels" aria-hidden="true">
-          <div class="row-label">What is a…</div>
-          <div class="row-label">What's it like to be a…</div>
-          <div class="row-label">Get ready in middle &amp; high school</div>
-          <div class="row-label spacer"></div>
-          <div class="row-label">Training near you</div>
-        </div>
-        ${s.jobs.map((j, ji) => `
-        <article class="job" id="${esc(j.anchor)}" style="--col:${ji + 2}" aria-label="${esc(j.name)}">
+  // the four sections shown when a job in the summary table is opened
+  const jobDetailHtml = (j, s) => `
+        <article class="job-detail" id="${esc(j.anchor)}" aria-label="${esc(j.name)}">
           <div class="cell what">
             <span class="cell-label">What is ${article(j.name)}${esc(lower(j.name))}?</span>
-            <b>${esc(j.plural)}</b><p>${esc(j.description || `${j.plural} ${j.what}`)}</p>
+            <p>${esc(j.description || `${j.plural} ${j.what}`)}</p>
             <p style="margin-top:.5rem;color:var(--muted);font-size:var(--step--1)"><strong style="color:var(--ink)">How to get there:</strong> ${esc(j.path)}${j.path_source ? ` <a class="path-src" href="${esc(j.path_source.url)}" target="_blank" rel="noopener" title="${esc(j.path_source.label)}">Learn more about this&nbsp;path&nbsp;↗</a>` : ""}</p>
           </div>
           <div class="cell">
@@ -593,14 +594,37 @@ footer p { margin: 0; max-width: 85ch; }
             <span class="cell-label">Get ready in middle &amp; high school</span>
             ${prepHtml(j)}
           </div>
-          <div class="cell spacer" aria-hidden="true"></div>
           <div class="cell training">
             <span class="cell-label">Training near you</span>
             <div id="train-${esc(j.anchor)}" aria-live="polite">${trainingHtml(j, s)}</div>
           </div>
-        </article>`).join("")}
-        <div class="region-row"><div class="region-bar" data-uid="${esc(s.id)}">${regionBarHtml(s.id)}</div></div>
-      </div>`;
+        </article>`;
+
+  // sectors
+  document.getElementById("sectors").innerHTML = data.sectors.map((s, i) => {
+    if (s.status !== "live") {
+      return `<section id="${esc(s.id)}" class="wrap soon-card" aria-label="Focus area ${i + 1}, coming soon">
+        <div class="big-num" aria-hidden="true">${i + 1}</div>
+        <div><h2>${esc(s.name)}</h2><p style="margin:.2rem 0 0">Coming soon</p></div></section>`;
+    }
+    const glance = `
+      <p class="glance-hint">Click a job to see what it's like, how to get ready, and where to train.</p>
+      <div class="glance-scroll"><table class="glance">
+        <thead><tr><th scope="col">Job</th><th scope="col">Annual pay</th><th scope="col">Demand in Louisiana</th><th scope="col" class="how">How to get there</th></tr></thead>
+        <tbody>${s.jobs.map((j) => `
+          <tr class="jrow" data-job="${esc(j.anchor)}">
+            <td class="jobname"><button type="button" class="job-toggle" aria-expanded="false" aria-controls="d-${esc(j.anchor)}">${esc(j.plural)}${CHEV}</button></td>
+            <td class="pay"><div class="pay-stats">${[[j.pay_start, "to start"], [j.pay_typical, "typical"], [j.pay_top, "at the top"]]
+              .filter(([v]) => v).map(([v, lbl]) => `<span class="pay-stat">${k(v)}<small>${lbl}</small></span>`).join("")}</div></td>
+            <td>${demandHtml(j)}</td>
+            <td class="how">${esc(j.path_short)}</td>
+          </tr>
+          <tr class="jdetail" id="d-${esc(j.anchor)}" hidden><td colspan="4">${jobDetailHtml(j, s)}</td></tr>`).join("")}
+        </tbody></table></div>
+      <p class="src-note"><b>Where the pay comes from:</b> what workers in these jobs earn in Louisiana, from the
+        <a href="${esc(data.sources.wages_url)}" target="_blank" rel="noopener">U.S. Bureau of Labor Statistics</a> (${esc(data.sources.wages.replace(/^.*Louisiana, /, ""))}).
+        <b>To start</b> is what the lower-paid quarter of workers earn (25th percentile). <b>Typical</b> is the middle: half earn more, half earn less (median). <b>At the top</b> is what the highest-paid 10% earn (90th percentile).
+        Job openings come from <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">Louisiana Works' 2024–2034 job forecasts</a>.</p>`;
 
     return `<section id="${esc(s.id)}" class="sector" hidden>
       <div class="wrap">
@@ -608,11 +632,24 @@ footer p { margin: 0; max-width: 85ch; }
           <div><h2>${esc(s.name)}</h2><p>${esc(s.tagline)}</p></div>
         </div>
         ${glance}
-        ${track}
       </div></section>`;
   }).join("");
 
-  // region pickers (above Training near you, and in All careers): one shared choice
+  // open / close a job's details
+  function setJobOpen(anchor, open) {
+    const row = document.querySelector(`.jrow[data-job="${anchor}"]`), det = document.getElementById("d-" + anchor);
+    if (!row || !det) return;
+    det.hidden = !open;
+    row.classList.toggle("open", open);
+    row.querySelector(".job-toggle").setAttribute("aria-expanded", String(open));
+  }
+  document.addEventListener("click", (e) => {
+    const row = e.target.closest(".jrow");
+    if (!row || e.target.closest("a")) return;
+    setJobOpen(row.dataset.job, row.querySelector(".job-toggle").getAttribute("aria-expanded") !== "true");
+  });
+
+  // region pickers (inside each job, and in All careers): one shared choice
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".region-bar [data-region]");
     if (b) {
@@ -623,6 +660,9 @@ footer p { margin: 0; max-width: 85ch; }
       return;
     }
     if (e.target.closest("[data-goto-region]")) {
+      const own = e.target.closest(".job-detail");
+      const sel = own && own.querySelector("[data-mini-region]");
+      if (sel) { sel.focus(); if (sel.showPicker) try { sel.showPicker(); } catch (err) { /* not allowed */ } return; }
       const scope = e.target.closest("section") || document;
       const bar = scope.querySelector(".region-bar[data-uid]");
       if (!bar) return;
