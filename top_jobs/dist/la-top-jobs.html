@@ -387,9 +387,9 @@ footer p { margin: 0; max-width: 85ch; }
 .ada-note { margin-top: .4rem; padding-top: .8rem; border-top: 1px solid rgba(255,255,255,.25); }
 .pickers { display: grid; gap: 1.25rem; }
 .map-pick { display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 1.25rem 2rem; align-items: center; }
-@media (min-width: 980px) {
-  /* desktop: intro, sectors and region text on the left; the map on the right */
-  .hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 19rem); column-gap: 3rem; }
+@media (min-width: 640px) {
+  /* wider screens: intro, sectors and region text on the left; the map on the right */
+  .hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 16rem); column-gap: 2rem; }
   .hero .wrap > * { grid-column: 1 / -1; }
   .hero .wrap > p.lead { grid-column: 1; grid-row: 4; }
   .pickers, .top-region, .map-pick { display: contents; }
@@ -413,7 +413,7 @@ footer p { margin: 0; max-width: 85ch; }
 .la-map .rg:focus-visible { outline: none; fill: #b9cfe0; stroke: var(--gold); stroke-width: 5; }
 .la-map .rg.on { fill: var(--green); }
 .la-map .parish-lines { fill: none; stroke: var(--surface); stroke-opacity: .55; stroke-width: .8; pointer-events: none; }
-.la-map .rg-label { font-family: var(--font-ui); font-size: 23px; font-weight: 700; fill: var(--navy); text-anchor: middle; dominant-baseline: middle; pointer-events: none; paint-order: stroke; stroke: rgba(255,255,255,.75); stroke-width: 4px; }
+.la-map .rg-label { font-family: var(--font-ui); font-size: 26px; font-weight: 700; fill: var(--navy); text-anchor: middle; dominant-baseline: middle; pointer-events: none; paint-order: stroke; stroke: rgba(255,255,255,.75); stroke-width: 4px; }
 .la-map .rg-label.on { fill: #fff; stroke: rgba(0,0,0,.18); }
 @media (prefers-reduced-motion: reduce) { .la-map .rg { transition: none; } }
 .map-side { display: grid; gap: .55rem; justify-items: start; }
@@ -423,7 +423,7 @@ footer p { margin: 0; max-width: 85ch; }
 .map-parish { display: grid; gap: .25rem; font-family: var(--font-ui); font-size: var(--step--1); font-weight: 700; color: var(--muted); }
 .map-parish select { font: inherit; font-weight: 400; font-size: 1rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .4rem .5rem; max-width: 100%; }
 .map-parishes { margin: 0; font-size: var(--step--1); color: var(--muted); max-width: 40ch; }
-@media (max-width: 700px) { .map-pick { grid-template-columns: minmax(0, 1fr); } .la-map { max-width: 19rem; } }
+@media (max-width: 639px) { .map-pick { grid-template-columns: minmax(0, 1fr); } .la-map { max-width: 16rem; } }
 .reg-filter { margin: 0 0 .35rem; padding: .55rem .75rem; background: var(--tint); border-left: 4px solid var(--gold); border-radius: 8px; font-size: .92rem; font-family: var(--font-ui); }
 .linkish { all: unset; cursor: pointer; color: var(--green-text); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .linkish:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 3px; }
