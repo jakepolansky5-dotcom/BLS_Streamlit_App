@@ -166,6 +166,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .pay-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .25rem 1rem; max-width: 22rem; }
 .pay-stat { display: block; line-height: 1.25; }
 .pay-stat small { white-space: nowrap; }
+.pay-na { display: block; font-size: var(--step--1); color: var(--muted); font-weight: 400; }
 
 .demand { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; white-space: nowrap; }
 .bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 18px; }
@@ -498,7 +499,7 @@ footer p { margin: 0; max-width: 85ch; }
   const data = window.TOP_JOBS;
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const k = (n) => n ? "$" + Math.round(n / 1000) + "K" : "n/a";
-  const roughly = (n) => (n >= 1000 ? Math.round(n / 100) * 100 : Math.round(n / 10) * 10).toLocaleString("en-US");
+  const roughly = (n) => (n >= 1000 ? Math.round(n / 100) * 100 : n >= 25 ? Math.round(n / 10) * 10 : Math.max(1, Math.round(n))).toLocaleString("en-US");
   const level = { "Very high demand": 3, "High demand": 2, "In demand": 1 };
   const article = (w) => (/^(HR\b|[aeiou])/i.test(w) ? "an " : "a ");
   const lower = (w) => w.split(" ").map((x) => (/^[A-Z][a-z]/.test(x) ? x.toLowerCase() : x)).join(" ");
@@ -508,10 +509,16 @@ footer p { margin: 0; max-width: 85ch; }
     return `<span class="bars" aria-hidden="true">${[1, 2, 3].map((i) => `<i class="${i <= n ? "on" : ""}"></i>`).join("")}</span>`;
   };
 
-  const demandHtml = (j) => `
-    <span class="demand">${bars(j.demand)}${esc(j.demand)}</span>
-    <span class="demand-sub">About ${roughly(j.openings_per_year)} job openings every year</span>
-    ${j.growing_fast ? '<span class="chip">Growing fast</span>' : ""}`;
+  // statewide numbers, or the chosen region's (label thresholds scaled to the region's size)
+  const demandHtml = (j, r) => {
+    const label = r ? (j.region_demand || {})[r.id] || "In demand" : j.demand;
+    const n = r ? (j.region_openings || {})[r.id] || 0 : j.openings_per_year;
+    const fast = r ? (j.region_growing_fast || []).includes(r.id) : j.growing_fast;
+    return `
+    <span class="demand">${bars(label)}${esc(label)}</span>
+    <span class="demand-sub">About ${roughly(n)} job opening${roughly(n) === "1" ? "" : "s"} every year${r ? ` in the ${esc(r.name)} region` : ""}</span>
+    ${fast ? '<span class="chip">Growing fast</span>' : ""}`;
+  };
 
   // ---------- training near me (LA Works Regional Labor Market Areas) ----------
   const regions = data.regions || [];
@@ -625,14 +632,25 @@ footer p { margin: 0; max-width: 85ch; }
     data.sectors.filter((s) => s.status === "live").forEach((s) => {
       const sec = document.getElementById(s.id); if (!sec) return;
       const note = sec.querySelector(".reg-filter");
-      const hot = r ? s.jobs.filter((j) => (j.hot_regions || []).includes(r.id)) : s.jobs;
+      // each region has its own top jobs for the sector (built by build_data.py), most openings first
+      const order = ((s.lists || {})[r ? r.id : "state"] || []).slice();
+      const at = (a) => s.jobs.find((j) => j.anchor === a);
+      if (r) order.sort((a, b) => ((at(b).region_openings || {})[r.id] || 0) - ((at(a).region_openings || {})[r.id] || 0));
+      else order.sort((a, b) => (at(b).openings_per_year || 0) - (at(a).openings_per_year || 0));
+      const tbody = sec.querySelector(".glance tbody");
       s.jobs.forEach((j) => {
         const row = sec.querySelector(`.jrow[data-job="${j.anchor}"]`); if (!row) return;
-        const hide = !hot.includes(j);
+        const hide = !order.includes(j.anchor);
         row.hidden = hide;
         if (hide) setJobOpen(j.anchor, false);
+        const dem = row.querySelector(".dem"); if (dem) dem.innerHTML = demandHtml(j, r);
       });
-      const none = r && !hot.length;
+      order.forEach((a) => {
+        const row = sec.querySelector(`.jrow[data-job="${a}"]`); if (!row || !tbody) return;
+        tbody.appendChild(row); tbody.appendChild(document.getElementById("d-" + a));
+      });
+      const dh = sec.querySelector(".dem-h"); if (dh) dh.textContent = r ? `Demand in the ${r.name} region` : "Demand in Louisiana";
+      const none = r && !order.length;
       sec.querySelectorAll(".glance-scroll, .glance-hint, .glance-scroll + .src-note").forEach((el) => { el.hidden = none; });
       if (!note) return;
       note.hidden = !none;
@@ -734,13 +752,13 @@ footer p { margin: 0; max-width: 85ch; }
       <p class="reg-filter" data-sector="${esc(s.id)}" aria-live="polite" hidden></p>
       <p class="glance-hint">Click a job to see what it's like, how to get ready, and where to train.</p>
       <div class="glance-scroll"><table class="glance">
-        <thead><tr><th scope="col">Job</th><th scope="col">Annual pay</th><th scope="col">Demand in Louisiana</th><th scope="col" class="how">How to get there</th></tr></thead>
+        <thead><tr><th scope="col">Job</th><th scope="col">Annual pay</th><th scope="col" class="dem-h">Demand in Louisiana</th><th scope="col" class="how">How to get there</th></tr></thead>
         <tbody>${s.jobs.map((j) => `
-          <tr class="jrow" data-job="${esc(j.anchor)}">
+          <tr class="jrow" data-job="${esc(j.anchor)}"${j.statewide ? "" : " hidden"}>
             <td class="jobname"><button type="button" class="job-toggle" aria-expanded="false" aria-controls="d-${esc(j.anchor)}">${esc(j.plural)}${CHEV}</button></td>
             <td class="pay"><div class="pay-stats">${[[j.pay_start, "to start"], [j.pay_typical, "typical"], [j.pay_top, "at the top"]]
-              .filter(([v]) => v).map(([v, lbl]) => `<span class="pay-stat">${k(v)}<small>${lbl}</small></span>`).join("")}</div></td>
-            <td>${demandHtml(j)}</td>
+              .filter(([v]) => v).map(([v, lbl]) => `<span class="pay-stat">${k(v)}<small>${lbl}</small></span>`).join("") || '<span class="pay-na">Not published for Louisiana</span>'}</div></td>
+            <td class="dem">${demandHtml(j, region())}</td>
             <td class="how">${esc(j.path_short)}</td>
           </tr>
           <tr class="jdetail" id="d-${esc(j.anchor)}" hidden><td colspan="4">${jobDetailHtml(j, s)}</td></tr>`).join("")}
@@ -866,7 +884,7 @@ footer p { margin: 0; max-width: 85ch; }
       <div class="browse-head">
         <p class="eyebrow">Every career, every region</p>
         <h2 id="byreg-title">Jobs in demand by region</h2>
-        <p>A check means the career is in demand in that Louisiana Works region: it passes the Top Jobs test in that region (projected to grow there, median pay of at least $${(rule.min_wage / 1000).toFixed(0)}K, and at least ${rule.state_openings} openings a year statewide, scaled to the region's size), or it is one of the region's biggest sources of openings (one of its ${rule.top_n} jobs with the most openings, or the region has its fair share of the job's openings and at least ${rule.min_openings} a year). Source: <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">${esc(data.sources.regional)}</a>.</p>
+        <p>A check means the career is one of that Louisiana Works region's top jobs or is in demand there: it passes the Top Jobs test in that region (projected to grow there, median pay of at least $${(rule.min_wage / 1000).toFixed(0)}K, and at least ${rule.state_openings} openings a year statewide, scaled to the region's size), or it is one of the region's biggest sources of openings (one of its ${rule.top_n} jobs with the most openings, or the region has its fair share of the job's openings and at least ${rule.min_openings} a year). Source: <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">${esc(data.sources.regional)}</a>.</p>
       </div>
       <button type="button" class="byreg-toggle" data-byreg-toggle aria-expanded="${byRegOpen}" aria-controls="byreg-body">${byRegOpen ? "Hide the table" : "Show every job by region"}${CHEV}</button>
       <div id="byreg-body">${table}</div>
@@ -1027,7 +1045,7 @@ footer p { margin: 0; max-width: 85ch; }
     <p>In "Browse all in-demand careers," careers that combine several job codes (like K–12 teachers) add up the openings of every code, and their pay is an average weighted by openings. Each career shows the least school you need to start.</p>
     <p>Training near you combines two sources. College programs: ${data.training_source ? `<a href="${esc(data.training_source.url)}" target="_blank" rel="noopener">${esc(data.training_source.label)}</a>` : "U.S. Department of Education IPEDS"}; a school is listed if it awarded a program the federal crosswalk links to the job, at the levels that job needs. State-approved training: ${(data.training_source || {}).approved && data.training_source.approved.url ? `<a href="${esc(data.training_source.approved.url)}" target="_blank" rel="noopener">${esc(data.training_source.approved.label)}</a>` : "Louisiana's Eligible Training Provider List"}, which adds non-credit courses, private training schools, and workforce programs, matched by the occupations each program lists, with program length where reported. Check with each provider for current offerings.</p>
     <p>"How to get there" is a plain-language summary. Each one links to the U.S. Bureau of Labor Statistics' Occupational Outlook Handbook (or O*NET OnLine) page that explains that path in more detail.</p>
-    <p>Your region: when you pick a region, each sector shows its top jobs that are in demand there. A job is in demand in a region if it passes the Top Jobs test in that region (projected to grow there, median pay of at least $${(src.regional_rule.min_wage / 1000).toFixed(0)}K, and at least ${src.regional_rule.state_openings} openings a year statewide, scaled to the region's size), or it is one of the region's biggest sources of openings (one of its ${src.regional_rule.top_n} jobs with the most openings, or the region has its fair share of the job's openings and at least ${src.regional_rule.min_openings} a year). From <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.regional)}</a>. Pay and demand labels stay statewide.</p>
+    <p>Your region: when you pick a region, each sector shows that region's own top jobs (5, or 4 for Teaching &amp; Public Service). They come from every career in the sector that is in demand in the region: it passes the Top Jobs test there (projected to grow there, median pay of at least $${(src.regional_rule.min_wage / 1000).toFixed(0)}K, and at least ${src.regional_rule.state_openings} openings a year statewide, scaled to the region's size), or it is one of the region's biggest sources of openings (one of its ${src.regional_rule.top_n} jobs with the most openings, or the region has its fair share of the job's openings and at least ${src.regional_rule.min_openings} a year). The jobs with the most openings in the region make the list, and the last place goes to the region's strongest specialty: a job that passes the Top Jobs test there and has at least one and a half times its fair share of the state's openings. Where too few careers qualify, the sector's next-biggest jobs in the region fill the list. Openings, demand labels, and "Growing fast" then show the region's numbers; demand labels use the statewide cutoffs scaled to the region's share of all openings. Pay stays statewide. From <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.regional)}</a>.</p>
     <p>Want to see every job? Explore the full forecasts and <a href="https://www.laworks.net/Stars/default.aspx" target="_blank" rel="noopener">Louisiana Star Jobs</a> on LA Works.</p>
     <p class="ada-note"><strong>Accessibility.</strong> Louisiana Works is an Equal Opportunity Employer/Program. Auxiliary aids and services are available upon request to individuals with disabilities. TDD: (800) 259-5154. Read the <a href="https://www.laworks.net/Disclaimer.asp" target="_blank" rel="noopener">Louisiana Works Accessibility Statement</a>.</p>`;
 })();

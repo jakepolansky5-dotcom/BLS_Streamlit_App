@@ -97,9 +97,11 @@ The choice is remembered in the browser. Schools are listed by type, not by veri
   "Region or parish" dropdown whose first, default option is "Statewide (all of Louisiana)". On desktop the map
   sits beside the sector buttons. The choice is shared with the
   "Training near you" dropdowns and remembered in the browser.
-- **Filtering:** with a region chosen, each sector's top-jobs table shows only the jobs in demand in that region
-  (no badges or notes). If none qualify, the table is hidden with a short note. Pay, demand labels
-  and openings always stay statewide. All careers is not filtered.
+- **Regional top jobs:** the sector buttons are the same everywhere. With Statewide chosen, each sector shows its
+  hand-picked statewide list (`jobs` in `content.json`). With a region chosen, each sector shows that region's own
+  top jobs, the same number as the statewide list (5; 4 for Teaching & Public Service), with openings, demand label
+  and "Growing fast" for that region (demand labels use the statewide cutoffs times the region's share of all
+  openings). Pay stays statewide. All careers is not filtered.
 - **Jobs by region:** its own section at the bottom of the page (also opened by "See every job by region" next to
   the map); "Show every job by region" opens a grid of all careers (from `occupations.csv`) against
   the 8 regions, with a check where the career is in demand, a group filter, and a CSV download.
@@ -112,6 +114,22 @@ Rule: a job is in demand in a region if EITHER
    has at least 90% of its fair share of the job's statewide openings and at least 15 openings a year.
 Tune `TOPJOB_MIN_WAGE`, `TOPJOB_MIN_OPENINGS`, `REGION_MIN_SCALED`, `REGION_TOP_N`, `REGION_SHARE` and
 `REGION_MIN_OPENINGS` in `build_data.py`.
+
+Each region's list for a sector (`regional_lists` in `build_data.py`): from the sector's careers in
+`occupations.csv` that are in demand in the region (minus `HEADLINE_EXCLUDE`, e.g. Firefighters), take the ones with
+the most openings there; the last place goes to the region's strongest specialty (passes test 1 there and has at
+least `SPECIALTY_SHARE` = 1.5 times its fair share of openings; the most concentrated one wins) when it isn't already
+listed. If fewer careers qualify than the list needs, the sector's next-biggest careers in the region fill it (and
+then also count as in demand there in "Jobs by region"). Copy for careers that appear only in regional lists lives
+in each sector's `more_jobs` in `content.json` (same fields as `jobs`; How to get there comes from
+`career_paths.json`). The build warns "No copy for …" if a list needs a career with no copy yet.
+
+The build also writes `region_lists.csv` (every career × region: openings, passes the regional test, specialty,
+in the region's top jobs, and why). `python top_jobs/make_region_list.py` turns it into
+`la_top_jobs_by_region.xlsx` (a career × region grid, green = in that region's top jobs, plus the detail).
+
+`PAY_HIDE` in `build_data.py` lists job codes whose pay is not shown (currently Industrial Engineering Technicians:
+BLS publishes no Louisiana estimate and the LA Works median looks unreliable).
 Data: LA Works 2024–2034 projections for each Regional Labor Market Area (`…AllProjRLMA1.xlsx` … `RLMA8.xlsx`,
 cached in `.cache/rlma`); `build_data.py` adds `region_openings` and `hot_regions` to every job and career.
 

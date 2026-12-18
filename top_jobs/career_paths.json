@@ -425,5 +425,103 @@
    "url": "https://www.bls.gov/ooh/protective-service/firefighters.htm#tab-4",
    "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
   }
+ },
+ "Commercial Divers": {
+  "path": "Finish high school, then complete a commercial diving school (usually several months) and earn diving certification. Many divers start as tenders, helping on dive crews, before diving themselves.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/49-9092.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Elevator Installers & Repairers": {
+  "path": "Finish high school, then join a paid apprenticeship that usually lasts about 4 years. Many places also require a license.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/47-4021.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Millwrights": {
+  "path": "Finish high school, then join a paid apprenticeship (often about 4 years) or earn a certificate or 2-year degree in industrial maintenance at a technical college.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/49-9044.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Power Substation Technicians": {
+  "path": "Finish high school, then earn a certificate or 2-year degree in electrical or electronics technology. New techs keep learning on the job.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/49-2095.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Telecom Installers & Repairers": {
+  "path": "Finish high school, then train on the job or earn a certificate in electronics or telecommunications. Line workers often learn through long on-the-job training or an apprenticeship.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/49-2022.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Sawmill & Woodworking Machine Operators": {
+  "path": "Finish high school, then learn on the job. Training usually takes a few months to a year.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/51-7042.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Industrial Engineering Technicians": {
+  "path": "Earn a 2-year degree in engineering technology or industrial technology. Some start with a certificate and work experience.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/17-3026.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Chemists": {
+  "path": "Earn a 4-year degree in chemistry. Research jobs often need a master's degree or a Ph.D.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/19-2031.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Chemical Engineers": {
+  "path": "Earn a 4-year degree in chemical engineering. Summer internships or co-op jobs at plants help a lot.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/17-2041.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Surveying & Mapping Technicians": {
+  "path": "Finish high school, then learn on the job. A certificate or 2-year degree in surveying or mapping (GIS) can help you get started and move up.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/17-3031.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Ship Engineers": {
+  "path": "Get a U.S. Coast Guard mariner credential. Some go to a maritime academy; others start as deckhands or oilers and work up by gaining time on the water and passing Coast Guard exams.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/53-5031.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Avionics Technicians": {
+  "path": "Complete an aviation maintenance or avionics program at a technical school (often about 2 years). Many earn FAA certification; some also need an FCC license for radio work.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/49-2091.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Cargo & Freight Agents": {
+  "path": "Finish high school, then learn on the job, usually in a few months. Classes in logistics can help you move up.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/43-5011.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
+ },
+ "Career & Technical Teachers": {
+  "path": "Most earn a 4-year degree and a teaching certificate. Some teach the trade they worked in, using their work experience and an industry credential.",
+  "source": {
+   "url": "https://www.onetonline.org/link/summary/25-2032.00",
+   "label": "O*NET OnLine (U.S. Department of Labor)"
+  }
  }
 }

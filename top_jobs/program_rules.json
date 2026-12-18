@@ -821,5 +821,135 @@
  },
  "Ad Sales Reps": {
   "cips": []
+ },
+ "Commercial Divers": {
+  "cips": [
+   "49.0304"
+  ],
+  "include_titles": [
+   "Diving",
+   "Diver"
+  ]
+ },
+ "Elevator Installers & Repairers": {
+  "cips": [],
+  "include_titles": [
+   "Elevator"
+  ]
+ },
+ "Millwrights": {
+  "cips": [
+   "47.0303"
+  ],
+  "include_titles": [
+   "Millwright"
+  ],
+  "exclude_titles": [
+   "Instrument",
+   "MACHINE TOOL",
+   "GWO"
+  ]
+ },
+ "Power Substation Technicians": {
+  "cips": [
+   "15.0303",
+   "47.0105",
+   "46.0303"
+  ],
+  "exclude_titles": [
+   "Instrument"
+  ]
+ },
+ "Telecom Installers & Repairers": {
+  "cips": [
+   "47.0103",
+   "46.0303"
+  ],
+  "include_titles": [
+   "Telecommunications",
+   "Fiber Optic",
+   "Lineworker"
+  ]
+ },
+ "Sawmill & Woodworking Machine Operators": {
+  "cips": [
+   "48.0701",
+   "48.0703"
+  ],
+  "include_titles": [
+   "Woodworking"
+  ]
+ },
+ "Industrial Engineering Technicians": {
+  "cips": [
+   "15.0612",
+   "15.0613",
+   "15.0699"
+  ],
+  "fallback_cips": [
+   "15.0000"
+  ]
+ },
+ "Chemists": {
+  "cips": [
+   "40.05"
+  ]
+ },
+ "Chemical Engineers": {
+  "cips": [
+   "14.0701"
+  ]
+ },
+ "Surveying & Mapping Technicians": {
+  "cips": [
+   "15.1102",
+   "45.0702"
+  ]
+ },
+ "Ship Engineers": {
+  "cips": [
+   "49.0309",
+   "14.2201"
+  ],
+  "include_titles": [
+   "Marine Engine",
+   "Marine Engineering",
+   "QMED",
+   "Engineering Watch"
+  ],
+  "exclude_titles": [
+   "Diver",
+   "OUPV",
+   "Radar"
+  ]
+ },
+ "Avionics Technicians": {
+  "cips": [
+   "47.0609",
+   "47.0607",
+   "47.0608"
+  ],
+  "include_titles": [
+   "Avionics",
+   "Aviation Maintenance",
+   "Airframe"
+  ]
+ },
+ "Cargo & Freight Agents": {
+  "cips": [
+   "52.0203"
+  ],
+  "include_titles": [
+   "Logistics"
+  ]
+ },
+ "Career & Technical Teachers": {
+  "cips": [
+   "13.1319",
+   "13.1320"
+  ],
+  "fallback_cips": [
+   "13.1205"
+  ]
  }
 }

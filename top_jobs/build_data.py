@@ -37,6 +37,13 @@ REGION_URL = "https://www.laworks.net/Downloads/LMI/" + PROJ_YEARS + "Occupation
 #     least REGION_SHARE of its fair share of the job's statewide openings and at least REGION_MIN_OPENINGS a year.
 TOPJOB_MIN_WAGE, TOPJOB_MIN_OPENINGS, REGION_MIN_SCALED = 30000, 100, 5
 REGION_TOP_N, REGION_SHARE, REGION_MIN_OPENINGS = 100, 0.9, 15
+# Regional top-jobs lists (see regional_lists): a "regional specialty" has at least this many times its fair share
+SPECIALTY_SHARE = 1.5
+# Careers kept off the headline lists (still in All careers)
+HEADLINE_EXCLUDE = {"Firefighters"}
+# No published Louisiana BLS wage and an LA Works median that looks unreliable (statewide $160K, Baton Rouge $65K):
+# show no pay rather than a doubtful number
+PAY_HIDE = {"17-3026"}
 
 # Plain-language demand labels. Thresholds are average job openings per year, statewide.
 DEMAND_LEVELS = [(1000, "Very high demand"), (400, "High demand"), (0, "In demand")]
@@ -109,6 +116,12 @@ def load_wages(socs: list[str], start_socs: list[str]) -> tuple[dict, str]:
 EDU_ORDER = ["After high school", "Certificate or 2-year degree", "4-year degree or more"]
 
 
+def la_median(p) -> int | None:
+    """LA Works' statewide annual median for one projections row (None when not published)."""
+    v = pd.to_numeric(p["median_annual"], errors="coerce")
+    return int(v) if pd.notna(v) and v > 0 else None
+
+
 def split_codes(v: str) -> list[str]:
     return [c.strip() for c in v.split(",") if c.strip()]
 
@@ -123,14 +136,15 @@ def build_groups(occ: pd.DataFrame, proj: pd.DataFrame, wages: dict, first: list
         for c in codes:
             p = proj.loc[c]
             o = float(p["openings_10yr"]) / 10
-            w = wages.get(c, {}).get("typical") or int(float(p["median_annual"]))  # LA Works median as fallback
+            w = None if c in PAY_HIDE else wages.get(c, {}).get("typical") or la_median(p)  # LA Works median as fallback
             opens.append(o)
             pay_w.append(w)
         total = sum(opens)
-        pay = sum(o * w for o, w in zip(opens, pay_w)) / total if total else None
+        paid = [(o, w) for o, w in zip(opens, pay_w) if w]
+        pay = sum(o * w for o, w in paid) / sum(o for o, _ in paid) if paid else None
 
         def weighted(key):
-            pairs = [(o, wages.get(c, {}).get(key)) for o, c in zip(opens, codes)]
+            pairs = [(o, None if c in PAY_HIDE else wages.get(c, {}).get(key)) for o, c in zip(opens, codes)]
             pairs = [(o, w) for o, w in pairs if w]
             return int(round(sum(o * w for o, w in pairs) / sum(o for o, _ in pairs), -2)) if pairs else None
 
@@ -155,7 +169,10 @@ def spotlight_numbers(codes: list[str], proj: pd.DataFrame, wages: dict) -> dict
     growth = sum(float(p["growth"]) for p in rows) / sum(float(p["emp_base"]) for p in rows)
 
     def weighted(key):
-        pairs = [(o, wages.get(c, {}).get(key)) for o, c in zip(opens, codes)]
+        pairs = [(o, None if c in PAY_HIDE else wages.get(c, {}).get(key)) for o, c in zip(opens, codes)]
+        if key == "typical":  # LA Works median when BLS publishes no Louisiana estimate (as in All careers)
+            pairs = [(o, w or (None if c in PAY_HIDE else la_median(p)))
+                     for (o, w), c, p in zip(pairs, codes, rows)]
         pairs = [(o, w) for o, w in pairs if w]
         return int(round(sum(o * w for o, w in pairs) / sum(o for o, _ in pairs))) if pairs else None
 
@@ -226,38 +243,112 @@ def load_regional(regions: list[dict]) -> dict:
             "openings": dict(zip(soc[keep], num(11).fillna(0) / 10)),  # 10-year total -> per year
             "growth": dict(zip(soc[keep], num(4).fillna(0))),           # 10-year employment change
             "wage": dict(zip(soc[keep], num(13))),                     # annual median; 0 or blank = not published
+            "emp": dict(zip(soc[keep], num(2).fillna(0))),              # 2024 employment
         }
+    return out
+
+
+def regional_stats(codes: list[str], reg: dict) -> dict:
+    """Per region: openings a year, 10-year growth rate, whether the job passes each regional test (see the rule
+    above), and how its openings compare with its fair share (the region's share of all openings)."""
+    totals = {rid: sum(v["openings"].values()) for rid, v in reg.items()}
+    grand = sum(totals.values())
+    statewide = sum(reg[rid]["openings"].get(c, 0) for rid in reg for c in codes)
+    out = {}
+    for rid, v in reg.items():
+        occ = v["openings"]
+        o = sum(occ.get(c, 0) for c in codes)
+        share = totals[rid] / grand if grand else 0
+        growth = sum(v["growth"].get(c, 0) for c in codes)
+        emp = sum(v["emp"].get(c, 0) for c in codes)
+        paid = [(v["wage"].get(c), occ.get(c, 0)) for c in codes if (v["wage"].get(c) or 0) > 0]
+        wage = sum(w * n for w, n in paid) / sum(n for _, n in paid) if paid and sum(n for _, n in paid) else None
+        top_job = (o > 0 and o >= max(REGION_MIN_SCALED, TOPJOB_MIN_OPENINGS * share) and growth > 0
+                   and (wage is None or wage >= TOPJOB_MIN_WAGE))
+        rank = 1 + sum(1 for x in occ.values() if x > o)
+        fair = statewide * share
+        ratio = o / fair if fair else 0
+        big = o > 0 and (rank <= REGION_TOP_N or (o >= REGION_MIN_OPENINGS and ratio >= REGION_SHARE))
+        out[rid] = {"openings": o, "growth": growth / emp if emp else 0, "share": share, "ratio": ratio,
+                    "top_job": top_job, "hot": top_job or big}
     return out
 
 
 def regional_demand(codes: list[str], reg: dict) -> dict:
     """Openings per year in each region and the regions where the job counts as in demand (see the rule above)."""
-    totals = {rid: sum(v["openings"].values()) for rid, v in reg.items()}
-    grand = sum(totals.values())
-    statewide = sum(reg[rid]["openings"].get(c, 0) for rid in reg for c in codes)
-    openings, hot = {}, []
-    for rid, v in reg.items():
-        occ = v["openings"]
-        o = sum(occ.get(c, 0) for c in codes)
-        openings[rid] = round(o)
-        if o <= 0:
-            continue
-        share = totals[rid] / grand if grand else 0
-        growth = sum(v["growth"].get(c, 0) for c in codes)
-        paid = [(v["wage"].get(c), occ.get(c, 0)) for c in codes if (v["wage"].get(c) or 0) > 0]
-        wage = sum(w * n for w, n in paid) / sum(n for _, n in paid) if paid and sum(n for _, n in paid) else None
-        top_job = (o >= max(REGION_MIN_SCALED, TOPJOB_MIN_OPENINGS * share) and growth > 0
-                   and (wage is None or wage >= TOPJOB_MIN_WAGE))
-        rank = 1 + sum(1 for x in occ.values() if x > o)
-        fair = statewide * share
-        big = rank <= REGION_TOP_N or (o >= REGION_MIN_OPENINGS and fair and o / fair >= REGION_SHARE)
-        if top_job or big:
-            hot.append(rid)
-    return {"region_openings": openings, "hot_regions": hot}
+    st = regional_stats(codes, reg)
+    return {"region_openings": {rid: round(x["openings"]) for rid, x in st.items()},
+            "hot_regions": [rid for rid, x in st.items() if x["hot"]]}
+
+
+def regional_lists(sector: dict, careers: list[dict], reg: dict, n: int) -> tuple[dict, dict]:
+    """Each region's top jobs for one sector. Candidates are the sector's careers in occupations.csv (minus
+    HEADLINE_EXCLUDE) that are in demand in the region. The list holds as many jobs as the statewide list: the
+    ones with the most openings in the region, except that the last place goes to the region's strongest
+    specialty when one isn't already listed: of the jobs that pass the scaled Top Jobs test there and have at
+    least SPECIALTY_SHARE times their fair share of openings, the most concentrated one. If too few careers are in demand there, the sector's careers with the most
+    openings in the region fill the list. Returns {rid: [career, ...]} and {rid: {name: reason}}."""
+    pool = [c for c in careers if c["group"] == sector["group"] and c["name"] not in HEADLINE_EXCLUDE]
+    lists, why = {}, {}
+    for rid in reg:
+        st = {c["name"]: regional_stats(c["soc"], reg)[rid] for c in pool}
+        by_open = sorted(pool, key=lambda c: -st[c["name"]]["openings"])
+        hot = [c for c in by_open if st[c["name"]]["hot"]]
+        pick, reason = hot[:n - 1], {}
+        for c in pick:
+            reason[c["name"]] = "Most openings in the region"
+        spec = sorted((c for c in hot if c not in pick and st[c["name"]]["top_job"]
+                       and st[c["name"]]["ratio"] >= SPECIALTY_SHARE), key=lambda c: -st[c["name"]]["ratio"])
+        rest = [c for c in hot if c not in pick]
+        if spec and spec[0] is not (rest[0] if rest else None):
+            pick.append(spec[0]); reason[spec[0]["name"]] = "Regional specialty"
+        elif rest:
+            pick.append(rest[0]); reason[rest[0]["name"]] = "Most openings in the region"
+        for c in by_open:  # too few careers in demand here: fill with the sector's next-biggest jobs
+            if len(pick) >= n:
+                break
+            if c not in pick and st[c["name"]]["openings"] >= 1:
+                pick.append(c); reason[c["name"]] = "Added so the region shows a full list"
+        lists[rid], why[rid] = pick, reason
+    return lists, why
+
+
+def write_region_report(report: list, careers: list[dict], reg: dict, regions: list[dict]) -> None:
+    """region_lists.csv: every career x region, its openings there, whether it passes the regional test, and
+    whether (and why) it is in that region's top jobs for its sector."""
+    import csv
+    names = {r["id"]: r["name"] for r in regions}
+    pick = {}
+    for s, lists, why in report:
+        for rid, picks in lists.items():
+            for i, c in enumerate(picks):
+                pick[(c["name"], rid)] = (s["name"], why[rid][c["name"]])
+    sector_of = {s["group"]: s["name"] for s, _, _ in report}
+    with open(HERE / "region_lists.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["Career", "Sector", "SOC codes", "Region", "Openings a year in region", "Passes regional test",
+                    "Regional specialty (1.5x fair share + scaled Top Jobs test)", "In the region's top jobs", "Why"])
+        for c in careers:
+            st = regional_stats(c["soc"], reg)
+            for rid, x in st.items():
+                inc = pick.get((c["name"], rid))
+                note = inc[1] if inc else ("Kept off headline lists" if c["name"] in HEADLINE_EXCLUDE else
+                                           "" if c["group"] in sector_of else "Not in a sector")
+                w.writerow([c["name"], sector_of.get(c["group"], c["group"]), ", ".join(c["soc"]), names[rid],
+                            round(x["openings"]), "Yes" if x["hot"] else "No",
+                            "Yes" if x["top_job"] and x["ratio"] >= SPECIALTY_SHARE else "No",
+                            "Yes" if inc else "No", note])
 
 
 def main() -> None:
     content = json.loads((HERE / "content.json").read_text())
+    # Statewide lists are the hand-picked `jobs`; `more_jobs` hold copy for careers that can appear in a region's list
+    for s in content["sectors"]:
+        s["statewide_count"] = len(s["jobs"])
+        for j in s["jobs"]:
+            j["statewide"] = True
+        for j in s.pop("more_jobs", []):
+            s["jobs"].append({**j, "statewide": False})
     jobs = [j for s in content["sectors"] for j in s["jobs"]]
     spot_codes = sorted({c for j in jobs for c in split_codes(j["soc"])})
     occ = pd.read_csv(HERE / "occupations.csv", dtype=str).fillna("")
@@ -320,6 +411,42 @@ def main() -> None:
     for g in content["groups"]:
         for c in g["careers"]:
             c.update(regional_demand(c["soc"], reg))
+    # Each region's top jobs per sector (regional_lists); the statewide list stays the hand-picked one
+    careers_all = [{**c, "group": g["name"]} for g in content["groups"] for c in g["careers"]]
+    region_report = []
+    for s in content["sectors"]:
+        by_codes_job = {frozenset(j["codes"]): j for j in s["jobs"]}
+        lists, why = regional_lists(s, careers_all, reg, s["statewide_count"])
+        s["lists"] = {"state": [j["anchor"] for j in s["jobs"] if j["statewide"]]}
+        used = {j["anchor"] for j in s["jobs"] if j["statewide"]}
+        for rid, picks in lists.items():
+            s["lists"][rid] = []
+            for c in picks:
+                j = by_codes_job.get(frozenset(c["soc"]))
+                if not j:
+                    print(f"  No copy for {c['name']} (in the {rid} list for {s['name']}): add it to more_jobs")
+                    continue
+                s["lists"][rid].append(j["anchor"]); used.add(j["anchor"])
+        region_report.append((s, lists, why))
+        s["jobs"] = [j for j in s["jobs"] if j["anchor"] in used]  # drop copy no region needs right now
+        s.pop("statewide_count")
+    jobs = [j for s in content["sectors"] for j in s["jobs"]]
+    # Regional numbers for the table: openings, a demand label scaled to the region's size, growing fast there
+    for job in jobs:
+        st = regional_stats(job["codes"], reg)
+        job["region_demand"] = {rid: next(label for floor, label in DEMAND_LEVELS if x["openings"] >= floor * x["share"])
+                                for rid, x in st.items()}
+        job["region_growing_fast"] = [rid for rid, x in st.items() if x["growth"] >= FAST_GROWTH]
+    # A career listed in a region's top jobs counts as in demand there too (lists can be filled to full length)
+    listed = {}
+    for s, lists, _ in region_report:
+        for rid, picks in lists.items():
+            for c in picks:
+                listed.setdefault(frozenset(c["soc"]), set()).add(rid)
+    for x in jobs + [c for g in content["groups"] for c in g["careers"]]:
+        extra = listed.get(frozenset(x.get("codes") or x["soc"]), set())
+        x["hot_regions"] = [rid for rid in reg if rid in x["hot_regions"] or rid in extra]
+    write_region_report(region_report, careers_all, reg, content["regions"])
     # "How to get there" for every career: featured jobs' text where the codes match, else career_paths.json
     paths = json.loads((HERE / "career_paths.json").read_text()) if (HERE / "career_paths.json").exists() else {}
     spot_path = {frozenset(j["codes"]): (j.get("path"), j.get("path_source")) for j in jobs}
@@ -329,6 +456,9 @@ def main() -> None:
             if not p and c["name"] in paths:
                 p, src = paths[c["name"]]["path"], paths[c["name"]].get("source")
             c["path"], c["path_source"] = p, src
+    for j in jobs:
+        if not j.get("path") and j["plural"] in paths:
+            j["path"], j["path_source"] = paths[j["plural"]]["path"], paths[j["plural"]].get("source")
     nopath = [c["name"] for g in content["groups"] for c in g["careers"] if not c.get("path")]
     if nopath:
         print("Careers with no How to get there yet:", ", ".join(nopath))

@@ -1,5 +1,5 @@
 {
-  "_readme": "Kid-friendly copy for LA Top Jobs. Edit words here, then run `python top_jobs/build_data.py` to merge in the latest LA Works forecasts and BLS wages. Numbers are NOT typed here; the build script fills them in from the official files. Each focus area's `group` names its group in occupations.csv; `soc` may list several codes (comma-separated), which are combined. Training near you: `regions` (LA Works RLMAs, parishes, public colleges/universities) and each job's `train_at` / `look_for`. `awards` limits Training near you to those award levels (cert, assoc, bach, grad); `prep` fills the middle/high school row.",
+  "_readme": "Kid-friendly copy for LA Top Jobs. Edit words here, then run `python top_jobs/build_data.py` to merge in the latest LA Works forecasts and BLS wages. Numbers are NOT typed here; the build script fills them in from the official files. Each focus area's `group` names its group in occupations.csv; `soc` may list several codes (comma-separated), which are combined. Training near you: `regions` (LA Works RLMAs, parishes, public colleges/universities) and each job's `train_at` / `look_for`. `awards` limits Training near you to those award levels (cert, assoc, bach, grad); `prep` fills the middle/high school row. `more_jobs` hold the same copy for careers that appear only in a region's list (see regional_lists in build_data.py); How to get there comes from career_paths.json.",
   "sectors": [
     {
       "id": "trades",
@@ -220,7 +220,474 @@
           }
         }
       ],
-      "group": "Skilled Trades & Related"
+      "group": "Skilled Trades & Related",
+      "more_jobs": [
+        {
+          "soc": "49-9071",
+          "name": "Building Maintenance Technician",
+          "plural": "Building Maintenance Technicians",
+          "path_short": "On-the-job training or certificate",
+          "train_at": [
+            "onjob",
+            "college",
+            "preapp"
+          ],
+          "look_for": "building maintenance or HVAC",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Fixing things, figuring out what's broken, and working safely with tools.",
+            "classes": "Shop, algebra, and your school's Jump Start career classes in construction or building maintenance.",
+            "talk_to": "The maintenance crew at your school. Ask what they fix in a normal week.",
+            "try": "Help an adult fix things around the house, like a leaky faucet, a squeaky door, or a broken shelf."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=49907100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "51-8091, 51-9011",
+          "name": "Plant Operator",
+          "plural": "Plant Operators",
+          "path_short": "Process technology degree or on-the-job",
+          "train_at": [
+            "onjob",
+            "college"
+          ],
+          "look_for": "process technology (PTEC)",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Paying close attention, following safety steps exactly, and basic chemistry.",
+            "classes": "Chemistry, algebra, and your school's Jump Start career classes in process technology if your school offers them.",
+            "talk_to": "An operator at a chemical plant or refinery. Many plants hold open houses and career days.",
+            "try": "Ask a nearby community college about process technology tours or summer camps."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=51901100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "51-9061",
+          "name": "Quality Inspector",
+          "plural": "Quality Inspectors",
+          "path_short": "On-the-job training",
+          "train_at": [
+            "onjob",
+            "college"
+          ],
+          "look_for": "quality control or welding inspection",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Paying attention to small details, measuring carefully, and writing clear notes.",
+            "classes": "Algebra, geometry, and your school's Jump Start career classes in making things or welding.",
+            "talk_to": "Someone who checks products or welds at a local plant or shipyard.",
+            "try": "Build something from a kit and check each step against the directions before you move on."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=51906100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "47-2141",
+          "name": "Painter",
+          "plural": "Painters",
+          "path_short": "On-the-job training or apprenticeship",
+          "train_at": [
+            "onjob",
+            "apprenticeship",
+            "preapp"
+          ],
+          "look_for": "painting or construction",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "A steady hand, patience, careful prep work, and working safely on ladders.",
+            "classes": "Art, shop, and your school's Jump Start career classes in construction.",
+            "talk_to": "A painting contractor, or someone who paints ships or industrial tanks.",
+            "try": "Help an adult paint a room or a fence, and learn how much prep comes before the paint."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=47214100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "49-3031, 49-3042",
+          "name": "Diesel Mechanic",
+          "plural": "Diesel Mechanics",
+          "path_short": "Technical college certificate",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "diesel technology",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Figuring out how engines work, finding problems, and fixing them.",
+            "classes": "Auto shop, physics, and your school's Jump Start career classes in automotive or diesel technology.",
+            "talk_to": "A mechanic who works on trucks, tractors, or boats.",
+            "try": "Help an adult change the oil or fix a small engine, like a lawn mower."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=49303100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "49-3023",
+          "name": "Auto Mechanic",
+          "plural": "Auto Mechanics",
+          "path_short": "Technical college certificate",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "automotive technology",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Figuring out what's wrong, using tools and computers, and explaining problems to customers.",
+            "classes": "Auto shop, physics, and your school's Jump Start career classes in automotive technology.",
+            "talk_to": "A mechanic at a local repair shop or car dealer.",
+            "try": "Help an adult with simple car care, like checking tire pressure and fluids."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=49302300",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "51-4041",
+          "name": "Machinist",
+          "plural": "Machinists",
+          "path_short": "Technical college certificate",
+          "train_at": [
+            "college",
+            "apprenticeship"
+          ],
+          "look_for": "machining or machine tool technology",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Measuring very precisely, reading drawings, and using math to solve problems.",
+            "classes": "Algebra, geometry, drafting, and your school's Jump Start career classes in manufacturing.",
+            "talk_to": "A machinist at a local machine shop or plant.",
+            "try": "Try a 3D design program or build models, measuring every piece carefully."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=51404100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "47-2221",
+          "name": "Ironworker",
+          "plural": "Ironworkers",
+          "path_short": "Apprenticeship",
+          "train_at": [
+            "apprenticeship",
+            "preapp"
+          ],
+          "look_for": "ironworking or welding",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Working safely up high, teamwork, reading plans, and staying strong all day.",
+            "classes": "Algebra, geometry, and your school's Jump Start career classes in welding or construction.",
+            "talk_to": "An ironworker, or the people who run ironworker apprenticeships near you.",
+            "try": "Watch a building or bridge going up near you and notice how the steel frame comes together."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Structural%20Iron%20and%20Steel%20Workers&onetcode=47-2221.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "51-2090",
+          "name": "Factory Assembler",
+          "plural": "Factory Assemblers",
+          "path_short": "On-the-job training",
+          "train_at": [
+            "onjob"
+          ],
+          "look_for": "manufacturing",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Following directions step by step, working carefully, and teamwork.",
+            "classes": "Shop, math, and your school's Jump Start career classes in manufacturing.",
+            "talk_to": "Someone who works at a local factory. Ask about plant tours.",
+            "try": "Build models or kits from directions, checking your work as you go."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Miscellaneous%20Assemblers%20and%20Fabricators&onetcode=51-2090.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "51-7041, 51-7042",
+          "name": "Sawmill & Woodworking Machine Operator",
+          "plural": "Sawmill & Woodworking Machine Operators",
+          "path_short": "On-the-job training",
+          "train_at": [
+            "onjob"
+          ],
+          "look_for": "woodworking or manufacturing",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Working safely around machines, measuring, and paying attention.",
+            "classes": "Shop, math, and your school's Jump Start career classes in manufacturing or carpentry.",
+            "talk_to": "Someone who works at a sawmill or cabinet shop near you.",
+            "try": "Build a small wood project in shop class or at home with an adult's help."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Sawing%20and%20Woodworking%20Machine%20Setters%2C%20Operators%2C%20and%20Tenders&onetcode=51-7041.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "47-2131",
+          "name": "Insulation Installer",
+          "plural": "Insulation Installers",
+          "path_short": "On-the-job training or apprenticeship",
+          "train_at": [
+            "onjob",
+            "apprenticeship",
+            "preapp"
+          ],
+          "look_for": "insulation or construction",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Measuring and cutting carefully, following safety rules, and teamwork.",
+            "classes": "Math, shop, and your school's Jump Start career classes in construction.",
+            "talk_to": "An insulation worker who works at plants or on new buildings.",
+            "try": "Notice how pipes and attics are insulated, and ask an adult why it saves energy."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=47213100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "49-9044",
+          "name": "Millwright",
+          "plural": "Millwrights",
+          "path_short": "Apprenticeship or technical college",
+          "train_at": [
+            "apprenticeship",
+            "college"
+          ],
+          "look_for": "industrial maintenance or millwright",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Figuring out how machines fit together, measuring precisely, and teamwork.",
+            "classes": "Algebra, physics, and your school's Jump Start career classes in making things or fixing machines.",
+            "talk_to": "A millwright at a local plant or paper mill, and the people who run millwright apprenticeships.",
+            "try": "Take apart and put back together old machines, like a bike or lawn mower, with an adult's help."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=49904400",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "49-2095",
+          "name": "Power Substation Technician",
+          "plural": "Power Substation Technicians",
+          "path_short": "Certificate or 2-year degree",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "electrical or electronics technology",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Electricity, math, solving problems, and following safety rules exactly.",
+            "classes": "Algebra, physics, and your school's Jump Start career classes in electrical work.",
+            "talk_to": "A technician at your local power company. Ask about tours or job shadowing.",
+            "try": "Build simple circuits with a battery kit, and learn why safety matters around electricity."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Electrical%20and%20Electronics%20Repairers%2C%20Powerhouse%2C%20Substation%2C%20and%20Relay&onetcode=49-2095.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "49-2022, 49-9052",
+          "name": "Telecom Installer & Repairer",
+          "plural": "Telecom Installers & Repairers",
+          "path_short": "On-the-job training or certificate",
+          "train_at": [
+            "onjob",
+            "college"
+          ],
+          "look_for": "telecommunications or fiber optics",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Working with electronics, solving problems, working safely up high, and talking with customers.",
+            "classes": "Computer classes, physics, and your school's Jump Start career classes in electrical or IT work.",
+            "talk_to": "A technician from your internet or phone company.",
+            "try": "Help set up your family's internet router and learn how the wires connect."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=49202200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "47-2011",
+          "name": "Boilermaker",
+          "plural": "Boilermakers (Tank & Boiler Builders)",
+          "path_short": "Apprenticeship",
+          "train_at": [
+            "apprenticeship",
+            "preapp"
+          ],
+          "look_for": "boilermaking or welding",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Welding, reading plans, working safely in tight or high places, and teamwork.",
+            "classes": "Algebra, geometry, and your school's Jump Start career classes in welding.",
+            "talk_to": "A boilermaker who works at plants and refineries, and the people who run boilermaker apprenticeships.",
+            "try": "Learn the basics of welding in a school or summer program."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=47201100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "49-9092",
+          "name": "Commercial Diver",
+          "plural": "Commercial Divers",
+          "path_short": "Commercial diving school",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "commercial diving",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Swimming, staying calm, following safety rules exactly, and basic welding.",
+            "classes": "PE, physics, and your school's Jump Start career classes in welding.",
+            "talk_to": "A commercial diver or a dive school. Many work offshore out of Houma and Morgan City.",
+            "try": "Become a strong swimmer. Some people start with recreational scuba lessons once they're old enough."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=49909200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "47-4021",
+          "name": "Elevator Installer & Repairer",
+          "plural": "Elevator Installers & Repairers",
+          "path_short": "Apprenticeship (about 4 years)",
+          "train_at": [
+            "apprenticeship",
+            "preapp"
+          ],
+          "look_for": "elevator apprenticeship or electrical",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Electricity, mechanics, solving problems, and working safely.",
+            "classes": "Algebra, physics, and your school's Jump Start career classes in electrical or construction.",
+            "talk_to": "An elevator mechanic, or the people who run elevator apprenticeships.",
+            "try": "Build a simple pulley or lift with string and spools to see how elevators move."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=47402100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "health",
@@ -418,7 +885,222 @@
           }
         }
       ],
-      "group": "Healthcare"
+      "group": "Healthcare",
+      "more_jobs": [
+        {
+          "soc": "21-1018",
+          "name": "Mental Health Counselor",
+          "plural": "Mental Health Counselors",
+          "path_short": "4-year degree + master's",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "counseling or psychology",
+          "awards": [
+            "bach",
+            "grad"
+          ],
+          "prep": {
+            "skills": "Listening, caring about how people feel, keeping things private, and staying calm.",
+            "classes": "Psychology, sociology (how groups of people live together), English, and health.",
+            "talk_to": "Your school counselor, or a counselor at a local clinic.",
+            "try": "Be someone your friends can talk to, and learn how to help a friend find support."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Substance%20Abuse%2C%20Behavioral%20Disorder%2C%20and%20Mental%20Health%20Counselors&onetcode=21-1018.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "29-1126",
+          "name": "Respiratory Therapist",
+          "plural": "Respiratory (Breathing) Therapists",
+          "path_short": "2-year degree + license",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "respiratory therapy",
+          "awards": [
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Science, staying calm in emergencies, and caring for people.",
+            "classes": "Biology, chemistry, anatomy, and your school's Jump Start career classes in health.",
+            "talk_to": "A respiratory therapist at a hospital.",
+            "try": "Take a CPR class, and learn how your lungs work."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=29112600",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "29-1071",
+          "name": "Physician Assistant",
+          "plural": "Physician Assistants",
+          "path_short": "4-year degree + master's",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "pre-health, then physician assistant studies",
+          "awards": [
+            "bach",
+            "grad"
+          ],
+          "prep": {
+            "skills": "Science, making careful choices, and caring for people.",
+            "classes": "Biology, chemistry, math, and anatomy (how the body works), plus college classes in high school if you can.",
+            "talk_to": "A physician assistant at a clinic or hospital.",
+            "try": "Volunteer where people get care. PA programs look for hands-on patient care experience."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=29107100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "31-2011",
+          "name": "Occupational Therapy Assistant",
+          "plural": "Occupational Therapy Assistants",
+          "path_short": "2-year degree + license",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "occupational therapy assistant",
+          "awards": [
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Patience, creativity, and helping people do everyday tasks.",
+            "classes": "Biology, psychology, health science, and your school's Jump Start career classes in health.",
+            "talk_to": "An occupational therapist or assistant at a hospital, school, or nursing home.",
+            "try": "Volunteer with kids who have disabilities or with older adults."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=31201100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "31-9097",
+          "name": "Phlebotomist",
+          "plural": "Phlebotomists (Blood Draw Techs)",
+          "path_short": "Short training program",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "phlebotomy",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "A steady hand, putting people at ease, and careful labeling.",
+            "classes": "Biology, health science, and your school's Jump Start career classes in health. Some schools offer phlebotomy training.",
+            "talk_to": "The person who draws blood at a clinic or blood drive.",
+            "try": "Help out at a school blood drive, or take a first aid class."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=31909700",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "21-1022, 21-1023",
+          "name": "Social Worker",
+          "plural": "Social Workers",
+          "path_short": "4-year degree (master's for some jobs)",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "social work",
+          "awards": [
+            "bach",
+            "grad"
+          ],
+          "prep": {
+            "skills": "Listening, solving problems, caring about people, and staying organized.",
+            "classes": "Psychology, sociology, English, and Spanish.",
+            "talk_to": "A social worker at a hospital, school, or family services office.",
+            "try": "Volunteer at a food bank, shelter, or community center."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=21102200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "31-9011",
+          "name": "Massage Therapist",
+          "plural": "Massage Therapists",
+          "path_short": "Massage therapy program + license",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "massage therapy",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Caring for people, strong hands, and knowing how muscles work.",
+            "classes": "Anatomy (how the body works), biology, health, and PE.",
+            "talk_to": "A licensed massage therapist, or someone at a sports medicine clinic.",
+            "try": "Learn the names of the body's major muscles and how they help you move."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=31901100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "31-9091",
+          "name": "Dental Assistant",
+          "plural": "Dental Assistants",
+          "path_short": "Certificate (about 1 year)",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "dental assisting",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Working with your hands, putting patients at ease, and keeping things clean and organized.",
+            "classes": "Biology, health science, and your school's Jump Start career classes in health.",
+            "talk_to": "The assistant at your dentist's office. Ask what a normal day is like.",
+            "try": "Pay attention at your next dental checkup to what each person on the team does."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=31909100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "tech",
@@ -618,6 +1300,251 @@
             "try": "Time how long a task takes at home, like packing lunch, then find a faster way to do it."
           }
         }
+      ],
+      "more_jobs": [
+        {
+          "soc": "15-2051",
+          "name": "Data Scientist",
+          "plural": "Data Scientists",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "data science, math, or computer science",
+          "awards": [
+            "bach",
+            "grad"
+          ],
+          "prep": {
+            "skills": "Math, solving puzzles, coding, and explaining what numbers mean.",
+            "classes": "As much math as you can (statistics if offered), plus computer science.",
+            "talk_to": "A data scientist or analyst at a company, hospital, or university.",
+            "try": "Collect data on something you care about, like sports stats, and make charts to find patterns."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=15205100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "17-2141",
+          "name": "Mechanical Engineer",
+          "plural": "Mechanical Engineers",
+          "path_short": "4-year engineering degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "mechanical engineering",
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Math, physics, design, and figuring out how things move.",
+            "classes": "As much math as you can (algebra and beyond), physics, and drafting or engineering classes.",
+            "talk_to": "An engineer at a local plant, shipyard, or engineering company.",
+            "try": "Join a robotics team, or build a machine from a kit."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=17214100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "17-1022",
+          "name": "Land Surveyor",
+          "plural": "Land Surveyors",
+          "path_short": "4-year degree + license",
+          "train_at": [
+            "university",
+            "college"
+          ],
+          "look_for": "surveying or geomatics",
+          "awards": [
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Math, working outdoors, using GPS and maps, and paying attention to details.",
+            "classes": "Geometry, trigonometry, and drafting or engineering classes.",
+            "talk_to": "A land surveyor at a local surveying company or the parish office.",
+            "try": "Make a map of your neighborhood, measuring distances as carefully as you can."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=17102200",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "17-3011",
+          "name": "Drafter",
+          "plural": "Drafters (Building & Road Plans)",
+          "path_short": "Certificate or 2-year degree",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "drafting or CAD",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Drawing, using design software, paying attention to details, and math.",
+            "classes": "Geometry, art, and your school's Jump Start career classes in drafting or engineering.",
+            "talk_to": "A drafter at an engineering or architecture company.",
+            "try": "Try free 3D design software to draw your room or a dream house."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=17301100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "19-2041",
+          "name": "Environmental Scientist",
+          "plural": "Environmental Scientists",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "environmental science",
+          "awards": [
+            "bach",
+            "grad"
+          ],
+          "prep": {
+            "skills": "Science, working outdoors, collecting data, and writing clear reports.",
+            "classes": "Biology, chemistry, earth science, and math.",
+            "talk_to": "Someone at the Louisiana Department of Environmental Quality, a coastal group, or a plant's environmental team.",
+            "try": "Test the water in a pond or bayou with a kit, or join a coastal cleanup."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=19204100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "17-3026",
+          "name": "Industrial Engineering Technician",
+          "plural": "Industrial Engineering Technicians",
+          "path_short": "2-year degree",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "engineering or industrial technology",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Math, collecting data, solving problems, and finding better ways to do things.",
+            "classes": "Algebra, physics, computer classes, and your school's Jump Start career classes in engineering or manufacturing.",
+            "talk_to": "A technician or engineer at a local plant. Ask if you can take a tour.",
+            "try": "Time a task at home, like doing dishes, then test a faster way and measure the difference."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=17302600",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "19-2031",
+          "name": "Chemist",
+          "plural": "Chemists",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "chemistry",
+          "awards": [
+            "bach",
+            "grad"
+          ],
+          "prep": {
+            "skills": "Science, careful lab work, math, and writing down exactly what you see.",
+            "classes": "Chemistry (AP if your school has it), biology, physics, and as much math as you can.",
+            "talk_to": "A chemist at a plant lab or university. Many plants host science nights and tours.",
+            "try": "Try safe kitchen experiments, like testing which liquids are acids, and keep a lab notebook."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=19203100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "17-2041",
+          "name": "Chemical Engineer",
+          "plural": "Chemical Engineers",
+          "path_short": "4-year engineering degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "chemical engineering",
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Math, chemistry, solving problems, and teamwork.",
+            "classes": "Chemistry, physics, and as much math as you can (calculus if offered).",
+            "talk_to": "A chemical engineer at a local plant. Ask about summer camps or internships for students.",
+            "try": "Join a science fair or STEM club and design an experiment that changes one thing at a time."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=17204100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "17-3031",
+          "name": "Surveying & Mapping Technician",
+          "plural": "Surveying & Mapping Technicians",
+          "path_short": "On-the-job training or certificate",
+          "train_at": [
+            "onjob",
+            "college"
+          ],
+          "look_for": "surveying or GIS (mapping)",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Math, working outdoors, using GPS and computers, and paying attention to details.",
+            "classes": "Geometry, computer classes, and your school's Jump Start career classes in drafting or engineering.",
+            "talk_to": "A surveyor or mapping tech at a local company or the parish office.",
+            "try": "Use a free online map tool to map your school or neighborhood."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=17303100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        }
       ]
     },
     {
@@ -791,6 +1718,115 @@
             "url": "https://www.bls.gov/ooh/business-and-financial/management-analysts.htm#tab-4",
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           }
+        }
+      ],
+      "more_jobs": [
+        {
+          "soc": "13-1081",
+          "name": "Supply Chain Planner",
+          "plural": "Supply Chain Planners",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "supply chain or logistics",
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Planning ahead, math, solving problems, and staying organized.",
+            "classes": "Math, economics, business, and spreadsheets.",
+            "talk_to": "Someone who plans shipping at a port, warehouse, or plant.",
+            "try": "Plan the supplies for a class party or event: what to buy, when, and how it gets there."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=13108100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "13-1020",
+          "name": "Business Buyer",
+          "plural": "Business Buyers",
+          "path_short": "On-the-job training or 4-year degree",
+          "train_at": [
+            "onjob",
+            "university"
+          ],
+          "look_for": "business or supply chain",
+          "awards": [
+            "cert",
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Comparing prices, math, making deals, and staying organized.",
+            "classes": "Math, business, economics, and spreadsheets.",
+            "talk_to": "Someone who orders supplies for a store, school, or plant.",
+            "try": "Compare prices for something your family buys and figure out the best deal."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Buyers%20and%20Purchasing%20Agents&onetcode=13-1020.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "43-4031",
+          "name": "Court or City Clerk",
+          "plural": "Court & City Clerks",
+          "path_short": "On-the-job training",
+          "train_at": [
+            "onjob"
+          ],
+          "look_for": "business office skills",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Staying organized, typing, paying attention to details, and helping people.",
+            "classes": "English, civics (how government works), typing, and business.",
+            "talk_to": "A clerk at your parish courthouse or city hall.",
+            "try": "Visit your city council or parish meeting to see how public records are kept."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Court%2C%20Municipal%2C%20and%20License%20Clerks&onetcode=43-4031.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "13-1041",
+          "name": "Compliance Officer",
+          "plural": "Compliance Officers",
+          "path_short": "4-year degree",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "business or criminal justice",
+          "awards": [
+            "bach"
+          ],
+          "prep": {
+            "skills": "Reading carefully, following rules, honesty, and writing clearly.",
+            "classes": "English, government, business, and math.",
+            "talk_to": "A compliance or safety officer at a bank, hospital, or plant.",
+            "try": "Read your school's handbook and think about why each rule exists."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=13104102",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
         }
       ]
     },
@@ -991,6 +2027,117 @@
             "label": "O*NET OnLine (U.S. Department of Labor)"
           }
         }
+      ],
+      "more_jobs": [
+        {
+          "soc": "53-7021",
+          "name": "Crane Operator",
+          "plural": "Crane Operators",
+          "path_short": "On-the-job training + certification",
+          "train_at": [
+            "onjob",
+            "apprenticeship"
+          ],
+          "look_for": "crane operation",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Paying close attention, good judgment about distance and balance, and teamwork.",
+            "classes": "Math, physics, and your school's Jump Start career classes in construction.",
+            "talk_to": "A crane operator at a port, plant, or construction site.",
+            "try": "Play with building and lifting toys, and watch cranes at work at a port or construction site."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Crane%20and%20Tower%20Operators&onetcode=53-7021.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "53-5031",
+          "name": "Ship Engineer",
+          "plural": "Ship Engineers",
+          "path_short": "Coast Guard credential + time on the water",
+          "train_at": [
+            "onjob",
+            "college"
+          ],
+          "look_for": "marine engineering or maritime training",
+          "awards": [
+            "cert",
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Fixing engines, solving problems, staying calm at sea, and teamwork.",
+            "classes": "Physics, algebra, and your school's Jump Start career classes in mechanics.",
+            "talk_to": "An engineer on a tugboat or supply boat, or someone at a maritime school.",
+            "try": "Become a strong swimmer and take Louisiana's boater safety course. Learn how small engines work."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Ship%20Engineers&onetcode=53-5031.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "49-2091",
+          "name": "Avionics Technician",
+          "plural": "Avionics Technicians",
+          "path_short": "Aviation maintenance program (about 2 years)",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "avionics or aviation maintenance",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Electronics, paying close attention to details, and following checklists exactly.",
+            "classes": "Physics, algebra, and your school's Jump Start career classes in electronics or aviation.",
+            "talk_to": "A technician at a local airport or aircraft repair shop.",
+            "try": "Build electronics kits, and visit a local airport on an open house day."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=49209100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "43-5011",
+          "name": "Cargo & Freight Agent",
+          "plural": "Cargo & Freight Agents",
+          "path_short": "On-the-job training",
+          "train_at": [
+            "onjob"
+          ],
+          "look_for": "logistics",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Staying organized, using computers, and keeping track of details.",
+            "classes": "Math, computer classes, business, and geography.",
+            "talk_to": "Someone who arranges shipping at a port, airport, or trucking company.",
+            "try": "Track a package you order online and map every stop it makes."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=43501100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1152,6 +2299,91 @@
             "url": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm#tab-4",
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           }
+        }
+      ],
+      "more_jobs": [
+        {
+          "soc": "25-2011",
+          "name": "Preschool Teacher",
+          "plural": "Preschool Teachers",
+          "path_short": "Certificate or 2-year degree",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "early childhood education",
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Patience, creativity, and helping young kids learn through play.",
+            "classes": "Child development, psychology, and your school's Jump Start career classes in early childhood education.",
+            "talk_to": "A preschool or day care teacher.",
+            "try": "Help out at a day care, church nursery, or summer camp."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=25201100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "25-9031",
+          "name": "Curriculum Coordinator",
+          "plural": "Curriculum Coordinators",
+          "path_short": "Teaching experience + master's",
+          "train_at": [
+            "university"
+          ],
+          "look_for": "education",
+          "awards": [
+            "bach",
+            "grad"
+          ],
+          "prep": {
+            "skills": "Planning lessons, staying organized, and helping teachers do their best.",
+            "classes": "English, the subjects you love, and any teaching classes.",
+            "talk_to": "A curriculum coordinator or instructional coach in your school district.",
+            "try": "Plan a short lesson and teach it to a younger student or family member."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=25903100",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
+        },
+        {
+          "soc": "25-2032",
+          "name": "Career & Technical Teacher",
+          "plural": "Career & Technical Teachers",
+          "path_short": "4-year degree or work experience + certificate",
+          "train_at": [
+            "university",
+            "college"
+          ],
+          "look_for": "education or a career field you love",
+          "awards": [
+            "cert",
+            "assoc",
+            "bach"
+          ],
+          "prep": {
+            "skills": "Being great at a trade or skill, explaining it clearly, and patience.",
+            "classes": "Your school's Jump Start career classes in the field you love, plus English and speech.",
+            "talk_to": "Your school's career and technical teachers. Ask how they got into teaching.",
+            "try": "Earn an industry credential in high school, then help teach a younger student what you learned."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Career/Technical%20Education%20Teachers%2C%20Secondary%20School&onetcode=25-2032.00",
+              "title": "Career profile",
+              "source": "CareerOneStop"
+            }
+          ]
         }
       ]
     }
