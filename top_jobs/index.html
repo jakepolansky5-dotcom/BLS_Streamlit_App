@@ -682,6 +682,7 @@ footer p { margin: 0; max-width: 85ch; }
       }
     }
     return `${c.description ? `<h5>What they do</h5><p class="cd-desc">${esc(c.description)}</p>` : ""}
+      ${c.path ? `<h5>How to get there</h5><p class="cd-desc">${esc(c.path)}${c.path_source ? ` <a class="path-src" href="${esc(c.path_source.url)}" target="_blank" rel="noopener" title="${esc(c.path_source.label)}">Learn more about this&nbsp;path&nbsp;↗</a>` : ""}</p>` : ""}
       <h5>Pay in Louisiana</h5>
       <div class="pay-stats">${pays.map(([v, lbl]) => `<span class="pay-stat">${k(v)}<small>${lbl}</small></span>`).join("")}</div>
       <h5>Training near you</h5>

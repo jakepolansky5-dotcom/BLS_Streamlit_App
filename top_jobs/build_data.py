@@ -251,6 +251,18 @@ def main() -> None:
         if stale:
             job["pay_start"] = prev_start.get(tuple(codes))
             job["pay_typical"] = prev_pay.get(tuple(codes), job["pay_typical"])
+    # "How to get there" for every career: featured jobs' text where the codes match, else career_paths.json
+    paths = json.loads((HERE / "career_paths.json").read_text()) if (HERE / "career_paths.json").exists() else {}
+    spot_path = {frozenset(j["codes"]): (j.get("path"), j.get("path_source")) for j in jobs}
+    for g in content["groups"]:
+        for c in g["careers"]:
+            p, src = spot_path.get(frozenset(c["soc"]), (None, None))
+            if not p and c["name"] in paths:
+                p, src = paths[c["name"]]["path"], paths[c["name"]].get("source")
+            c["path"], c["path_source"] = p, src
+    nopath = [c["name"] for g in content["groups"] for c in g["careers"] if not c.get("path")]
+    if nopath:
+        print("Careers with no How to get there yet:", ", ".join(nopath))
     missing = [j["plural"] for j in jobs if not j["pay_start"]]
     if missing:
         print("No starting pay yet for:", ", ".join(missing))
