@@ -133,8 +133,8 @@
         },
         {
           "soc": "49-9041",
-          "name": "Industrial Mechanic",
-          "plural": "Industrial Mechanics",
+          "name": "Industrial Machinery Mechanic",
+          "plural": "Industrial Machinery Mechanics",
           "what": "keep the big machines in factories and plants running. They find out what is broken and fix it fast.",
           "path": "Take a machine repair program at a technical college, then keep learning on the job.",
           "path_short": "Technical college + on-the-job",
@@ -177,7 +177,7 @@
         {
           "soc": "47-2152",
           "name": "Plumber",
-          "plural": "Plumbers",
+          "plural": "Plumbers & Pipefitters",
           "what": "install and fix the pipes that carry water and gas in homes, businesses, and factories.",
           "path": "Most plumbers learn in a paid apprenticeship (4 or 5 years), earning money while they learn. Where available, you can also start with a plumbing or pipefitting certificate at a community or technical college. Most states require plumbers to get a license.",
           "path_short": "Apprenticeship or college certificate",
@@ -307,7 +307,7 @@
         {
           "soc": "31-1131",
           "name": "Nursing Assistant",
-          "plural": "Certified Nursing Assistants",
+          "plural": "Nursing Assistants (CNAs)",
           "what": "help patients with everyday needs like eating, bathing, and moving around. They are often the first step into a nursing career.",
           "path": "Finish a short, state-approved training program (a few weeks) and pass a skills test.",
           "path_short": "Short training program",
@@ -433,8 +433,8 @@
         },
         {
           "soc": "15-1232",
-          "name": "Computer Support Specialist",
-          "plural": "Computer Support Specialists",
+          "name": "Computer Support Tech",
+          "plural": "Computer Support Techs (IT Help Desk)",
           "what": "help people when their computers, phones, or networks stop working. They find the problem and fix it.",
           "path": "Earn a certificate or 2-year degree in computer support (IT). Some start with a high school diploma plus tech certifications, which are tests that prove your skills.",
           "path_short": "Certificate or 2-year degree",
@@ -508,8 +508,8 @@
         },
         {
           "soc": "15-1211",
-          "name": "Computer Systems Analyst",
-          "plural": "Computer Systems Analysts",
+          "name": "Business Technology Analyst",
+          "plural": "Business Technology Analysts",
           "what": "study how a business uses computers and find ways to make its systems work better.",
           "path": "Earn a 4-year degree in computer science or a related field.",
           "path_short": "4-year degree",
@@ -623,8 +623,8 @@
         },
         {
           "soc": "13-1071, 13-1151",
-          "name": "HR & Training Specialist",
-          "plural": "HR & Training Specialists",
+          "name": "Human Resources & Training Specialist",
+          "plural": "Human Resources & Training Specialists",
           "what": "hire new workers, help employees with pay and benefits, and teach training classes.",
           "path": "Earn a 4-year degree in business, human resources, or a related field.",
           "path_short": "4-year degree",
@@ -660,8 +660,8 @@
         },
         {
           "soc": "13-1161, 27-3031",
-          "name": "Marketing Specialist",
-          "plural": "Marketing & PR Specialists",
+          "name": "Marketing & Communications Specialist",
+          "plural": "Marketing & Communications Specialists",
           "what": "help companies tell people about their products and share news with the public.",
           "path": "Earn a 4-year degree in marketing, communications, or business.",
           "path_short": "4-year degree",
@@ -724,8 +724,8 @@
         },
         {
           "soc": "13-1111",
-          "name": "Management Analyst",
-          "plural": "Management Analysts",
+          "name": "Business Consultant",
+          "plural": "Business Consultants",
           "what": "study how a business works and suggest ways to save money and work smarter.",
           "path": "Earn a 4-year degree, then gain a few years of work experience before taking on this job.",
           "path_short": "4-year degree + work experience",
@@ -804,7 +804,7 @@
         {
           "soc": "53-5011",
           "name": "Deckhand",
-          "plural": "Sailors & Deckhands",
+          "plural": "Deckhands",
           "what": "work on boats, barges, and ships. They help steer, keep watch, tie up the boat, and keep the engines running.",
           "path": "Start after high school, or even without a diploma. You learn on the job. Moving up to higher jobs on the boat takes U.S. Coast Guard training and a mariner credential.",
           "path_short": "On-the-job training",
@@ -848,7 +848,7 @@
         {
           "soc": "53-5021",
           "name": "Boat Captain",
-          "plural": "Boat Captains & Pilots",
+          "plural": "Boat Captains & River Pilots",
           "what": "steer and command boats and ships, like tugboats pushing barges up the Mississippi River.",
           "path": "Work your way up from deckhand. It takes years on the water, Coast Guard–approved training, and a captain's license from the U.S. Coast Guard.",
           "path_short": "Years on the water + license",
@@ -924,8 +924,8 @@
         },
         {
           "soc": "53-7072, 53-7121",
-          "name": "Cargo Loader",
-          "plural": "Cargo Loaders & Pump Operators",
+          "name": "Port & Cargo Loader",
+          "plural": "Port & Cargo Loaders",
           "what": "load and unload cargo from trucks, rail cars, and ships, and run pumps that move liquids like oil and chemicals.",
           "path": "Start after high school and learn on the job.",
           "path_short": "On-the-job training",
@@ -1007,7 +1007,7 @@
         {
           "soc": "33-3051",
           "name": "Police Officer",
-          "plural": "Police Officers",
+          "plural": "Police Officers & Sheriff's Deputies",
           "what": "protect people and keep communities safe. They answer calls, patrol neighborhoods, and help in emergencies.",
           "path": "Finish high school (some departments want college), then complete police academy training. Most departments hire people who are at least 21.",
           "path_short": "Police academy (usually 21+)",

@@ -1,92 +1,92 @@
-group,subgroup,occupation,soc_codes,education
-Business,,Accountants and Auditors,13-2011,4-year degree or more
-Business,,Project Management Specialists,13-1082,4-year degree or more
-Business,,Management Analysts,13-1111,4-year degree or more
-Business,,Human Resources & Training Specialists,"13-1071, 13-1151",4-year degree or more
-Business,,Marketing & Public Relations Specialists,"13-1161, 27-3031",4-year degree or more
-Business,,Logisticians,13-1081,4-year degree or more
-Business,,Buyers and Purchasing Agents,13-1020,After high school
-Business,,"Court, Municipal, and License Clerks",43-4031,After high school
-Business,,Personal Financial Advisors,13-2052,4-year degree or more
-Business,,Compliance Officers,13-1041,4-year degree or more
-Business,,Advertising Sales Agents,41-3011,After high school
-Tech & Engineering,,Software Developers,15-1252,4-year degree or more
-Tech & Engineering,,Data Scientists,15-2051,4-year degree or more
-Tech & Engineering,,Industrial Engineers,17-2112,4-year degree or more
-Tech & Engineering,,Civil Engineers,17-2051,4-year degree or more
-Tech & Engineering,,Mechanical Engineers,17-2141,4-year degree or more
-Tech & Engineering,,Computer Systems Analysts,15-1211,4-year degree or more
-Tech & Engineering,,"Architects, Except Landscape and Naval",17-1011,4-year degree or more
-Tech & Engineering,,Surveyors,17-1022,4-year degree or more
-Tech & Engineering,,Architectural and Civil Drafters,17-3011,Certificate or 2-year degree
-Tech & Engineering,,"Environmental Scientists and Specialists, Including Health",19-2041,4-year degree or more
-Tech & Engineering,,Computer User Support Specialists,15-1232,Certificate or 2-year degree
-Skilled Trades & Related,Build (Construction),Electricians,47-2111,After high school
-Skilled Trades & Related,Fix (Mechanics & Repair),"Maintenance and Repair Workers, General",49-9071,After high school
-Skilled Trades & Related,Fix (Mechanics & Repair),Industrial Machinery Mechanics,49-9041,After high school
-Skilled Trades & Related,Make (Plants & Production),Chemical Plant Operators,"51-8091, 51-9011",After high school
-Skilled Trades & Related,Make (Plants & Production),"Welders, Cutters, Solderers, and Brazers",51-4121,After high school
-Skilled Trades & Related,Build (Construction),Carpenters,47-2031,After high school
-Skilled Trades & Related,Build (Construction),"Plumbers, Pipefitters, and Steamfitters",47-2152,After high school
-Skilled Trades & Related,Fix (Mechanics & Repair),"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",49-9021,Certificate or 2-year degree
-Skilled Trades & Related,Safety & Inspection,"Inspectors, Testers, Sorters, Samplers, and Weighers",51-9061,After high school
-Skilled Trades & Related,Safety & Inspection,Occupational Health and Safety Specialists,19-5011,4-year degree or more
-Skilled Trades & Related,Build (Construction),Operating Engineers and Other Construction Equipment Operators,47-2073,After high school
-Skilled Trades & Related,Build (Construction),"Painters, Construction and Maintenance",47-2141,After high school
-Skilled Trades & Related,Fix (Mechanics & Repair),Diesel & Heavy Equipment Mechanics,"49-3031, 49-3042",After high school
-Skilled Trades & Related,Fix (Mechanics & Repair),Automotive Service Technicians and Mechanics,49-3023,Certificate or 2-year degree
-Skilled Trades & Related,Make (Plants & Production),Machinists,51-4041,After high school
-Skilled Trades & Related,Build (Construction),Structural Iron and Steel Workers,47-2221,After high school
-Skilled Trades & Related,Fix (Mechanics & Repair),Security and Fire Alarm Systems Installers,49-2098,After high school
-Skilled Trades & Related,Make (Plants & Production),Miscellaneous Assemblers and Fabricators,51-2090,After high school
-Skilled Trades & Related,Fix (Mechanics & Repair),Aircraft Mechanics and Service Technicians,49-3011,Certificate or 2-year degree
-Skilled Trades & Related,Make (Plants & Production),Chemical Technicians,19-4031,Certificate or 2-year degree
-Skilled Trades & Related,Build (Construction),"Insulation Workers, Floor, Ceiling, and Wall",47-2131,After high school
-Skilled Trades & Related,Fix (Mechanics & Repair),Electrical Power-Line Installers and Repairers,49-9051,After high school
-Skilled Trades & Related,Safety & Inspection,Construction and Building Inspectors,47-4011,After high school
-Skilled Trades & Related,Build (Construction),Boilermakers,47-2011,After high school
-Healthcare,Nursing & Patient Care,Registered Nurses,29-1141,4-year degree or more
-Healthcare,Nursing & Patient Care,Nurse Practitioners,29-1171,4-year degree or more
-Healthcare,Nursing & Patient Care,Medical Assistants,31-9092,Certificate or 2-year degree
-Healthcare,Mental Health & Social Work,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",21-1018,4-year degree or more
-Healthcare,Therapy & Rehab,Speech-Language Pathologists,29-1127,4-year degree or more
-Healthcare,Dental & Pharmacy,Pharmacy Technicians,29-2052,After high school
-Healthcare,Nursing & Patient Care,Nursing Assistants,31-1131,Certificate or 2-year degree
-Healthcare,Therapy & Rehab,Respiratory Therapists,29-1126,Certificate or 2-year degree
-Healthcare,Therapy & Rehab,Physical Therapist Assistants,31-2021,Certificate or 2-year degree
-Healthcare,"Lab, Imaging & Health Tech",Medical Records Specialists,29-2072,Certificate or 2-year degree
-Healthcare,Nursing & Patient Care,Licensed Practical and Licensed Vocational Nurses,29-2061,Certificate or 2-year degree
-Healthcare,Therapy & Rehab,Occupational Therapists,29-1122,4-year degree or more
-Healthcare,Therapy & Rehab,Physical Therapists,29-1123,4-year degree or more
-Healthcare,Nursing & Patient Care,Physician Assistants,29-1071,4-year degree or more
-Healthcare,Dental & Pharmacy,Pharmacists,29-1051,4-year degree or more
-Healthcare,"Lab, Imaging & Health Tech",Radiologic Technologists and Technicians,29-2034,Certificate or 2-year degree
-Healthcare,Therapy & Rehab,Occupational Therapy Assistants,31-2011,Certificate or 2-year degree
-Healthcare,"Lab, Imaging & Health Tech",Phlebotomists,31-9097,Certificate or 2-year degree
-Healthcare,"Lab, Imaging & Health Tech",Surgical Technologists,29-2055,Certificate or 2-year degree
-Healthcare,Mental Health & Social Work,Social Workers (Healthcare & Mental Health),"21-1022, 21-1023",4-year degree or more
-Healthcare,Therapy & Rehab,Massage Therapists,31-9011,Certificate or 2-year degree
-Healthcare,Dental & Pharmacy,Dental Assistants,31-9091,Certificate or 2-year degree
-Healthcare,"Lab, Imaging & Health Tech",Clinical Laboratory Technologists and Technicians,29-2010,4-year degree or more
-Healthcare,Dental & Pharmacy,Dental Hygienists,29-1292,Certificate or 2-year degree
-Teaching & Public Service,,Teachers (Kindergarten through High School),"25-2012, 25-2021, 25-2022, 25-2031",4-year degree or more
-Teaching & Public Service,,Special Education Teachers,"25-2052, 25-2058",4-year degree or more
-Teaching & Public Service,,"Preschool Teachers, Except Special Education",25-2011,Certificate or 2-year degree
-Teaching & Public Service,,"Educational, Guidance, and Career Counselors and Advisors",21-1012,4-year degree or more
-Teaching & Public Service,,Instructional Coordinators,25-9031,4-year degree or more
-Teaching & Public Service,,Librarians and Media Collections Specialists,25-4022,4-year degree or more
-Teaching & Public Service,,Police and Sheriff's Patrol Officers,33-3051,After high school
-Teaching & Public Service,,Firefighters,33-2011,Certificate or 2-year degree
-Transportation,,Truck Drivers,"53-3032, 53-3033",After high school
-Transportation,,Sailors and Marine Oilers,53-5011,After high school
-Transportation,,"Captains, Mates, and Pilots of Water Vessels",53-5021,Certificate or 2-year degree
-Transportation,,Crane and Tower Operators,53-7021,After high school
-Transportation,,Industrial Truck and Tractor Operators,53-7051,After high school
-Transportation,,Pump Operators & Cargo Loaders,"53-7072, 53-7121",After high school
-Creative,,Graphic Designers,27-1024,4-year degree or more
-Creative,,Writers and Authors,27-3043,4-year degree or more
-Creative,,Photographers,27-4021,After high school
-Misc,,Lawyers,23-1011,4-year degree or more
-Misc,,Paralegals and Legal Assistants,23-2011,Certificate or 2-year degree
-Misc,,Pest Control Workers,37-2021,After high school
-Misc,,Commercial Pilots,53-2012,Certificate or 2-year degree
+group,subgroup,occupation,soc_codes,education,official_title
+Business,,Accountants,13-2011,4-year degree or more,Accountants and Auditors
+Business,,Project Managers,13-1082,4-year degree or more,Project Management Specialists
+Business,,Business Consultants,13-1111,4-year degree or more,Management Analysts
+Business,,Human Resources & Training Specialists,"13-1071, 13-1151",4-year degree or more,Human Resources & Training Specialists
+Business,,Marketing & Communications Specialists,"13-1161, 27-3031",4-year degree or more,Marketing & Public Relations Specialists
+Business,,Supply Chain Planners,13-1081,4-year degree or more,Logisticians
+Business,,Business Buyers,13-1020,After high school,Buyers and Purchasing Agents
+Business,,Court & City Clerks,43-4031,After high school,"Court, Municipal, and License Clerks"
+Business,,Financial Advisors,13-2052,4-year degree or more,Personal Financial Advisors
+Business,,Compliance Officers,13-1041,4-year degree or more,Compliance Officers
+Business,,Ad Sales Reps,41-3011,After high school,Advertising Sales Agents
+Tech & Engineering,,Software Developers,15-1252,4-year degree or more,Software Developers
+Tech & Engineering,,Data Scientists,15-2051,4-year degree or more,Data Scientists
+Tech & Engineering,,Industrial Engineers,17-2112,4-year degree or more,Industrial Engineers
+Tech & Engineering,,Civil Engineers,17-2051,4-year degree or more,Civil Engineers
+Tech & Engineering,,Mechanical Engineers,17-2141,4-year degree or more,Mechanical Engineers
+Tech & Engineering,,Business Technology Analysts,15-1211,4-year degree or more,Computer Systems Analysts
+Tech & Engineering,,Architects,17-1011,4-year degree or more,"Architects, Except Landscape and Naval"
+Tech & Engineering,,Land Surveyors,17-1022,4-year degree or more,Surveyors
+Tech & Engineering,,Drafters (Building & Road Plans),17-3011,Certificate or 2-year degree,Architectural and Civil Drafters
+Tech & Engineering,,Environmental Scientists,19-2041,4-year degree or more,"Environmental Scientists and Specialists, Including Health"
+Tech & Engineering,,Computer Support Techs (IT Help Desk),15-1232,Certificate or 2-year degree,Computer User Support Specialists
+Skilled Trades & Related,Build (Construction),Electricians,47-2111,After high school,Electricians
+Skilled Trades & Related,Fix (Mechanics & Repair),Building Maintenance Technicians,49-9071,After high school,"Maintenance and Repair Workers, General"
+Skilled Trades & Related,Fix (Mechanics & Repair),Industrial Machinery Mechanics,49-9041,After high school,Industrial Machinery Mechanics
+Skilled Trades & Related,Make (Plants & Production),Plant Operators,"51-8091, 51-9011",After high school,Chemical Plant Operators
+Skilled Trades & Related,Make (Plants & Production),Welders,51-4121,After high school,"Welders, Cutters, Solderers, and Brazers"
+Skilled Trades & Related,Build (Construction),Carpenters,47-2031,After high school,Carpenters
+Skilled Trades & Related,Build (Construction),Plumbers & Pipefitters,47-2152,After high school,"Plumbers, Pipefitters, and Steamfitters"
+Skilled Trades & Related,Fix (Mechanics & Repair),Heating & Air Conditioning (HVAC) Techs,49-9021,Certificate or 2-year degree,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
+Skilled Trades & Related,Safety & Inspection,Quality Inspectors,51-9061,After high school,"Inspectors, Testers, Sorters, Samplers, and Weighers"
+Skilled Trades & Related,Safety & Inspection,Workplace Safety Specialists,19-5011,4-year degree or more,Occupational Health and Safety Specialists
+Skilled Trades & Related,Build (Construction),Heavy Equipment Operators,47-2073,After high school,Operating Engineers and Other Construction Equipment Operators
+Skilled Trades & Related,Build (Construction),Painters,47-2141,After high school,"Painters, Construction and Maintenance"
+Skilled Trades & Related,Fix (Mechanics & Repair),Diesel Mechanics,"49-3031, 49-3042",After high school,Diesel & Heavy Equipment Mechanics
+Skilled Trades & Related,Fix (Mechanics & Repair),Auto Mechanics,49-3023,Certificate or 2-year degree,Automotive Service Technicians and Mechanics
+Skilled Trades & Related,Make (Plants & Production),Machinists,51-4041,After high school,Machinists
+Skilled Trades & Related,Build (Construction),Ironworkers,47-2221,After high school,Structural Iron and Steel Workers
+Skilled Trades & Related,Fix (Mechanics & Repair),Alarm System Installers,49-2098,After high school,Security and Fire Alarm Systems Installers
+Skilled Trades & Related,Make (Plants & Production),Factory Assemblers,51-2090,After high school,Miscellaneous Assemblers and Fabricators
+Skilled Trades & Related,Fix (Mechanics & Repair),Aircraft Mechanics,49-3011,Certificate or 2-year degree,Aircraft Mechanics and Service Technicians
+Skilled Trades & Related,Make (Plants & Production),Chemical Lab Technicians,19-4031,Certificate or 2-year degree,Chemical Technicians
+Skilled Trades & Related,Build (Construction),Insulation Installers,47-2131,After high school,"Insulation Workers, Floor, Ceiling, and Wall"
+Skilled Trades & Related,Fix (Mechanics & Repair),Power Line Workers,49-9051,After high school,Electrical Power-Line Installers and Repairers
+Skilled Trades & Related,Safety & Inspection,Building Inspectors,47-4011,After high school,Construction and Building Inspectors
+Skilled Trades & Related,Build (Construction),Boilermakers (Tank & Boiler Builders),47-2011,After high school,Boilermakers
+Healthcare,Nursing & Patient Care,Registered Nurses,29-1141,4-year degree or more,Registered Nurses
+Healthcare,Nursing & Patient Care,Nurse Practitioners,29-1171,4-year degree or more,Nurse Practitioners
+Healthcare,Nursing & Patient Care,Medical Assistants,31-9092,Certificate or 2-year degree,Medical Assistants
+Healthcare,Mental Health & Social Work,Mental Health Counselors,21-1018,4-year degree or more,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors"
+Healthcare,Therapy & Rehab,Speech Therapists,29-1127,4-year degree or more,Speech-Language Pathologists
+Healthcare,Dental & Pharmacy,Pharmacy Technicians,29-2052,After high school,Pharmacy Technicians
+Healthcare,Nursing & Patient Care,Nursing Assistants (CNAs),31-1131,Certificate or 2-year degree,Nursing Assistants
+Healthcare,Therapy & Rehab,Respiratory (Breathing) Therapists,29-1126,Certificate or 2-year degree,Respiratory Therapists
+Healthcare,Therapy & Rehab,Physical Therapist Assistants,31-2021,Certificate or 2-year degree,Physical Therapist Assistants
+Healthcare,"Lab, Imaging & Health Tech",Health Records Specialists,29-2072,Certificate or 2-year degree,Medical Records Specialists
+Healthcare,Nursing & Patient Care,Licensed Practical Nurses (LPNs),29-2061,Certificate or 2-year degree,Licensed Practical and Licensed Vocational Nurses
+Healthcare,Therapy & Rehab,Occupational Therapists,29-1122,4-year degree or more,Occupational Therapists
+Healthcare,Therapy & Rehab,Physical Therapists,29-1123,4-year degree or more,Physical Therapists
+Healthcare,Nursing & Patient Care,Physician Assistants,29-1071,4-year degree or more,Physician Assistants
+Healthcare,Dental & Pharmacy,Pharmacists,29-1051,4-year degree or more,Pharmacists
+Healthcare,"Lab, Imaging & Health Tech",X-Ray Techs,29-2034,Certificate or 2-year degree,Radiologic Technologists and Technicians
+Healthcare,Therapy & Rehab,Occupational Therapy Assistants,31-2011,Certificate or 2-year degree,Occupational Therapy Assistants
+Healthcare,"Lab, Imaging & Health Tech",Phlebotomists (Blood Draw Techs),31-9097,Certificate or 2-year degree,Phlebotomists
+Healthcare,"Lab, Imaging & Health Tech",Surgical Techs,29-2055,Certificate or 2-year degree,Surgical Technologists
+Healthcare,Mental Health & Social Work,Social Workers,"21-1022, 21-1023",4-year degree or more,Social Workers (Healthcare & Mental Health)
+Healthcare,Therapy & Rehab,Massage Therapists,31-9011,Certificate or 2-year degree,Massage Therapists
+Healthcare,Dental & Pharmacy,Dental Assistants,31-9091,Certificate or 2-year degree,Dental Assistants
+Healthcare,"Lab, Imaging & Health Tech",Medical Lab Techs,29-2010,4-year degree or more,Clinical Laboratory Technologists and Technicians
+Healthcare,Dental & Pharmacy,Dental Hygienists,29-1292,Certificate or 2-year degree,Dental Hygienists
+Teaching & Public Service,,Teachers (K–12),"25-2012, 25-2021, 25-2022, 25-2031",4-year degree or more,Teachers (Kindergarten through High School)
+Teaching & Public Service,,Special Education Teachers,"25-2052, 25-2058",4-year degree or more,Special Education Teachers
+Teaching & Public Service,,Preschool Teachers,25-2011,Certificate or 2-year degree,"Preschool Teachers, Except Special Education"
+Teaching & Public Service,,School & Career Counselors,21-1012,4-year degree or more,"Educational, Guidance, and Career Counselors and Advisors"
+Teaching & Public Service,,Curriculum Coordinators,25-9031,4-year degree or more,Instructional Coordinators
+Teaching & Public Service,,Librarians,25-4022,4-year degree or more,Librarians and Media Collections Specialists
+Teaching & Public Service,,Police Officers & Sheriff's Deputies,33-3051,After high school,Police and Sheriff's Patrol Officers
+Teaching & Public Service,,Firefighters,33-2011,Certificate or 2-year degree,Firefighters
+Transportation,,Truck Drivers,"53-3032, 53-3033",After high school,Truck Drivers
+Transportation,,Deckhands,53-5011,After high school,Sailors and Marine Oilers
+Transportation,,Boat Captains & River Pilots,53-5021,Certificate or 2-year degree,"Captains, Mates, and Pilots of Water Vessels"
+Transportation,,Crane Operators,53-7021,After high school,Crane and Tower Operators
+Transportation,,Forklift Operators,53-7051,After high school,Industrial Truck and Tractor Operators
+Transportation,,Port & Cargo Loaders,"53-7072, 53-7121",After high school,Pump Operators & Cargo Loaders
+Creative,,Graphic Designers,27-1024,4-year degree or more,Graphic Designers
+Creative,,Writers,27-3043,4-year degree or more,Writers and Authors
+Creative,,Photographers,27-4021,After high school,Photographers
+Misc,,Lawyers,23-1011,4-year degree or more,Lawyers
+Misc,,Paralegals,23-2011,Certificate or 2-year degree,Paralegals and Legal Assistants
+Misc,,Pest Control Technicians,37-2021,After high school,Pest Control Workers
+Misc,,Commercial Pilots,53-2012,Certificate or 2-year degree,Commercial Pilots

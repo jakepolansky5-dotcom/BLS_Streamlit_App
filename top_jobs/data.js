@@ -1635,8 +1635,8 @@ window.TOP_JOBS = {
         },
         {
           "soc": "49-9041",
-          "name": "Industrial Mechanic",
-          "plural": "Industrial Mechanics",
+          "name": "Industrial Machinery Mechanic",
+          "plural": "Industrial Machinery Mechanics",
           "what": "keep the big machines in factories and plants running. They find out what is broken and fix it fast.",
           "path": "Take a machine repair program at a technical college, then keep learning on the job.",
           "path_short": "Technical college + on-the-job",
@@ -2034,7 +2034,7 @@ window.TOP_JOBS = {
         {
           "soc": "47-2152",
           "name": "Plumber",
-          "plural": "Plumbers",
+          "plural": "Plumbers & Pipefitters",
           "what": "install and fix the pipes that carry water and gas in homes, businesses, and factories.",
           "path": "Most plumbers learn in a paid apprenticeship (4 or 5 years), earning money while they learn. Where available, you can also start with a plumbing or pipefitting certificate at a community or technical college. Most states require plumbers to get a license.",
           "path_short": "Apprenticeship or college certificate",
@@ -3388,7 +3388,7 @@ window.TOP_JOBS = {
         {
           "soc": "31-1131",
           "name": "Nursing Assistant",
-          "plural": "Certified Nursing Assistants",
+          "plural": "Nursing Assistants (CNAs)",
           "what": "help patients with everyday needs like eating, bathing, and moving around. They are often the first step into a nursing career.",
           "path": "Finish a short, state-approved training program (a few weeks) and pass a skills test.",
           "path_short": "Short training program",
@@ -6449,8 +6449,8 @@ window.TOP_JOBS = {
         },
         {
           "soc": "15-1232",
-          "name": "Computer Support Specialist",
-          "plural": "Computer Support Specialists",
+          "name": "Computer Support Tech",
+          "plural": "Computer Support Techs (IT Help Desk)",
           "what": "help people when their computers, phones, or networks stop working. They find the problem and fix it.",
           "path": "Earn a certificate or 2-year degree in computer support (IT). Some start with a high school diploma plus tech certifications, which are tests that prove your skills.",
           "path_short": "Certificate or 2-year degree",
@@ -6483,7 +6483,7 @@ window.TOP_JOBS = {
             "15-1232"
           ],
           "anchor": "job-15-1232",
-          "description": "Computer support workers help people when their computers, phones, or networks stop working. They keep schools, offices, and hospitals running.",
+          "description": "Computer support techs help people when their computers, phones, or networks stop working. They keep schools, offices, and hospitals running.",
           "openings_per_year": 250,
           "demand": "In demand",
           "growing_fast": false,
@@ -7059,8 +7059,8 @@ window.TOP_JOBS = {
         },
         {
           "soc": "15-1211",
-          "name": "Computer Systems Analyst",
-          "plural": "Computer Systems Analysts",
+          "name": "Business Technology Analyst",
+          "plural": "Business Technology Analysts",
           "what": "study how a business uses computers and find ways to make its systems work better.",
           "path": "Earn a 4-year degree in computer science or a related field.",
           "path_short": "4-year degree",
@@ -7097,7 +7097,7 @@ window.TOP_JOBS = {
             "15-1211"
           ],
           "anchor": "job-15-1211",
-          "description": "Systems analysts study how a business uses computers and find ways to make them work better. They help people get their work done faster, with fewer problems.",
+          "description": "Business technology analysts study how a business uses computers and find ways to make them work better. They help people get their work done faster, with fewer problems.",
           "openings_per_year": 170,
           "demand": "In demand",
           "growing_fast": false,
@@ -8190,8 +8190,8 @@ window.TOP_JOBS = {
         },
         {
           "soc": "13-1071, 13-1151",
-          "name": "HR & Training Specialist",
-          "plural": "HR & Training Specialists",
+          "name": "Human Resources & Training Specialist",
+          "plural": "Human Resources & Training Specialists",
           "what": "hire new workers, help employees with pay and benefits, and teach training classes.",
           "path": "Earn a 4-year degree in business, human resources, or a related field.",
           "path_short": "4-year degree",
@@ -8736,8 +8736,8 @@ window.TOP_JOBS = {
         },
         {
           "soc": "13-1161, 27-3031",
-          "name": "Marketing Specialist",
-          "plural": "Marketing & PR Specialists",
+          "name": "Marketing & Communications Specialist",
+          "plural": "Marketing & Communications Specialists",
           "what": "help companies tell people about their products and share news with the public.",
           "path": "Earn a 4-year degree in marketing, communications, or business.",
           "path_short": "4-year degree",
@@ -9718,8 +9718,8 @@ window.TOP_JOBS = {
         },
         {
           "soc": "13-1111",
-          "name": "Management Analyst",
-          "plural": "Management Analysts",
+          "name": "Business Consultant",
+          "plural": "Business Consultants",
           "what": "study how a business works and suggest ways to save money and work smarter.",
           "path": "Earn a 4-year degree, then gain a few years of work experience before taking on this job.",
           "path_short": "4-year degree + work experience",
@@ -9751,7 +9751,7 @@ window.TOP_JOBS = {
             "13-1111"
           ],
           "anchor": "job-13-1111",
-          "description": "Management analysts study how a business works and find ways to make it run better. Their ideas help companies save money and keep people working.",
+          "description": "Business consultants study how a business works and find ways to make it run better. Their ideas help companies save money and keep people working.",
           "openings_per_year": 490,
           "demand": "High demand",
           "growing_fast": true,
@@ -11221,7 +11221,7 @@ window.TOP_JOBS = {
         {
           "soc": "53-5011",
           "name": "Deckhand",
-          "plural": "Sailors & Deckhands",
+          "plural": "Deckhands",
           "what": "work on boats, barges, and ships. They help steer, keep watch, tie up the boat, and keep the engines running.",
           "path": "Start after high school, or even without a diploma. You learn on the job. Moving up to higher jobs on the boat takes U.S. Coast Guard training and a mariner credential.",
           "path_short": "On-the-job training",
@@ -11285,7 +11285,7 @@ window.TOP_JOBS = {
         {
           "soc": "53-5021",
           "name": "Boat Captain",
-          "plural": "Boat Captains & Pilots",
+          "plural": "Boat Captains & River Pilots",
           "what": "steer and command boats and ships, like tugboats pushing barges up the Mississippi River.",
           "path": "Work your way up from deckhand. It takes years on the water, Coast Guard\u2013approved training, and a captain's license from the U.S. Coast Guard.",
           "path_short": "Years on the water + license",
@@ -11537,8 +11537,8 @@ window.TOP_JOBS = {
         },
         {
           "soc": "53-7072, 53-7121",
-          "name": "Cargo Loader",
-          "plural": "Cargo Loaders & Pump Operators",
+          "name": "Port & Cargo Loader",
+          "plural": "Port & Cargo Loaders",
           "what": "load and unload cargo from trucks, rail cars, and ships, and run pumps that move liquids like oil and chemicals.",
           "path": "Start after high school and learn on the job.",
           "path_short": "On-the-job training",
@@ -13933,7 +13933,7 @@ window.TOP_JOBS = {
         {
           "soc": "33-3051",
           "name": "Police Officer",
-          "plural": "Police Officers",
+          "plural": "Police Officers & Sheriff's Deputies",
           "what": "protect people and keep communities safe. They answer calls, patrol neighborhoods, and help in emergencies.",
           "path": "Finish high school (some departments want college), then complete police academy training. Most departments hire people who are at least 21.",
           "path_short": "Police academy (usually 21+)",
@@ -14940,7 +14940,7 @@ window.TOP_JOBS = {
       "name": "Skilled Trades & Related",
       "careers": [
         {
-          "name": "Maintenance and Repair Workers, General",
+          "name": "Building Maintenance Technicians",
           "soc": [
             "49-9071"
           ],
@@ -14950,7 +14950,7 @@ window.TOP_JOBS = {
           "pay": 44000,
           "pay_start": 35400,
           "pay_top": 75900,
-          "description": "Maintenance workers fix many things in buildings, like pipes, wiring, and machines. They keep schools, apartments, and workplaces safe and working.",
+          "description": "Building maintenance techs fix many things in buildings, like pipes, wiring, and machines. They keep schools, apartments, and workplaces safe and working.",
           "training": {
             "1": [
               {
@@ -15148,7 +15148,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Welders, Cutters, Solderers, and Brazers",
+          "name": "Welders",
           "soc": [
             "51-4121"
           ],
@@ -15610,7 +15610,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Chemical Plant Operators",
+          "name": "Plant Operators",
           "soc": [
             "51-8091",
             "51-9011"
@@ -16339,7 +16339,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+          "name": "Quality Inspectors",
           "soc": [
             "51-9061"
           ],
@@ -16470,7 +16470,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Plumbers, Pipefitters, and Steamfitters",
+          "name": "Plumbers & Pipefitters",
           "soc": [
             "47-2152"
           ],
@@ -16599,7 +16599,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Automotive Service Technicians and Mechanics",
+          "name": "Auto Mechanics",
           "soc": [
             "49-3023"
           ],
@@ -16852,7 +16852,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Diesel & Heavy Equipment Mechanics",
+          "name": "Diesel Mechanics",
           "soc": [
             "49-3031",
             "49-3042"
@@ -17106,7 +17106,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Operating Engineers and Other Construction Equipment Operators",
+          "name": "Heavy Equipment Operators",
           "soc": [
             "47-2073"
           ],
@@ -17776,7 +17776,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Painters, Construction and Maintenance",
+          "name": "Painters",
           "soc": [
             "47-2141"
           ],
@@ -17790,7 +17790,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+          "name": "Heating & Air Conditioning (HVAC) Techs",
           "soc": [
             "49-9021"
           ],
@@ -18235,7 +18235,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Miscellaneous Assemblers and Fabricators",
+          "name": "Factory Assemblers",
           "soc": [
             "51-2090"
           ],
@@ -18249,7 +18249,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Occupational Health and Safety Specialists",
+          "name": "Workplace Safety Specialists",
           "soc": [
             "19-5011"
           ],
@@ -18453,7 +18453,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Security and Fire Alarm Systems Installers",
+          "name": "Alarm System Installers",
           "soc": [
             "49-2098"
           ],
@@ -18731,7 +18731,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Structural Iron and Steel Workers",
+          "name": "Ironworkers",
           "soc": [
             "47-2221"
           ],
@@ -18745,7 +18745,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Construction and Building Inspectors",
+          "name": "Building Inspectors",
           "soc": [
             "47-4011"
           ],
@@ -18789,7 +18789,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Boilermakers",
+          "name": "Boilermakers (Tank & Boiler Builders)",
           "soc": [
             "47-2011"
           ],
@@ -18803,7 +18803,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Aircraft Mechanics and Service Technicians",
+          "name": "Aircraft Mechanics",
           "soc": [
             "49-3011"
           ],
@@ -18975,7 +18975,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Chemical Technicians",
+          "name": "Chemical Lab Technicians",
           "soc": [
             "19-4031"
           ],
@@ -19039,7 +19039,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Electrical Power-Line Installers and Repairers",
+          "name": "Power Line Workers",
           "soc": [
             "49-9051"
           ],
@@ -19234,7 +19234,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Insulation Workers, Floor, Ceiling, and Wall",
+          "name": "Insulation Installers",
           "soc": [
             "47-2131"
           ],
@@ -19244,7 +19244,7 @@ window.TOP_JOBS = {
           "pay": 47300,
           "pay_start": 44700,
           "pay_top": 62300,
-          "description": "Insulation workers put a special layer in walls, floors, and ceilings. It keeps buildings warm in winter and cool in summer, which saves energy.",
+          "description": "Insulation installers put a special layer in walls, floors, and ceilings. It keeps buildings warm in winter and cool in summer, which saves energy.",
           "training": {}
         }
       ]
@@ -19253,7 +19253,7 @@ window.TOP_JOBS = {
       "name": "Healthcare",
       "careers": [
         {
-          "name": "Nursing Assistants",
+          "name": "Nursing Assistants (CNAs)",
           "soc": [
             "31-1131"
           ],
@@ -20903,7 +20903,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Licensed Practical and Licensed Vocational Nurses",
+          "name": "Licensed Practical Nurses (LPNs)",
           "soc": [
             "29-2061"
           ],
@@ -21373,7 +21373,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Substance Abuse, Behavioral Disorder, and Mental Health Counselors",
+          "name": "Mental Health Counselors",
           "soc": [
             "21-1018"
           ],
@@ -22529,7 +22529,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Phlebotomists",
+          "name": "Phlebotomists (Blood Draw Techs)",
           "soc": [
             "31-9097"
           ],
@@ -23223,7 +23223,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Clinical Laboratory Technologists and Technicians",
+          "name": "Medical Lab Techs",
           "soc": [
             "29-2010"
           ],
@@ -23237,7 +23237,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Social Workers (Healthcare & Mental Health)",
+          "name": "Social Workers",
           "soc": [
             "21-1022",
             "21-1023"
@@ -23462,7 +23462,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Speech-Language Pathologists",
+          "name": "Speech Therapists",
           "soc": [
             "29-1127"
           ],
@@ -23699,7 +23699,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Medical Records Specialists",
+          "name": "Health Records Specialists",
           "soc": [
             "29-2072"
           ],
@@ -23709,7 +23709,7 @@ window.TOP_JOBS = {
           "pay": 44600,
           "pay_start": 36800,
           "pay_top": 77100,
-          "description": "Medical records workers keep patients' health information neat, correct, and private. Doctors and nurses count on these records to give good care.",
+          "description": "Health records specialists keep patients' health information neat, correct, and private. Doctors and nurses count on these records to give good care.",
           "training": {
             "4": [
               {
@@ -24324,7 +24324,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Radiologic Technologists and Technicians",
+          "name": "X-Ray Techs",
           "soc": [
             "29-2034"
           ],
@@ -24664,7 +24664,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Respiratory Therapists",
+          "name": "Respiratory (Breathing) Therapists",
           "soc": [
             "29-1126"
           ],
@@ -24960,7 +24960,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Surgical Technologists",
+          "name": "Surgical Techs",
           "soc": [
             "29-2055"
           ],
@@ -26131,7 +26131,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Computer User Support Specialists",
+          "name": "Computer Support Techs (IT Help Desk)",
           "soc": [
             "15-1232"
           ],
@@ -26141,7 +26141,7 @@ window.TOP_JOBS = {
           "pay": 52400,
           "pay_start": 45000,
           "pay_top": 90600,
-          "description": "Computer support workers help people when their computers, phones, or networks stop working. They keep schools, offices, and hospitals running.",
+          "description": "Computer support techs help people when their computers, phones, or networks stop working. They keep schools, offices, and hospitals running.",
           "training": {
             "7": [
               {
@@ -26607,7 +26607,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Computer Systems Analysts",
+          "name": "Business Technology Analysts",
           "soc": [
             "15-1211"
           ],
@@ -26617,7 +26617,7 @@ window.TOP_JOBS = {
           "pay": 95700,
           "pay_start": 78800,
           "pay_top": 141800,
-          "description": "Systems analysts study how a business uses computers and find ways to make them work better. They help people get their work done faster, with fewer problems.",
+          "description": "Business technology analysts study how a business uses computers and find ways to make them work better. They help people get their work done faster, with fewer problems.",
           "training": {
             "2": [
               {
@@ -26902,7 +26902,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Environmental Scientists and Specialists, Including Health",
+          "name": "Environmental Scientists",
           "soc": [
             "19-2041"
           ],
@@ -27246,7 +27246,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Architectural and Civil Drafters",
+          "name": "Drafters (Building & Road Plans)",
           "soc": [
             "17-3011"
           ],
@@ -27670,7 +27670,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Surveyors",
+          "name": "Land Surveyors",
           "soc": [
             "17-1022"
           ],
@@ -27722,7 +27722,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Architects, Except Landscape and Naval",
+          "name": "Architects",
           "soc": [
             "17-1011"
           ],
@@ -28207,7 +28207,7 @@ window.TOP_JOBS = {
       "name": "Business",
       "careers": [
         {
-          "name": "Accountants and Auditors",
+          "name": "Accountants",
           "soc": [
             "13-2011"
           ],
@@ -28958,7 +28958,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Marketing & Public Relations Specialists",
+          "name": "Marketing & Communications Specialists",
           "soc": [
             "13-1161",
             "27-3031"
@@ -29316,7 +29316,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Project Management Specialists",
+          "name": "Project Managers",
           "soc": [
             "13-1082"
           ],
@@ -29678,7 +29678,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Management Analysts",
+          "name": "Business Consultants",
           "soc": [
             "13-1111"
           ],
@@ -29688,7 +29688,7 @@ window.TOP_JOBS = {
           "pay": 95500,
           "pay_start": 73700,
           "pay_top": 168000,
-          "description": "Management analysts study how a business works and find ways to make it run better. Their ideas help companies save money and keep people working.",
+          "description": "Business consultants study how a business works and find ways to make it run better. Their ideas help companies save money and keep people working.",
           "training": {
             "7": [
               {
@@ -30227,7 +30227,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Buyers and Purchasing Agents",
+          "name": "Business Buyers",
           "soc": [
             "13-1020"
           ],
@@ -30241,7 +30241,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Court, Municipal, and License Clerks",
+          "name": "Court & City Clerks",
           "soc": [
             "43-4031"
           ],
@@ -30255,7 +30255,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Logisticians",
+          "name": "Supply Chain Planners",
           "soc": [
             "13-1081"
           ],
@@ -30265,7 +30265,7 @@ window.TOP_JOBS = {
           "pay": 75200,
           "pay_start": 64100,
           "pay_top": 129200,
-          "description": "Logisticians plan how things get from one place to another, like food to stores or parts to factories. They help people get what they need on time.",
+          "description": "Supply chain planners plan how things get from one place to another, like food to stores or parts to factories. They help people get what they need on time.",
           "training": {
             "7": [
               {
@@ -30620,7 +30620,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Advertising Sales Agents",
+          "name": "Ad Sales Reps",
           "soc": [
             "41-3011"
           ],
@@ -30630,11 +30630,11 @@ window.TOP_JOBS = {
           "pay": 48800,
           "pay_start": 33900,
           "pay_top": 100800,
-          "description": "Ad sales agents sell space for ads on TV, radio, websites, and signs. They help local businesses find new customers.",
+          "description": "Ad sales reps sell space for ads on TV, radio, websites, and signs. They help local businesses find new customers.",
           "training": {}
         },
         {
-          "name": "Personal Financial Advisors",
+          "name": "Financial Advisors",
           "soc": [
             "13-2052"
           ],
@@ -31434,7 +31434,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Sailors and Marine Oilers",
+          "name": "Deckhands",
           "soc": [
             "53-5011"
           ],
@@ -31448,7 +31448,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Captains, Mates, and Pilots of Water Vessels",
+          "name": "Boat Captains & River Pilots",
           "soc": [
             "53-5021"
           ],
@@ -31550,7 +31550,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Industrial Truck and Tractor Operators",
+          "name": "Forklift Operators",
           "soc": [
             "53-7051"
           ],
@@ -31585,7 +31585,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Pump Operators & Cargo Loaders",
+          "name": "Port & Cargo Loaders",
           "soc": [
             "53-7072",
             "53-7121"
@@ -31600,7 +31600,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Crane and Tower Operators",
+          "name": "Crane Operators",
           "soc": [
             "53-7021"
           ],
@@ -31760,7 +31760,7 @@ window.TOP_JOBS = {
       "name": "Teaching & Public Service",
       "careers": [
         {
-          "name": "Teachers (Kindergarten through High School)",
+          "name": "Teachers (K\u201312)",
           "soc": [
             "25-2012",
             "25-2021",
@@ -32271,7 +32271,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Police and Sheriff's Patrol Officers",
+          "name": "Police Officers & Sheriff's Deputies",
           "soc": [
             "33-3051"
           ],
@@ -32511,7 +32511,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Educational, Guidance, and Career Counselors and Advisors",
+          "name": "School & Career Counselors",
           "soc": [
             "21-1012"
           ],
@@ -32812,7 +32812,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Preschool Teachers, Except Special Education",
+          "name": "Preschool Teachers",
           "soc": [
             "25-2011"
           ],
@@ -33002,7 +33002,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Instructional Coordinators",
+          "name": "Curriculum Coordinators",
           "soc": [
             "25-9031"
           ],
@@ -33012,7 +33012,7 @@ window.TOP_JOBS = {
           "pay": 63100,
           "pay_start": 57200,
           "pay_top": 98300,
-          "description": "Instructional coordinators help schools decide what to teach and how to teach it. They help teachers get better so students learn more.",
+          "description": "Curriculum coordinators help schools decide what to teach and how to teach it. They help teachers get better so students learn more.",
           "training": {
             "7": [
               {
@@ -33263,7 +33263,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Librarians and Media Collections Specialists",
+          "name": "Librarians",
           "soc": [
             "25-4022"
           ],
@@ -33341,7 +33341,7 @@ window.TOP_JOBS = {
       "name": "Misc",
       "careers": [
         {
-          "name": "Paralegals and Legal Assistants",
+          "name": "Paralegals",
           "soc": [
             "23-2011"
           ],
@@ -33819,7 +33819,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Pest Control Workers",
+          "name": "Pest Control Technicians",
           "soc": [
             "37-2021"
           ],
@@ -33829,7 +33829,7 @@ window.TOP_JOBS = {
           "pay": 44600,
           "pay_start": 35700,
           "pay_top": 58200,
-          "description": "Pest control workers get rid of bugs, mice, and other pests in homes and businesses. They help protect people's health and homes.",
+          "description": "Pest control techs get rid of bugs, mice, and other pests in homes and businesses. They help protect people's health and homes.",
           "training": {}
         },
         {
@@ -34079,7 +34079,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Writers and Authors",
+          "name": "Writers",
           "soc": [
             "27-3043"
           ],
