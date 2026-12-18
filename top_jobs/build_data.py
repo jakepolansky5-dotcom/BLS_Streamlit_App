@@ -29,9 +29,13 @@ BLS_API = "https://api.bls.gov/publicAPI/v2/timeseries/data/"
 BLS_API_V1 = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
 
 REGION_URL = "https://www.laworks.net/Downloads/LMI/" + PROJ_YEARS + "Occupations_AllProjRLMA{n}.xlsx"
-# "In demand in your region": one of the region's REGION_TOP_N jobs with the most openings, or the region has
-# at least REGION_SHARE of its fair share of the job's statewide openings (its share of all openings) and at
-# least REGION_MIN_OPENINGS openings a year there.
+# "In demand in your region" -- a job counts in a region if EITHER test passes there:
+#  1. The Top Jobs test, scaled to the region: projected to grow in the region, regional median pay at least
+#     TOPJOB_MIN_WAGE (skipped when the region's wage isn't published), and at least TOPJOB_MIN_OPENINGS openings
+#     a year times the region's share of all openings (never less than REGION_MIN_SCALED).
+#  2. A big source of openings: one of the region's REGION_TOP_N jobs with the most openings, or the region has at
+#     least REGION_SHARE of its fair share of the job's statewide openings and at least REGION_MIN_OPENINGS a year.
+TOPJOB_MIN_WAGE, TOPJOB_MIN_OPENINGS, REGION_MIN_SCALED = 30000, 100, 5
 REGION_TOP_N, REGION_SHARE, REGION_MIN_OPENINGS = 100, 0.9, 15
 
 # Plain-language demand labels. Thresholds are average job openings per year, statewide.
@@ -217,22 +221,37 @@ def load_regional(regions: list[dict]) -> dict:
         df = pd.read_excel(f, header=5)
         soc = df.iloc[:, 0].astype(str).str.strip()
         keep = soc.str.match(r"^\d\d-\d{4}$") & ~soc.str.endswith("0000")
-        out[r["id"]] = dict(zip(soc[keep], pd.to_numeric(df.iloc[:, 11][keep], errors="coerce").fillna(0) / 10))
+        num = lambda col: pd.to_numeric(df.iloc[:, col][keep], errors="coerce")
+        out[r["id"]] = {
+            "openings": dict(zip(soc[keep], num(11).fillna(0) / 10)),  # 10-year total -> per year
+            "growth": dict(zip(soc[keep], num(4).fillna(0))),           # 10-year employment change
+            "wage": dict(zip(soc[keep], num(13))),                     # annual median; 0 or blank = not published
+        }
     return out
 
 
 def regional_demand(codes: list[str], reg: dict) -> dict:
-    """Openings per year in each region and the regions where the job counts as in demand."""
-    totals = {rid: sum(v.values()) for rid, v in reg.items()}
+    """Openings per year in each region and the regions where the job counts as in demand (see the rule above)."""
+    totals = {rid: sum(v["openings"].values()) for rid, v in reg.items()}
     grand = sum(totals.values())
-    statewide = sum(reg[rid].get(c, 0) for rid in reg for c in codes)
+    statewide = sum(reg[rid]["openings"].get(c, 0) for rid in reg for c in codes)
     openings, hot = {}, []
-    for rid, occ in reg.items():
+    for rid, v in reg.items():
+        occ = v["openings"]
         o = sum(occ.get(c, 0) for c in codes)
-        rank = 1 + sum(1 for v in occ.values() if v > o)
-        fair = statewide * totals[rid] / grand if grand else 0
         openings[rid] = round(o)
-        if o > 0 and (rank <= REGION_TOP_N or (o >= REGION_MIN_OPENINGS and fair and o / fair >= REGION_SHARE)):
+        if o <= 0:
+            continue
+        share = totals[rid] / grand if grand else 0
+        growth = sum(v["growth"].get(c, 0) for c in codes)
+        paid = [(v["wage"].get(c), occ.get(c, 0)) for c in codes if (v["wage"].get(c) or 0) > 0]
+        wage = sum(w * n for w, n in paid) / sum(n for _, n in paid) if paid and sum(n for _, n in paid) else None
+        top_job = (o >= max(REGION_MIN_SCALED, TOPJOB_MIN_OPENINGS * share) and growth > 0
+                   and (wage is None or wage >= TOPJOB_MIN_WAGE))
+        rank = 1 + sum(1 for x in occ.values() if x > o)
+        fair = statewide * share
+        big = rank <= REGION_TOP_N or (o >= REGION_MIN_OPENINGS and fair and o / fair >= REGION_SHARE)
+        if top_job or big:
             hot.append(rid)
     return {"region_openings": openings, "hot_regions": hot}
 
@@ -355,7 +374,8 @@ def main() -> None:
         "projections": f"Louisiana Works, Long-Term Occupational Projections {PROJ_YEARS[:4]}-{PROJ_YEARS[4:]} (statewide)",
         "projections_url": PROJ_PAGE,
         "regional": f"Louisiana Works, Long-Term Occupational Projections {PROJ_YEARS[:4]}-{PROJ_YEARS[4:]} (by region)",
-        "regional_rule": {"top_n": REGION_TOP_N, "share": REGION_SHARE, "min_openings": REGION_MIN_OPENINGS},
+        "regional_rule": {"top_n": REGION_TOP_N, "share": REGION_SHARE, "min_openings": REGION_MIN_OPENINGS,
+                          "min_wage": TOPJOB_MIN_WAGE, "state_openings": TOPJOB_MIN_OPENINGS},
         "wages": f"U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, Louisiana, May {wage_year}",
         "wages_url": "https://www.bls.gov/oes/current/oes_la.htm",
         "built": date.today().isoformat(),

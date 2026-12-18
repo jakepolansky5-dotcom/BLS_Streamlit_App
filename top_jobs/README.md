@@ -94,17 +94,24 @@ The choice is remembered in the browser. Schools are listed by type, not by veri
 ## Regional demand (map, filtering, "Jobs by region")
 
 - **Map:** under the sector buttons, a clickable map of the 8 LA Works regions (also keyboard accessible), with a
-  "Not sure? Pick your parish" dropdown and "Show all of Louisiana" to clear. The choice is shared with the
+  "Region or parish" dropdown whose first, default option is "Statewide (all of Louisiana)". On desktop the map
+  sits beside the sector buttons. The choice is shared with the
   "Training near you" dropdowns and remembered in the browser.
 - **Filtering:** with a region chosen, each sector's top-jobs table shows only the jobs in demand in that region
-  (no badges). If none qualify, the table is hidden with a note pointing to "Jobs by region". Pay, demand labels
+  (no badges or notes). If none qualify, the table is hidden with a short note. Pay, demand labels
   and openings always stay statewide. All careers is not filtered.
-- **Jobs by region:** a button next to All careers opens a grid of all careers (from `occupations.csv`) against
+- **Jobs by region:** its own section at the bottom of the page (also opened by "See every job by region" next to
+  the map); "Show every job by region" opens a grid of all careers (from `occupations.csv`) against
   the 8 regions, with a check where the career is in demand, a group filter, and a CSV download.
 
-Rule: a job is in demand in a region if it is one of the region's 100 jobs with the most openings, or the region
-has at least 90% of its fair share of the job's statewide openings (the region's share of all openings) and at
-least 15 openings a year. Tune `REGION_TOP_N`, `REGION_SHARE` and `REGION_MIN_OPENINGS` in `build_data.py`.
+Rule: a job is in demand in a region if EITHER
+1. it passes the Top Jobs test in that region: projected to grow there, regional median pay of at least $30K
+   (skipped when the region's wage isn't published), and at least 100 openings a year scaled to the region's share
+   of all openings (minimum 5); or
+2. it is one of the region's biggest sources of openings: one of its 100 jobs with the most openings, or the region
+   has at least 90% of its fair share of the job's statewide openings and at least 15 openings a year.
+Tune `TOPJOB_MIN_WAGE`, `TOPJOB_MIN_OPENINGS`, `REGION_MIN_SCALED`, `REGION_TOP_N`, `REGION_SHARE` and
+`REGION_MIN_OPENINGS` in `build_data.py`.
 Data: LA Works 2024–2034 projections for each Regional Labor Market Area (`…AllProjRLMA1.xlsx` … `RLMA8.xlsx`,
 cached in `.cache/rlma`); `build_data.py` adds `region_openings` and `hot_regions` to every job and career.
 
