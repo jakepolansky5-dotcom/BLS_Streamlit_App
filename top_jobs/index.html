@@ -601,6 +601,9 @@ footer p { margin: 0; max-width: 85ch; }
           </div>
         </article>`;
 
+  // top jobs in each category: most openings first
+  data.sectors.forEach((s) => s.jobs.sort((a, b) => (b.openings_per_year || 0) - (a.openings_per_year || 0)));
+
   // sectors
   document.getElementById("sectors").innerHTML = data.sectors.map((s, i) => {
     if (s.status !== "live") {

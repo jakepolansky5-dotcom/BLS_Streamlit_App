@@ -268,6 +268,39 @@
           }
         },
         {
+          "soc": "29-2061",
+          "name": "Licensed Practical Nurse (LPN)",
+          "plural": "Licensed Practical Nurses (LPNs)",
+          "what": "care for patients in nursing homes, clinics, and hospitals. They check health signs, give some medicines, and help patients with daily care.",
+          "path": "Finish a state-approved practical nursing program (about 1 year) at a community or technical college, then pass a test to get your nursing license.",
+          "path_short": "Practical nursing certificate (about 1 year)",
+          "train_at": [
+            "college"
+          ],
+          "look_for": "practical nursing (PN)",
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=29206100",
+              "title": "Licensed practical nurse career video",
+              "source": "CareerOneStop"
+            }
+          ],
+          "awards": [
+            "cert",
+            "assoc"
+          ],
+          "prep": {
+            "skills": "Caring for people, paying close attention to details, science, and working as part of a team.",
+            "classes": "Biology, anatomy (how the body works), health science, and your school's Jump Start career classes in health.",
+            "talk_to": "A practical nurse or your school nurse. Ask what a normal day is like and how they got started.",
+            "try": "Volunteer at a nursing home or hospital, and earn a nursing assistant certificate if your school offers it."
+          },
+          "path_source": {
+            "url": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm#tab-4",
+            "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+          }
+        },
+        {
           "soc": "29-1171",
           "name": "Nurse Practitioner",
           "plural": "Nurse Practitioners",
