@@ -91,19 +91,27 @@ and universities are in `content.json` under `regions`. Each job's `train_at` sa
 (`college`, `university`, `apprenticeship`, `onjob`, `academy`) and `look_for` says which program to ask about.
 The choice is remembered in the browser. Schools are listed by type, not by verified program, so check each one.
 
-## Regional demand ("In demand in your region")
+## Regional demand (map, filtering, "Jobs by region")
 
-The "Your region" picker under the sector buttons (shared with every other region picker) filters each sector's
-top jobs to the ones in demand in that region, adds an "In demand in X region" badge to them (and to careers in
-All careers), and offers "Show all for Louisiana". Pay, demand labels and openings shown stay statewide.
+- **Map:** under the sector buttons, a clickable map of the 8 LA Works regions (also keyboard accessible), with a
+  "Not sure? Pick your parish" dropdown and "Show all of Louisiana" to clear. The choice is shared with the
+  "Training near you" dropdowns and remembered in the browser.
+- **Filtering:** with a region chosen, each sector's top-jobs table shows only the jobs in demand in that region
+  (no badges). If none qualify, the table is hidden with a note pointing to "Jobs by region". Pay, demand labels
+  and openings always stay statewide. All careers is not filtered.
+- **Jobs by region:** a button next to All careers opens a grid of all careers (from `occupations.csv`) against
+  the 8 regions, with a check where the career is in demand, a group filter, and a CSV download.
 
-Data: LA Works 2024–2034 projections for each Regional Labor Market Area
-(`20242034Occupations_AllProjRLMA1.xlsx` … `RLMA8.xlsx`, cached in `.cache/rlma`). `build_data.py` adds
-`region_openings` and `hot_regions` to every job and career. A job is in demand in a region if it is one of the
-region's 100 jobs with the most openings, or the region has at least 90% of its fair share of the job's statewide
-openings (the region's share of all openings) and at least 15 openings a year. Change `REGION_TOP_N`,
-`REGION_SHARE` and `REGION_MIN_OPENINGS` in `build_data.py` to tune it. If no top job in a sector qualifies in a
-region, the sector shows its statewide list with a note.
+Rule: a job is in demand in a region if it is one of the region's 100 jobs with the most openings, or the region
+has at least 90% of its fair share of the job's statewide openings (the region's share of all openings) and at
+least 15 openings a year. Tune `REGION_TOP_N`, `REGION_SHARE` and `REGION_MIN_OPENINGS` in `build_data.py`.
+Data: LA Works 2024–2034 projections for each Regional Labor Market Area (`…AllProjRLMA1.xlsx` … `RLMA8.xlsx`,
+cached in `.cache/rlma`); `build_data.py` adds `region_openings` and `hot_regions` to every job and career.
+
+Map shapes: `region_map.json`, built from U.S. Census Bureau parish boundaries (us-atlas) by
+`tools/make_region_map.mjs`, which merges parishes into regions using `content.json` → `regions`. Rebuild it only
+if the regions change: `npm i --no-save us-atlas@3.0.1 topojson-client@3.1.0 d3-geo@3.1.1`, then
+`node top_jobs/tools/make_region_map.mjs`. `build_data.py` copies it into `data.js`.
 
 ## Training programs (data-driven)
 

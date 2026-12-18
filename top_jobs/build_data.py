@@ -318,6 +318,10 @@ def main() -> None:
         print("No starting pay yet for:", ", ".join(missing))
 
     content.pop("_readme", None)
+    # Clickable map of the LA Works regions (built by tools/make_region_map.mjs)
+    map_file = HERE / "region_map.json"
+    if map_file.exists():
+        content["region_map"] = json.loads(map_file.read_text())
     # Louisiana programs for each spotlight job (federal college data), grouped by LA Works region
     import training_data
     try:
