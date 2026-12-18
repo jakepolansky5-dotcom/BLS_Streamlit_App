@@ -49,7 +49,7 @@ app all use it. Per the guide, don't recolor, distort, add effects, or crowd it.
 | File | What it is |
 |---|---|
 | `index.html` | The page: layout, styles and rendering. |
-| `occupations.csv` | The 91 careers in "Browse all in-demand careers": group, sub-group, SOC code(s), education to start. Exported from the planning sheet. **Edit this** to add or move careers. |
+| `occupations.csv` | The 88 careers in "Browse all in-demand careers": group, sub-group, SOC code(s), education to start. Exported from the planning sheet. **Edit this** to add or move careers. |
 | `content.json` | The words: focus areas, jobs, descriptions, "how to get there", video and training links. **Edit this.** |
 | `build_data.py` | Pulls the latest numbers and merges them with `content.json` into `data.js`. |
 | `data.js` | Generated. Don't edit by hand. |
@@ -102,7 +102,7 @@ It also adds programs from Louisiana's Eligible Training Provider List (state-ap
 
 ## Plain-language descriptions
 
-`career_descriptions.json` has a short description for each of the 91 careers (keyed by the sheet's occupation name):
+`career_descriptions.json` has a short description for each of the 88 careers (keyed by the sheet's occupation name):
 what the job is, then how it helps people or Louisiana. All careers dropdowns show it, and each featured job uses the
 same text. Written for K-12 readers: everyday words, short sentences, and terms like CDL or EMT spelled out.
 

@@ -384,27 +384,6 @@
    "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
   }
  },
- "Graphic Designers": {
-  "path": "Earn a 4-year degree in graphic design or a related art field.",
-  "source": {
-   "url": "https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm#tab-4",
-   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
-  }
- },
- "Writers": {
-  "path": "Most writing jobs require a 4-year degree in English, communications, or journalism. Writers build their skills through lots of practice on the job.",
-  "source": {
-   "url": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm#tab-4",
-   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
-  }
- },
- "Photographers": {
-  "path": "Finish high school. Photography classes or a certificate can help, and many start as an assistant to learn on the job.",
-  "source": {
-   "url": "https://www.bls.gov/ooh/media-and-communication/photographers.htm#tab-4",
-   "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
-  }
- },
  "Lawyers": {
   "path": "Earn a 4-year degree, then a 3-year law degree, and pass the bar exam to get a state license.",
   "source": {

@@ -779,41 +779,6 @@
  "Port & Cargo Loaders": {
   "cips": []
  },
- "Graphic Designers": {
-  "cips": [
-   "50.0409",
-   "50.0402",
-   "50.0401",
-   "11.0803",
-   "50.0102"
-  ],
-  "exclude_titles": [
-   "Engineering Graphics",
-   "Coding"
-  ]
- },
- "Writers": {
-  "cips": [
-   "23.1302",
-   "23.1303",
-   "09.0401",
-   "09.0102"
-  ],
-  "exclude_titles": [
-   "Criminal Justice"
-  ]
- },
- "Photographers": {
-  "cips": [
-   "50.0605"
-  ],
-  "fallback_cips": [
-   "50.0102"
-  ],
-  "exclude_titles": [
-   "Animation"
-  ]
- },
  "Lawyers": {
   "cips": [
    "22.0101"
