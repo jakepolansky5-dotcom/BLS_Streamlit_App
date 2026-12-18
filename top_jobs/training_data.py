@@ -191,9 +191,9 @@ def build(jobs: list[dict], regions: list[dict]) -> dict:
                                              "url": url if url.startswith("http") else ""})
                 if any(p["title"].lower() == title.lower() for p in s["programs"]):
                     continue
-                weeks, hours, cost = _num(r.d114_program_length_weeks), _num(r.d113_program_length_hours), _num(r.d111_non_wioa_tuition_cost)
+                weeks, hours = _num(r.d114_program_length_weeks), _num(r.d113_program_length_hours)
                 length = f"{int(weeks)} weeks" if weeks else (f"{int(hours)} hours" if hours else "")
-                s["programs"].append({"title": title, "awards": [x for x in [length, f"about ${int(round(cost, -2)):,}" if cost else ""] if x],
+                s["programs"].append({"title": title, "awards": [length] if length else [],
                                       "grads": 0, "approved": True})
                 s["approved"] = True
 
