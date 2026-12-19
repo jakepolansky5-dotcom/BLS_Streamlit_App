@@ -265,7 +265,7 @@
    "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
   }
  },
- "Occupational Therapists": {
+ "Occupational Therapists (Everyday Skills)": {
   "path": "Earn a 4-year degree, then a master's degree in occupational therapy. Every state requires a license.",
   "source": {
    "url": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm#tab-4",
@@ -300,7 +300,7 @@
    "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
   }
  },
- "Occupational Therapy Assistants": {
+ "Occupational Therapy Assistants (Everyday Skills)": {
   "path": "Earn a 2-year degree from an occupational therapy assistant program, including several months of hands-on practice. Most states require a license.",
   "source": {
    "url": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm#tab-4",
@@ -349,7 +349,7 @@
    "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
   }
  },
- "Dental Hygienists": {
+ "Dental Hygienists (Teeth Cleaning)": {
   "path": "Earn a degree in dental hygiene (programs often take 3 years), then pass tests to get your license. Every state requires one.",
   "source": {
    "url": "https://www.bls.gov/ooh/healthcare/dental-hygienists.htm#tab-4",
@@ -440,21 +440,21 @@
    "label": "O*NET OnLine (U.S. Department of Labor)"
   }
  },
- "Millwrights": {
+ "Millwrights (Factory Machine Installers)": {
   "path": "Finish high school, then join a paid apprenticeship (often about 4 years) or earn a certificate or 2-year degree in industrial maintenance at a technical college.",
   "source": {
    "url": "https://www.onetonline.org/link/summary/49-9044.00",
    "label": "O*NET OnLine (U.S. Department of Labor)"
   }
  },
- "Power Substation Technicians": {
+ "Power Plant & Substation Techs": {
   "path": "Finish high school, then earn a certificate or 2-year degree in electrical or electronics technology. New techs keep learning on the job.",
   "source": {
    "url": "https://www.onetonline.org/link/summary/49-2095.00",
    "label": "O*NET OnLine (U.S. Department of Labor)"
   }
  },
- "Telecom Installers & Repairers": {
+ "Internet & Phone Line Installers": {
   "path": "Finish high school, then train on the job or earn a certificate in electronics or telecommunications. Line workers often learn through long on-the-job training or an apprenticeship.",
   "source": {
    "url": "https://www.onetonline.org/link/summary/49-2022.00",
@@ -468,7 +468,7 @@
    "label": "O*NET OnLine (U.S. Department of Labor)"
   }
  },
- "Industrial Engineering Technicians": {
+ "Industrial Engineering Techs (Factory Efficiency)": {
   "path": "Earn a 2-year degree in engineering technology or industrial technology. Some start with a certificate and work experience.",
   "source": {
    "url": "https://www.onetonline.org/link/summary/17-3026.00",
@@ -496,21 +496,21 @@
    "label": "O*NET OnLine (U.S. Department of Labor)"
   }
  },
- "Ship Engineers": {
+ "Ship Engineers (Engine Room)": {
   "path": "Get a U.S. Coast Guard mariner credential. Some go to a maritime academy; others start as deckhands or oilers and work up by gaining time on the water and passing Coast Guard exams.",
   "source": {
    "url": "https://www.onetonline.org/link/summary/53-5031.00",
    "label": "O*NET OnLine (U.S. Department of Labor)"
   }
  },
- "Avionics Technicians": {
+ "Avionics (Aircraft Electronics) Techs": {
   "path": "Complete an aviation maintenance or avionics program at a technical school (often about 2 years). Many earn FAA certification; some also need an FCC license for radio work.",
   "source": {
    "url": "https://www.onetonline.org/link/summary/49-2091.00",
    "label": "O*NET OnLine (U.S. Department of Labor)"
   }
  },
- "Cargo & Freight Agents": {
+ "Shipping & Freight Agents": {
   "path": "Finish high school, then learn on the job, usually in a few months. Classes in logistics can help you move up.",
   "source": {
    "url": "https://www.onetonline.org/link/summary/43-5011.00",

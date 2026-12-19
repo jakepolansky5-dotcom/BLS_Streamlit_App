@@ -39,6 +39,8 @@ TOPJOB_MIN_WAGE, TOPJOB_MIN_OPENINGS, REGION_MIN_SCALED = 30000, 100, 5
 REGION_TOP_N, REGION_SHARE, REGION_MIN_OPENINGS = 100, 0.9, 15
 # Regional top-jobs lists (see regional_lists): a "regional specialty" has at least this many times its fair share
 SPECIALTY_SHARE = 1.5
+# A job is never shown (or checked) in a region where it has fewer than this many openings a year
+REGION_MIN_SHOWN = 5
 # Careers kept off the headline lists (still in All careers)
 HEADLINE_EXCLUDE = {"Firefighters"}
 # No published Louisiana BLS wage and an LA Works median that looks unreliable (statewide $160K, Baton Rouge $65K):
@@ -269,8 +271,9 @@ def regional_stats(codes: list[str], reg: dict) -> dict:
         fair = statewide * share
         ratio = o / fair if fair else 0
         big = o > 0 and (rank <= REGION_TOP_N or (o >= REGION_MIN_OPENINGS and ratio >= REGION_SHARE))
+        shown = round(o) >= REGION_MIN_SHOWN
         out[rid] = {"openings": o, "growth": growth / emp if emp else 0, "share": share, "ratio": ratio,
-                    "top_job": top_job, "hot": top_job or big}
+                    "top_job": top_job and shown, "hot": shown and (top_job or big), "shown": shown}
     return out
 
 
@@ -287,7 +290,8 @@ def regional_lists(sector: dict, careers: list[dict], reg: dict, n: int) -> tupl
     ones with the most openings in the region, except that the last place goes to the region's strongest
     specialty when one isn't already listed: of the jobs that pass the scaled Top Jobs test there and have at
     least SPECIALTY_SHARE times their fair share of openings, the most concentrated one. If too few careers are in demand there, the sector's careers with the most
-    openings in the region fill the list. Returns {rid: [career, ...]} and {rid: {name: reason}}."""
+    openings in the region fill the list. A career with fewer than REGION_MIN_SHOWN openings a year in the region
+    is never listed, so a list can be shorter. Returns {rid: [career, ...]} and {rid: {name: reason}}."""
     pool = [c for c in careers if c["group"] == sector["group"] and c["name"] not in HEADLINE_EXCLUDE]
     lists, why = {}, {}
     for rid in reg:
@@ -307,7 +311,7 @@ def regional_lists(sector: dict, careers: list[dict], reg: dict, n: int) -> tupl
         for c in by_open:  # too few careers in demand here: fill with the sector's next-biggest jobs
             if len(pick) >= n:
                 break
-            if c not in pick and st[c["name"]]["openings"] >= 1:
+            if c not in pick and st[c["name"]]["shown"]:
                 pick.append(c); reason[c["name"]] = "Added so the region shows a full list"
         lists[rid], why[rid] = pick, reason
     return lists, why
@@ -333,7 +337,8 @@ def write_region_report(report: list, careers: list[dict], reg: dict, regions: l
             for rid, x in st.items():
                 inc = pick.get((c["name"], rid))
                 note = inc[1] if inc else ("Kept off headline lists" if c["name"] in HEADLINE_EXCLUDE else
-                                           "" if c["group"] in sector_of else "Not in a sector")
+                                           "Not in a sector" if c["group"] not in sector_of else
+                                           f"Fewer than {REGION_MIN_SHOWN} openings a year" if not x["shown"] else "")
                 w.writerow([c["name"], sector_of.get(c["group"], c["group"]), ", ".join(c["soc"]), names[rid],
                             round(x["openings"]), "Yes" if x["hot"] else "No",
                             "Yes" if x["top_job"] and x["ratio"] >= SPECIALTY_SHARE else "No",

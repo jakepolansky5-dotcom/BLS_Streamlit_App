@@ -101,25 +101,6 @@ window.TOP_JOBS = {
             "8"
           ],
           "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "NCCER Core",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -147,17 +128,44 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "3": [
+            "4": [
               {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "http://fletcher.edu",
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/continuing-education",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "NCCER CORE/Electrical Level I",
+                    "title": "Carpentry Basic Training",
                     "awards": [
-                      "12 weeks"
+                      "20 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Core",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Core",
+                    "awards": [
+                      "2 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -202,33 +210,6 @@ window.TOP_JOBS = {
                     "title": "NCCER Core",
                     "awards": [
                       "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/continuing-education",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Carpentry Basic Training",
-                    "awards": [
-                      "20 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "NCCER Core",
-                    "awards": [
-                      "2 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -366,6 +347,25 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://fletcher.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER CORE/Electrical Level I",
+                    "awards": [
+                      "12 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -489,34 +489,100 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 334,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 175,
                 "programs": [
                   {
                     "title": "Welding Technology/Welder",
                     "awards": [
-                      "Certificate (under 12 weeks)",
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 334
+                    "grads": 175
                   },
                   {
-                    "title": "Short-Term Welding Training",
+                    "title": "Maritime Structural Fitter",
                     "awards": [
-                      "8 weeks"
+                      "12 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
                   {
+                    "title": "Welding COMBINED",
+                    "awards": [
+                      "24 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Welding Advanced I",
+                    "awards": [
+                      "12 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Welding Advanced II",
+                    "awards": [
+                      "12 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Welding Basic Level I",
+                    "awards": [
+                      "13 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Welding-Degree program",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Welding Intermediate",
+                    "awards": [
+                      "10 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 158,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 158
+                  },
+                  {
                     "title": "Welding",
                     "awards": [
-                      "64 weeks"
+                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -741,81 +807,6 @@ window.TOP_JOBS = {
                     "title": "Welding",
                     "awards": [
                       "22 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 175,
-                "programs": [
-                  {
-                    "title": "Welding Technology/Welder",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 175
-                  },
-                  {
-                    "title": "Maritime Structural Fitter",
-                    "awards": [
-                      "12 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Welding COMBINED",
-                    "awards": [
-                      "24 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Welding Advanced I",
-                    "awards": [
-                      "12 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Welding Advanced II",
-                    "awards": [
-                      "12 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Welding Basic Level I",
-                    "awards": [
-                      "13 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Welding-Degree program",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Welding Intermediate",
-                    "awards": [
-                      "10 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -1068,25 +1059,34 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 158,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 334,
                 "programs": [
                   {
                     "title": "Welding Technology/Welder",
                     "awards": [
+                      "Certificate (under 12 weeks)",
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 158
+                    "grads": 334
+                  },
+                  {
+                    "title": "Short-Term Welding Training",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
                   },
                   {
                     "title": "Welding",
                     "awards": [
-                      "60 weeks"
+                      "64 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -1303,12 +1303,12 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 70,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 97,
                 "programs": [
                   {
                     "title": "Electrician",
@@ -1316,18 +1316,51 @@ window.TOP_JOBS = {
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 70
+                    "grads": 97
                   },
                   {
-                    "title": "Electrician Technology",
+                    "title": "Electrician Technician-Residential",
                     "awards": [
-                      "64 weeks"
+                      "10 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Electrician-Credit",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Electrician Maintenance Technician",
+                    "awards": [
+                      "15 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 45,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 45
+                  }
+                ]
               }
             ],
             "2": [
@@ -1445,49 +1478,6 @@ window.TOP_JOBS = {
                     "title": "NCCER Electrical Level 3",
                     "awards": [
                       "14 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 97,
-                "programs": [
-                  {
-                    "title": "Electrician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 97
-                  },
-                  {
-                    "title": "Electrician Technician-Residential",
-                    "awards": [
-                      "10 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Electrician-Credit",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Electrician Maintenance Technician",
-                    "awards": [
-                      "15 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -1656,21 +1646,31 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 45,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 70,
                 "programs": [
                   {
                     "title": "Electrician",
                     "awards": [
+                      "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 45
+                    "grads": 70
+                  },
+                  {
+                    "title": "Electrician Technology",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               }
             ],
             "3": [
@@ -1812,6 +1812,33 @@ window.TOP_JOBS = {
             "8"
           ],
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  },
+                  {
+                    "title": "Industrial/Agriculture Mechanics Technology",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -1931,33 +1958,6 @@ window.TOP_JOBS = {
                     "title": "NCCER Millwright Level 2",
                     "awards": [
                       "25 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 24,
-                "programs": [
-                  {
-                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 24
-                  },
-                  {
-                    "title": "Industrial/Agriculture Mechanics Technology",
-                    "awards": [
-                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -2168,62 +2168,6 @@ window.TOP_JOBS = {
             "8"
           ],
           "training": {
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/academics/index",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Plumbing Basic Training",
-                    "awards": [
-                      "16 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "5": [
-              {
-                "name": "SOWELA Technical Community College",
-                "city": "Lake Charles",
-                "url": "https://www.sowela.edu/",
-                "grads": 18,
-                "programs": [
-                  {
-                    "title": "Plumbing Technology/Plumber",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 18
-                  }
-                ]
-              }
-            ],
-            "1": [
-              {
-                "name": "Delgado Community College",
-                "city": "New Orleans",
-                "url": "http://www.dcc.edu/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Skilled Craft Training- Pipefitting",
-                    "awards": [
-                      "12 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "2": [
               {
                 "name": "Baton Rouge Community College- Mid City Campus",
@@ -2308,6 +2252,62 @@ window.TOP_JOBS = {
                     "title": "NCCER Pipefitting Level 2",
                     "awards": [
                       "14 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Plumbing Technology/Plumber",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "http://www.dcc.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Skilled Craft Training- Pipefitting",
+                    "awards": [
+                      "12 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/academics/index",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Plumbing Basic Training",
+                    "awards": [
+                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -2403,6 +2403,25 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "2": [
+              {
+                "name": "Remington College-Baton Rouge Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Construction and Building Maintenance",
+                    "awards": [
+                      "36 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "4": [
               {
                 "name": "Remington College-Lafayette Campus",
@@ -2499,25 +2518,6 @@ window.TOP_JOBS = {
                     "title": "Training For The Homeless: Maintenance Program",
                     "awards": [
                       "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "2": [
-              {
-                "name": "Remington College-Baton Rouge Campus",
-                "city": "Baton Rouge",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Construction and Building Maintenance",
-                    "awards": [
-                      "36 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -2636,25 +2636,6 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Associate of Science in Process Technology",
-                    "awards": [
-                      "104 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -2683,6 +2664,25 @@ window.TOP_JOBS = {
                     "title": "Process Technology",
                     "awards": [
                       "60 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Science in Process Technology",
+                    "awards": [
+                      "104 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -2871,6 +2871,149 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Magnetic Particle Testing Levels 1 & 2(Non-Credit)",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Liquid Penetrant Testing Levels 1 & 2(Non-Credit)",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Materials Analysis",
+                    "awards": [
+                      "6 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NDT Radiographic Testing-Bundle #3",
+                    "awards": [
+                      "5 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NDT Career Bundle #1",
+                    "awards": [
+                      "10 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Radiographic Film Interpretation(Non-Credit)",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Ultrasonic Thickness Measurement(Non-Credit)",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Visual Testing Levels 1 & 2(Non-Credit)",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Nondestructive Examination Technology-Bundle #2",
+                    "awards": [
+                      "5 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Radiographic Testing Level 1(Non-Credit)",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Profile Radiography(Non-Credit)",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Radiographic Testing Level 2(Non-Credit)",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Non Destructive Testing (Non-Credit)",
+                    "awards": [
+                      "22 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "http://sowela.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Non Destructive Testing",
+                    "awards": [
+                      "14 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "4": [
               {
                 "name": "South Louisiana Community College",
@@ -3019,25 +3162,6 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "5": [
-              {
-                "name": "SOWELA Technical Community College",
-                "city": "Lake Charles",
-                "url": "http://sowela.edu",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Non Destructive Testing",
-                    "awards": [
-                      "14 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "7": [
               {
                 "name": "Northwestern State University of LA - Natchitoches",
@@ -3049,130 +3173,6 @@ window.TOP_JOBS = {
                     "title": "Post Baccalaureate Certificate in Quality Control",
                     "awards": [
                       "48 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "2": [
-              {
-                "name": "River Parishes Community College",
-                "city": "Gonzales",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Magnetic Particle Testing Levels 1 & 2(Non-Credit)",
-                    "awards": [
-                      "3 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Liquid Penetrant Testing Levels 1 & 2(Non-Credit)",
-                    "awards": [
-                      "3 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Materials Analysis",
-                    "awards": [
-                      "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "NDT Radiographic Testing-Bundle #3",
-                    "awards": [
-                      "5 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "NDT Career Bundle #1",
-                    "awards": [
-                      "10 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Radiographic Film Interpretation(Non-Credit)",
-                    "awards": [
-                      "3 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Ultrasonic Thickness Measurement(Non-Credit)",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Visual Testing Levels 1 & 2(Non-Credit)",
-                    "awards": [
-                      "3 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Nondestructive Examination Technology-Bundle #2",
-                    "awards": [
-                      "5 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Radiographic Testing Level 1(Non-Credit)",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Profile Radiography(Non-Credit)",
-                    "awards": [
-                      "3 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Radiographic Testing Level 2(Non-Credit)",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Baton Rouge Community College- Mid City Campus",
-                "city": "Baton Rouge",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Non Destructive Testing (Non-Credit)",
-                    "awards": [
-                      "22 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -3357,6 +3357,33 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Diesel Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 41
+                  },
+                  {
+                    "title": "Diesel Powered Equipment Technology",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -3375,33 +3402,6 @@ window.TOP_JOBS = {
                     "title": "Diesel Power Equipment Technology",
                     "awards": [
                       "104 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 58,
-                "programs": [
-                  {
-                    "title": "Diesel Mechanics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 58
-                  },
-                  {
-                    "title": "Marine Diesel Engine Diploma",
-                    "awards": [
-                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -3453,33 +3453,6 @@ window.TOP_JOBS = {
                     "title": "Diesel Heavy Truck Technology",
                     "awards": [
                       "17 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 41,
-                "programs": [
-                  {
-                    "title": "Diesel Mechanics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 41
-                  },
-                  {
-                    "title": "Diesel Powered Equipment Technology",
-                    "awards": [
-                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -3584,6 +3557,33 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Diesel Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 58
+                  },
+                  {
+                    "title": "Marine Diesel Engine Diploma",
+                    "awards": [
+                      "60 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -3670,33 +3670,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 65,
-                "programs": [
-                  {
-                    "title": "Automobile/Automotive Mechanics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 65
-                  },
-                  {
-                    "title": "Automotive Technology",
-                    "awards": [
-                      "104 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -3724,26 +3697,60 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "3": [
+            "4": [
               {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 91,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 54,
                 "programs": [
                   {
                     "title": "Automobile/Automotive Mechanics Technology/Technician",
                     "awards": [
-                      "Certificate (under 12 weeks)",
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 91
+                    "grads": 54
                   },
                   {
-                    "title": "Automotive Technician Diploma",
+                    "title": "Automotive Technician Program",
                     "awards": [
-                      "60 weeks"
+                      "10 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Automotive Technology",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 65
+                  },
+                  {
+                    "title": "Automotive Technology",
+                    "awards": [
+                      "104 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -3786,41 +3793,6 @@ window.TOP_JOBS = {
                     "title": "Automotive Technician",
                     "awards": [
                       "40 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 54,
-                "programs": [
-                  {
-                    "title": "Automobile/Automotive Mechanics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 54
-                  },
-                  {
-                    "title": "Automotive Technician Program",
-                    "awards": [
-                      "10 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Automotive Technology",
-                    "awards": [
-                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -3908,6 +3880,34 @@ window.TOP_JOBS = {
                     "title": "Automotive Technology",
                     "awards": [
                       "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 91,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 91
+                  },
+                  {
+                    "title": "Automotive Technician Diploma",
+                    "awards": [
+                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -4086,7 +4086,7 @@ window.TOP_JOBS = {
         {
           "soc": "49-9044",
           "name": "Millwright",
-          "plural": "Millwrights",
+          "plural": "Millwrights (Factory Machine Installers)",
           "path_short": "Apprenticeship or technical college",
           "train_at": [
             "apprenticeship",
@@ -4164,6 +4164,33 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  },
+                  {
+                    "title": "Industrial/Agriculture Mechanics Technology",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -4315,33 +4342,6 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 24,
-                "programs": [
-                  {
-                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 24
-                  },
-                  {
-                    "title": "Industrial/Agriculture Mechanics Technology",
-                    "awards": [
-                      "16 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "1": [
               {
                 "name": "Nunez Community College",
@@ -4447,8 +4447,8 @@ window.TOP_JOBS = {
         },
         {
           "soc": "49-2095",
-          "name": "Power Substation Technician",
-          "plural": "Power Substation Technicians",
+          "name": "Power Plant & Substation Tech",
+          "plural": "Power Plant & Substation Techs",
           "path_short": "Certificate or 2-year degree",
           "train_at": [
             "college"
@@ -4524,6 +4524,50 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 95,
+                "programs": [
+                  {
+                    "title": "Industrial Electronics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 95
+                  },
+                  {
+                    "title": "Industrial Electronics Technology - TD",
+                    "awards": [
+                      "40 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Power Lineman",
+                    "awards": [
+                      "18 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Industrial Electronics Technology",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -4562,50 +4606,6 @@ window.TOP_JOBS = {
                     "title": "Automation & Electronic Systems Technology",
                     "awards": [
                       "96 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 95,
-                "programs": [
-                  {
-                    "title": "Industrial Electronics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 95
-                  },
-                  {
-                    "title": "Industrial Electronics Technology - TD",
-                    "awards": [
-                      "40 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Power Lineman",
-                    "awards": [
-                      "18 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Industrial Electronics Technology",
-                    "awards": [
-                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -5093,6 +5093,96 @@ window.TOP_JOBS = {
           },
           "region_growing_fast": [],
           "training": {
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 268,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 268
+                  },
+                  {
+                    "title": "Nursing",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 76,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 76
+                  }
+                ]
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 64,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 64
+                  },
+                  {
+                    "title": "Registered Nursing",
+                    "awards": [
+                      "80 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "LPN to RN",
+                    "awards": [
+                      "48 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/academics/health-sciences/nursing/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Science in Nursing",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -5160,56 +5250,24 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 171,
-                "programs": [
-                  {
-                    "title": "Registered Nursing/Registered Nurse",
-                    "awards": [
-                      "Associate degree (2 years)",
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 171
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 21,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 107,
                 "programs": [
                   {
                     "title": "Registered Nursing/Registered Nurse",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 21
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana College",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Bachelor of Science in Nursing",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 107
                   },
                   {
-                    "title": "Accelerated Bachelor's of Science in Nursing",
+                    "title": "Nursing",
                     "awards": [
-                      "46 weeks"
+                      "136 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -5218,40 +5276,30 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://nursing.nsula.edu/nursing-programs/",
-                "grads": 0,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 37,
                 "programs": [
                   {
-                    "title": "BSN in Nursing",
+                    "title": "Registered Nursing/Registered Nurse",
                     "awards": [
-                      "128 weeks"
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 37
+                  },
+                  {
+                    "title": "LPN to RN Bridge (Associate of Science in Nursing)",
+                    "awards": [
+                      "48 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
-                  {
-                    "title": "Nursing-ASN",
-                    "awards": [
-                      "80 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Alexandria",
-                "city": "Alexandria",
-                "url": "https://lsua.edu",
-                "grads": 0,
-                "programs": [
                   {
                     "title": "Associate of Science in Nursing",
                     "awards": [
-                      "80 weeks"
+                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -5357,96 +5405,6 @@ window.TOP_JOBS = {
                     "title": "Nursing",
                     "awards": [
                       "78 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 268,
-                "programs": [
-                  {
-                    "title": "Registered Nursing/Registered Nurse",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 268
-                  },
-                  {
-                    "title": "Nursing",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 76,
-                "programs": [
-                  {
-                    "title": "Registered Nursing/Registered Nurse",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 76
-                  }
-                ]
-              },
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 64,
-                "programs": [
-                  {
-                    "title": "Registered Nursing/Registered Nurse",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 64
-                  },
-                  {
-                    "title": "Registered Nursing",
-                    "awards": [
-                      "80 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "LPN to RN",
-                    "awards": [
-                      "48 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/academics/health-sciences/nursing/index.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Associate of Science in Nursing",
-                    "awards": [
-                      "64 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -5760,24 +5718,56 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 107,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 171,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Associate degree (2 years)",
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 171
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 21,
                 "programs": [
                   {
                     "title": "Registered Nursing/Registered Nurse",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 107
+                    "grads": 21
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana College",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Bachelor of Science in Nursing",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
                   },
                   {
-                    "title": "Nursing",
+                    "title": "Accelerated Bachelor's of Science in Nursing",
                     "awards": [
-                      "136 weeks"
+                      "46 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -5786,30 +5776,40 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 37,
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://nursing.nsula.edu/nursing-programs/",
+                "grads": 0,
                 "programs": [
                   {
-                    "title": "Registered Nursing/Registered Nurse",
+                    "title": "BSN in Nursing",
                     "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 37
-                  },
-                  {
-                    "title": "LPN to RN Bridge (Associate of Science in Nursing)",
-                    "awards": [
-                      "48 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
                   {
+                    "title": "Nursing-ASN",
+                    "awards": [
+                      "80 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "https://lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
                     "title": "Associate of Science in Nursing",
                     "awards": [
-                      "60 weeks"
+                      "80 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -5981,12 +5981,12 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 180,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 143,
                 "programs": [
                   {
                     "title": "Licensed Practical/Vocational Nurse Training",
@@ -5994,7 +5994,65 @@ window.TOP_JOBS = {
                       "Certificate (1\u20132 years)",
                       "Associate degree (2 years)"
                     ],
-                    "grads": 180
+                    "grads": 143
+                  },
+                  {
+                    "title": "License Practical Nurse",
+                    "awards": [
+                      "80 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 41
+                  }
+                ]
+              },
+              {
+                "name": "Delta College of Arts & Tech-Lafayette",
+                "city": "Lafayette",
+                "url": "https://deltacollege.com/lafayette/programs/practical-nurse-lpn/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "LICENSED PRACTICAL NURSE",
+                    "awards": [
+                      "60 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 89,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 89
                   },
                   {
                     "title": "Practical Nursing",
@@ -6131,65 +6189,6 @@ window.TOP_JOBS = {
                     "title": "Practical Nursing",
                     "awards": [
                       "54 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 143,
-                "programs": [
-                  {
-                    "title": "Licensed Practical/Vocational Nurse Training",
-                    "awards": [
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 143
-                  },
-                  {
-                    "title": "License Practical Nurse",
-                    "awards": [
-                      "80 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Delta College of Arts & Technology-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.deltacollege.com/",
-                "grads": 41,
-                "programs": [
-                  {
-                    "title": "Licensed Practical/Vocational Nurse Training",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 41
-                  }
-                ]
-              },
-              {
-                "name": "Delta College of Arts & Tech-Lafayette",
-                "city": "Lafayette",
-                "url": "https://deltacollege.com/lafayette/programs/practical-nurse-lpn/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "LICENSED PRACTICAL NURSE",
-                    "awards": [
-                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -6496,19 +6495,20 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 89,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 180,
                 "programs": [
                   {
                     "title": "Licensed Practical/Vocational Nurse Training",
                     "awards": [
-                      "Certificate (1\u20132 years)"
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
                     ],
-                    "grads": 89
+                    "grads": 180
                   },
                   {
                     "title": "Practical Nursing",
@@ -6665,6 +6665,30 @@ window.TOP_JOBS = {
                 ]
               }
             ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
             "2": [
               {
                 "name": "Southern University and A & M College",
@@ -6723,30 +6747,6 @@ window.TOP_JOBS = {
                       "Doctoral degree"
                     ],
                     "grads": 6
-                  }
-                ]
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 8,
-                "programs": [
-                  {
-                    "title": "Family Practice Nurse/Nursing",
-                    "awards": [
-                      "Graduate certificate"
-                    ],
-                    "grads": 6
-                  },
-                  {
-                    "title": "Nursing Practice",
-                    "awards": [
-                      "Doctoral degree"
-                    ],
-                    "grads": 2
                   }
                 ]
               }
@@ -6919,6 +6919,79 @@ window.TOP_JOBS = {
             "3"
           ],
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 202,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 202
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 174,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 174
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 200,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 178
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Patient Care Technician",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certified Nursing Assistant",
+                    "awards": [
+                      "6 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -6985,96 +7058,6 @@ window.TOP_JOBS = {
                     "title": "patient care technician",
                     "awards": [
                       "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "6": [
-              {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 200,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 178
-                  },
-                  {
-                    "title": "Health Aide",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 22
-                  },
-                  {
-                    "title": "Patient Care Technician",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Certified Nursing Assistant",
-                    "awards": [
-                      "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Williams Technical College",
-                "city": "Houma",
-                "url": "https://www.williamstechnicalcollege.com/",
-                "grads": 33,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 33
-                  }
-                ]
-              },
-              {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 26,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 26
-                  },
-                  {
-                    "title": "Nurse Assistant Technical Competency Area (TCA)",
-                    "awards": [
-                      "15 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Patient Care Technician Certificate",
-                    "awards": [
-                      "20 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -7256,38 +7239,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 202,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 202
-                  }
-                ]
-              },
-              {
-                "name": "Infinity College",
-                "city": "Lafayette",
-                "url": "https://www.infinitycollege.edu/",
-                "grads": 174,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 174
-                  }
-                ]
               }
             ],
             "1": [
@@ -7691,6 +7642,55 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 33
+                  }
+                ]
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Nurse Assistant Technical Competency Area (TCA)",
+                    "awards": [
+                      "15 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Patient Care Technician Certificate",
+                    "awards": [
+                      "20 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -7787,6 +7787,193 @@ window.TOP_JOBS = {
             "8"
           ],
           "training": {
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 64,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 64
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "36 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 63,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 63
+                  }
+                ]
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 47,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 47
+                  },
+                  {
+                    "title": "Medical Assistant Certificate of Technical Studies (1 year)",
+                    "awards": [
+                      "40 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Medical Assistant Workforce Short-term (12 month program)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              },
+              {
+                "name": "Blue Cliff College-Lafayette",
+                "city": "Lafayette",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified_clinical_medical_assistant/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Clinical Medical Assistant (CCMA) (Voucher Included)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certified Clinical Medical Assistant for the Experienced CMAA (Voucher Included)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certified Clinical Medical Assistant (CCMA) + Certified Electronic Health Records Specialist (CEHRS) (Vouchers Included)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
+                "city": "New Iberia",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "22 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Tech-Lafayette",
+                "city": "Lafayette",
+                "url": "https://deltacollege.com/lafayette/programs/medical-assistant/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "30 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "Medical Education LLC",
@@ -7823,34 +8010,19 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Blue Cliff College-Alexandria",
-                "city": "Alexandria",
-                "url": "https://bluecliffcollege.edu/",
-                "grads": 46,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 46
-                  }
-                ]
-              },
-              {
-                "name": "Unitech Training Academy-Alexandria",
-                "city": "Alexandria",
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
                 "url": "https://www.unitechta.edu/",
-                "grads": 34,
+                "grads": 53,
                 "programs": [
                   {
                     "title": "Medical/Clinical Assistant",
                     "awards": [
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 34
+                    "grads": 53
                   },
                   {
                     "title": "Medical Assistant",
@@ -7864,15 +8036,96 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/workforce-development/workforce-healthcare",
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Clinical Medical Assistant Workforce Short-term (6 month accelerated program)",
+                    "awards": [
+                      "24 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "50 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Carter's Career Center LLC",
+                "city": "Monroe",
+                "url": "http://www.carterscareercenter.com",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Certified Clinical Medical Assistant",
+                    "title": "Medical Assistant",
                     "awards": [
                       "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Global Lab Training Center c/o Annette Jones",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "6 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Clinical Assistant",
+                    "awards": [
+                      "50 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -8196,193 +8449,6 @@ window.TOP_JOBS = {
                 "programs": [
                   {
                     "title": "Advanced Medical Assistant",
-                    "awards": [
-                      "30 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 64,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 64
-                  },
-                  {
-                    "title": "Medical Assistant",
-                    "awards": [
-                      "36 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Remington College-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
-                "grads": 63,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 63
-                  }
-                ]
-              },
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 47,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 47
-                  },
-                  {
-                    "title": "Medical Assistant Certificate of Technical Studies (1 year)",
-                    "awards": [
-                      "40 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Medical Assistant Workforce Short-term (12 month program)",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Delta College of Arts & Technology-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.deltacollege.com/",
-                "grads": 28,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 28
-                  }
-                ]
-              },
-              {
-                "name": "Blue Cliff College-Lafayette",
-                "city": "Lafayette",
-                "url": "https://bluecliffcollege.edu/",
-                "grads": 16,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 16
-                  }
-                ]
-              },
-              {
-                "name": "Infinity College",
-                "city": "Lafayette",
-                "url": "https://www.infinitycollege.edu/",
-                "grads": 4,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 4
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified_clinical_medical_assistant/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Certified Clinical Medical Assistant (CCMA) (Voucher Included)",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Certified Clinical Medical Assistant for the Experienced CMAA (Voucher Included)",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Certified Clinical Medical Assistant (CCMA) + Certified Electronic Health Records Specialist (CEHRS) (Vouchers Included)",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
-                "city": "New Iberia",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Medical Assistant",
-                    "awards": [
-                      "22 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Delta College of Arts & Tech-Lafayette",
-                "city": "Lafayette",
-                "url": "https://deltacollege.com/lafayette/programs/medical-assistant/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Medical Assistant",
                     "awards": [
                       "30 weeks"
                     ],
@@ -8856,19 +8922,34 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Unitech Training Academy-West Monroe",
-                "city": "West Monroe",
-                "url": "https://www.unitechta.edu/",
-                "grads": 53,
+                "name": "Blue Cliff College-Alexandria",
+                "city": "Alexandria",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 46,
                 "programs": [
                   {
                     "title": "Medical/Clinical Assistant",
                     "awards": [
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 53
+                    "grads": 46
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 34
                   },
                   {
                     "title": "Medical Assistant",
@@ -8882,96 +8963,15 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Miller-Motte College-McCann-Monroe",
-                "city": "Monroe",
-                "url": "https://www.mccann.edu/",
-                "grads": 27,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 27
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 10,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 10
-                  },
-                  {
-                    "title": "Clinical Medical Assistant Workforce Short-term (6 month accelerated program)",
-                    "awards": [
-                      "24 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Medical Assistant",
-                    "awards": [
-                      "50 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Carter's Career Center LLC",
-                "city": "Monroe",
-                "url": "http://www.carterscareercenter.com",
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/workforce-development/workforce-healthcare",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Medical Assistant",
+                    "title": "Certified Clinical Medical Assistant",
                     "awards": [
                       "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Global Lab Training Center c/o Annette Jones",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Medical Assistant",
-                    "awards": [
-                      "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Medical Clinical Assistant",
-                    "awards": [
-                      "50 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -9170,32 +9170,6 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "3": [
-              {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 16,
-                "programs": [
-                  {
-                    "title": "Counseling Psychology",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 16
-                  },
-                  {
-                    "title": "Psychological Counseling",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "4": [
               {
                 "name": "University of Louisiana at Lafayette",
@@ -9338,6 +9312,32 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Counseling Psychology",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 16
+                  },
+                  {
+                    "title": "Psychological Counseling",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -9428,6 +9428,23 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "2": [
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Physician Assistant",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 29
+                  }
+                ]
+              }
+            ],
             "1": [
               {
                 "name": "Xavier University of Louisiana",
@@ -9476,30 +9493,13 @@ window.TOP_JOBS = {
                   }
                 ]
               }
-            ],
-            "2": [
-              {
-                "name": "Franciscan Missionaries of Our Lady University",
-                "city": "Baton Rouge",
-                "url": "https://www.franu.edu/",
-                "grads": 29,
-                "programs": [
-                  {
-                    "title": "Physician Assistant",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 29
-                  }
-                ]
-              }
             ]
           }
         },
         {
           "soc": "31-2011",
           "name": "Occupational Therapy Assistant",
-          "plural": "Occupational Therapy Assistants",
+          "plural": "Occupational Therapy Assistants (Everyday Skills)",
           "path_short": "2-year degree + license",
           "train_at": [
             "college"
@@ -9585,23 +9585,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 30,
-                "programs": [
-                  {
-                    "title": "Occupational Therapist Assistant",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 30
-                  }
-                ]
-              }
-            ],
             "1": [
               {
                 "name": "Delgado Community College",
@@ -9643,6 +9626,23 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Occupational Therapist Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 30
+                  }
+                ]
               }
             ]
           }
@@ -9729,6 +9729,142 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
+                "city": "New Iberia",
+                "url": "http://www.academyofacadiana.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Charity Institute of Careers, LLC",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician-Hybrid",
+                    "awards": [
+                      "20 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified-phlebotomy-technician-voucher-lab-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Phlebotomy Technician (Voucher + Lab Included)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Phlebotomy Career Training Academy LLC",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College - Lafayette",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Certification Prep",
+                    "awards": [
+                      "6 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/admissions/index",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician Program",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Unitech Training Academy - Lafayette",
+                "city": "Lafayette",
+                "url": "https://unitechtrainingacademy.com/ekg-phlebotomy-technician/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "EKG/Phlebotomy Technician",
+                    "awards": [
+                      "36 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "Medical Education LLC",
@@ -9748,22 +9884,22 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 32,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 47,
                 "programs": [
                   {
                     "title": "Phlebotomy Technician/Phlebotomist",
                     "awards": [
-                      "Certificate (under 12 weeks)"
+                      "Certificate (under 1 year)"
                     ],
-                    "grads": 32
+                    "grads": 47
                   },
                   {
-                    "title": "Phlebotomy Technician",
+                    "title": "Phlebotomy Technician Workforce",
                     "awards": [
                       "6 weeks"
                     ],
@@ -9774,15 +9910,15 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.nsula.edu/ece/continuing-education/",
+                "name": "Global Lab Training Center c/o Annette Jones",
+                "city": "Monroe",
+                "url": "",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Phlebotomy Technician",
+                    "title": "Certified Phlebotomy Technician",
                     "awards": [
-                      "7 weeks"
+                      "6 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -9791,8 +9927,8 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Unitech Training Academy - Alexandria",
-                "city": "Alexandria",
+                "name": "Unitech Training Academy - West Monroe",
+                "city": "West Monroe",
                 "url": "https://unitechta.edu/ekg-phlebotomy-tech/",
                 "grads": 0,
                 "programs": [
@@ -9800,6 +9936,23 @@ window.TOP_JOBS = {
                     "title": "EKG/Phlebotomy Technician",
                     "awards": [
                       "36 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/43",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician Certification",
+                    "awards": [
+                      "8 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -9970,142 +10123,6 @@ window.TOP_JOBS = {
                     "title": "Phlebotomy Technician",
                     "awards": [
                       "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Infinity College",
-                "city": "Lafayette",
-                "url": "https://www.infinitycollege.edu/",
-                "grads": 12,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician/Phlebotomist",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 12
-                  }
-                ]
-              },
-              {
-                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
-                "city": "New Iberia",
-                "url": "http://www.academyofacadiana.com",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician",
-                    "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Charity Institute of Careers, LLC",
-                "city": "Lafayette",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician-Hybrid",
-                    "awards": [
-                      "20 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified-phlebotomy-technician-voucher-lab-included/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Certified Phlebotomy Technician (Voucher + Lab Included)",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Phlebotomy Career Training Academy LLC",
-                "city": "Lafayette",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician",
-                    "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Remington College - Lafayette",
-                "city": "Lafayette",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Certification Prep",
-                    "awards": [
-                      "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/admissions/index",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician Program",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Unitech Training Academy - Lafayette",
-                "city": "Lafayette",
-                "url": "https://unitechtrainingacademy.com/ekg-phlebotomy-technician/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "EKG/Phlebotomy Technician",
-                    "awards": [
-                      "36 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -10626,22 +10643,22 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 47,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 32,
                 "programs": [
                   {
                     "title": "Phlebotomy Technician/Phlebotomist",
                     "awards": [
-                      "Certificate (under 1 year)"
+                      "Certificate (under 12 weeks)"
                     ],
-                    "grads": 47
+                    "grads": 32
                   },
                   {
-                    "title": "Phlebotomy Technician Workforce",
+                    "title": "Phlebotomy Technician",
                     "awards": [
                       "6 weeks"
                     ],
@@ -10652,15 +10669,15 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Global Lab Training Center c/o Annette Jones",
-                "city": "Monroe",
-                "url": "",
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.nsula.edu/ece/continuing-education/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Certified Phlebotomy Technician",
+                    "title": "Phlebotomy Technician",
                     "awards": [
-                      "6 weeks"
+                      "7 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -10669,8 +10686,8 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Unitech Training Academy - West Monroe",
-                "city": "West Monroe",
+                "name": "Unitech Training Academy - Alexandria",
+                "city": "Alexandria",
                 "url": "https://unitechta.edu/ekg-phlebotomy-tech/",
                 "grads": 0,
                 "programs": [
@@ -10678,23 +10695,6 @@ window.TOP_JOBS = {
                     "title": "EKG/Phlebotomy Technician",
                     "awards": [
                       "36 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "University of Louisiana at Monroe - Cont Ed",
-                "city": "Monroe",
-                "url": "https://webapps.ulm.edu/ce/product/43",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician Certification",
-                    "awards": [
-                      "8 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -10858,23 +10858,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 15,
-                "programs": [
-                  {
-                    "title": "Social Work",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 15
-                  }
-                ]
-              }
-            ],
             "6": [
               {
                 "name": "Louisiana Christian University",
@@ -10908,6 +10891,23 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
               }
             ],
             "2": [
@@ -11149,19 +11149,19 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
+            "4": [
               {
-                "name": "Unitech Training Academy-West Monroe",
-                "city": "West Monroe",
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
                 "url": "https://www.unitechta.edu/",
-                "grads": 16,
+                "grads": 33,
                 "programs": [
                   {
                     "title": "Massage Therapy/Therapeutic Massage",
                     "awards": [
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 16
+                    "grads": 33
                   },
                   {
                     "title": "Massage Therapy",
@@ -11173,6 +11173,21 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              },
+              {
+                "name": "Blue Cliff College-Lafayette",
+                "city": "Lafayette",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 19
+                  }
+                ]
               }
             ],
             "6": [
@@ -11214,6 +11229,32 @@ window.TOP_JOBS = {
                     "grads": 8
                   }
                 ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
+                "url": "https://www.unitechta.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 16
+                  },
+                  {
+                    "title": "Massage Therapy",
+                    "awards": [
+                      "25 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -11264,47 +11305,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 33,
-                "programs": [
-                  {
-                    "title": "Massage Therapy/Therapeutic Massage",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 33
-                  },
-                  {
-                    "title": "Massage Therapy",
-                    "awards": [
-                      "25 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Blue Cliff College-Lafayette",
-                "city": "Lafayette",
-                "url": "https://bluecliffcollege.edu/",
-                "grads": 19,
-                "programs": [
-                  {
-                    "title": "Massage Therapy/Therapeutic Massage",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 19
-                  }
-                ]
               }
             ],
             "1": [
@@ -11506,6 +11506,89 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Dental Assisting",
+                    "awards": [
+                      "24 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              },
+              {
+                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
+                "city": "New Iberia",
+                "url": "http://www.aoaadmissions.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Dental Orthodontic Assistant",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Tech-Lafayette",
+                "city": "Lafayette",
+                "url": "https://deltacollege.com/lafayette/programs/dental-assistant/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "30 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "Medical Education LLC",
@@ -11525,24 +11608,34 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Unitech Training Academy-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.unitechta.edu/",
-                "grads": 22,
+                "name": "Unitech Training Academy - West Monroe",
+                "city": "West Monroe",
+                "url": "https://unitechta.edu/dental-assistant/",
+                "grads": 0,
                 "programs": [
                   {
-                    "title": "Dental Assisting/Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 22
-                  },
-                  {
-                    "title": "Dental Assisting",
+                    "title": "Dental Assistant",
                     "awards": [
                       "24 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/12",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Expanded Duty Dental Assistant Course/EDDA",
+                    "awards": [
+                      "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -11659,89 +11752,6 @@ window.TOP_JOBS = {
                     "title": "Dental Assisting",
                     "awards": [
                       "12 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 22,
-                "programs": [
-                  {
-                    "title": "Dental Assisting/Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 22
-                  },
-                  {
-                    "title": "Dental Assisting",
-                    "awards": [
-                      "24 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Delta College of Arts & Technology-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.deltacollege.com/",
-                "grads": 19,
-                "programs": [
-                  {
-                    "title": "Dental Assisting/Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 19
-                  }
-                ]
-              },
-              {
-                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
-                "city": "New Iberia",
-                "url": "http://www.aoaadmissions.com",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Dental Assistant",
-                    "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Dental Orthodontic Assistant",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Delta College of Arts & Tech-Lafayette",
-                "city": "Lafayette",
-                "url": "https://deltacollege.com/lafayette/programs/dental-assistant/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Dental Assistant",
-                    "awards": [
-                      "30 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -11925,34 +11935,24 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Unitech Training Academy - West Monroe",
-                "city": "West Monroe",
-                "url": "https://unitechta.edu/dental-assistant/",
-                "grads": 0,
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 22,
                 "programs": [
                   {
-                    "title": "Dental Assistant",
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Dental Assisting",
                     "awards": [
                       "24 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "University of Louisiana at Monroe - Cont Ed",
-                "city": "Monroe",
-                "url": "https://webapps.ulm.edu/ce/product/12",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Expanded Duty Dental Assistant Course/EDDA",
-                    "awards": [
-                      "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -12134,7 +12134,6 @@ window.TOP_JOBS = {
             "1",
             "2",
             "4",
-            "6",
             "7",
             "8"
           ],
@@ -12176,21 +12175,79 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 15,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 86,
                 "programs": [
                   {
                     "title": "Computer Science",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 15
+                    "grads": 50
+                  },
+                  {
+                    "title": "Informatics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 36
                   }
                 ]
+              },
+              {
+                "name": "Unitech Training Academy - Lafayette",
+                "city": "Lafayette",
+                "url": "https://unitechta.edu/coding-and-scripting/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Coding and Scripting",
+                    "awards": [
+                      "35 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "http://catalog.ladelta.edu/preview_program.php?catoid=18&poid=743&returnto=1404",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Science, Computer Science",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -12281,47 +12338,6 @@ window.TOP_JOBS = {
                     "title": "Computer Science Associate of Science",
                     "awards": [
                       "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 86,
-                "programs": [
-                  {
-                    "title": "Computer Science",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 50
-                  },
-                  {
-                    "title": "Informatics",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 36
-                  }
-                ]
-              },
-              {
-                "name": "Unitech Training Academy - Lafayette",
-                "city": "Lafayette",
-                "url": "https://unitechta.edu/coding-and-scripting/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Coding and Scripting",
-                    "awards": [
-                      "35 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -12475,38 +12491,21 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 19,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 15,
                 "programs": [
                   {
                     "title": "Computer Science",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 19
+                    "grads": 15
                   }
                 ]
-              },
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "http://catalog.ladelta.edu/preview_program.php?catoid=18&poid=743&returnto=1404",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Associate of Science, Computer Science",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "3": [
@@ -12616,6 +12615,123 @@ window.TOP_JOBS = {
             "5"
           ],
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 205,
+                "programs": [
+                  {
+                    "title": "Computer Systems Networking and Telecommunications",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 205
+                  },
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Computer Support Specialist",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "IT Support Specialist",
+                    "awards": [
+                      "6 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Computer Networking",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/comptia-certification-training-itf-a-plus-vouchers-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CompTIA Certification Training: ITF+ and A+ (Vouchers Included)",
+                    "awards": [
+                      "38 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CompTIA Certification Training: ITF+, A+, Network+, Security+ (Vouchers Included)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CompTIA Certification Training: A+, Network+, Security+ (Vouchers Included)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CompTIA Certification Training: Network+, Security+ (Vouchers Included)",
+                    "awards": [
+                      "38 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CompTIA A+ Certification Training (Vouchers Included)",
+                    "awards": [
+                      "26 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CompTIA A+ with ITIL 4 Foundation (Vouchers Included)",
+                    "awards": [
+                      "38 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -12783,123 +12899,6 @@ window.TOP_JOBS = {
                     "title": "Computer Technician A+",
                     "awards": [
                       "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 205,
-                "programs": [
-                  {
-                    "title": "Computer Systems Networking and Telecommunications",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 205
-                  },
-                  {
-                    "title": "Information Technology",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 1,
-                "programs": [
-                  {
-                    "title": "Computer Support Specialist",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 1
-                  },
-                  {
-                    "title": "IT Support Specialist",
-                    "awards": [
-                      "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Computer Networking",
-                    "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/comptia-certification-training-itf-a-plus-vouchers-included/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "CompTIA Certification Training: ITF+ and A+ (Vouchers Included)",
-                    "awards": [
-                      "38 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "CompTIA Certification Training: ITF+, A+, Network+, Security+ (Vouchers Included)",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "CompTIA Certification Training: A+, Network+, Security+ (Vouchers Included)",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "CompTIA Certification Training: Network+, Security+ (Vouchers Included)",
-                    "awards": [
-                      "38 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "CompTIA A+ Certification Training (Vouchers Included)",
-                    "awards": [
-                      "26 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "CompTIA A+ with ITIL 4 Foundation (Vouchers Included)",
-                    "awards": [
-                      "38 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -13361,75 +13360,6 @@ window.TOP_JOBS = {
             "8"
           ],
           "training": {
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 38,
-                "programs": [
-                  {
-                    "title": "Civil Engineering, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 38
-                  },
-                  {
-                    "title": "Civil Engineering",
-                    "awards": [
-                      "15 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "1": [
-              {
-                "name": "University of New Orleans",
-                "city": "New Orleans",
-                "url": "https://new.uno.edu/",
-                "grads": 21,
-                "programs": [
-                  {
-                    "title": "Civil Engineering, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 21
-                  }
-                ]
-              }
-            ],
-            "7": [
-              {
-                "name": "Louisiana Tech University",
-                "city": "Ruston",
-                "url": "https://www.latech.edu/",
-                "grads": 26,
-                "programs": [
-                  {
-                    "title": "Civil Engineering, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 26
-                  },
-                  {
-                    "title": "Civil Engineering",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "2": [
               {
                 "name": "Louisiana State University and Agricultural & Mechanical College",
@@ -13488,6 +13418,75 @@ window.TOP_JOBS = {
                     "title": "Civil Engineering",
                     "awards": [
                       "128 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Civil Engineering",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 38
+                  },
+                  {
+                    "title": "Civil Engineering",
+                    "awards": [
+                      "15 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -13568,7 +13567,6 @@ window.TOP_JOBS = {
             "1",
             "2",
             "4",
-            "6",
             "7"
           ],
           "region_demand": {
@@ -13589,23 +13587,6 @@ window.TOP_JOBS = {
             "8"
           ],
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Information Science/Studies",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 7
-                  }
-                ]
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -13623,6 +13604,42 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=476&returnto=740",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Computer Information Technology",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
               }
             ],
             "2": [
@@ -13651,25 +13668,6 @@ window.TOP_JOBS = {
                     "title": "Information Technology",
                     "awards": [
                       "96 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=476&returnto=740",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Computer Information Technology",
-                    "awards": [
-                      "64 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -13943,23 +13941,6 @@ window.TOP_JOBS = {
             "6"
           ],
           "training": {
-            "7": [
-              {
-                "name": "Louisiana Tech University",
-                "city": "Ruston",
-                "url": "https://www.latech.edu/",
-                "grads": 15,
-                "programs": [
-                  {
-                    "title": "Industrial Engineering",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 15
-                  }
-                ]
-              }
-            ],
             "2": [
               {
                 "name": "Louisiana State University and Agricultural & Mechanical College",
@@ -13992,6 +13973,23 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Industrial Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
               }
             ]
           }
@@ -14103,43 +14101,82 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 58,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 115,
                 "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 90
+                  },
                   {
                     "title": "Mathematics, General",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
                     ],
-                    "grads": 43
+                    "grads": 25
                   },
+                  {
+                    "title": "Mathematics",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 23,
+                "programs": [
                   {
                     "title": "Computer Science",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 15
+                    "grads": 19
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
                   }
                 ]
               },
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 1,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "http://catalog.ladelta.edu/preview_program.php?catoid=18&poid=743&returnto=1404",
+                "grads": 0,
                 "programs": [
                   {
-                    "title": "Computational and Applied Mathematics",
+                    "title": "Associate of Science, Computer Science",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "64 weeks"
                     ],
-                    "grads": 1
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -14250,43 +14287,6 @@ window.TOP_JOBS = {
                     "title": "Computer Science Associate of Science",
                     "awards": [
                       "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 115,
-                "programs": [
-                  {
-                    "title": "Computer Science",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree",
-                      "Doctoral degree"
-                    ],
-                    "grads": 90
-                  },
-                  {
-                    "title": "Mathematics, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree",
-                      "Doctoral degree"
-                    ],
-                    "grads": 25
-                  },
-                  {
-                    "title": "Mathematics",
-                    "awards": [
-                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -14567,45 +14567,43 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 23,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 58,
                 "programs": [
-                  {
-                    "title": "Computer Science",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 19
-                  },
                   {
                     "title": "Mathematics, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 4
+                    "grads": 43
+                  },
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
                   }
                 ]
               },
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "http://catalog.ladelta.edu/preview_program.php?catoid=18&poid=743&returnto=1404",
-                "grads": 0,
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 1,
                 "programs": [
                   {
-                    "title": "Associate of Science, Computer Science",
+                    "title": "Computational and Applied Mathematics",
                     "awards": [
-                      "64 weeks"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 1
                   }
-                ],
-                "approved": true
+                ]
               }
             ],
             "3": [
@@ -14737,6 +14735,23 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 70,
+                "programs": [
+                  {
+                    "title": "Mechanical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 70
+                  }
+                ]
+              }
+            ],
             "2": [
               {
                 "name": "Louisiana State University and Agricultural & Mechanical College",
@@ -14784,23 +14799,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 70,
-                "programs": [
-                  {
-                    "title": "Mechanical Engineering",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 70
-                  }
-                ]
               }
             ],
             "1": [
@@ -15082,24 +15080,54 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 5,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 67,
                 "programs": [
                   {
                     "title": "Drafting and Design Technology/Technician, General",
                     "awards": [
-                      "Certificate (1\u20132 years)"
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
                     ],
-                    "grads": 5
+                    "grads": 67
+                  },
+                  {
+                    "title": "Drafting/Design Technology",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 21
                   },
                   {
                     "title": "Drafting and Design Technology",
                     "awards": [
-                      "60 weeks"
+                      "104 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -15169,34 +15197,6 @@ window.TOP_JOBS = {
                     "title": "Drafting & Design Technician",
                     "awards": [
                       "40 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 67,
-                "programs": [
-                  {
-                    "title": "Drafting and Design Technology/Technician, General",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 67
-                  },
-                  {
-                    "title": "Drafting/Design Technology",
-                    "awards": [
-                      "32 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -15297,26 +15297,24 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 21,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 5,
                 "programs": [
                   {
                     "title": "Drafting and Design Technology/Technician, General",
                     "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
+                      "Certificate (1\u20132 years)"
                     ],
-                    "grads": 21
+                    "grads": 5
                   },
                   {
                     "title": "Drafting and Design Technology",
                     "awards": [
-                      "104 weeks"
+                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -15413,8 +15411,7 @@ window.TOP_JOBS = {
           },
           "hot_regions": [
             "1",
-            "2",
-            "6"
+            "2"
           ],
           "region_demand": {
             "1": "In demand",
@@ -15435,21 +15432,41 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "4": [
+            "2": [
               {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 13,
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 42,
                 "programs": [
                   {
                     "title": "Environmental Science",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
                     ],
-                    "grads": 13
+                    "grads": 42
                   }
                 ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/cce/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Environmental Management Systems (BS)",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "1": [
@@ -15516,49 +15533,29 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "2": [
+            "4": [
               {
-                "name": "Louisiana State University and Agricultural & Mechanical College",
-                "city": "Baton Rouge",
-                "url": "https://www.lsu.edu/",
-                "grads": 42,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 13,
                 "programs": [
                   {
                     "title": "Environmental Science",
                     "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree",
-                      "Graduate certificate",
-                      "Doctoral degree"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 42
+                    "grads": 13
                   }
                 ]
-              },
-              {
-                "name": "Louisiana State University at Baton Rouge",
-                "city": "Baton Rouge",
-                "url": "https://www.lsu.edu/cce/index.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Environmental Management Systems (BS)",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ]
           }
         },
         {
           "soc": "17-3026",
-          "name": "Industrial Engineering Technician",
-          "plural": "Industrial Engineering Technicians",
+          "name": "Industrial Engineering Tech",
+          "plural": "Industrial Engineering Techs (Factory Efficiency)",
           "path_short": "2-year degree",
           "train_at": [
             "college"
@@ -15635,49 +15632,6 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 4,
-                "programs": [
-                  {
-                    "title": "Industrial Production Technologies/Technicians, Other",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 4
-                  },
-                  {
-                    "title": "NCCER Core",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "CMG Certified Manufacturing Generalist",
-                    "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Associate of Science in Process Technology",
-                    "awards": [
-                      "104 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -15725,6 +15679,75 @@ window.TOP_JOBS = {
                     "title": "Industrial Manufacturing Technology",
                     "awards": [
                       "48 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Industrial Technology/Technician",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Industrial Technology",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Industrial Production Technologies/Technicians, Other",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "NCCER Core",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CMG Certified Manufacturing Generalist",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Associate of Science in Process Technology",
+                    "awards": [
+                      "104 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -15840,32 +15863,6 @@ window.TOP_JOBS = {
                     "grads": 4
                   }
                 ]
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 11,
-                "programs": [
-                  {
-                    "title": "Industrial Technology/Technician",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 11
-                  },
-                  {
-                    "title": "Industrial Technology",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "1": [
@@ -16168,11 +16165,44 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "Chemistry, Other",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 3
+                  },
+                  {
+                    "title": "Chemistry",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
                 "grads": 3,
                 "programs": [
                   {
@@ -16226,39 +16256,6 @@ window.TOP_JOBS = {
                 "programs": [
                   {
                     "title": "Chemistry (BS)",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 18,
-                "programs": [
-                  {
-                    "title": "Chemistry, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 15
-                  },
-                  {
-                    "title": "Chemistry, Other",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 3
-                  },
-                  {
-                    "title": "Chemistry",
                     "awards": [
                       "120 weeks"
                     ],
@@ -16430,11 +16427,11 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
                 "grads": 3,
                 "programs": [
                   {
@@ -16559,6 +16556,23 @@ window.TOP_JOBS = {
                 ]
               }
             ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 48,
+                "programs": [
+                  {
+                    "title": "Chemical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 48
+                  }
+                ]
+              }
+            ],
             "2": [
               {
                 "name": "Louisiana State University and Agricultural & Mechanical College",
@@ -16591,23 +16605,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 48,
-                "programs": [
-                  {
-                    "title": "Chemical Engineering",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 48
-                  }
-                ]
               }
             ],
             "1": [
@@ -16732,6 +16729,25 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
+            "2": [
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://lsu.edu/ga/programs/giscertificate.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Geographic Information Science (GC)",
+                    "awards": [
+                      "30 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "4": [
               {
                 "name": "South Louisiana Community College",
@@ -16791,25 +16807,6 @@ window.TOP_JOBS = {
                   }
                 ]
               }
-            ],
-            "2": [
-              {
-                "name": "Louisiana State University at Baton Rouge",
-                "city": "Baton Rouge",
-                "url": "https://lsu.edu/ga/programs/giscertificate.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Geographic Information Science (GC)",
-                    "awards": [
-                      "30 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
             ]
           }
         }
@@ -16859,10 +16856,7 @@ window.TOP_JOBS = {
         ],
         "6": [
           "job-17-2051",
-          "job-15-1232",
-          "job-15-1211",
-          "job-15-1252",
-          "job-19-2041"
+          "job-15-1232"
         ],
         "7": [
           "job-15-1232",
@@ -17000,53 +16994,55 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 86,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 40,
                 "programs": [
                   {
                     "title": "Accounting",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 86
+                    "grads": 40
                   }
                 ]
               },
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 2,
-                "programs": [
-                  {
-                    "title": "Accounting",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 2
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Alexandria",
-                "city": "Alexandria",
-                "url": "http://lsua.edu",
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/bookkeeping-certification/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Bachelor's of Science Degree in Accounting",
+                    "title": "Certified Bookkeeper",
                     "awards": [
-                      "128 weeks"
+                      "26 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
               }
             ],
             "2": [
@@ -17094,40 +17090,6 @@ window.TOP_JOBS = {
                     "grads": 18
                   }
                 ]
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 40,
-                "programs": [
-                  {
-                    "title": "Accounting",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 40
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/bookkeeping-certification/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Certified Bookkeeper",
-                    "awards": [
-                      "26 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "1": [
@@ -17350,21 +17312,53 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 13,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 86,
                 "programs": [
                   {
                     "title": "Accounting",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 13
+                    "grads": 86
                   }
                 ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "http://lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Bachelor's of Science Degree in Accounting",
+                    "awards": [
+                      "128 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "3": [
@@ -17487,6 +17481,49 @@ window.TOP_JOBS = {
             "5"
           ],
           "training": {
+            "4": [
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/human-resources-professional-payroll-practice-management/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Human Resources Professional with Payroll Practice and Management",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Human Resources Professional",
+                    "awards": [
+                      "38 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Senior Professional in Human Resources with Payroll Practice and Management",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Senior Professional In Human Resources",
+                    "awards": [
+                      "26 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -17506,47 +17543,17 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 74,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 74
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 8,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 8
-                  }
-                ]
-              },
-              {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "BS in Business Administration",
+                    "title": "Human Resources",
                     "awards": [
-                      "128 weeks"
+                      "12 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -17598,49 +17605,6 @@ window.TOP_JOBS = {
                     "title": "Leadership & Human Resource Development (BS)",
                     "awards": [
                       "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/human-resources-professional-payroll-practice-management/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Human Resources Professional with Payroll Practice and Management",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Human Resources Professional",
-                    "awards": [
-                      "38 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Senior Professional in Human Resources with Payroll Practice and Management",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Senior Professional In Human Resources",
-                    "awards": [
-                      "26 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -17745,17 +17709,47 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "",
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Human Resources",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "12 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -17930,34 +17924,82 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 15,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 101,
                 "programs": [
                   {
-                    "title": "Speech Communication and Rhetoric",
+                    "title": "Marketing/Marketing Management, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 15
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 3,
-                "programs": [
+                    "grads": 52
+                  },
                   {
                     "title": "Public Relations, Advertising, and Applied Communication",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 3
+                    "grads": 29
+                  },
+                  {
+                    "title": "Mass Communication/Media Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 20
+                  },
+                  {
+                    "title": "Mass Communications",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Marketing",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Strategic Communication",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 31,
+                "programs": [
+                  {
+                    "title": "Communication, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
                   }
                 ]
               }
@@ -18079,62 +18121,6 @@ window.TOP_JOBS = {
                     "title": "Business Communication Certificate Program",
                     "awards": [
                       "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 101,
-                "programs": [
-                  {
-                    "title": "Marketing/Marketing Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 52
-                  },
-                  {
-                    "title": "Public Relations, Advertising, and Applied Communication",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 29
-                  },
-                  {
-                    "title": "Mass Communication/Media Studies",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 20
-                  },
-                  {
-                    "title": "Mass Communications",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Marketing",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Strategic Communication",
-                    "awards": [
-                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -18351,26 +18337,34 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 31,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 15,
                 "programs": [
                   {
-                    "title": "Communication, General",
+                    "title": "Speech Communication and Rhetoric",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 21
-                  },
+                    "grads": 15
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 3,
+                "programs": [
                   {
-                    "title": "Marketing/Marketing Management, General",
+                    "title": "Public Relations, Advertising, and Applied Communication",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 10
+                    "grads": 3
                   }
                 ]
               }
@@ -18505,6 +18499,25 @@ window.TOP_JOBS = {
             "8"
           ],
           "training": {
+            "4": [
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/project-manager-capm-pmp-prep/?Category=business",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "The Complete Project Manager: CAPM and PMP Prep",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -18556,54 +18569,58 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 74,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 58,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 74
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 10,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 8
+                    "grads": 58
                   },
                   {
-                    "title": "Business/Commerce, General",
+                    "title": "Business Administration",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "136 weeks"
                     ],
-                    "grads": 2
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/academics/school-of-business-technology/business-technology/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "BS in Business Administration",
+                    "title": "Associate of Applied Science in Business & Technology",
                     "awards": [
-                      "128 weeks"
+                      "72 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "70 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -18655,25 +18672,6 @@ window.TOP_JOBS = {
                     "title": "The Complete Project Manager with CAPM and PMP Prep",
                     "awards": [
                       "26 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/project-manager-capm-pmp-prep/?Category=business",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "The Complete Project Manager: CAPM and PMP Prep",
-                    "awards": [
-                      "52 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -18792,58 +18790,54 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 58,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 58
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
                   },
                   {
-                    "title": "Business Administration",
+                    "title": "Business/Commerce, General",
                     "awards": [
-                      "136 weeks"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 2
                   }
-                ],
-                "approved": true
+                ]
               },
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/academics/school-of-business-technology/business-technology/",
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Associate of Applied Science in Business & Technology",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "72 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "70 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -18995,6 +18989,32 @@ window.TOP_JOBS = {
             "8"
           ],
           "training": {
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Economics",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -19046,21 +19066,64 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 3,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 58,
                 "programs": [
                   {
-                    "title": "Business/Managerial Economics",
+                    "title": "Business Administration and Management, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 3
+                    "grads": 58
+                  },
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "136 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/academics/school-of-business-technology/business-technology/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Applied Science in Business & Technology",
+                    "awards": [
+                      "72 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "70 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -19109,32 +19172,6 @@ window.TOP_JOBS = {
                   },
                   {
                     "title": "Economics (BS)",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Business/Managerial Economics",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 7
-                  },
-                  {
-                    "title": "Economics",
                     "awards": [
                       "120 weeks"
                     ],
@@ -19203,64 +19240,21 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 58,
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 3,
                 "programs": [
                   {
-                    "title": "Business Administration and Management, General",
+                    "title": "Business/Managerial Economics",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 58
-                  },
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "136 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 3
                   }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/academics/school-of-business-technology/business-technology/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Associate of Applied Science in Business & Technology",
-                    "awards": [
-                      "72 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "70 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
+                ]
               }
             ],
             "3": [
@@ -19439,72 +19433,6 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
-              {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 74,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 74
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 8,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 8
-                  }
-                ]
-              },
-              {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "BS in Business Administration",
-                    "awards": [
-                      "128 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "2": [
-              {
-                "name": "Southeastern Louisiana University",
-                "city": "Hammond",
-                "url": "https://www.southeastern.edu/",
-                "grads": 25,
-                "programs": [
-                  {
-                    "title": "Logistics, Materials, and Supply Chain Management",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 25
-                  }
-                ]
-              }
-            ],
             "4": [
               {
                 "name": "University of Louisiana at Lafayette",
@@ -19546,6 +19474,50 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/workforce/index",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Logistics Assistant",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certified Logistics Technician",
+                    "awards": [
+                      "5 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Logistics, Materials, and Supply Chain Management",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
               }
             ],
             "1": [
@@ -19591,25 +19563,47 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/workforce/index",
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Certified Logistics Assistant",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Certified Logistics Technician",
-                    "awards": [
-                      "5 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -19743,6 +19737,64 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 128,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 128
+                  },
+                  {
+                    "title": "Management",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 38
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=478&returnto=740",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Management",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -19777,47 +19829,56 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 74,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 58,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 74
+                    "grads": 58
+                  },
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "136 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               },
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 8,
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 7,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Associate degree (2 years)"
                     ],
-                    "grads": 8
+                    "grads": 7
                   }
                 ]
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "BS in Business Administration",
+                    "title": "Business Administration",
                     "awards": [
-                      "128 weeks"
+                      "70 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -19970,64 +20031,6 @@ window.TOP_JOBS = {
                     "title": "Business Office Administration",
                     "awards": [
                       "72 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 128,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 128
-                  },
-                  {
-                    "title": "Management",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 38,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 38
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=478&returnto=740",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Management",
-                    "awards": [
-                      "64 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -20316,56 +20319,47 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 58,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 58
-                  },
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "136 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Miller-Motte College-McCann-Monroe",
-                "city": "Monroe",
-                "url": "https://www.mccann.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 7
+                    "grads": 74
                   }
                 ]
               },
               {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Business Administration",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "70 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -20609,47 +20603,84 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 74,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 128,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 74
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 8,
-                "programs": [
+                    "grads": 128
+                  },
                   {
-                    "title": "Business Administration and Management, General",
+                    "title": "Management",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "120 weeks"
                     ],
-                    "grads": 8
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=478&returnto=740",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "BS in Business Administration",
+                    "title": "Management",
                     "awards": [
-                      "128 weeks"
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 58
+                  },
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "136 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "70 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -20771,49 +20802,6 @@ window.TOP_JOBS = {
                     "title": "Business Office Administration",
                     "awards": [
                       "72 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 128,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 128
-                  },
-                  {
-                    "title": "Management",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=478&returnto=740",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Management",
-                    "awards": [
-                      "64 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -21073,41 +21061,47 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 58,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 58
-                  },
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "136 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 74
                   }
-                ],
-                "approved": true
+                ]
               },
               {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Business Administration",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "70 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -21321,6 +21315,125 @@ window.TOP_JOBS = {
             "8"
           ],
           "training": {
+            "4": [
+              {
+                "name": "Advanced Truck Driving School & Safety Services, LLC",
+                "city": "New Iberia",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Class B to Class A CDL Upgrade Truck Driving Course",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Class B CDL Entry-Level Truck Driving Course",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Class A CDL Entry-Level Truck Driving Course",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "COASTAL COLLEGE TRUCK DRIVING-LAFAYETTE",
+                "city": "Opelousas",
+                "url": "http://coastatruckdriving.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Truck Driver Training Class A",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Truck Driver Training Class B",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Thomas Training & Development Ctr, Inc",
+                "city": "Franklin",
+                "url": "http://thomastrainingdevelopmentcenterdrivingcenter.org",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL TRUCK DRIVER TRAINING",
+                    "awards": [
+                      "15 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CLASS B CDL TRUCK DRIVER TRAINING",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://registration.xenegrade.com/solacc/searchResults.cfm?couID=17",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL Class A or B Training",
+                    "awards": [
+                      "7 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Think Safe Training, LLC",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Commercial Driver Class B Part II",
+                    "awards": [
+                      "1 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "CDL Mentors LLC.",
@@ -21373,21 +21486,28 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "COASTAL COLLEGE TRUCK DRIVING-ALEX",
-                "city": "Alexandria",
-                "url": "http://www.coastaltruckdriving.com",
-                "grads": 0,
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 28,
                 "programs": [
                   {
-                    "title": "Truck Driver Training Class A",
+                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
                     "awards": [
-                      "4 weeks"
+                      "Certificate (under 12 weeks)"
                     ],
-                    "grads": 0,
-                    "approved": true
-                  },
+                    "grads": 28
+                  }
+                ]
+              },
+              {
+                "name": "COASTAL COLLEGE TRUCK DRIVING-MONROE",
+                "city": "Calhoun",
+                "url": "http://coastatruckdriving.com",
+                "grads": 0,
+                "programs": [
                   {
                     "title": "Truck Driver Training Class B",
                     "awards": [
@@ -21395,28 +21515,28 @@ window.TOP_JOBS = {
                     ],
                     "grads": 0,
                     "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Global Trucking Academy",
-                "city": "Marksville",
-                "url": "http://www.globaltruckingacademy.com",
-                "grads": 0,
-                "programs": [
+                  },
                   {
-                    "title": "Class A CDL License",
+                    "title": "Truck Driver Training Class A",
                     "awards": [
                       "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
-                  },
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 0,
+                "programs": [
                   {
-                    "title": "Class B CDL",
+                    "title": "Commercial Vehicle Operations",
                     "awards": [
-                      "2 weeks"
+                      "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -21425,15 +21545,32 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/workforce-development/workforce-transportation-logistics",
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Commercial Drivers License",
+                    "title": "Commercial Drivers License (CDL)-Class A Tractor/Trailer",
                     "awards": [
-                      "6 weeks"
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Trucking Transportation Academy LLC",
+                "city": "Monroe",
+                "url": "http://www.truckingtransportationacademy.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL CLASS A & B THEORYPassenger, School Bus & HAZMAT Endorsement",
+                    "awards": [
+                      "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -21644,125 +21781,6 @@ window.TOP_JOBS = {
                     "title": "Commercial Vehicle Operations",
                     "awards": [
                       "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Advanced Truck Driving School & Safety Services, LLC",
-                "city": "New Iberia",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Class B to Class A CDL Upgrade Truck Driving Course",
-                    "awards": [
-                      "3 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Class B CDL Entry-Level Truck Driving Course",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Class A CDL Entry-Level Truck Driving Course",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "COASTAL COLLEGE TRUCK DRIVING-LAFAYETTE",
-                "city": "Opelousas",
-                "url": "http://coastatruckdriving.com",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Truck Driver Training Class A",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Truck Driver Training Class B",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Thomas Training & Development Ctr, Inc",
-                "city": "Franklin",
-                "url": "http://thomastrainingdevelopmentcenterdrivingcenter.org",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "CDL TRUCK DRIVER TRAINING",
-                    "awards": [
-                      "15 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "CLASS B CDL TRUCK DRIVER TRAINING",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://registration.xenegrade.com/solacc/searchResults.cfm?couID=17",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "CDL Class A or B Training",
-                    "awards": [
-                      "7 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Think Safe Training, LLC",
-                "city": "Lafayette",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Commercial Driver Class B Part II",
-                    "awards": [
-                      "1 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -22091,36 +22109,13 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Miller-Motte College-McCann-Monroe",
-                "city": "Monroe",
-                "url": "https://www.mccann.edu/",
-                "grads": 28,
-                "programs": [
-                  {
-                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 28
-                  }
-                ]
-              },
-              {
-                "name": "COASTAL COLLEGE TRUCK DRIVING-MONROE",
-                "city": "Calhoun",
-                "url": "http://coastatruckdriving.com",
+                "name": "COASTAL COLLEGE TRUCK DRIVING-ALEX",
+                "city": "Alexandria",
+                "url": "http://www.coastaltruckdriving.com",
                 "grads": 0,
                 "programs": [
-                  {
-                    "title": "Truck Driver Training Class B",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
                   {
                     "title": "Truck Driver Training Class A",
                     "awards": [
@@ -22128,20 +22123,11 @@ window.TOP_JOBS = {
                     ],
                     "grads": 0,
                     "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 0,
-                "programs": [
+                  },
                   {
-                    "title": "Commercial Vehicle Operations",
+                    "title": "Truck Driver Training Class B",
                     "awards": [
-                      "4 weeks"
+                      "2 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -22150,15 +22136,23 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "https://www.mccann.edu/",
+                "name": "Global Trucking Academy",
+                "city": "Marksville",
+                "url": "http://www.globaltruckingacademy.com",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Commercial Drivers License (CDL)-Class A Tractor/Trailer",
+                    "title": "Class A CDL License",
                     "awards": [
                       "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Class B CDL",
+                    "awards": [
+                      "2 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -22167,15 +22161,15 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Trucking Transportation Academy LLC",
-                "city": "Monroe",
-                "url": "http://www.truckingtransportationacademy.com",
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/workforce-development/workforce-transportation-logistics",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "CDL CLASS A & B THEORYPassenger, School Bus & HAZMAT Endorsement",
+                    "title": "Commercial Drivers License",
                     "awards": [
-                      "4 weeks"
+                      "6 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -22784,7 +22778,6 @@ window.TOP_JOBS = {
             "3",
             "4",
             "5",
-            "6",
             "7",
             "8"
           ],
@@ -22864,9 +22857,7 @@ window.TOP_JOBS = {
             "2",
             "3",
             "5",
-            "6",
-            "7",
-            "8"
+            "7"
           ],
           "region_demand": {
             "1": "In demand",
@@ -22887,52 +22878,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "1": [
-              {
-                "name": "Nunez Community College",
-                "city": "Chalmette",
-                "url": "https://registration.xenegrade.com/nunez/searchResults.cfm?searchId=5",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Mobile Crane Operator",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "http://www.fletcher.edu/workforcesolutions",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Crane Operator Training-NCCCO",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "NCCCO Rigging 1",
-                    "awards": [
-                      "1 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "2": [
               {
                 "name": "AAA Crane and Rigging",
@@ -23121,13 +23066,59 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://registration.xenegrade.com/nunez/searchResults.cfm?searchId=5",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Mobile Crane Operator",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://www.fletcher.edu/workforcesolutions",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Crane Operator Training-NCCCO",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCCO Rigging 1",
+                    "awards": [
+                      "1 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
         {
           "soc": "53-5031",
           "name": "Ship Engineer",
-          "plural": "Ship Engineers",
+          "plural": "Ship Engineers (Engine Room)",
           "path_short": "Coast Guard credential + time on the water",
           "train_at": [
             "onjob",
@@ -23206,41 +23197,6 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/continuing-education",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Basic TrainingUSCG",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Tank Barge DL --USCG",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Able SeamanUSCG",
-                    "awards": [
-                      "1 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "1": [
               {
                 "name": "University of New Orleans",
@@ -23293,13 +23249,48 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/continuing-education",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Basic TrainingUSCG",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Tank Barge DL --USCG",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Able SeamanUSCG",
+                    "awards": [
+                      "1 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
         {
           "soc": "49-2091",
-          "name": "Avionics Technician",
-          "plural": "Avionics Technicians",
+          "name": "Avionics (Aircraft Electronics) Tech",
+          "plural": "Avionics (Aircraft Electronics) Techs",
           "path_short": "Aviation maintenance program (about 2 years)",
           "train_at": [
             "college"
@@ -23404,6 +23395,34 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Aircraft Powerplant Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Aviation Maintenance",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "2": [
               {
                 "name": "Baton Rouge Community College",
@@ -23454,34 +23473,6 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Aircraft Powerplant Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 7
-                  },
-                  {
-                    "title": "Aviation Maintenance",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "1": [
               {
                 "name": "Delgado Community College",
@@ -23519,170 +23510,6 @@ window.TOP_JOBS = {
                     "title": "Airframe/Powerplant Maintenance Technician",
                     "awards": [
                       "60 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ]
-          }
-        },
-        {
-          "soc": "43-5011",
-          "name": "Cargo & Freight Agent",
-          "plural": "Cargo & Freight Agents",
-          "path_short": "On-the-job training",
-          "train_at": [
-            "onjob"
-          ],
-          "look_for": "logistics",
-          "awards": [
-            "cert"
-          ],
-          "prep": {
-            "skills": "Staying organized, using computers, and keeping track of details.",
-            "classes": "Math, computer classes, business, and geography.",
-            "talk_to": "Someone who arranges shipping at a port, airport, or trucking company.",
-            "try": "Track a package you order online and map every stop it makes."
-          },
-          "videos": [
-            {
-              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=43501100",
-              "title": "Career video",
-              "source": "CareerOneStop"
-            }
-          ],
-          "statewide": false,
-          "codes": [
-            "43-5011"
-          ],
-          "anchor": "job-43-5011",
-          "description": "Cargo and freight agents plan and track shipments moving by truck, train, ship, and plane. They make sure goods get where they're going on time.",
-          "openings_per_year": 70,
-          "demand": "In demand",
-          "growing_fast": true,
-          "pay_start": 45200,
-          "pay_typical": 48940,
-          "pay_top": 73360,
-          "_lmi": {
-            "titles": [
-              "Cargo and Freight Agents"
-            ],
-            "emp_2024": 784,
-            "emp_2034": 869,
-            "growth_pct": 10.8
-          },
-          "region_openings": {
-            "1": 41,
-            "2": 9,
-            "3": 2,
-            "4": 4,
-            "5": 5,
-            "6": 2,
-            "7": 7,
-            "8": 2
-          },
-          "hot_regions": [
-            "1",
-            "6",
-            "8"
-          ],
-          "region_demand": {
-            "1": "In demand",
-            "2": "In demand",
-            "3": "In demand",
-            "4": "In demand",
-            "5": "In demand",
-            "6": "In demand",
-            "7": "In demand",
-            "8": "In demand"
-          },
-          "region_growing_fast": [
-            "2",
-            "4",
-            "5",
-            "7"
-          ],
-          "path": "Finish high school, then learn on the job, usually in a few months. Classes in logistics can help you move up.",
-          "path_source": {
-            "url": "https://www.onetonline.org/link/summary/43-5011.00",
-            "label": "O*NET OnLine (U.S. Department of Labor)"
-          },
-          "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/workforce/index",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Certified Logistics Assistant",
-                    "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Certified Logistics Technician",
-                    "awards": [
-                      "5 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Trucking Transportation Academy LLC",
-                "city": "Monroe",
-                "url": "http://www.truckingtransportationacademy.com",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Freight Dispatch Training",
-                    "awards": [
-                      "1 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "1": [
-              {
-                "name": "Delgado Community College",
-                "city": "New Orleans",
-                "url": "https://www.dcc.edu/",
-                "grads": 44,
-                "programs": [
-                  {
-                    "title": "Logistics, Materials, and Supply Chain Management",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 44
-                  }
-                ]
-              }
-            ],
-            "7": [
-              {
-                "name": "Louisiana Tech University",
-                "city": "Ruston",
-                "url": "https://business.latech.edu/undergraduate-programs/sustainable-supply-chain-management/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Sustainable Supply Chain Management",
-                    "awards": [
-                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -23739,10 +23566,7 @@ window.TOP_JOBS = {
         ],
         "6": [
           "job-53-3032",
-          "job-53-7051",
-          "job-53-7072",
-          "job-53-7021",
-          "job-43-5011"
+          "job-53-7051"
         ],
         "7": [
           "job-53-3032",
@@ -23754,9 +23578,7 @@ window.TOP_JOBS = {
         "8": [
           "job-53-3032",
           "job-53-7051",
-          "job-53-7072",
-          "job-53-7021",
-          "job-43-5011"
+          "job-53-7072"
         ]
       }
     },
@@ -23922,124 +23744,132 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 14,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 242,
                 "programs": [
                   {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 162
+                  },
+                  {
                     "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 28
+                  },
+                  {
+                    "title": "Early Childhood Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "Teacher Education, Multiple Levels",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Junior High/Intermediate/Middle School Education and Teaching",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
                     "grads": 6
                   },
                   {
-                    "title": "Social Studies Teacher Education",
+                    "title": "Middle School Education GR 4-8",
                     "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 3
-                  },
-                  {
-                    "title": "Mathematics Teacher Education",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 2
-                  },
-                  {
-                    "title": "Music Teacher Education",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 2
-                  },
-                  {
-                    "title": "English/Language Arts Teacher Education",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 1
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 10,
-                "programs": [
-                  {
-                    "title": "Elementary Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 10
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Elementary Education Alternate Program",
-                    "awards": [
-                      "32 weeks"
+                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
                   {
-                    "title": "Bachelor of Science in Elementary Education",
+                    "title": "Early Childhood Education Grades PK-3",
                     "awards": [
-                      "128 weeks"
+                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
                   {
-                    "title": "Certification-Only Alternate Certification Program, Secondary, Grades 6-12 (Biol",
+                    "title": "Art or Music Education Grades K-12",
                     "awards": [
-                      "32 weeks"
+                      "15 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
                   {
-                    "title": "Certification-Only Alternate Certification Program, Grades K-12, Health and Phys",
+                    "title": "Secondary Education Grades 6-12, P.B.C.",
                     "awards": [
-                      "32 weeks"
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Secondary Education & Teaching",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Elementary Education GR 1-5",
+                    "awards": [
+                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   }
                 ],
                 "approved": true
-              },
+              }
+            ],
+            "8": [
               {
-                "name": "Louisiana College",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu",
-                "grads": 0,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 58,
                 "programs": [
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 43
+                  },
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
                   {
                     "title": "Elementary Education",
                     "awards": [
-                      "76 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Secondary Teacher Education",
-                    "awards": [
-                      "120 weeks"
+                      "136 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -24234,107 +24064,6 @@ window.TOP_JOBS = {
                     "title": "Interdisciplinary Studies",
                     "awards": [
                       "12 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 242,
-                "programs": [
-                  {
-                    "title": "Physical Education Teaching and Coaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 162
-                  },
-                  {
-                    "title": "Elementary Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 28
-                  },
-                  {
-                    "title": "Early Childhood Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 19
-                  },
-                  {
-                    "title": "Secondary Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 17
-                  },
-                  {
-                    "title": "Teacher Education, Multiple Levels",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 10
-                  },
-                  {
-                    "title": "Junior High/Intermediate/Middle School Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 6
-                  },
-                  {
-                    "title": "Middle School Education GR 4-8",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Early Childhood Education Grades PK-3",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Art or Music Education Grades K-12",
-                    "awards": [
-                      "15 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Secondary Education Grades 6-12, P.B.C.",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Secondary Education & Teaching",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Elementary Education GR 1-5",
-                    "awards": [
-                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -24785,31 +24514,124 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 58,
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 14,
                 "programs": [
                   {
                     "title": "Elementary Education and Teaching",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 43
+                    "grads": 6
                   },
                   {
-                    "title": "Secondary Education and Teaching",
+                    "title": "Social Studies Teacher Education",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 15
+                    "grads": 3
                   },
+                  {
+                    "title": "Mathematics Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "Music Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  },
+                  {
+                    "title": "English/Language Arts Teacher Education",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Elementary Education Alternate Program",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Bachelor of Science in Elementary Education",
+                    "awards": [
+                      "128 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certification-Only Alternate Certification Program, Secondary, Grades 6-12 (Biol",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certification-Only Alternate Certification Program, Grades K-12, Health and Phys",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana College",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu",
+                "grads": 0,
+                "programs": [
                   {
                     "title": "Elementary Education",
                     "awards": [
-                      "136 weeks"
+                      "76 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Secondary Teacher Education",
+                    "awards": [
+                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -24975,6 +24797,40 @@ window.TOP_JOBS = {
           },
           "region_growing_fast": [],
           "training": {
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Criminal Justice/Police Science",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=514&returnto=740",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Public Protection & Safety - Criminal Justice",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "6": [
               {
                 "name": "Louisiana State University at Alexandria",
@@ -25003,40 +24859,6 @@ window.TOP_JOBS = {
                 "programs": [
                   {
                     "title": "Criminal Justice Associate of Science",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 12,
-                "programs": [
-                  {
-                    "title": "Criminal Justice/Police Science",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 12
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=514&returnto=740",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Public Protection & Safety - Criminal Justice",
                     "awards": [
                       "64 weeks"
                     ],
@@ -25213,19 +25035,19 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "3": [
+            "4": [
               {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 16,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 2,
                 "programs": [
                   {
-                    "title": "Education/Teaching of Individuals in Early Childhood Special Education Programs",
+                    "title": "Education/Teaching of the Gifted and Talented",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Master's degree"
                     ],
-                    "grads": 16
+                    "grads": 2
                   }
                 ]
               }
@@ -25277,23 +25099,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 2,
-                "programs": [
-                  {
-                    "title": "Education/Teaching of the Gifted and Talented",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 2
-                  }
-                ]
               }
             ],
             "1": [
@@ -25396,6 +25201,23 @@ window.TOP_JOBS = {
                   }
                 ]
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Education/Teaching of Individuals in Early Childhood Special Education Programs",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              }
             ]
           }
         },
@@ -25487,23 +25309,6 @@ window.TOP_JOBS = {
           },
           "region_growing_fast": [],
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 20,
-                "programs": [
-                  {
-                    "title": "Counselor Education/School Counseling and Guidance Services",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 20
-                  }
-                ]
-              }
-            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -25521,30 +25326,21 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "3": [
+            "8": [
               {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 12,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 20,
                 "programs": [
                   {
                     "title": "Counselor Education/School Counseling and Guidance Services",
                     "awards": [
                       "Master's degree"
                     ],
-                    "grads": 12
-                  },
-                  {
-                    "title": "Counselor Education",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 20
                   }
-                ],
-                "approved": true
+                ]
               }
             ],
             "2": [
@@ -25627,6 +25423,32 @@ window.TOP_JOBS = {
                     "grads": 5
                   }
                 ]
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 12
+                  },
+                  {
+                    "title": "Counselor Education",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ]
           }
@@ -25714,25 +25536,47 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
+            "4": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
                 "grads": 18,
                 "programs": [
                   {
                     "title": "Child Care Provider/Assistant",
                     "awards": [
-                      "Certificate (under 1 year)",
-                      "Associate degree (2 years)"
+                      "Certificate (under 1 year)"
                     ],
                     "grads": 18
-                  },
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 3,
+                "programs": [
                   {
-                    "title": "Associate of Applied Science Degree in the Care and Development of Young Childre",
+                    "title": "Child Care Provider/Assistant",
                     "awards": [
-                      "60 weeks"
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://curriculum.louisiana.edu/programs/undergraduate/early-childhood-education",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Early Childhood Education Grades PK-3",
+                    "awards": [
+                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -25773,37 +25617,31 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "3": [
+            "8": [
               {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 60,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 18,
                 "programs": [
                   {
                     "title": "Child Care Provider/Assistant",
                     "awards": [
-                      "Certificate (1\u20132 years)",
+                      "Certificate (under 1 year)",
                       "Associate degree (2 years)"
                     ],
-                    "grads": 60
-                  }
-                ]
-              },
-              {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 4,
-                "programs": [
+                    "grads": 18
+                  },
                   {
-                    "title": "Child Care Provider/Assistant",
+                    "title": "Associate of Applied Science Degree in the Care and Development of Young Childre",
                     "awards": [
-                      "Associate degree (2 years)"
+                      "60 weeks"
                     ],
-                    "grads": 4
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -25847,55 +25685,6 @@ window.TOP_JOBS = {
                 "programs": [
                   {
                     "title": "Early Childhood Education Gr PK-3 (BS)",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 18,
-                "programs": [
-                  {
-                    "title": "Child Care Provider/Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 18
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 3,
-                "programs": [
-                  {
-                    "title": "Child Care Provider/Assistant",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 3
-                  }
-                ]
-              },
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://curriculum.louisiana.edu/programs/undergraduate/early-childhood-education",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Early Childhood Education Grades PK-3",
                     "awards": [
                       "120 weeks"
                     ],
@@ -26064,6 +25853,39 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 60,
+                "programs": [
+                  {
+                    "title": "Child Care Provider/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 60
+                  }
+                ]
+              },
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Child Care Provider/Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
             ]
           }
         },
@@ -26150,24 +25972,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 61,
-                "programs": [
-                  {
-                    "title": "Curriculum and Instruction",
-                    "awards": [
-                      "Master's degree",
-                      "Doctoral degree"
-                    ],
-                    "grads": 61
-                  }
-                ]
-              }
-            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -26185,30 +25989,39 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "3": [
+            "4": [
               {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 22,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 7,
                 "programs": [
                   {
                     "title": "Curriculum and Instruction",
                     "awards": [
                       "Master's degree"
                     ],
-                    "grads": 22
-                  },
-                  {
-                    "title": "Curriculum & Instruction",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 7
                   }
-                ],
-                "approved": true
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 61,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 61
+                  }
+                ]
               }
             ],
             "2": [
@@ -26247,23 +26060,6 @@ window.TOP_JOBS = {
                       "Master's degree"
                     ],
                     "grads": 11
-                  }
-                ]
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Curriculum and Instruction",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 7
                   }
                 ]
               }
@@ -26393,6 +26189,32 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Curriculum & Instruction",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -26477,6 +26299,59 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
+            "4": [
+              {
+                "name": "Cosmetology Training Center",
+                "city": "Lafayette",
+                "url": "https://cosmetlafayettela.com/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Trade and Industrial Teacher Education",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Louisiana College",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Secondary Teacher Education",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certification-Only Alternate Certification Program, Secondary, Grades 6-12 (Biol",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "University of Louisiana at Monroe",
@@ -26490,6 +26365,23 @@ window.TOP_JOBS = {
                       "Bachelor's degree (4 years)"
                     ],
                     "grads": 15
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 3,
+                "programs": [
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 3
                   }
                 ]
               }
@@ -26573,76 +26465,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "6": [
-              {
-                "name": "Louisiana College",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Secondary Teacher Education",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Certification-Only Alternate Certification Program, Secondary, Grades 6-12 (Biol",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Cosmetology Training Center",
-                "city": "Lafayette",
-                "url": "https://cosmetlafayettela.com/",
-                "grads": 4,
-                "programs": [
-                  {
-                    "title": "Trade and Industrial Teacher Education",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 4
-                  }
-                ]
-              }
-            ],
-            "1": [
-              {
-                "name": "University of New Orleans",
-                "city": "New Orleans",
-                "url": "https://new.uno.edu/",
-                "grads": 3,
-                "programs": [
-                  {
-                    "title": "Secondary Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 3
-                  }
-                ]
               }
             ],
             "3": [
@@ -27059,6 +26881,25 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "2": [
+              {
+                "name": "Remington College-Baton Rouge Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Construction and Building Maintenance",
+                    "awards": [
+                      "36 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "4": [
               {
                 "name": "Remington College-Lafayette Campus",
@@ -27155,25 +26996,6 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "2": [
-              {
-                "name": "Remington College-Baton Rouge Campus",
-                "city": "Baton Rouge",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Construction and Building Maintenance",
-                    "awards": [
-                      "36 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -27260,26 +27082,52 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 334,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 175,
                 "programs": [
                   {
                     "title": "Welding Technology/Welder",
                     "awards": [
-                      "Certificate (under 12 weeks)",
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 334
+                    "grads": 175
                   },
                   {
-                    "title": "Short-Term Welding Training",
+                    "title": "Maritime Structural Fitter",
                     "awards": [
-                      "8 weeks"
+                      "12 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 158,
+                "programs": [
+                  {
+                    "title": "Welding Technology/Welder",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 158
+                  },
+                  {
+                    "title": "Welding",
+                    "awards": [
+                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -27375,33 +27223,6 @@ window.TOP_JOBS = {
                     "title": "AWS Welding",
                     "awards": [
                       "20 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 175,
-                "programs": [
-                  {
-                    "title": "Welding Technology/Welder",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 175
-                  },
-                  {
-                    "title": "Maritime Structural Fitter",
-                    "awards": [
-                      "12 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -27590,25 +27411,26 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 158,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 334,
                 "programs": [
                   {
                     "title": "Welding Technology/Welder",
                     "awards": [
+                      "Certificate (under 12 weeks)",
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 158
+                    "grads": 334
                   },
                   {
-                    "title": "Welding",
+                    "title": "Short-Term Welding Training",
                     "awards": [
-                      "60 weeks"
+                      "8 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -27702,25 +27524,6 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Associate of Science in Process Technology",
-                    "awards": [
-                      "104 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -27741,6 +27544,25 @@ window.TOP_JOBS = {
                     "title": "Fast Track Process Technology",
                     "awards": [
                       "30 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Science in Process Technology",
+                    "awards": [
+                      "104 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -27907,12 +27729,12 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 70,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 97,
                 "programs": [
                   {
                     "title": "Electrician",
@@ -27920,18 +27742,35 @@ window.TOP_JOBS = {
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 70
+                    "grads": 97
                   },
                   {
-                    "title": "Electrician Technology",
+                    "title": "Electrician Technician-Residential",
                     "awards": [
-                      "64 weeks"
+                      "10 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 45,
+                "programs": [
+                  {
+                    "title": "Electrician",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 45
+                  }
+                ]
               }
             ],
             "2": [
@@ -28017,33 +27856,6 @@ window.TOP_JOBS = {
                     "title": "NCCER Electrical Level 1",
                     "awards": [
                       "14 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 97,
-                "programs": [
-                  {
-                    "title": "Electrician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 97
-                  },
-                  {
-                    "title": "Electrician Technician-Residential",
-                    "awards": [
-                      "10 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -28180,21 +27992,31 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 45,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 70,
                 "programs": [
                   {
                     "title": "Electrician",
                     "awards": [
+                      "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 45
+                    "grads": 70
+                  },
+                  {
+                    "title": "Electrician Technology",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               }
             ],
             "3": [
@@ -28264,25 +28086,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "NCCER Core",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -28310,17 +28113,44 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "3": [
+            "4": [
               {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "http://fletcher.edu",
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/continuing-education",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "NCCER CORE/Electrical Level I",
+                    "title": "Carpentry Basic Training",
                     "awards": [
-                      "12 weeks"
+                      "20 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCER Core",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Core",
+                    "awards": [
+                      "2 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -28365,33 +28195,6 @@ window.TOP_JOBS = {
                     "title": "NCCER Core",
                     "awards": [
                       "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/continuing-education",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Carpentry Basic Training",
-                    "awards": [
-                      "20 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "NCCER Core",
-                    "awards": [
-                      "2 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -28512,6 +28315,25 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://fletcher.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER CORE/Electrical Level I",
+                    "awards": [
+                      "12 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -28553,6 +28375,69 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Magnetic Particle Testing Levels 1 & 2(Non-Credit)",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Liquid Penetrant Testing Levels 1 & 2(Non-Credit)",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Non Destructive Testing (Non-Credit)",
+                    "awards": [
+                      "22 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "http://sowela.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Non Destructive Testing",
+                    "awards": [
+                      "14 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "4": [
               {
                 "name": "South Louisiana Community College",
@@ -28605,25 +28490,6 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "5": [
-              {
-                "name": "SOWELA Technical Community College",
-                "city": "Lake Charles",
-                "url": "http://sowela.edu",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Non Destructive Testing",
-                    "awards": [
-                      "14 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "7": [
               {
                 "name": "Northwestern State University of LA - Natchitoches",
@@ -28635,50 +28501,6 @@ window.TOP_JOBS = {
                     "title": "Post Baccalaureate Certificate in Quality Control",
                     "awards": [
                       "48 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "2": [
-              {
-                "name": "River Parishes Community College",
-                "city": "Gonzales",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Magnetic Particle Testing Levels 1 & 2(Non-Credit)",
-                    "awards": [
-                      "3 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Liquid Penetrant Testing Levels 1 & 2(Non-Credit)",
-                    "awards": [
-                      "3 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Baton Rouge Community College- Mid City Campus",
-                "city": "Baton Rouge",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Non Destructive Testing (Non-Credit)",
-                    "awards": [
-                      "22 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -28727,62 +28549,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/academics/index",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Plumbing Basic Training",
-                    "awards": [
-                      "16 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "5": [
-              {
-                "name": "SOWELA Technical Community College",
-                "city": "Lake Charles",
-                "url": "https://www.sowela.edu/",
-                "grads": 18,
-                "programs": [
-                  {
-                    "title": "Plumbing Technology/Plumber",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 18
-                  }
-                ]
-              }
-            ],
-            "1": [
-              {
-                "name": "Delgado Community College",
-                "city": "New Orleans",
-                "url": "http://www.dcc.edu/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Skilled Craft Training- Pipefitting",
-                    "awards": [
-                      "12 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "2": [
               {
                 "name": "Baton Rouge Community College- Mid City Campus",
@@ -28834,6 +28600,62 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "5": [
+              {
+                "name": "SOWELA Technical Community College",
+                "city": "Lake Charles",
+                "url": "https://www.sowela.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Plumbing Technology/Plumber",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "http://www.dcc.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Skilled Craft Training- Pipefitting",
+                    "awards": [
+                      "12 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/academics/index",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Plumbing Basic Training",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -28875,33 +28697,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 65,
-                "programs": [
-                  {
-                    "title": "Automobile/Automotive Mechanics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 65
-                  },
-                  {
-                    "title": "Automotive Technology",
-                    "awards": [
-                      "104 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -28929,26 +28724,52 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "3": [
+            "4": [
               {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 91,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 54,
                 "programs": [
                   {
                     "title": "Automobile/Automotive Mechanics Technology/Technician",
                     "awards": [
-                      "Certificate (under 12 weeks)",
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 91
+                    "grads": 54
                   },
                   {
-                    "title": "Automotive Technician Diploma",
+                    "title": "Automotive Technician Program",
                     "awards": [
-                      "60 weeks"
+                      "10 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 65,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 65
+                  },
+                  {
+                    "title": "Automotive Technology",
+                    "awards": [
+                      "104 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -28991,33 +28812,6 @@ window.TOP_JOBS = {
                     "title": "Automotive Technician",
                     "awards": [
                       "40 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 54,
-                "programs": [
-                  {
-                    "title": "Automobile/Automotive Mechanics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 54
-                  },
-                  {
-                    "title": "Automotive Technician Program",
-                    "awards": [
-                      "10 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -29104,6 +28898,34 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 91,
+                "programs": [
+                  {
+                    "title": "Automobile/Automotive Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 12 weeks)",
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 91
+                  },
+                  {
+                    "title": "Automotive Technician Diploma",
+                    "awards": [
+                      "60 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -29146,6 +28968,33 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Diesel Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 41
+                  },
+                  {
+                    "title": "Diesel Powered Equipment Technology",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -29164,33 +29013,6 @@ window.TOP_JOBS = {
                     "title": "Diesel Power Equipment Technology",
                     "awards": [
                       "104 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 58,
-                "programs": [
-                  {
-                    "title": "Diesel Mechanics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 58
-                  },
-                  {
-                    "title": "Marine Diesel Engine Diploma",
-                    "awards": [
-                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -29234,33 +29056,6 @@ window.TOP_JOBS = {
                     "title": "Performance Testing Hydraulic Components and Troubleshooting Hydraulic Systems",
                     "awards": [
                       "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 41,
-                "programs": [
-                  {
-                    "title": "Diesel Mechanics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 41
-                  },
-                  {
-                    "title": "Diesel Powered Equipment Technology",
-                    "awards": [
-                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -29365,6 +29160,33 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 58,
+                "programs": [
+                  {
+                    "title": "Diesel Mechanics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 58
+                  },
+                  {
+                    "title": "Marine Diesel Engine Diploma",
+                    "awards": [
+                      "60 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -29406,44 +29228,17 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
+            "4": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Heavy Equipment Operator Level 3",
-                    "awards": [
-                      "5 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Heavy Equipment Operator Level 1 Basics",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "http://fletcher.edu",
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/continuing-education/heavy-equipment-operator",
                 "grads": 0,
                 "programs": [
                   {
                     "title": "Heavy Equipment Operator",
                     "awards": [
-                      "3 weeks"
+                      "9 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -29471,6 +29266,33 @@ window.TOP_JOBS = {
                     "title": "Heavy Equipment Operator Training-Workforce Training",
                     "awards": [
                       "9 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Heavy Equipment Operator Level 3",
+                    "awards": [
+                      "5 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Heavy Equipment Operator Level 1 Basics",
+                    "awards": [
+                      "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -29507,25 +29329,6 @@ window.TOP_JOBS = {
                     "title": "Heavy Equipment Operator",
                     "awards": [
                       "18 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/continuing-education/heavy-equipment-operator",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Heavy Equipment Operator",
-                    "awards": [
-                      "9 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -29611,6 +29414,25 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://fletcher.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Heavy Equipment Operator",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -29652,6 +29474,33 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  },
+                  {
+                    "title": "Industrial/Agriculture Mechanics Technology",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -29723,33 +29572,6 @@ window.TOP_JOBS = {
                     "title": "NCCER Millwright Level 1",
                     "awards": [
                       "25 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 24,
-                "programs": [
-                  {
-                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 24
-                  },
-                  {
-                    "title": "Industrial/Agriculture Mechanics Technology",
-                    "awards": [
-                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -29910,33 +29732,6 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "3": [
-              {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 18,
-                "programs": [
-                  {
-                    "title": "Machine Tool Technology/Machinist",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 18
-                  },
-                  {
-                    "title": "Machine Tool Technology Diploma",
-                    "awards": [
-                      "60 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "4": [
               {
                 "name": "South Louisiana Community College",
@@ -30023,6 +29818,33 @@ window.TOP_JOBS = {
                   }
                 ]
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Machine Tool Technology/Machinist",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 18
+                  },
+                  {
+                    "title": "Machine Tool Technology Diploma",
+                    "awards": [
+                      "60 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -30102,6 +29924,83 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 75,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 75
+                  },
+                  {
+                    "title": "HVAC Technician - Residential/Commercial",
+                    "awards": [
+                      "30 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://www.ed2go.com/courses/construction-and-trades/trades/ctp/hvacr-technician-voucher-included",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "HVAC/R Technician (Voucher Included)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College - Lafayette",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Diploma in Heating, Ventilation And Air Conditioning",
+                    "awards": [
+                      "48 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -30121,12 +30020,12 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 57,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 74,
                 "programs": [
                   {
                     "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
@@ -30134,12 +30033,12 @@ window.TOP_JOBS = {
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 57
+                    "grads": 74
                   },
                   {
-                    "title": "Air Conditioning and Refrigeration",
+                    "title": "Technical Diploma in Air Conditioning and Refrigeration",
                     "awards": [
-                      "48 weeks"
+                      "104 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -30223,83 +30122,6 @@ window.TOP_JOBS = {
                       "Associate degree (2 years)"
                     ],
                     "grads": 16
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 75,
-                "programs": [
-                  {
-                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 75
-                  },
-                  {
-                    "title": "HVAC Technician - Residential/Commercial",
-                    "awards": [
-                      "30 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Remington College-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
-                "grads": 27,
-                "programs": [
-                  {
-                    "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
-                    "awards": [
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 27
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://www.ed2go.com/courses/construction-and-trades/trades/ctp/hvacr-technician-voucher-included",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "HVAC/R Technician (Voucher Included)",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Remington College - Lafayette",
-                "city": "Lafayette",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Diploma in Heating, Ventilation And Air Conditioning",
-                    "awards": [
-                      "48 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
                   }
                 ],
                 "approved": true
@@ -30465,12 +30287,12 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 74,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 57,
                 "programs": [
                   {
                     "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
@@ -30478,12 +30300,12 @@ window.TOP_JOBS = {
                       "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 74
+                    "grads": 57
                   },
                   {
-                    "title": "Technical Diploma in Air Conditioning and Refrigeration",
+                    "title": "Air Conditioning and Refrigeration",
                     "awards": [
-                      "104 weeks"
+                      "48 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -30561,7 +30383,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Telecom Installers & Repairers",
+          "name": "Internet & Phone Line Installers",
           "soc": [
             "49-2022",
             "49-9052"
@@ -30595,6 +30417,25 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
+            "2": [
+              {
+                "name": "River Parishes Community College",
+                "city": "Gonzales",
+                "url": "https://www.rpcc.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Cert Fiber Optics Tech (CFOT)",
+                    "awards": [
+                      "1 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "4": [
               {
                 "name": "South Louisiana Community College",
@@ -30614,25 +30455,6 @@ window.TOP_JOBS = {
                     "title": "Fiber Optic Technician",
                     "awards": [
                       "18 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/workforce/index",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Line Locating",
-                    "awards": [
-                      "1 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -30685,15 +30507,15 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "2": [
+            "8": [
               {
-                "name": "River Parishes Community College",
-                "city": "Gonzales",
-                "url": "https://www.rpcc.edu/",
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/workforce/index",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Cert Fiber Optics Tech (CFOT)",
+                    "title": "Line Locating",
                     "awards": [
                       "1 weeks"
                     ],
@@ -30743,51 +30565,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "1": [
-              {
-                "name": "Delgado Community College",
-                "city": "New Orleans",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "NCCER Construction Site Safety Program (CSST) Training",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Occupational Safety and Health Technology/Technician",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 7
-                  },
-                  {
-                    "title": "Safety Management",
-                    "awards": [
-                      "128 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "2": [
               {
                 "name": "Southeastern Louisiana University",
@@ -30839,6 +30616,51 @@ window.TOP_JOBS = {
                     "title": "Certified Occupational Safety Specialist",
                     "awards": [
                       "1 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "NCCER Construction Site Safety Program (CSST) Training",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Occupational Safety and Health Technology/Technician",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Safety Management",
+                    "awards": [
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -31043,26 +30865,48 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "4": [
+            "2": [
               {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 7,
+                "name": "Baton Rouge Community College",
+                "city": "Baton Rouge",
+                "url": "https://www.mybrcc.edu/",
+                "grads": 43,
                 "programs": [
                   {
-                    "title": "Aircraft Powerplant Technology/Technician",
+                    "title": "Airframe Mechanics and Aircraft Maintenance Technology/Technician",
                     "awards": [
-                      "Certificate (under 1 year)",
                       "Certificate (1\u20132 years)",
                       "Associate degree (2 years)"
                     ],
-                    "grads": 7
+                    "grads": 26
                   },
                   {
-                    "title": "Aviation Maintenance",
+                    "title": "Aircraft Powerplant Technology/Technician",
                     "awards": [
-                      "32 weeks"
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 17
+                  }
+                ]
+              },
+              {
+                "name": "Baton Rouge Community College- Mid City Campus",
+                "city": "Baton Rouge",
+                "url": "http://www.mybrcc.edu/academics/transportation_technology/aviationmaintenance/airframemech.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Aviation Maintence Technology, CTS - Airframe",
+                    "awards": [
+                      "40 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Aircraft Maintenance Technician, CTS: Airframe and Powerplant",
+                    "awards": [
+                      "80 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -31125,48 +30969,26 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "2": [
+            "4": [
               {
-                "name": "Baton Rouge Community College",
-                "city": "Baton Rouge",
-                "url": "https://www.mybrcc.edu/",
-                "grads": 43,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 7,
                 "programs": [
-                  {
-                    "title": "Airframe Mechanics and Aircraft Maintenance Technology/Technician",
-                    "awards": [
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 26
-                  },
                   {
                     "title": "Aircraft Powerplant Technology/Technician",
                     "awards": [
-                      "Certificate (1\u20132 years)"
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
                     ],
-                    "grads": 17
-                  }
-                ]
-              },
-              {
-                "name": "Baton Rouge Community College- Mid City Campus",
-                "city": "Baton Rouge",
-                "url": "http://www.mybrcc.edu/academics/transportation_technology/aviationmaintenance/airframemech.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Aviation Maintence Technology, CTS - Airframe",
-                    "awards": [
-                      "40 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 7
                   },
                   {
-                    "title": "Aircraft Maintenance Technician, CTS: Airframe and Powerplant",
+                    "title": "Aviation Maintenance",
                     "awards": [
-                      "80 weeks"
+                      "32 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -31264,25 +31086,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Electrical Lineman*Does not include required CDL Licensure or CDL preparation.",
-                    "awards": [
-                      "16 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -31301,42 +31104,6 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "7": [
-              {
-                "name": "Northwest Louisiana Technical College",
-                "city": "Minden",
-                "url": "https://www.nltcc.edu/workforce-development/workforce-courses-and-training",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Power Line Worker",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Southern University at Shreveport",
-                "city": "Shreveport",
-                "url": "https://registration.xenegrade.com/sus/search.cfm",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Power Line Worker",
-                    "awards": [
-                      "16 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "4": [
               {
                 "name": "South Louisiana Community College",
@@ -31348,6 +31115,25 @@ window.TOP_JOBS = {
                     "title": "Power Lineman",
                     "awards": [
                       "18 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Electrical Lineman*Does not include required CDL Licensure or CDL preparation.",
+                    "awards": [
+                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -31392,6 +31178,42 @@ window.TOP_JOBS = {
                     "title": "Certified Line Worker Training",
                     "awards": [
                       "25 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "7": [
+              {
+                "name": "Northwest Louisiana Technical College",
+                "city": "Minden",
+                "url": "https://www.nltcc.edu/workforce-development/workforce-courses-and-training",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Power Line Worker",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Southern University at Shreveport",
+                "city": "Shreveport",
+                "url": "https://registration.xenegrade.com/sus/search.cfm",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Power Line Worker",
+                    "awards": [
+                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -31490,7 +31312,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Millwrights",
+          "name": "Millwrights (Factory Machine Installers)",
           "soc": [
             "49-9044"
           ],
@@ -31522,6 +31344,33 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 24,
+                "programs": [
+                  {
+                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 24
+                  },
+                  {
+                    "title": "Industrial/Agriculture Mechanics Technology",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -31593,33 +31442,6 @@ window.TOP_JOBS = {
                     "title": "NCCER Millwright Level 1",
                     "awards": [
                       "25 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 24,
-                "programs": [
-                  {
-                    "title": "Industrial Mechanics and Maintenance Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 24
-                  },
-                  {
-                    "title": "Industrial/Agriculture Mechanics Technology",
-                    "awards": [
-                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -31749,7 +31571,7 @@ window.TOP_JOBS = {
           "training": {}
         },
         {
-          "name": "Power Substation Technicians",
+          "name": "Power Plant & Substation Techs",
           "soc": [
             "49-2095"
           ],
@@ -31780,6 +31602,34 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 95,
+                "programs": [
+                  {
+                    "title": "Industrial Electronics Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 95
+                  },
+                  {
+                    "title": "Industrial Electronics Technology - TD",
+                    "awards": [
+                      "40 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -31818,34 +31668,6 @@ window.TOP_JOBS = {
                     "title": "Automation & Electronic Systems Technology",
                     "awards": [
                       "96 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 95,
-                "programs": [
-                  {
-                    "title": "Industrial Electronics Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 95
-                  },
-                  {
-                    "title": "Industrial Electronics Technology - TD",
-                    "awards": [
-                      "40 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -32010,6 +31832,63 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 202,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 202
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 174,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 174
+                  }
+                ]
+              }
+            ],
+            "6": [
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 200,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 178
+                  },
+                  {
+                    "title": "Health Aide",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 22
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -32044,72 +31923,6 @@ window.TOP_JOBS = {
                     "title": "patient care technician",
                     "awards": [
                       "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "6": [
-              {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 200,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 178
-                  },
-                  {
-                    "title": "Health Aide",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 22
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Williams Technical College",
-                "city": "Houma",
-                "url": "https://www.williamstechnicalcollege.com/",
-                "grads": 33,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 33
-                  }
-                ]
-              },
-              {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 26,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 26
-                  },
-                  {
-                    "title": "Nurse Assistant Technical Competency Area (TCA)",
-                    "awards": [
-                      "15 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -32206,38 +32019,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 202,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 202
-                  }
-                ]
-              },
-              {
-                "name": "Infinity College",
-                "city": "Lafayette",
-                "url": "https://www.infinitycollege.edu/",
-                "grads": 174,
-                "programs": [
-                  {
-                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 174
-                  }
-                ]
               }
             ],
             "1": [
@@ -32408,6 +32189,47 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Williams Technical College",
+                "city": "Houma",
+                "url": "https://www.williamstechnicalcollege.com/",
+                "grads": 33,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 33
+                  }
+                ]
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Nursing Assistant/Aide and Patient Care Assistant/Aide",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Nurse Assistant Technical Competency Area (TCA)",
+                    "awards": [
+                      "15 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -32510,55 +32332,25 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 91,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 306,
                 "programs": [
                   {
                     "title": "Registered Nursing/Registered Nurse",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
                     ],
-                    "grads": 91
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 21,
-                "programs": [
-                  {
-                    "title": "Registered Nursing/Registered Nurse",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 21
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana College",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Bachelor of Science in Nursing",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 306
                   },
                   {
-                    "title": "Accelerated Bachelor's of Science in Nursing",
+                    "title": "Nursing",
                     "awards": [
-                      "46 weeks"
+                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -32567,23 +32359,92 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://nursing.nsula.edu/nursing-programs/",
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/about-us/a-z-index",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "BSN in Nursing",
+                    "title": "Registered Nursing",
                     "awards": [
-                      "128 weeks"
+                      "80 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
                   {
-                    "title": "Nursing-ASN",
+                    "title": "LPN to RN",
                     "awards": [
-                      "80 weeks"
+                      "48 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/academics/health-sciences/nursing/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Science in Nursing",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 134,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 134
+                  },
+                  {
+                    "title": "Nursing",
+                    "awards": [
+                      "136 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/academics/school-of-nursing-and-allied-health-sciences/registered-nursing",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "LPN to RN Bridge (Associate of Science in Nursing)",
+                    "awards": [
+                      "48 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Associate of Science in Nursing",
+                    "awards": [
+                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -32658,75 +32519,6 @@ window.TOP_JOBS = {
                     "title": "Nursing Associate of Science (AS)",
                     "awards": [
                       "60 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 306,
-                "programs": [
-                  {
-                    "title": "Registered Nursing/Registered Nurse",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
-                    ],
-                    "grads": 306
-                  },
-                  {
-                    "title": "Nursing",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/about-us/a-z-index",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Registered Nursing",
-                    "awards": [
-                      "80 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "LPN to RN",
-                    "awards": [
-                      "48 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/academics/health-sciences/nursing/index.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Associate of Science in Nursing",
-                    "awards": [
-                      "64 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -32891,25 +32683,55 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 134,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 91,
                 "programs": [
                   {
                     "title": "Registered Nursing/Registered Nurse",
                     "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 134
+                    "grads": 91
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Registered Nursing/Registered Nurse",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana College",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Bachelor of Science in Nursing",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
                   },
                   {
-                    "title": "Nursing",
+                    "title": "Accelerated Bachelor's of Science in Nursing",
                     "awards": [
-                      "136 weeks"
+                      "46 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -32918,23 +32740,23 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/academics/school-of-nursing-and-allied-health-sciences/registered-nursing",
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://nursing.nsula.edu/nursing-programs/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "LPN to RN Bridge (Associate of Science in Nursing)",
+                    "title": "BSN in Nursing",
                     "awards": [
-                      "48 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
                   {
-                    "title": "Associate of Science in Nursing",
+                    "title": "Nursing-ASN",
                     "awards": [
-                      "60 weeks"
+                      "80 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -33027,6 +32849,88 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 64,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 64
+                  },
+                  {
+                    "title": "Medical Assistant",
+                    "awards": [
+                      "36 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 63,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 63
+                  }
+                ]
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 47,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 47
+                  },
+                  {
+                    "title": "Medical Assistant Certificate of Technical Studies (1 year)",
+                    "awards": [
+                      "40 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 28,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 28
+                  }
+                ]
+              }
+            ],
             "5": [
               {
                 "name": "Medical Education LLC",
@@ -33063,34 +32967,19 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Blue Cliff College-Alexandria",
-                "city": "Alexandria",
-                "url": "https://bluecliffcollege.edu/",
-                "grads": 46,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 46
-                  }
-                ]
-              },
-              {
-                "name": "Unitech Training Academy-Alexandria",
-                "city": "Alexandria",
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
                 "url": "https://www.unitechta.edu/",
-                "grads": 34,
+                "grads": 53,
                 "programs": [
                   {
                     "title": "Medical/Clinical Assistant",
                     "awards": [
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 34
+                    "grads": 53
                   },
                   {
                     "title": "Medical Assistant",
@@ -33104,13 +32993,52 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/workforce-development/workforce-healthcare",
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Clinical Medical Assistant Workforce Short-term (6 month accelerated program)",
+                    "awards": [
+                      "24 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Carter's Career Center LLC",
+                "city": "Monroe",
+                "url": "http://www.carterscareercenter.com",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Certified Clinical Medical Assistant",
+                    "title": "Medical Assistant",
                     "awards": [
                       "8 weeks"
                     ],
@@ -33197,88 +33125,6 @@ window.TOP_JOBS = {
                       "Certificate (under 1 year)"
                     ],
                     "grads": 33
-                  }
-                ]
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 64,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 64
-                  },
-                  {
-                    "title": "Medical Assistant",
-                    "awards": [
-                      "36 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Remington College-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
-                "grads": 63,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 63
-                  }
-                ]
-              },
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 47,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 47
-                  },
-                  {
-                    "title": "Medical Assistant Certificate of Technical Studies (1 year)",
-                    "awards": [
-                      "40 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Delta College of Arts & Technology-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.deltacollege.com/",
-                "grads": 28,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 28
                   }
                 ]
               }
@@ -33457,19 +33303,34 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Unitech Training Academy-West Monroe",
-                "city": "West Monroe",
-                "url": "https://www.unitechta.edu/",
-                "grads": 53,
+                "name": "Blue Cliff College-Alexandria",
+                "city": "Alexandria",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 46,
                 "programs": [
                   {
                     "title": "Medical/Clinical Assistant",
                     "awards": [
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 53
+                    "grads": 46
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 34,
+                "programs": [
+                  {
+                    "title": "Medical/Clinical Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 34
                   },
                   {
                     "title": "Medical Assistant",
@@ -33483,52 +33344,13 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Miller-Motte College-McCann-Monroe",
-                "city": "Monroe",
-                "url": "https://www.mccann.edu/",
-                "grads": 27,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 27
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 10,
-                "programs": [
-                  {
-                    "title": "Medical/Clinical Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 10
-                  },
-                  {
-                    "title": "Clinical Medical Assistant Workforce Short-term (6 month accelerated program)",
-                    "awards": [
-                      "24 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Carter's Career Center LLC",
-                "city": "Monroe",
-                "url": "http://www.carterscareercenter.com",
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/workforce-development/workforce-healthcare",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Medical Assistant",
+                    "title": "Certified Clinical Medical Assistant",
                     "awards": [
                       "8 weeks"
                     ],
@@ -33686,12 +33508,12 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 180,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 143,
                 "programs": [
                   {
                     "title": "Licensed Practical/Vocational Nurse Training",
@@ -33699,7 +33521,65 @@ window.TOP_JOBS = {
                       "Certificate (1\u20132 years)",
                       "Associate degree (2 years)"
                     ],
-                    "grads": 180
+                    "grads": 143
+                  },
+                  {
+                    "title": "License Practical Nurse",
+                    "awards": [
+                      "80 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 41,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 41
+                  }
+                ]
+              },
+              {
+                "name": "Delta College of Arts & Tech-Lafayette",
+                "city": "Lafayette",
+                "url": "https://deltacollege.com/lafayette/programs/practical-nurse-lpn/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "LICENSED PRACTICAL NURSE",
+                    "awards": [
+                      "60 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 89,
+                "programs": [
+                  {
+                    "title": "Licensed Practical/Vocational Nurse Training",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 89
                   },
                   {
                     "title": "Practical Nursing",
@@ -33785,65 +33665,6 @@ window.TOP_JOBS = {
                     "title": "Practical Nurse",
                     "awards": [
                       "65 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 143,
-                "programs": [
-                  {
-                    "title": "Licensed Practical/Vocational Nurse Training",
-                    "awards": [
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 143
-                  },
-                  {
-                    "title": "License Practical Nurse",
-                    "awards": [
-                      "80 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Delta College of Arts & Technology-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.deltacollege.com/",
-                "grads": 41,
-                "programs": [
-                  {
-                    "title": "Licensed Practical/Vocational Nurse Training",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 41
-                  }
-                ]
-              },
-              {
-                "name": "Delta College of Arts & Tech-Lafayette",
-                "city": "Lafayette",
-                "url": "https://deltacollege.com/lafayette/programs/practical-nurse-lpn/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "LICENSED PRACTICAL NURSE",
-                    "awards": [
-                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -34018,19 +33839,20 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 89,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 180,
                 "programs": [
                   {
                     "title": "Licensed Practical/Vocational Nurse Training",
                     "awards": [
-                      "Certificate (1\u20132 years)"
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
                     ],
-                    "grads": 89
+                    "grads": 180
                   },
                   {
                     "title": "Practical Nursing",
@@ -34125,32 +33947,6 @@ window.TOP_JOBS = {
                     "grads": 1
                   }
                 ]
-              }
-            ],
-            "3": [
-              {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 16,
-                "programs": [
-                  {
-                    "title": "Counseling Psychology",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 16
-                  },
-                  {
-                    "title": "Psychological Counseling",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "4": [
@@ -34295,6 +34091,32 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Counseling Psychology",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 16
+                  },
+                  {
+                    "title": "Psychological Counseling",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -34336,19 +34158,19 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
+            "4": [
               {
-                "name": "Unitech Training Academy-West Monroe",
-                "city": "West Monroe",
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
                 "url": "https://www.unitechta.edu/",
-                "grads": 34,
+                "grads": 47,
                 "programs": [
                   {
                     "title": "Pharmacy Technician/Assistant",
                     "awards": [
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 34
+                    "grads": 47
                   },
                   {
                     "title": "Pharmacy Technician",
@@ -34362,22 +34184,46 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 13,
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 18
+                  }
+                ]
+              },
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 3,
                 "programs": [
                   {
                     "title": "Pharmacy Technician/Assistant",
                     "awards": [
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 13
-                  },
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/pharmacy-technician/",
+                "grads": 0,
+                "programs": [
                   {
-                    "title": "Pharmacy Technician",
+                    "title": "Pharmacy Technician (Voucher Included)",
                     "awards": [
-                      "32 weeks"
+                      "52 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -34471,19 +34317,19 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "3": [
+            "8": [
               {
-                "name": "Unitech Training Academy-Houma",
-                "city": "Houma",
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
                 "url": "https://www.unitechta.edu/",
-                "grads": 19,
+                "grads": 34,
                 "programs": [
                   {
                     "title": "Pharmacy Technician/Assistant",
                     "awards": [
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 19
+                    "grads": 34
                   },
                   {
                     "title": "Pharmacy Technician",
@@ -34497,15 +34343,22 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://fletcher.edu/workforce",
-                "grads": 0,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 13,
                 "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 13
+                  },
                   {
                     "title": "Pharmacy Technician",
                     "awards": [
-                      "52 weeks"
+                      "32 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -34589,80 +34442,6 @@ window.TOP_JOBS = {
                     "title": "Pharmacy Technician",
                     "awards": [
                       "36 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 47,
-                "programs": [
-                  {
-                    "title": "Pharmacy Technician/Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 47
-                  },
-                  {
-                    "title": "Pharmacy Technician",
-                    "awards": [
-                      "36 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Remington College-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
-                "grads": 18,
-                "programs": [
-                  {
-                    "title": "Pharmacy Technician/Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 18
-                  }
-                ]
-              },
-              {
-                "name": "Infinity College",
-                "city": "Lafayette",
-                "url": "https://www.infinitycollege.edu/",
-                "grads": 3,
-                "programs": [
-                  {
-                    "title": "Pharmacy Technician/Assistant",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 3
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/pharmacy-technician/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Pharmacy Technician (Voucher Included)",
-                    "awards": [
-                      "52 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -34843,6 +34622,49 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Unitech Training Academy-Houma",
+                "city": "Houma",
+                "url": "https://www.unitechta.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 19
+                  },
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "36 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://fletcher.edu/workforce",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Pharmacy Technician",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -34884,6 +34706,89 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Dental Assisting",
+                    "awards": [
+                      "24 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 19
+                  }
+                ]
+              },
+              {
+                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
+                "city": "New Iberia",
+                "url": "http://www.aoaadmissions.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Dental Orthodontic Assistant",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Delta College of Arts & Tech-Lafayette",
+                "city": "Lafayette",
+                "url": "https://deltacollege.com/lafayette/programs/dental-assistant/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Dental Assistant",
+                    "awards": [
+                      "30 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "Medical Education LLC",
@@ -34903,24 +34808,34 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Unitech Training Academy-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.unitechta.edu/",
-                "grads": 22,
+                "name": "Unitech Training Academy - West Monroe",
+                "city": "West Monroe",
+                "url": "https://unitechta.edu/dental-assistant/",
+                "grads": 0,
                 "programs": [
                   {
-                    "title": "Dental Assisting/Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 22
-                  },
-                  {
-                    "title": "Dental Assisting",
+                    "title": "Dental Assistant",
                     "awards": [
                       "24 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/12",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Expanded Duty Dental Assistant Course/EDDA",
+                    "awards": [
+                      "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -34997,89 +34912,6 @@ window.TOP_JOBS = {
                 "name": "Delta College of Arts & Technology - Baton Rouge Campus",
                 "city": "Baton Rouge",
                 "url": "https://deltacollege.com/baton-rouge/programs/dental-assistant/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Dental Assistant",
-                    "awards": [
-                      "30 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 22,
-                "programs": [
-                  {
-                    "title": "Dental Assisting/Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 22
-                  },
-                  {
-                    "title": "Dental Assisting",
-                    "awards": [
-                      "24 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Delta College of Arts & Technology-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.deltacollege.com/",
-                "grads": 19,
-                "programs": [
-                  {
-                    "title": "Dental Assisting/Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 19
-                  }
-                ]
-              },
-              {
-                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
-                "city": "New Iberia",
-                "url": "http://www.aoaadmissions.com",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Dental Assistant",
-                    "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Dental Orthodontic Assistant",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Delta College of Arts & Tech-Lafayette",
-                "city": "Lafayette",
-                "url": "https://deltacollege.com/lafayette/programs/dental-assistant/",
                 "grads": 0,
                 "programs": [
                   {
@@ -35201,34 +35033,24 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Unitech Training Academy - West Monroe",
-                "city": "West Monroe",
-                "url": "https://unitechta.edu/dental-assistant/",
-                "grads": 0,
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 22,
                 "programs": [
                   {
-                    "title": "Dental Assistant",
+                    "title": "Dental Assisting/Assistant",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Dental Assisting",
                     "awards": [
                       "24 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "University of Louisiana at Monroe - Cont Ed",
-                "city": "Monroe",
-                "url": "https://webapps.ulm.edu/ce/product/12",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Expanded Duty Dental Assistant Course/EDDA",
-                    "awards": [
-                      "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -35321,6 +35143,30 @@ window.TOP_JOBS = {
                 ]
               }
             ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Family Practice Nurse/Nursing",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Nursing Practice",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
             "2": [
               {
                 "name": "Southern University and A & M College",
@@ -35379,30 +35225,6 @@ window.TOP_JOBS = {
                       "Doctoral degree"
                     ],
                     "grads": 6
-                  }
-                ]
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 8,
-                "programs": [
-                  {
-                    "title": "Family Practice Nurse/Nursing",
-                    "awards": [
-                      "Graduate certificate"
-                    ],
-                    "grads": 6
-                  },
-                  {
-                    "title": "Nursing Practice",
-                    "awards": [
-                      "Doctoral degree"
-                    ],
-                    "grads": 2
                   }
                 ]
               }
@@ -35511,6 +35333,74 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Infinity College",
+                "city": "Lafayette",
+                "url": "https://www.infinitycollege.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician/Phlebotomist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
+                "city": "New Iberia",
+                "url": "http://www.academyofacadiana.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Charity Institute of Careers, LLC",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician-Hybrid",
+                    "awards": [
+                      "20 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified-phlebotomy-technician-voucher-lab-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Phlebotomy Technician (Voucher + Lab Included)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "Medical Education LLC",
@@ -35530,22 +35420,22 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 32,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 47,
                 "programs": [
                   {
                     "title": "Phlebotomy Technician/Phlebotomist",
                     "awards": [
-                      "Certificate (under 12 weeks)"
+                      "Certificate (under 1 year)"
                     ],
-                    "grads": 32
+                    "grads": 47
                   },
                   {
-                    "title": "Phlebotomy Technician",
+                    "title": "Phlebotomy Technician Workforce",
                     "awards": [
                       "6 weeks"
                     ],
@@ -35556,15 +35446,15 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.nsula.edu/ece/continuing-education/",
+                "name": "Global Lab Training Center c/o Annette Jones",
+                "city": "Monroe",
+                "url": "",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Phlebotomy Technician",
+                    "title": "Certified Phlebotomy Technician",
                     "awards": [
-                      "7 weeks"
+                      "6 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -35573,8 +35463,8 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Unitech Training Academy - Alexandria",
-                "city": "Alexandria",
+                "name": "Unitech Training Academy - West Monroe",
+                "city": "West Monroe",
                 "url": "https://unitechta.edu/ekg-phlebotomy-tech/",
                 "grads": 0,
                 "programs": [
@@ -35582,6 +35472,23 @@ window.TOP_JOBS = {
                     "title": "EKG/Phlebotomy Technician",
                     "awards": [
                       "36 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/43",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Phlebotomy Technician Certification",
+                    "awards": [
+                      "8 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -35650,74 +35557,6 @@ window.TOP_JOBS = {
                     "title": "Phlebotomy",
                     "awards": [
                       "12 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Infinity College",
-                "city": "Lafayette",
-                "url": "https://www.infinitycollege.edu/",
-                "grads": 12,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician/Phlebotomist",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 12
-                  }
-                ]
-              },
-              {
-                "name": "ACADEMY OF ACADIANA/NEW IBERIA",
-                "city": "New Iberia",
-                "url": "http://www.academyofacadiana.com",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician",
-                    "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Charity Institute of Careers, LLC",
-                "city": "Lafayette",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician-Hybrid",
-                    "awards": [
-                      "20 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified-phlebotomy-technician-voucher-lab-included/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Certified Phlebotomy Technician (Voucher + Lab Included)",
-                    "awards": [
-                      "52 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -35908,22 +35747,22 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 47,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 32,
                 "programs": [
                   {
                     "title": "Phlebotomy Technician/Phlebotomist",
                     "awards": [
-                      "Certificate (under 1 year)"
+                      "Certificate (under 12 weeks)"
                     ],
-                    "grads": 47
+                    "grads": 32
                   },
                   {
-                    "title": "Phlebotomy Technician Workforce",
+                    "title": "Phlebotomy Technician",
                     "awards": [
                       "6 weeks"
                     ],
@@ -35934,15 +35773,15 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Global Lab Training Center c/o Annette Jones",
-                "city": "Monroe",
-                "url": "",
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.nsula.edu/ece/continuing-education/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Certified Phlebotomy Technician",
+                    "title": "Phlebotomy Technician",
                     "awards": [
-                      "6 weeks"
+                      "7 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -35951,8 +35790,8 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Unitech Training Academy - West Monroe",
-                "city": "West Monroe",
+                "name": "Unitech Training Academy - Alexandria",
+                "city": "Alexandria",
                 "url": "https://unitechta.edu/ekg-phlebotomy-tech/",
                 "grads": 0,
                 "programs": [
@@ -35960,23 +35799,6 @@ window.TOP_JOBS = {
                     "title": "EKG/Phlebotomy Technician",
                     "awards": [
                       "36 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "University of Louisiana at Monroe - Cont Ed",
-                "city": "Monroe",
-                "url": "https://webapps.ulm.edu/ce/product/43",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Phlebotomy Technician Certification",
-                    "awards": [
-                      "8 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -36083,38 +35905,21 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "6": [
+            "2": [
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 9,
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 17,
                 "programs": [
                   {
                     "title": "Physical Therapy Assistant",
                     "awards": [
                       "Associate degree (2 years)"
                     ],
-                    "grads": 9
+                    "grads": 17
                   }
                 ]
-              },
-              {
-                "name": "Louisiana College",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Physical Therapist Assistant",
-                    "awards": [
-                      "76 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "1": [
@@ -36160,21 +35965,38 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "2": [
+            "6": [
               {
-                "name": "Franciscan Missionaries of Our Lady University",
-                "city": "Baton Rouge",
-                "url": "https://www.franu.edu/",
-                "grads": 17,
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 9,
                 "programs": [
                   {
                     "title": "Physical Therapy Assistant",
                     "awards": [
                       "Associate degree (2 years)"
                     ],
-                    "grads": 17
+                    "grads": 9
                   }
                 ]
+              },
+              {
+                "name": "Louisiana College",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Physical Therapist Assistant",
+                    "awards": [
+                      "76 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ]
           }
@@ -36242,32 +36064,43 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 18,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Medical Laboratory Science-Credit",
+                    "awards": [
+                      "16 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 21,
                 "programs": [
                   {
                     "title": "Clinical Laboratory Science/Medical Technology/Technologist",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 18
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu",
-                "grads": 0,
-                "programs": [
+                    "grads": 21
+                  },
                   {
-                    "title": "Associate of Science in Medical Laboratory Science",
+                    "title": "Medical Laboratory Science",
                     "awards": [
-                      "80 weeks"
+                      "136 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -36302,25 +36135,6 @@ window.TOP_JOBS = {
                     "title": "Medical Laboratory Technology",
                     "awards": [
                       "96 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Medical Laboratory Science-Credit",
-                    "awards": [
-                      "16 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -36397,24 +36211,32 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 21,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 18,
                 "programs": [
                   {
                     "title": "Clinical Laboratory Science/Medical Technology/Technologist",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 21
-                  },
+                    "grads": 18
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu",
+                "grads": 0,
+                "programs": [
                   {
-                    "title": "Medical Laboratory Science",
+                    "title": "Associate of Science in Medical Laboratory Science",
                     "awards": [
-                      "136 weeks"
+                      "80 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -36482,23 +36304,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 15,
-                "programs": [
-                  {
-                    "title": "Social Work",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 15
-                  }
-                ]
-              }
-            ],
             "6": [
               {
                 "name": "Louisiana Christian University",
@@ -36532,6 +36337,23 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 15,
+                "programs": [
+                  {
+                    "title": "Social Work",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  }
+                ]
               }
             ],
             "2": [
@@ -36729,6 +36551,33 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 71,
+                "programs": [
+                  {
+                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 71
+                  },
+                  {
+                    "title": "Speech Pathology and Audiology",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "University of Louisiana at Monroe",
@@ -36748,25 +36597,6 @@ window.TOP_JOBS = {
                     "title": "Speech-Language Pathology (BS)",
                     "awards": [
                       "136 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/allied-health-sciences/programs/health-sciences/communicative-disorders/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Communication Disorders",
-                    "awards": [
-                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -36849,33 +36679,6 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 71,
-                "programs": [
-                  {
-                    "title": "Audiology/Audiologist and Speech-Language Pathology/Pathologist",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
-                    ],
-                    "grads": 71
-                  },
-                  {
-                    "title": "Speech Pathology and Audiology",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "1": [
               {
                 "name": "Xavier University of Louisiana",
@@ -36948,6 +36751,25 @@ window.TOP_JOBS = {
                   }
                 ]
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/allied-health-sciences/programs/health-sciences/communicative-disorders/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Communication Disorders",
+                    "awards": [
+                      "128 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -36987,6 +36809,76 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 178,
+                "programs": [
+                  {
+                    "title": "Medical Office Assistant/Specialist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 168
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 45,
+                "programs": [
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 45
+                  }
+                ]
+              },
+              {
+                "name": "Remington College-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Medical Office Assistant/Specialist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              },
+              {
+                "name": "Delta College of Arts & Technology-Lafayette Campus",
+                "city": "Lafayette",
+                "url": "https://www.deltacollege.com/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Medical Office Assistant/Specialist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              }
+            ],
             "5": [
               {
                 "name": "Medical Education LLC",
@@ -37014,42 +36906,43 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Blue Cliff College-Alexandria",
-                "city": "Alexandria",
-                "url": "https://bluecliffcollege.edu/",
-                "grads": 75,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 7,
                 "programs": [
                   {
-                    "title": "Medical Office Assistant/Specialist",
+                    "title": "Health Information/Medical Records Technology/Technician",
                     "awards": [
-                      "Certificate (under 1 year)"
+                      "Certificate (1\u20132 years)"
                     ],
-                    "grads": 21
+                    "grads": 7
                   },
                   {
-                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "title": "CBCS Medical Billing and Coding Short-term Workforce",
                     "awards": [
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
+                      "6 weeks"
                     ],
-                    "grads": 54
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               },
               {
-                "name": "Unitech Training Academy-Alexandria",
-                "city": "Alexandria",
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
                 "url": "https://www.unitechta.edu/",
-                "grads": 10,
+                "grads": 5,
                 "programs": [
                   {
                     "title": "Medical Office Assistant/Specialist",
                     "awards": [
                       "Certificate (under 1 year)"
                     ],
-                    "grads": 10
+                    "grads": 5
                   },
                   {
                     "title": "Medical Office Assistant",
@@ -37063,23 +36956,23 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/workforce-development/workforce-healthcare",
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/32",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Electronic Health Records Specialist",
+                    "title": "Certified Medical Administrative Assistant with Medical Billing and Coding (Vouchers Included)",
                     "awards": [
-                      "12 weeks"
+                      "52 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
                   {
-                    "title": "Medical Billing & Coding",
+                    "title": "Certified Electronic Health Records Specialist + Medical Terminology",
                     "awards": [
-                      "8 weeks"
+                      "24 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -37088,15 +36981,15 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.nsula.edu/ece/continuing-education/",
+                "name": "Global Lab Training Center c/o Annette Jones",
+                "city": "Monroe",
+                "url": "",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Certified Medical Administrative Assistant with Medical Billing and Coding  (Vouchers Included)",
+                    "title": "Medical Billing And Coding",
                     "awards": [
-                      "52 weeks"
+                      "6 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -37184,76 +37077,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 178,
-                "programs": [
-                  {
-                    "title": "Medical Office Assistant/Specialist",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 10
-                  },
-                  {
-                    "title": "Medical Insurance Coding Specialist/Coder",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 168
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 45,
-                "programs": [
-                  {
-                    "title": "Medical Insurance Coding Specialist/Coder",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 45
-                  }
-                ]
-              },
-              {
-                "name": "Remington College-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.remingtoncollege.edu/locations/lafayette/",
-                "grads": 21,
-                "programs": [
-                  {
-                    "title": "Medical Office Assistant/Specialist",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 21
-                  }
-                ]
-              },
-              {
-                "name": "Delta College of Arts & Technology-Lafayette Campus",
-                "city": "Lafayette",
-                "url": "https://www.deltacollege.com/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Medical Office Assistant/Specialist",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 7
-                  }
-                ]
               }
             ],
             "1": [
@@ -37434,43 +37257,42 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Health Information/Medical Records Technology/Technician",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 7
-                  },
-                  {
-                    "title": "CBCS Medical Billing and Coding Short-term Workforce",
-                    "awards": [
-                      "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Unitech Training Academy-West Monroe",
-                "city": "West Monroe",
-                "url": "https://www.unitechta.edu/",
-                "grads": 5,
+                "name": "Blue Cliff College-Alexandria",
+                "city": "Alexandria",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 75,
                 "programs": [
                   {
                     "title": "Medical Office Assistant/Specialist",
                     "awards": [
                       "Certificate (under 1 year)"
                     ],
-                    "grads": 5
+                    "grads": 21
+                  },
+                  {
+                    "title": "Medical Insurance Coding Specialist/Coder",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 54
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.unitechta.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Medical Office Assistant/Specialist",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 10
                   },
                   {
                     "title": "Medical Office Assistant",
@@ -37484,23 +37306,23 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "University of Louisiana at Monroe - Cont Ed",
-                "city": "Monroe",
-                "url": "https://webapps.ulm.edu/ce/product/32",
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/workforce-development/workforce-healthcare",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Certified Medical Administrative Assistant with Medical Billing and Coding (Vouchers Included)",
+                    "title": "Electronic Health Records Specialist",
                     "awards": [
-                      "52 weeks"
+                      "12 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   },
                   {
-                    "title": "Certified Electronic Health Records Specialist + Medical Terminology",
+                    "title": "Medical Billing & Coding",
                     "awards": [
-                      "24 weeks"
+                      "8 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -37509,15 +37331,15 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Global Lab Training Center c/o Annette Jones",
-                "city": "Monroe",
-                "url": "",
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.nsula.edu/ece/continuing-education/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Medical Billing And Coding",
+                    "title": "Certified Medical Administrative Assistant with Medical Billing and Coding  (Vouchers Included)",
                     "awards": [
-                      "6 weeks"
+                      "52 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -37631,23 +37453,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 74,
-                "programs": [
-                  {
-                    "title": "Pharmacy",
-                    "awards": [
-                      "Doctoral degree"
-                    ],
-                    "grads": 74
-                  }
-                ]
-              }
-            ],
             "1": [
               {
                 "name": "Xavier University of Louisiana",
@@ -37661,6 +37466,23 @@ window.TOP_JOBS = {
                       "Doctoral degree"
                     ],
                     "grads": 99
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Pharmacy",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 74
                   }
                 ]
               }
@@ -37705,17 +37527,32 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "5": [
+            "4": [
               {
-                "name": "McNeese State University",
-                "city": "Lake Charles",
-                "url": "",
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 27,
+                "programs": [
+                  {
+                    "title": "Radiologic Technology/Science - Radiographer",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 27
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://www.lsue.edu/academics/radtech/index.php",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Radiologic Sciences, BS",
+                    "title": "Radiologic Technology",
                     "awards": [
-                      "120 weeks"
+                      "80 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -37767,6 +37604,25 @@ window.TOP_JOBS = {
                     "title": "Radiologic Sciences",
                     "awards": [
                       "128 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Radiologic Sciences, BS",
+                    "awards": [
+                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -37829,40 +37685,6 @@ window.TOP_JOBS = {
                 "programs": [
                   {
                     "title": "Radiological Technology",
-                    "awards": [
-                      "80 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 27,
-                "programs": [
-                  {
-                    "title": "Radiologic Technology/Science - Radiographer",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 27
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://www.lsue.edu/academics/radtech/index.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Radiologic Technology",
                     "awards": [
                       "80 weeks"
                     ],
@@ -37983,7 +37805,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Dental Hygienists",
+          "name": "Dental Hygienists (Teeth Cleaning)",
           "soc": [
             "29-1292"
           ],
@@ -38084,66 +37906,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "4": [
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 12,
-                "programs": [
-                  {
-                    "title": "Respiratory Care Therapy/Therapist",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 12
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://www.lsue.edu/academics/respiratory.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Respiratory Care",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 10,
-                "programs": [
-                  {
-                    "title": "Respiratory Care Therapy/Therapist",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 10
-                  },
-                  {
-                    "title": "Cardiopulmonary Care Science Degree",
-                    "awards": [
-                      "60 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "1": [
               {
                 "name": "Delgado Community College",
@@ -38210,6 +37972,66 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Respiratory Care Therapy/Therapist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 10
+                  },
+                  {
+                    "title": "Cardiopulmonary Care Science Degree",
+                    "awards": [
+                      "60 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Respiratory Care Therapy/Therapist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://www.lsue.edu/academics/respiratory.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Respiratory Care",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -38251,6 +38073,23 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "2": [
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 35,
+                "programs": [
+                  {
+                    "title": "Physical Therapy/Therapist",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 35
+                  }
+                ]
+              }
+            ],
             "1": [
               {
                 "name": "Louisiana State University Health Sciences Center-New Orleans",
@@ -38284,28 +38123,11 @@ window.TOP_JOBS = {
                   }
                 ]
               }
-            ],
-            "2": [
-              {
-                "name": "Franciscan Missionaries of Our Lady University",
-                "city": "Baton Rouge",
-                "url": "https://www.franu.edu/",
-                "grads": 35,
-                "programs": [
-                  {
-                    "title": "Physical Therapy/Therapist",
-                    "awards": [
-                      "Doctoral degree"
-                    ],
-                    "grads": 35
-                  }
-                ]
-              }
             ]
           }
         },
         {
-          "name": "Occupational Therapists",
+          "name": "Occupational Therapists (Everyday Skills)",
           "soc": [
             "29-1122"
           ],
@@ -38340,23 +38162,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 44,
-                "programs": [
-                  {
-                    "title": "Occupational Therapy/Therapist",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 44
-                  }
-                ]
-              }
-            ],
             "1": [
               {
                 "name": "Louisiana State University Health Sciences Center-New Orleans",
@@ -38387,6 +38192,23 @@ window.TOP_JOBS = {
                       "Master's degree"
                     ],
                     "grads": 23
+                  }
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 44,
+                "programs": [
+                  {
+                    "title": "Occupational Therapy/Therapist",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 44
                   }
                 ]
               }
@@ -38427,32 +38249,32 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
+            "4": [
               {
-                "name": "Miller-Motte College-McCann-Monroe",
-                "city": "Monroe",
-                "url": "https://www.mccann.edu/",
-                "grads": 23,
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 12,
                 "programs": [
                   {
                     "title": "Surgical Technology/Technologist",
                     "awards": [
                       "Associate degree (2 years)"
                     ],
-                    "grads": 23
+                    "grads": 12
                   }
                 ]
               },
               {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://www.lsue.edu/academics/surgtech/index.php",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Surgical Technology",
+                    "title": "Associate of Applied Science in Surgical Technology",
                     "awards": [
-                      "70 weeks"
+                      "64 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -38487,24 +38309,32 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "3": [
+            "8": [
               {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 7,
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 23,
                 "programs": [
                   {
                     "title": "Surgical Technology/Technologist",
                     "awards": [
                       "Associate degree (2 years)"
                     ],
-                    "grads": 7
-                  },
+                    "grads": 23
+                  }
+                ]
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
                   {
                     "title": "Surgical Technology",
                     "awards": [
-                      "60 weeks"
+                      "70 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -38571,40 +38401,6 @@ window.TOP_JOBS = {
                     "title": "Surgical Technology",
                     "awards": [
                       "84 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 12,
-                "programs": [
-                  {
-                    "title": "Surgical Technology/Technologist",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 12
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://www.lsue.edu/academics/surgtech/index.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Associate of Applied Science in Surgical Technology",
-                    "awards": [
-                      "64 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -38711,6 +38507,32 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Surgical Technology/Technologist",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Surgical Technology",
+                    "awards": [
+                      "60 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -38747,19 +38569,19 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
+            "4": [
               {
-                "name": "Unitech Training Academy-West Monroe",
-                "city": "West Monroe",
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
                 "url": "https://www.unitechta.edu/",
-                "grads": 16,
+                "grads": 33,
                 "programs": [
                   {
                     "title": "Massage Therapy/Therapeutic Massage",
                     "awards": [
                       "Certificate (1\u20132 years)"
                     ],
-                    "grads": 16
+                    "grads": 33
                   },
                   {
                     "title": "Massage Therapy",
@@ -38771,6 +38593,21 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              },
+              {
+                "name": "Blue Cliff College-Lafayette",
+                "city": "Lafayette",
+                "url": "https://bluecliffcollege.edu/",
+                "grads": 19,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 19
+                  }
+                ]
               }
             ],
             "6": [
@@ -38812,6 +38649,32 @@ window.TOP_JOBS = {
                     "grads": 8
                   }
                 ]
+              }
+            ],
+            "8": [
+              {
+                "name": "Unitech Training Academy-West Monroe",
+                "city": "West Monroe",
+                "url": "https://www.unitechta.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Massage Therapy/Therapeutic Massage",
+                    "awards": [
+                      "Certificate (1\u20132 years)"
+                    ],
+                    "grads": 16
+                  },
+                  {
+                    "title": "Massage Therapy",
+                    "awards": [
+                      "25 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -38862,47 +38725,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 33,
-                "programs": [
-                  {
-                    "title": "Massage Therapy/Therapeutic Massage",
-                    "awards": [
-                      "Certificate (1\u20132 years)"
-                    ],
-                    "grads": 33
-                  },
-                  {
-                    "title": "Massage Therapy",
-                    "awards": [
-                      "25 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Blue Cliff College-Lafayette",
-                "city": "Lafayette",
-                "url": "https://bluecliffcollege.edu/",
-                "grads": 19,
-                "programs": [
-                  {
-                    "title": "Massage Therapy/Therapeutic Massage",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 19
-                  }
-                ]
               }
             ],
             "1": [
@@ -39037,6 +38859,23 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "2": [
+              {
+                "name": "Franciscan Missionaries of Our Lady University",
+                "city": "Baton Rouge",
+                "url": "https://www.franu.edu/",
+                "grads": 29,
+                "programs": [
+                  {
+                    "title": "Physician Assistant",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 29
+                  }
+                ]
+              }
+            ],
             "1": [
               {
                 "name": "Xavier University of Louisiana",
@@ -39085,28 +38924,11 @@ window.TOP_JOBS = {
                   }
                 ]
               }
-            ],
-            "2": [
-              {
-                "name": "Franciscan Missionaries of Our Lady University",
-                "city": "Baton Rouge",
-                "url": "https://www.franu.edu/",
-                "grads": 29,
-                "programs": [
-                  {
-                    "title": "Physician Assistant",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 29
-                  }
-                ]
-              }
             ]
           }
         },
         {
-          "name": "Occupational Therapy Assistants",
+          "name": "Occupational Therapy Assistants (Everyday Skills)",
           "soc": [
             "31-2011"
           ],
@@ -39141,23 +38963,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 30,
-                "programs": [
-                  {
-                    "title": "Occupational Therapist Assistant",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 30
-                  }
-                ]
-              }
-            ],
             "1": [
               {
                 "name": "Delgado Community College",
@@ -39200,6 +39005,23 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 30,
+                "programs": [
+                  {
+                    "title": "Occupational Therapist Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 30
+                  }
+                ]
+              }
             ]
           }
         }
@@ -39234,7 +39056,6 @@ window.TOP_JOBS = {
             "1",
             "2",
             "4",
-            "6",
             "7",
             "8"
           ],
@@ -39261,21 +39082,82 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 15,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 169,
+                "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 90
+                  },
+                  {
+                    "title": "Informatics",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 68
+                  }
+                ]
+              },
+              {
+                "name": "Unitech Training Academy - Lafayette",
+                "city": "Lafayette",
+                "url": "https://unitechta.edu/coding-and-scripting/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Coding and Scripting",
+                    "awards": [
+                      "35 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 19,
                 "programs": [
                   {
                     "title": "Computer Science",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 15
+                    "grads": 19
                   }
                 ]
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "http://catalog.ladelta.edu/preview_program.php?catoid=18&poid=743&returnto=1404",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Science, Computer Science",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -39352,50 +39234,6 @@ window.TOP_JOBS = {
                     "title": "Computer Science (BS)",
                     "awards": [
                       "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 169,
-                "programs": [
-                  {
-                    "title": "Computer Science",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree",
-                      "Doctoral degree"
-                    ],
-                    "grads": 90
-                  },
-                  {
-                    "title": "Informatics",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
-                    ],
-                    "grads": 68
-                  }
-                ]
-              },
-              {
-                "name": "Unitech Training Academy - Lafayette",
-                "city": "Lafayette",
-                "url": "https://unitechta.edu/coding-and-scripting/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Coding and Scripting",
-                    "awards": [
-                      "35 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -39549,38 +39387,21 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 19,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 15,
                 "programs": [
                   {
                     "title": "Computer Science",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 19
+                    "grads": 15
                   }
                 ]
-              },
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "http://catalog.ladelta.edu/preview_program.php?catoid=18&poid=743&returnto=1404",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Associate of Science, Computer Science",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "3": [
@@ -39642,6 +39463,83 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 205,
+                "programs": [
+                  {
+                    "title": "Computer Systems Networking and Telecommunications",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 205
+                  },
+                  {
+                    "title": "Information Technology",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Computer Support Specialist",
+                    "awards": [
+                      "Certificate (under 12 weeks)"
+                    ],
+                    "grads": 1
+                  },
+                  {
+                    "title": "IT Support Specialist",
+                    "awards": [
+                      "6 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/comptia-certification-training-itf-a-plus-vouchers-included/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CompTIA Certification Training: ITF+ and A+ (Vouchers Included)",
+                    "awards": [
+                      "38 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CompTIA Certification Training: ITF+, A+, Network+, Security+ (Vouchers Included)",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -39775,83 +39673,6 @@ window.TOP_JOBS = {
                   },
                   {
                     "title": "Computer Technician A+",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 205,
-                "programs": [
-                  {
-                    "title": "Computer Systems Networking and Telecommunications",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 205
-                  },
-                  {
-                    "title": "Information Technology",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 1,
-                "programs": [
-                  {
-                    "title": "Computer Support Specialist",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 1
-                  },
-                  {
-                    "title": "IT Support Specialist",
-                    "awards": [
-                      "6 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/comptia-certification-training-itf-a-plus-vouchers-included/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "CompTIA Certification Training: ITF+ and A+ (Vouchers Included)",
-                    "awards": [
-                      "38 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "CompTIA Certification Training: ITF+, A+, Network+, Security+ (Vouchers Included)",
                     "awards": [
                       "52 weeks"
                     ],
@@ -40067,90 +39888,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 38,
-                "programs": [
-                  {
-                    "title": "Civil Engineering, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 38
-                  },
-                  {
-                    "title": "Civil Engineering",
-                    "awards": [
-                      "15 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "1": [
-              {
-                "name": "University of New Orleans",
-                "city": "New Orleans",
-                "url": "https://new.uno.edu/",
-                "grads": 21,
-                "programs": [
-                  {
-                    "title": "Civil Engineering, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 21
-                  }
-                ]
-              },
-              {
-                "name": "Tulane University of Louisiana",
-                "city": "New Orleans",
-                "url": "https://tulane.edu/",
-                "grads": 1,
-                "programs": [
-                  {
-                    "title": "Water Resources Engineering",
-                    "awards": [
-                      "Doctoral degree"
-                    ],
-                    "grads": 1
-                  }
-                ]
-              }
-            ],
-            "7": [
-              {
-                "name": "Louisiana Tech University",
-                "city": "Ruston",
-                "url": "https://www.latech.edu/",
-                "grads": 26,
-                "programs": [
-                  {
-                    "title": "Civil Engineering, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 26
-                  },
-                  {
-                    "title": "Civil Engineering",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "2": [
               {
                 "name": "Louisiana State University and Agricultural & Mechanical College",
@@ -40226,6 +39963,90 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "1": [
+              {
+                "name": "University of New Orleans",
+                "city": "New Orleans",
+                "url": "https://new.uno.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  }
+                ]
+              },
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 1,
+                "programs": [
+                  {
+                    "title": "Water Resources Engineering",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 1
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 26,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 26
+                  },
+                  {
+                    "title": "Civil Engineering",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Civil Engineering, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 38
+                  },
+                  {
+                    "title": "Civil Engineering",
+                    "awards": [
+                      "15 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -40255,7 +40076,6 @@ window.TOP_JOBS = {
             "1",
             "2",
             "4",
-            "6",
             "7"
           ],
           "path": "Earn a 4-year degree in computer science or a related field.",
@@ -40264,24 +40084,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 8,
-                "programs": [
-                  {
-                    "title": "Information Science/Studies",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Graduate certificate"
-                    ],
-                    "grads": 8
-                  }
-                ]
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -40299,6 +40101,43 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=476&returnto=740",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Computer Information Technology",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Information Science/Studies",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate"
+                    ],
+                    "grads": 8
+                  }
+                ]
               }
             ],
             "2": [
@@ -40342,25 +40181,6 @@ window.TOP_JOBS = {
                     "title": "Information Technology",
                     "awards": [
                       "96 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=476&returnto=740",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Computer Information Technology",
-                    "awards": [
-                      "64 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -40533,8 +40353,7 @@ window.TOP_JOBS = {
           },
           "hot_regions": [
             "1",
-            "2",
-            "6"
+            "2"
           ],
           "path": "Earn a 4-year degree in environmental science, biology, or chemistry.",
           "path_source": {
@@ -40542,21 +40361,41 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "4": [
+            "2": [
               {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 13,
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 42,
                 "programs": [
                   {
                     "title": "Environmental Science",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Graduate certificate",
+                      "Doctoral degree"
                     ],
-                    "grads": 13
+                    "grads": 42
                   }
                 ]
+              },
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/cce/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Environmental Management Systems (BS)",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "1": [
@@ -40623,41 +40462,21 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "2": [
+            "4": [
               {
-                "name": "Louisiana State University and Agricultural & Mechanical College",
-                "city": "Baton Rouge",
-                "url": "https://www.lsu.edu/",
-                "grads": 42,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 13,
                 "programs": [
                   {
                     "title": "Environmental Science",
                     "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree",
-                      "Graduate certificate",
-                      "Doctoral degree"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 42
+                    "grads": 13
                   }
                 ]
-              },
-              {
-                "name": "Louisiana State University at Baton Rouge",
-                "city": "Baton Rouge",
-                "url": "https://www.lsu.edu/cce/index.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Environmental Management Systems (BS)",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ]
           }
@@ -40696,41 +40515,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 14,
-                "programs": [
-                  {
-                    "title": "Systems Engineering",
-                    "awards": [
-                      "Doctoral degree"
-                    ],
-                    "grads": 14
-                  }
-                ]
-              }
-            ],
-            "7": [
-              {
-                "name": "Louisiana Tech University",
-                "city": "Ruston",
-                "url": "https://www.latech.edu/",
-                "grads": 25,
-                "programs": [
-                  {
-                    "title": "Industrial Engineering",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Graduate certificate"
-                    ],
-                    "grads": 25
-                  }
-                ]
-              }
-            ],
             "2": [
               {
                 "name": "Louisiana State University and Agricultural & Mechanical College",
@@ -40764,6 +40548,41 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 14,
+                "programs": [
+                  {
+                    "title": "Systems Engineering",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 14
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://www.latech.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Industrial Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate"
+                    ],
+                    "grads": 25
+                  }
+                ]
               }
             ]
           }
@@ -40831,24 +40650,54 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/",
-                "grads": 5,
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 67,
                 "programs": [
                   {
                     "title": "Drafting and Design Technology/Technician, General",
                     "awards": [
-                      "Certificate (1\u20132 years)"
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
                     ],
-                    "grads": 5
+                    "grads": 67
+                  },
+                  {
+                    "title": "Drafting/Design Technology",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 21,
+                "programs": [
+                  {
+                    "title": "Drafting and Design Technology/Technician, General",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 21
                   },
                   {
                     "title": "Drafting and Design Technology",
                     "awards": [
-                      "60 weeks"
+                      "104 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -40918,34 +40767,6 @@ window.TOP_JOBS = {
                     "title": "Drafting & Design Technician",
                     "awards": [
                       "40 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 67,
-                "programs": [
-                  {
-                    "title": "Drafting and Design Technology/Technician, General",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 67
-                  },
-                  {
-                    "title": "Drafting/Design Technology",
-                    "awards": [
-                      "32 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -41038,26 +40859,24 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 21,
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/",
+                "grads": 5,
                 "programs": [
                   {
                     "title": "Drafting and Design Technology/Technician, General",
                     "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
+                      "Certificate (1\u20132 years)"
                     ],
-                    "grads": 21
+                    "grads": 5
                   },
                   {
                     "title": "Drafting and Design Technology",
                     "awards": [
-                      "104 weeks"
+                      "60 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -41155,6 +40974,23 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 70,
+                "programs": [
+                  {
+                    "title": "Mechanical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 70
+                  }
+                ]
+              }
+            ],
             "2": [
               {
                 "name": "Louisiana State University and Agricultural & Mechanical College",
@@ -41204,23 +41040,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 70,
-                "programs": [
-                  {
-                    "title": "Mechanical Engineering",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 70
-                  }
-                ]
               }
             ],
             "1": [
@@ -41363,6 +41182,25 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "2": [
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "http://design.lsu.edu/architecture/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Architecture (BAR)",
+                    "awards": [
+                      "150 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "4": [
               {
                 "name": "University of Louisiana at Lafayette",
@@ -41386,23 +41224,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "1": [
-              {
-                "name": "Tulane University of Louisiana",
-                "city": "New Orleans",
-                "url": "https://tulane.edu/",
-                "grads": 35,
-                "programs": [
-                  {
-                    "title": "Architecture",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 35
-                  }
-                ]
               }
             ],
             "7": [
@@ -41430,23 +41251,21 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "2": [
+            "1": [
               {
-                "name": "Louisiana State University at Baton Rouge",
-                "city": "Baton Rouge",
-                "url": "http://design.lsu.edu/architecture/",
-                "grads": 0,
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 35,
                 "programs": [
                   {
-                    "title": "Architecture (BAR)",
+                    "title": "Architecture",
                     "awards": [
-                      "150 weeks"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 35
                   }
-                ],
-                "approved": true
+                ]
               }
             ]
           }
@@ -41507,43 +41326,74 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 58,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 115,
                 "programs": [
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 90
+                  },
                   {
                     "title": "Mathematics, General",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Bachelor's degree (4 years)",
+                      "Master's degree",
+                      "Doctoral degree"
                     ],
-                    "grads": 43
-                  },
+                    "grads": 25
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 23,
+                "programs": [
                   {
                     "title": "Computer Science",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 15
+                    "grads": 19
+                  },
+                  {
+                    "title": "Mathematics, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 4
                   }
                 ]
               },
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 1,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "http://catalog.ladelta.edu/preview_program.php?catoid=18&poid=743&returnto=1404",
+                "grads": 0,
                 "programs": [
                   {
-                    "title": "Computational and Applied Mathematics",
+                    "title": "Associate of Science, Computer Science",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "64 weeks"
                     ],
-                    "grads": 1
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -41633,35 +41483,6 @@ window.TOP_JOBS = {
                     ],
                     "grads": 0,
                     "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 115,
-                "programs": [
-                  {
-                    "title": "Computer Science",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree",
-                      "Doctoral degree"
-                    ],
-                    "grads": 90
-                  },
-                  {
-                    "title": "Mathematics, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree",
-                      "Doctoral degree"
-                    ],
-                    "grads": 25
                   }
                 ],
                 "approved": true
@@ -41825,45 +41646,43 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 23,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 58,
                 "programs": [
-                  {
-                    "title": "Computer Science",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 19
-                  },
                   {
                     "title": "Mathematics, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 4
+                    "grads": 43
+                  },
+                  {
+                    "title": "Computer Science",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
                   }
                 ]
               },
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "http://catalog.ladelta.edu/preview_program.php?catoid=18&poid=743&returnto=1404",
-                "grads": 0,
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 1,
                 "programs": [
                   {
-                    "title": "Associate of Science, Computer Science",
+                    "title": "Computational and Applied Mathematics",
                     "awards": [
-                      "64 weeks"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 1
                   }
-                ],
-                "approved": true
+                ]
               }
             ],
             "3": [
@@ -41886,7 +41705,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Industrial Engineering Technicians",
+          "name": "Industrial Engineering Techs (Factory Efficiency)",
           "soc": [
             "17-3026"
           ],
@@ -41917,33 +41736,6 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
-            "8": [
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 4,
-                "programs": [
-                  {
-                    "title": "Industrial Production Technologies/Technicians, Other",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 4
-                  },
-                  {
-                    "title": "NCCER Core",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "5": [
               {
                 "name": "SOWELA Technical Community College",
@@ -41991,6 +41783,59 @@ window.TOP_JOBS = {
                     "title": "Industrial Manufacturing Technology",
                     "awards": [
                       "48 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 11,
+                "programs": [
+                  {
+                    "title": "Industrial Technology/Technician",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 11
+                  },
+                  {
+                    "title": "Industrial Technology",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Industrial Production Technologies/Technicians, Other",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 4
+                  },
+                  {
+                    "title": "NCCER Core",
+                    "awards": [
+                      "2 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -42082,32 +41927,6 @@ window.TOP_JOBS = {
                     "grads": 4
                   }
                 ]
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 11,
-                "programs": [
-                  {
-                    "title": "Industrial Technology/Technician",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 11
-                  },
-                  {
-                    "title": "Industrial Technology",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "1": [
@@ -42267,6 +42086,25 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
+            "2": [
+              {
+                "name": "Louisiana State University at Baton Rouge",
+                "city": "Baton Rouge",
+                "url": "https://lsu.edu/ga/programs/giscertificate.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Geographic Information Science (GC)",
+                    "awards": [
+                      "30 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "4": [
               {
                 "name": "South Louisiana Community College",
@@ -42325,25 +42163,6 @@ window.TOP_JOBS = {
                     "grads": 3
                   }
                 ]
-              }
-            ],
-            "2": [
-              {
-                "name": "Louisiana State University at Baton Rouge",
-                "city": "Baton Rouge",
-                "url": "https://lsu.edu/ga/programs/giscertificate.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Geographic Information Science (GC)",
-                    "awards": [
-                      "30 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ]
           }
@@ -42405,11 +42224,36 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Chemistry, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 15
+                  },
+                  {
+                    "title": "Chemistry, Other",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 3
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
                 "grads": 3,
                 "programs": [
                   {
@@ -42468,31 +42312,6 @@ window.TOP_JOBS = {
                     ],
                     "grads": 0,
                     "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 18,
-                "programs": [
-                  {
-                    "title": "Chemistry, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 15
-                  },
-                  {
-                    "title": "Chemistry, Other",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 3
                   }
                 ],
                 "approved": true
@@ -42644,11 +42463,11 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
                 "grads": 3,
                 "programs": [
                   {
@@ -42729,6 +42548,23 @@ window.TOP_JOBS = {
                 ]
               }
             ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 48,
+                "programs": [
+                  {
+                    "title": "Chemical Engineering",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 48
+                  }
+                ]
+              }
+            ],
             "2": [
               {
                 "name": "Louisiana State University and Agricultural & Mechanical College",
@@ -42763,23 +42599,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 48,
-                "programs": [
-                  {
-                    "title": "Chemical Engineering",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 48
-                  }
-                ]
               }
             ],
             "1": [
@@ -42887,53 +42706,56 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 86,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 54,
                 "programs": [
                   {
                     "title": "Accounting",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
                     ],
-                    "grads": 86
+                    "grads": 54
                   }
                 ]
               },
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 2,
-                "programs": [
-                  {
-                    "title": "Accounting",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 2
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Alexandria",
-                "city": "Alexandria",
-                "url": "http://lsua.edu",
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/bookkeeping-certification/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Bachelor's of Science Degree in Accounting",
+                    "title": "Certified Bookkeeper",
                     "awards": [
-                      "128 weeks"
+                      "26 weeks"
                     ],
                     "grads": 0,
                     "approved": true
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 13,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 13
+                  }
+                ]
               }
             ],
             "2": [
@@ -42983,41 +42805,6 @@ window.TOP_JOBS = {
                     "grads": 18
                   }
                 ]
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 54,
-                "programs": [
-                  {
-                    "title": "Accounting",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
-                    ],
-                    "grads": 54
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/bookkeeping-certification/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Certified Bookkeeper",
-                    "awards": [
-                      "26 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "1": [
@@ -43153,21 +42940,53 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 13,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 86,
                 "programs": [
                   {
                     "title": "Accounting",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 13
+                    "grads": 86
                   }
                 ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 2,
+                "programs": [
+                  {
+                    "title": "Accounting",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "http://lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Bachelor's of Science Degree in Accounting",
+                    "awards": [
+                      "128 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "3": [
@@ -43237,6 +43056,33 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/human-resources-professional-payroll-practice-management/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Human Resources Professional with Payroll Practice and Management",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Human Resources Professional",
+                    "awards": [
+                      "38 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -43256,47 +43102,17 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 74,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 74
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 8,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 8
-                  }
-                ]
-              },
-              {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "BS in Business Administration",
+                    "title": "Human Resources",
                     "awards": [
-                      "128 weeks"
+                      "12 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -43358,33 +43174,6 @@ window.TOP_JOBS = {
                     "title": "Leadership & Human Resource Development (BS)",
                     "awards": [
                       "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/human-resources-professional-payroll-practice-management/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Human Resources Professional with Payroll Practice and Management",
-                    "awards": [
-                      "52 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Human Resources Professional",
-                    "awards": [
-                      "38 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -43497,17 +43286,47 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "",
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Human Resources",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "12 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -43609,34 +43428,51 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 15,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 115,
                 "programs": [
                   {
-                    "title": "Speech Communication and Rhetoric",
+                    "title": "Marketing/Marketing Management, General",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 15
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 3,
-                "programs": [
+                    "grads": 52
+                  },
                   {
                     "title": "Public Relations, Advertising, and Applied Communication",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 3
+                    "grads": 29
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Communication, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 21
+                  },
+                  {
+                    "title": "Marketing/Marketing Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
                   }
                 ]
               }
@@ -43730,31 +43566,6 @@ window.TOP_JOBS = {
                     ],
                     "grads": 0,
                     "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 115,
-                "programs": [
-                  {
-                    "title": "Marketing/Marketing Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 52
-                  },
-                  {
-                    "title": "Public Relations, Advertising, and Applied Communication",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 29
                   }
                 ],
                 "approved": true
@@ -43920,26 +43731,34 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 38,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 15,
                 "programs": [
                   {
-                    "title": "Communication, General",
+                    "title": "Speech Communication and Rhetoric",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 21
-                  },
+                    "grads": 15
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 3,
+                "programs": [
                   {
-                    "title": "Marketing/Marketing Management, General",
+                    "title": "Public Relations, Advertising, and Applied Communication",
                     "awards": [
                       "Bachelor's degree (4 years)"
                     ],
-                    "grads": 10
+                    "grads": 3
                   }
                 ]
               }
@@ -44009,6 +43828,25 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/project-manager-capm-pmp-prep/?Category=business",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "The Complete Project Manager: CAPM and PMP Prep",
+                    "awards": [
+                      "52 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -44053,55 +43891,59 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 74,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 99,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 74
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 18,
-                "programs": [
-                  {
-                    "title": "Business/Commerce, General",
                     "awards": [
                       "Bachelor's degree (4 years)",
                       "Master's degree"
                     ],
-                    "grads": 10
+                    "grads": 99
                   },
                   {
-                    "title": "Business Administration and Management, General",
+                    "title": "Business Administration",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "136 weeks"
                     ],
-                    "grads": 8
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/academics/school-of-business-technology/business-technology/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "BS in Business Administration",
+                    "title": "Associate of Applied Science in Business & Technology",
                     "awards": [
-                      "128 weeks"
+                      "72 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "70 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -44129,25 +43971,6 @@ window.TOP_JOBS = {
                     "title": "Project Management Essentials with CAPM Prep",
                     "awards": [
                       "26 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/project-manager-capm-pmp-prep/?Category=business",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "The Complete Project Manager: CAPM and PMP Prep",
-                    "awards": [
-                      "52 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -44265,59 +44088,55 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 99,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 18,
+                "programs": [
+                  {
+                    "title": "Business/Commerce, General",
+                    "awards": [
                       "Bachelor's degree (4 years)",
                       "Master's degree"
                     ],
-                    "grads": 99
+                    "grads": 10
                   },
                   {
-                    "title": "Business Administration",
+                    "title": "Business Administration and Management, General",
                     "awards": [
-                      "136 weeks"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 8
                   }
-                ],
-                "approved": true
+                ]
               },
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/academics/school-of-business-technology/business-technology/",
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Associate of Applied Science in Business & Technology",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "72 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "70 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -44410,6 +44229,32 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Business/Managerial Economics",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Economics",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -44454,21 +44299,65 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 3,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 99,
                 "programs": [
                   {
-                    "title": "Business/Managerial Economics",
+                    "title": "Business Administration and Management, General",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
                     ],
-                    "grads": 3
+                    "grads": 99
+                  },
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "136 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/academics/school-of-business-technology/business-technology/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Associate of Applied Science in Business & Technology",
+                    "awards": [
+                      "72 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "70 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -44512,32 +44401,6 @@ window.TOP_JOBS = {
                   },
                   {
                     "title": "Economics (BS)",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Business/Managerial Economics",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 7
-                  },
-                  {
-                    "title": "Economics",
                     "awards": [
                       "120 weeks"
                     ],
@@ -44658,65 +44521,21 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 99,
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 3,
                 "programs": [
                   {
-                    "title": "Business Administration and Management, General",
+                    "title": "Business/Managerial Economics",
                     "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 99
-                  },
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "136 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 3
                   }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/academics/school-of-business-technology/business-technology/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Associate of Applied Science in Business & Technology",
-                    "awards": [
-                      "72 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "70 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
+                ]
               }
             ],
             "3": [
@@ -44829,47 +44648,86 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 74,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 440,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
                     ],
-                    "grads": 74
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 8,
-                "programs": [
+                    "grads": 440
+                  },
                   {
-                    "title": "Business Administration and Management, General",
+                    "title": "Management",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "120 weeks"
                     ],
-                    "grads": 8
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               },
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=478&returnto=740",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "BS in Business Administration",
+                    "title": "Management",
                     "awards": [
-                      "128 weeks"
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 99,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 99
+                  },
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "136 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "70 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -44941,50 +44799,6 @@ window.TOP_JOBS = {
                     "grads": 2
                   }
                 ]
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 440,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
-                    ],
-                    "grads": 440
-                  },
-                  {
-                    "title": "Management",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=478&returnto=740",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Management",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "1": [
@@ -45135,42 +44949,47 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 99,
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
                 "programs": [
                   {
                     "title": "Business Administration and Management, General",
                     "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 99
-                  },
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "136 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 74
                   }
-                ],
-                "approved": true
+                ]
               },
               {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Business Administration",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "70 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -45246,6 +45065,57 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 38,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 38
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=478&returnto=740",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Management",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://management.louisiana.edu/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Management",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -45273,17 +45143,49 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  }
+                ]
+              },
+              {
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "BS in Business Administration",
+                    "title": "Business Administration",
                     "awards": [
-                      "128 weeks"
+                      "70 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/cbss/businessadministration/index.html",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Business Administration",
+                    "awards": [
+                      "136 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -45359,57 +45261,6 @@ window.TOP_JOBS = {
                     "title": "Business Management and Ownership",
                     "awards": [
                       "66 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 38,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 38
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=478&returnto=740",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Management",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://management.louisiana.edu/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Management",
-                    "awards": [
-                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -45516,49 +45367,17 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Miller-Motte College-McCann-Monroe",
-                "city": "Monroe",
-                "url": "https://www.mccann.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 7
-                  }
-                ]
-              },
-              {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "",
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Business Administration",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "70 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/cbss/businessadministration/index.html",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Business Administration",
-                    "awards": [
-                      "136 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -45698,72 +45517,6 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
-              {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 74,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 74
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 8,
-                "programs": [
-                  {
-                    "title": "Business Administration and Management, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 8
-                  }
-                ]
-              },
-              {
-                "name": "Northwestern State University of LA - Alexandria",
-                "city": "Alexandria",
-                "url": "https://business.nsula.edu/degree-programs/business-administration/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "BS in Business Administration",
-                    "awards": [
-                      "128 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "2": [
-              {
-                "name": "Southeastern Louisiana University",
-                "city": "Hammond",
-                "url": "https://www.southeastern.edu/",
-                "grads": 25,
-                "programs": [
-                  {
-                    "title": "Logistics, Materials, and Supply Chain Management",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 25
-                  }
-                ]
-              }
-            ],
             "4": [
               {
                 "name": "University of Louisiana at Lafayette",
@@ -45806,6 +45559,50 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/workforce/index",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Logistics Assistant",
+                    "awards": [
+                      "8 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Certified Logistics Technician",
+                    "awards": [
+                      "5 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "2": [
+              {
+                "name": "Southeastern Louisiana University",
+                "city": "Hammond",
+                "url": "https://www.southeastern.edu/",
+                "grads": 25,
+                "programs": [
+                  {
+                    "title": "Logistics, Materials, and Supply Chain Management",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 25
+                  }
+                ]
               }
             ],
             "1": [
@@ -45851,25 +45648,47 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/workforce/index",
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 74,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 74
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Business Administration and Management, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Northwestern State University of LA - Alexandria",
+                "city": "Alexandria",
+                "url": "https://business.nsula.edu/degree-programs/business-administration/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Certified Logistics Assistant",
+                    "title": "BS in Business Administration",
                     "awards": [
-                      "8 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Certified Logistics Technician",
-                    "awards": [
-                      "5 weeks"
+                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -45974,6 +45793,49 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "5": [
+              {
+                "name": "McNeese State University",
+                "city": "Lake Charles",
+                "url": "https://www.mcneese.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 22
+                  }
+                ]
+              }
+            ],
+            "4": [
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 72,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 72
+                  },
+                  {
+                    "title": "Finance",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "University of Louisiana at Monroe",
@@ -45992,49 +45854,6 @@ window.TOP_JOBS = {
                     "title": "Finance",
                     "awards": [
                       "136 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "5": [
-              {
-                "name": "McNeese State University",
-                "city": "Lake Charles",
-                "url": "https://www.mcneese.edu/",
-                "grads": 22,
-                "programs": [
-                  {
-                    "title": "Finance, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 22
-                  }
-                ]
-              }
-            ],
-            "3": [
-              {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 17,
-                "programs": [
-                  {
-                    "title": "Finance, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 17
-                  },
-                  {
-                    "title": "Finance",
-                    "awards": [
-                      "128 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -46098,32 +45917,6 @@ window.TOP_JOBS = {
                 "programs": [
                   {
                     "title": "Finance (BS)",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 72,
-                "programs": [
-                  {
-                    "title": "Finance, General",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 72
-                  },
-                  {
-                    "title": "Finance",
                     "awards": [
                       "120 weeks"
                     ],
@@ -46223,6 +46016,32 @@ window.TOP_JOBS = {
                   }
                 ]
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 17,
+                "programs": [
+                  {
+                    "title": "Finance, General",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 17
+                  },
+                  {
+                    "title": "Finance",
+                    "awards": [
+                      "128 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         }
@@ -46270,6 +46089,100 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Advanced Truck Driving School & Safety Services, LLC",
+                "city": "New Iberia",
+                "url": "",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Class B to Class A CDL Upgrade Truck Driving Course",
+                    "awards": [
+                      "3 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Class B CDL Entry-Level Truck Driving Course",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "COASTAL COLLEGE TRUCK DRIVING-LAFAYETTE",
+                "city": "Opelousas",
+                "url": "http://coastatruckdriving.com",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Truck Driver Training Class A",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Truck Driver Training Class B",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Thomas Training & Development Ctr, Inc",
+                "city": "Franklin",
+                "url": "http://thomastrainingdevelopmentcenterdrivingcenter.org",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL TRUCK DRIVER TRAINING",
+                    "awards": [
+                      "15 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "CLASS B CDL TRUCK DRIVER TRAINING",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://registration.xenegrade.com/solacc/searchResults.cfm?couID=17",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "CDL Class A or B Training",
+                    "awards": [
+                      "7 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "5": [
               {
                 "name": "CDL Mentors LLC.",
@@ -46314,21 +46227,28 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "8": [
               {
-                "name": "COASTAL COLLEGE TRUCK DRIVING-ALEX",
-                "city": "Alexandria",
-                "url": "http://www.coastaltruckdriving.com",
-                "grads": 0,
+                "name": "Miller-Motte College-McCann-Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
+                "grads": 28,
                 "programs": [
                   {
-                    "title": "Truck Driver Training Class A",
+                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
                     "awards": [
-                      "4 weeks"
+                      "Certificate (under 12 weeks)"
                     ],
-                    "grads": 0,
-                    "approved": true
-                  },
+                    "grads": 28
+                  }
+                ]
+              },
+              {
+                "name": "COASTAL COLLEGE TRUCK DRIVING-MONROE",
+                "city": "Calhoun",
+                "url": "http://coastatruckdriving.com",
+                "grads": 0,
+                "programs": [
                   {
                     "title": "Truck Driver Training Class B",
                     "awards": [
@@ -46336,28 +46256,28 @@ window.TOP_JOBS = {
                     ],
                     "grads": 0,
                     "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Global Trucking Academy",
-                "city": "Marksville",
-                "url": "http://www.globaltruckingacademy.com",
-                "grads": 0,
-                "programs": [
+                  },
                   {
-                    "title": "Class A CDL License",
+                    "title": "Truck Driver Training Class A",
                     "awards": [
                       "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
-                  },
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 0,
+                "programs": [
                   {
-                    "title": "Class B CDL",
+                    "title": "Commercial Vehicle Operations",
                     "awards": [
-                      "2 weeks"
+                      "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -46366,15 +46286,15 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "Central Louisiana Technical Community College",
-                "city": "Alexandria",
-                "url": "https://www.cltcc.edu/workforce-development/workforce-transportation-logistics",
+                "name": "McCann School of Business and Technology - Monroe",
+                "city": "Monroe",
+                "url": "https://www.mccann.edu/",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Commercial Drivers License",
+                    "title": "Commercial Drivers License (CDL)-Class A Tractor/Trailer",
                     "awards": [
-                      "6 weeks"
+                      "4 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -46468,100 +46388,6 @@ window.TOP_JOBS = {
                     "title": "CDL TRAINING A (HYBRID)",
                     "awards": [
                       "11 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Advanced Truck Driving School & Safety Services, LLC",
-                "city": "New Iberia",
-                "url": "",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Class B to Class A CDL Upgrade Truck Driving Course",
-                    "awards": [
-                      "3 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Class B CDL Entry-Level Truck Driving Course",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "COASTAL COLLEGE TRUCK DRIVING-LAFAYETTE",
-                "city": "Opelousas",
-                "url": "http://coastatruckdriving.com",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Truck Driver Training Class A",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Truck Driver Training Class B",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Thomas Training & Development Ctr, Inc",
-                "city": "Franklin",
-                "url": "http://thomastrainingdevelopmentcenterdrivingcenter.org",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "CDL TRUCK DRIVER TRAINING",
-                    "awards": [
-                      "15 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "CLASS B CDL TRUCK DRIVER TRAINING",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://registration.xenegrade.com/solacc/searchResults.cfm?couID=17",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "CDL Class A or B Training",
-                    "awards": [
-                      "7 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -46765,36 +46591,13 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "Miller-Motte College-McCann-Monroe",
-                "city": "Monroe",
-                "url": "https://www.mccann.edu/",
-                "grads": 28,
-                "programs": [
-                  {
-                    "title": "Truck and Bus Driver/Commercial Vehicle Operator and Instructor",
-                    "awards": [
-                      "Certificate (under 12 weeks)"
-                    ],
-                    "grads": 28
-                  }
-                ]
-              },
-              {
-                "name": "COASTAL COLLEGE TRUCK DRIVING-MONROE",
-                "city": "Calhoun",
-                "url": "http://coastatruckdriving.com",
+                "name": "COASTAL COLLEGE TRUCK DRIVING-ALEX",
+                "city": "Alexandria",
+                "url": "http://www.coastaltruckdriving.com",
                 "grads": 0,
                 "programs": [
-                  {
-                    "title": "Truck Driver Training Class B",
-                    "awards": [
-                      "2 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
                   {
                     "title": "Truck Driver Training Class A",
                     "awards": [
@@ -46802,20 +46605,11 @@ window.TOP_JOBS = {
                     ],
                     "grads": 0,
                     "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
-                "grads": 0,
-                "programs": [
+                  },
                   {
-                    "title": "Commercial Vehicle Operations",
+                    "title": "Truck Driver Training Class B",
                     "awards": [
-                      "4 weeks"
+                      "2 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -46824,15 +46618,40 @@ window.TOP_JOBS = {
                 "approved": true
               },
               {
-                "name": "McCann School of Business and Technology - Monroe",
-                "city": "Monroe",
-                "url": "https://www.mccann.edu/",
+                "name": "Global Trucking Academy",
+                "city": "Marksville",
+                "url": "http://www.globaltruckingacademy.com",
                 "grads": 0,
                 "programs": [
                   {
-                    "title": "Commercial Drivers License (CDL)-Class A Tractor/Trailer",
+                    "title": "Class A CDL License",
                     "awards": [
                       "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Class B CDL",
+                    "awards": [
+                      "2 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Central Louisiana Technical Community College",
+                "city": "Alexandria",
+                "url": "https://www.cltcc.edu/workforce-development/workforce-transportation-logistics",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Commercial Drivers License",
+                    "awards": [
+                      "6 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -47208,7 +47027,6 @@ window.TOP_JOBS = {
             "3",
             "4",
             "5",
-            "6",
             "7",
             "8"
           ],
@@ -47245,9 +47063,7 @@ window.TOP_JOBS = {
             "2",
             "3",
             "5",
-            "6",
-            "7",
-            "8"
+            "7"
           ],
           "path": "Finish high school, then learn on the job, which can take several months. Some states and cities require a crane license.",
           "path_source": {
@@ -47255,52 +47071,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "1": [
-              {
-                "name": "Nunez Community College",
-                "city": "Chalmette",
-                "url": "https://registration.xenegrade.com/nunez/searchResults.cfm?searchId=5",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Mobile Crane Operator",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "3": [
-              {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "http://www.fletcher.edu/workforcesolutions",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Crane Operator Training-NCCCO",
-                    "awards": [
-                      "4 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "NCCCO Rigging 1",
-                    "awards": [
-                      "1 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "2": [
               {
                 "name": "AAA Crane and Rigging",
@@ -47377,11 +47147,57 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "1": [
+              {
+                "name": "Nunez Community College",
+                "city": "Chalmette",
+                "url": "https://registration.xenegrade.com/nunez/searchResults.cfm?searchId=5",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Mobile Crane Operator",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "http://www.fletcher.edu/workforcesolutions",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Crane Operator Training-NCCCO",
+                    "awards": [
+                      "4 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "NCCCO Rigging 1",
+                    "awards": [
+                      "1 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
         {
-          "name": "Ship Engineers",
+          "name": "Ship Engineers (Engine Room)",
           "soc": [
             "53-5031"
           ],
@@ -47480,7 +47296,7 @@ window.TOP_JOBS = {
           }
         },
         {
-          "name": "Cargo & Freight Agents",
+          "name": "Shipping & Freight Agents",
           "soc": [
             "43-5011"
           ],
@@ -47490,7 +47306,7 @@ window.TOP_JOBS = {
           "pay": 48900,
           "pay_start": 45200,
           "pay_top": 73400,
-          "description": "Cargo and freight agents plan and track shipments moving by truck, train, ship, and plane. They make sure goods get where they're going on time.",
+          "description": "Shipping and freight agents plan and track shipments moving by truck, train, ship, and plane. They make sure goods get where they're going on time.",
           "region_openings": {
             "1": 41,
             "2": 9,
@@ -47502,9 +47318,7 @@ window.TOP_JOBS = {
             "8": 2
           },
           "hot_regions": [
-            "1",
-            "6",
-            "8"
+            "1"
           ],
           "path": "Finish high school, then learn on the job, usually in a few months. Classes in logistics can help you move up.",
           "path_source": {
@@ -47512,6 +47326,42 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
+            "1": [
+              {
+                "name": "Delgado Community College",
+                "city": "New Orleans",
+                "url": "https://www.dcc.edu/",
+                "grads": 44,
+                "programs": [
+                  {
+                    "title": "Logistics, Materials, and Supply Chain Management",
+                    "awards": [
+                      "Certificate (under 1 year)"
+                    ],
+                    "grads": 44
+                  }
+                ]
+              }
+            ],
+            "7": [
+              {
+                "name": "Louisiana Tech University",
+                "city": "Ruston",
+                "url": "https://business.latech.edu/undergraduate-programs/sustainable-supply-chain-management/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Sustainable Supply Chain Management",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "8": [
               {
                 "name": "Louisiana Delta Community College",
@@ -47555,47 +47405,11 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
-            ],
-            "1": [
-              {
-                "name": "Delgado Community College",
-                "city": "New Orleans",
-                "url": "https://www.dcc.edu/",
-                "grads": 44,
-                "programs": [
-                  {
-                    "title": "Logistics, Materials, and Supply Chain Management",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 44
-                  }
-                ]
-              }
-            ],
-            "7": [
-              {
-                "name": "Louisiana Tech University",
-                "city": "Ruston",
-                "url": "https://business.latech.edu/undergraduate-programs/sustainable-supply-chain-management/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Sustainable Supply Chain Management",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
             ]
           }
         },
         {
-          "name": "Avionics Technicians",
+          "name": "Avionics (Aircraft Electronics) Techs",
           "soc": [
             "49-2091"
           ],
@@ -47653,6 +47467,34 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
+            "4": [
+              {
+                "name": "South Louisiana Community College",
+                "city": "Lafayette",
+                "url": "https://www.solacc.edu/",
+                "grads": 7,
+                "programs": [
+                  {
+                    "title": "Aircraft Powerplant Technology/Technician",
+                    "awards": [
+                      "Certificate (under 1 year)",
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 7
+                  },
+                  {
+                    "title": "Aviation Maintenance",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "2": [
               {
                 "name": "Baton Rouge Community College",
@@ -47695,34 +47537,6 @@ window.TOP_JOBS = {
                     "title": "Aircraft Maintenance Technician, CTS: Airframe and Powerplant",
                     "awards": [
                       "80 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "South Louisiana Community College",
-                "city": "Lafayette",
-                "url": "https://www.solacc.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Aircraft Powerplant Technology/Technician",
-                    "awards": [
-                      "Certificate (under 1 year)",
-                      "Certificate (1\u20132 years)",
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 7
-                  },
-                  {
-                    "title": "Aviation Maintenance",
-                    "awards": [
-                      "32 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -47851,90 +47665,58 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
-            "6": [
+            "4": [
               {
-                "name": "Louisiana Christian University",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu/",
-                "grads": 26,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 258,
                 "programs": [
+                  {
+                    "title": "Physical Education Teaching and Coaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate",
+                      "Master's degree"
+                    ],
+                    "grads": 167
+                  },
                   {
                     "title": "Elementary Education and Teaching",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
                     ],
-                    "grads": 6
-                  },
-                  {
-                    "title": "Social Studies Teacher Education",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 3
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University-Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu/",
-                "grads": 10,
-                "programs": [
-                  {
-                    "title": "Elementary Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)"
-                    ],
-                    "grads": 10
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Alexandria",
-                "city": "Alexandria",
-                "url": "https://www.lsua.edu",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Elementary Education Alternate Program",
-                    "awards": [
-                      "32 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Bachelor of Science in Elementary Education",
-                    "awards": [
-                      "128 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 34
                   }
                 ],
                 "approved": true
-              },
+              }
+            ],
+            "8": [
               {
-                "name": "Louisiana College",
-                "city": "Pineville",
-                "url": "https://www.lcuniversity.edu",
-                "grads": 0,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 74,
                 "programs": [
                   {
-                    "title": "Elementary Education",
+                    "title": "Elementary Education and Teaching",
                     "awards": [
-                      "76 weeks"
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate",
+                      "Master's degree"
                     ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 48
                   },
                   {
-                    "title": "Secondary Teacher Education",
+                    "title": "Secondary Education and Teaching",
                     "awards": [
-                      "120 weeks"
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate",
+                      "Master's degree"
                     ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 23
                   }
                 ],
                 "approved": true
@@ -48032,34 +47814,6 @@ window.TOP_JOBS = {
                     ],
                     "grads": 0,
                     "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 258,
-                "programs": [
-                  {
-                    "title": "Physical Education Teaching and Coaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Graduate certificate",
-                      "Master's degree"
-                    ],
-                    "grads": 167
-                  },
-                  {
-                    "title": "Elementary Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
-                    ],
-                    "grads": 34
                   }
                 ],
                 "approved": true
@@ -48247,30 +48001,90 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "8": [
+            "6": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 74,
+                "name": "Louisiana Christian University",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu/",
+                "grads": 26,
                 "programs": [
                   {
                     "title": "Elementary Education and Teaching",
                     "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Graduate certificate",
-                      "Master's degree"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 48
+                    "grads": 6
                   },
                   {
-                    "title": "Secondary Education and Teaching",
+                    "title": "Social Studies Teacher Education",
                     "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Graduate certificate",
-                      "Master's degree"
+                      "Bachelor's degree (4 years)"
                     ],
-                    "grads": 23
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu/",
+                "grads": 10,
+                "programs": [
+                  {
+                    "title": "Elementary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 10
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Alexandria",
+                "city": "Alexandria",
+                "url": "https://www.lsua.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Elementary Education Alternate Program",
+                    "awards": [
+                      "32 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Bachelor of Science in Elementary Education",
+                    "awards": [
+                      "128 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana College",
+                "city": "Pineville",
+                "url": "https://www.lcuniversity.edu",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Elementary Education",
+                    "awards": [
+                      "76 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Secondary Teacher Education",
+                    "awards": [
+                      "120 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
                   }
                 ],
                 "approved": true
@@ -48343,6 +48157,40 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Criminal Justice/Police Science",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 12
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=514&returnto=740",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Public Protection & Safety - Criminal Justice",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
             "6": [
               {
                 "name": "Louisiana State University at Alexandria",
@@ -48371,40 +48219,6 @@ window.TOP_JOBS = {
                 "programs": [
                   {
                     "title": "Criminal Justice Associate of Science",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 12,
-                "programs": [
-                  {
-                    "title": "Criminal Justice/Police Science",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 12
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://catalog.lsue.edu/preview_program.php?catoid=10&poid=514&returnto=740",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Public Protection & Safety - Criminal Justice",
                     "awards": [
                       "64 weeks"
                     ],
@@ -48516,19 +48330,19 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "3": [
+            "4": [
               {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 16,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 2,
                 "programs": [
                   {
-                    "title": "Education/Teaching of Individuals in Early Childhood Special Education Programs",
+                    "title": "Education/Teaching of the Gifted and Talented",
                     "awards": [
-                      "Bachelor's degree (4 years)"
+                      "Master's degree"
                     ],
-                    "grads": 16
+                    "grads": 2
                   }
                 ]
               }
@@ -48580,23 +48394,6 @@ window.TOP_JOBS = {
                   }
                 ],
                 "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 2,
-                "programs": [
-                  {
-                    "title": "Education/Teaching of the Gifted and Talented",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 2
-                  }
-                ]
               }
             ],
             "1": [
@@ -48692,6 +48489,23 @@ window.TOP_JOBS = {
                   }
                 ]
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 16,
+                "programs": [
+                  {
+                    "title": "Education/Teaching of Individuals in Early Childhood Special Education Programs",
+                    "awards": [
+                      "Bachelor's degree (4 years)"
+                    ],
+                    "grads": 16
+                  }
+                ]
+              }
             ]
           }
         },
@@ -48733,23 +48547,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 20,
-                "programs": [
-                  {
-                    "title": "Counselor Education/School Counseling and Guidance Services",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 20
-                  }
-                ]
-              }
-            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -48767,30 +48564,21 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "3": [
+            "8": [
               {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 12,
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 20,
                 "programs": [
                   {
                     "title": "Counselor Education/School Counseling and Guidance Services",
                     "awards": [
                       "Master's degree"
                     ],
-                    "grads": 12
-                  },
-                  {
-                    "title": "Counselor Education",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 20
                   }
-                ],
-                "approved": true
+                ]
               }
             ],
             "2": [
@@ -48889,6 +48677,32 @@ window.TOP_JOBS = {
                   }
                 ]
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 12,
+                "programs": [
+                  {
+                    "title": "Counselor Education/School Counseling and Guidance Services",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 12
+                  },
+                  {
+                    "title": "Counselor Education",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -48930,40 +48744,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "4": [
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 8,
-                "programs": [
-                  {
-                    "title": "Fire Science/Fire-fighting",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 8
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "http://www.lsue.edu/academics/protection-safety/index.php",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Fire and Emergency Services",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
             "1": [
               {
                 "name": "Delgado Community College",
@@ -49014,6 +48794,40 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "4": [
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 8,
+                "programs": [
+                  {
+                    "title": "Fire Science/Fire-fighting",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 8
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "http://www.lsue.edu/academics/protection-safety/index.php",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Fire and Emergency Services",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -49055,25 +48869,47 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
+            "4": [
               {
-                "name": "Louisiana Delta Community College",
-                "city": "Monroe",
-                "url": "https://www.ladelta.edu/",
+                "name": "Unitech Training Academy-Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.unitechta.edu/",
                 "grads": 18,
                 "programs": [
                   {
                     "title": "Child Care Provider/Assistant",
                     "awards": [
-                      "Certificate (under 1 year)",
-                      "Associate degree (2 years)"
+                      "Certificate (under 1 year)"
                     ],
                     "grads": 18
-                  },
+                  }
+                ]
+              },
+              {
+                "name": "Louisiana State University-Eunice",
+                "city": "Eunice",
+                "url": "https://www.lsue.edu/",
+                "grads": 3,
+                "programs": [
                   {
-                    "title": "Associate of Applied Science Degree in the Care and Development of Young Childre",
+                    "title": "Child Care Provider/Assistant",
                     "awards": [
-                      "60 weeks"
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 3
+                  }
+                ]
+              },
+              {
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://curriculum.louisiana.edu/programs/undergraduate/early-childhood-education",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Early Childhood Education Grades PK-3",
+                    "awards": [
+                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -49114,37 +48950,31 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "3": [
+            "8": [
               {
-                "name": "Fletcher Technical Community College",
-                "city": "Schriever",
-                "url": "https://www.fletcher.edu/",
-                "grads": 60,
+                "name": "Louisiana Delta Community College",
+                "city": "Monroe",
+                "url": "https://www.ladelta.edu/",
+                "grads": 18,
                 "programs": [
                   {
                     "title": "Child Care Provider/Assistant",
                     "awards": [
-                      "Certificate (1\u20132 years)",
+                      "Certificate (under 1 year)",
                       "Associate degree (2 years)"
                     ],
-                    "grads": 60
-                  }
-                ]
-              },
-              {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 4,
-                "programs": [
+                    "grads": 18
+                  },
                   {
-                    "title": "Child Care Provider/Assistant",
+                    "title": "Associate of Applied Science Degree in the Care and Development of Young Childre",
                     "awards": [
-                      "Associate degree (2 years)"
+                      "60 weeks"
                     ],
-                    "grads": 4
+                    "grads": 0,
+                    "approved": true
                   }
-                ]
+                ],
+                "approved": true
               }
             ],
             "2": [
@@ -49188,55 +49018,6 @@ window.TOP_JOBS = {
                 "programs": [
                   {
                     "title": "Early Childhood Education Gr PK-3 (BS)",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "Unitech Training Academy-Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.unitechta.edu/",
-                "grads": 18,
-                "programs": [
-                  {
-                    "title": "Child Care Provider/Assistant",
-                    "awards": [
-                      "Certificate (under 1 year)"
-                    ],
-                    "grads": 18
-                  }
-                ]
-              },
-              {
-                "name": "Louisiana State University-Eunice",
-                "city": "Eunice",
-                "url": "https://www.lsue.edu/",
-                "grads": 3,
-                "programs": [
-                  {
-                    "title": "Child Care Provider/Assistant",
-                    "awards": [
-                      "Associate degree (2 years)"
-                    ],
-                    "grads": 3
-                  }
-                ]
-              },
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://curriculum.louisiana.edu/programs/undergraduate/early-childhood-education",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Early Childhood Education Grades PK-3",
                     "awards": [
                       "120 weeks"
                     ],
@@ -49397,6 +49178,39 @@ window.TOP_JOBS = {
                 ],
                 "approved": true
               }
+            ],
+            "3": [
+              {
+                "name": "Fletcher Technical Community College",
+                "city": "Schriever",
+                "url": "https://www.fletcher.edu/",
+                "grads": 60,
+                "programs": [
+                  {
+                    "title": "Child Care Provider/Assistant",
+                    "awards": [
+                      "Certificate (1\u20132 years)",
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 60
+                  }
+                ]
+              },
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 4,
+                "programs": [
+                  {
+                    "title": "Child Care Provider/Assistant",
+                    "awards": [
+                      "Associate degree (2 years)"
+                    ],
+                    "grads": 4
+                  }
+                ]
+              }
             ]
           }
         },
@@ -49438,24 +49252,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
-              {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 61,
-                "programs": [
-                  {
-                    "title": "Curriculum and Instruction",
-                    "awards": [
-                      "Master's degree",
-                      "Doctoral degree"
-                    ],
-                    "grads": 61
-                  }
-                ]
-              }
-            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -49473,30 +49269,39 @@ window.TOP_JOBS = {
                 ]
               }
             ],
-            "3": [
+            "4": [
               {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 22,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 7,
                 "programs": [
                   {
                     "title": "Curriculum and Instruction",
                     "awards": [
                       "Master's degree"
                     ],
-                    "grads": 22
-                  },
-                  {
-                    "title": "Curriculum & Instruction",
-                    "awards": [
-                      "64 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
+                    "grads": 7
                   }
-                ],
-                "approved": true
+                ]
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 61,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree",
+                      "Doctoral degree"
+                    ],
+                    "grads": 61
+                  }
+                ]
               }
             ],
             "2": [
@@ -49535,23 +49340,6 @@ window.TOP_JOBS = {
                       "Master's degree"
                     ],
                     "grads": 11
-                  }
-                ]
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 7,
-                "programs": [
-                  {
-                    "title": "Curriculum and Instruction",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 7
                   }
                 ]
               }
@@ -49664,6 +49452,32 @@ window.TOP_JOBS = {
                   }
                 ]
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 22,
+                "programs": [
+                  {
+                    "title": "Curriculum and Instruction",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 22
+                  },
+                  {
+                    "title": "Curriculum & Instruction",
+                    "awards": [
+                      "64 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         },
@@ -49705,6 +49519,30 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
+            "2": [
+              {
+                "name": "Louisiana State University and Agricultural & Mechanical College",
+                "city": "Baton Rouge",
+                "url": "https://www.lsu.edu/",
+                "grads": 182,
+                "programs": [
+                  {
+                    "title": "Library and Information Science",
+                    "awards": [
+                      "Master's degree"
+                    ],
+                    "grads": 180
+                  },
+                  {
+                    "title": "Children and Youth Library Services",
+                    "awards": [
+                      "Graduate certificate"
+                    ],
+                    "grads": 2
+                  }
+                ]
+              }
+            ],
             "5": [
               {
                 "name": "McNeese State University",
@@ -49735,30 +49573,6 @@ window.TOP_JOBS = {
                       "Graduate certificate"
                     ],
                     "grads": 10
-                  }
-                ]
-              }
-            ],
-            "2": [
-              {
-                "name": "Louisiana State University and Agricultural & Mechanical College",
-                "city": "Baton Rouge",
-                "url": "https://www.lsu.edu/",
-                "grads": 182,
-                "programs": [
-                  {
-                    "title": "Library and Information Science",
-                    "awards": [
-                      "Master's degree"
-                    ],
-                    "grads": 180
-                  },
-                  {
-                    "title": "Children and Youth Library Services",
-                    "awards": [
-                      "Graduate certificate"
-                    ],
-                    "grads": 2
                   }
                 ]
               }
@@ -49799,44 +49613,25 @@ window.TOP_JOBS = {
             "label": "O*NET OnLine (U.S. Department of Labor)"
           },
           "training": {
-            "8": [
+            "4": [
               {
-                "name": "University of Louisiana at Monroe",
-                "city": "Monroe",
-                "url": "https://www.ulm.edu/",
-                "grads": 23,
+                "name": "University of Louisiana at Lafayette",
+                "city": "Lafayette",
+                "url": "https://www.louisiana.edu/",
+                "grads": 20,
                 "programs": [
                   {
                     "title": "Secondary Education and Teaching",
                     "awards": [
                       "Bachelor's degree (4 years)",
-                      "Graduate certificate",
-                      "Master's degree"
+                      "Graduate certificate"
                     ],
-                    "grads": 23
-                  }
-                ]
-              }
-            ],
-            "3": [
-              {
-                "name": "Nicholls State University",
-                "city": "Thibodaux",
-                "url": "https://www.nicholls.edu/",
-                "grads": 6,
-                "programs": [
-                  {
-                    "title": "Secondary Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Master's degree"
-                    ],
-                    "grads": 6
+                    "grads": 20
                   },
                   {
-                    "title": "Secondary Education",
+                    "title": "Secondary Education Grades 6-12, P.B.C.",
                     "awards": [
-                      "128 weeks"
+                      "120 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -49881,6 +49676,25 @@ window.TOP_JOBS = {
                 "approved": true
               }
             ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe",
+                "city": "Monroe",
+                "url": "https://www.ulm.edu/",
+                "grads": 23,
+                "programs": [
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Graduate certificate",
+                      "Master's degree"
+                    ],
+                    "grads": 23
+                  }
+                ]
+              }
+            ],
             "2": [
               {
                 "name": "Louisiana State University and Agricultural & Mechanical College",
@@ -49896,33 +49710,6 @@ window.TOP_JOBS = {
                     "grads": 11
                   }
                 ]
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette",
-                "city": "Lafayette",
-                "url": "https://www.louisiana.edu/",
-                "grads": 20,
-                "programs": [
-                  {
-                    "title": "Secondary Education and Teaching",
-                    "awards": [
-                      "Bachelor's degree (4 years)",
-                      "Graduate certificate"
-                    ],
-                    "grads": 20
-                  },
-                  {
-                    "title": "Secondary Education Grades 6-12, P.B.C.",
-                    "awards": [
-                      "120 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
               }
             ],
             "1": [
@@ -50037,6 +49824,33 @@ window.TOP_JOBS = {
                   }
                 ]
               }
+            ],
+            "3": [
+              {
+                "name": "Nicholls State University",
+                "city": "Thibodaux",
+                "url": "https://www.nicholls.edu/",
+                "grads": 6,
+                "programs": [
+                  {
+                    "title": "Secondary Education and Teaching",
+                    "awards": [
+                      "Bachelor's degree (4 years)",
+                      "Master's degree"
+                    ],
+                    "grads": 6
+                  },
+                  {
+                    "title": "Secondary Education",
+                    "awards": [
+                      "128 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
             ]
           }
         }
@@ -50082,11 +49896,36 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "8": [
+            "4": [
               {
-                "name": "University of Louisiana at Monroe - Cont Ed",
-                "city": "Monroe",
-                "url": "https://webapps.ulm.edu/ce/product/40",
+                "name": "University of Louisiana at Lafayette - Cont Ed",
+                "city": "Lafayette",
+                "url": "https://www.legalstudies.com/product/university-of-louisiana-lafayette-paralegal-certificate-course/",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Paralegal Certificate Course",
+                    "awards": [
+                      "14 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  },
+                  {
+                    "title": "Advanced Paralegal",
+                    "awards": [
+                      "42 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              },
+              {
+                "name": "Louisiana State University at Eunice",
+                "city": "Eunice",
+                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified-paralegal-voucher-included/",
                 "grads": 0,
                 "programs": [
                   {
@@ -50112,6 +49951,25 @@ window.TOP_JOBS = {
                     "title": "NDP in Prelaw and Paralegal Studies (Certificate)",
                     "awards": [
                       "192 weeks"
+                    ],
+                    "grads": 0,
+                    "approved": true
+                  }
+                ],
+                "approved": true
+              }
+            ],
+            "8": [
+              {
+                "name": "University of Louisiana at Monroe - Cont Ed",
+                "city": "Monroe",
+                "url": "https://webapps.ulm.edu/ce/product/40",
+                "grads": 0,
+                "programs": [
+                  {
+                    "title": "Certified Paralegal (Voucher Included)",
+                    "awards": [
+                      "52 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -50163,50 +50021,6 @@ window.TOP_JOBS = {
                     "title": "Paralegal Studies Certificate Program",
                     "awards": [
                       "28 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              }
-            ],
-            "4": [
-              {
-                "name": "University of Louisiana at Lafayette - Cont Ed",
-                "city": "Lafayette",
-                "url": "https://www.legalstudies.com/product/university-of-louisiana-lafayette-paralegal-certificate-course/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Paralegal Certificate Course",
-                    "awards": [
-                      "14 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  },
-                  {
-                    "title": "Advanced Paralegal",
-                    "awards": [
-                      "42 weeks"
-                    ],
-                    "grads": 0,
-                    "approved": true
-                  }
-                ],
-                "approved": true
-              },
-              {
-                "name": "Louisiana State University at Eunice",
-                "city": "Eunice",
-                "url": "https://careertraining.ed2go.com/lsue/training-programs/certified-paralegal-voucher-included/",
-                "grads": 0,
-                "programs": [
-                  {
-                    "title": "Certified Paralegal (Voucher Included)",
-                    "awards": [
-                      "52 weeks"
                     ],
                     "grads": 0,
                     "approved": true
@@ -50415,38 +50229,6 @@ window.TOP_JOBS = {
             "label": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
           },
           "training": {
-            "1": [
-              {
-                "name": "Tulane University of Louisiana",
-                "city": "New Orleans",
-                "url": "https://tulane.edu/",
-                "grads": 219,
-                "programs": [
-                  {
-                    "title": "Law",
-                    "awards": [
-                      "Doctoral degree"
-                    ],
-                    "grads": 219
-                  }
-                ]
-              },
-              {
-                "name": "Loyola University New Orleans",
-                "city": "New Orleans",
-                "url": "https://www.loyno.edu/",
-                "grads": 179,
-                "programs": [
-                  {
-                    "title": "Law",
-                    "awards": [
-                      "Doctoral degree"
-                    ],
-                    "grads": 179
-                  }
-                ]
-              }
-            ],
             "2": [
               {
                 "name": "Southern University and A & M College",
@@ -50475,6 +50257,38 @@ window.TOP_JOBS = {
                       "Doctoral degree"
                     ],
                     "grads": 206
+                  }
+                ]
+              }
+            ],
+            "1": [
+              {
+                "name": "Tulane University of Louisiana",
+                "city": "New Orleans",
+                "url": "https://tulane.edu/",
+                "grads": 219,
+                "programs": [
+                  {
+                    "title": "Law",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 219
+                  }
+                ]
+              },
+              {
+                "name": "Loyola University New Orleans",
+                "city": "New Orleans",
+                "url": "https://www.loyno.edu/",
+                "grads": 179,
+                "programs": [
+                  {
+                    "title": "Law",
+                    "awards": [
+                      "Doctoral degree"
+                    ],
+                    "grads": 179
                   }
                 ]
               }
@@ -50647,6 +50461,6 @@ window.TOP_JOBS = {
     },
     "wages": "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, Louisiana, May 2025",
     "wages_url": "https://www.bls.gov/oes/current/oes_la.htm",
-    "built": "2026-12-18"
+    "built": "2026-12-19"
   }
 };

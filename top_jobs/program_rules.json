@@ -575,7 +575,7 @@
    "Nursing Aide"
   ]
  },
- "Occupational Therapists": {
+ "Occupational Therapists (Everyday Skills)": {
   "cips": [
    "51.2306"
   ]
@@ -604,7 +604,7 @@
    "51.0907"
   ]
  },
- "Occupational Therapy Assistants": {
+ "Occupational Therapy Assistants (Everyday Skills)": {
   "cips": [
    "51.0803"
   ]
@@ -653,7 +653,7 @@
    "Phlebotomy"
   ]
  },
- "Dental Hygienists": {
+ "Dental Hygienists (Teeth Cleaning)": {
   "cips": [
    "51.0602"
   ]
@@ -837,7 +837,7 @@
    "Elevator"
   ]
  },
- "Millwrights": {
+ "Millwrights (Factory Machine Installers)": {
   "cips": [
    "47.0303"
   ],
@@ -850,7 +850,7 @@
    "GWO"
   ]
  },
- "Power Substation Technicians": {
+ "Power Plant & Substation Techs": {
   "cips": [
    "15.0303",
    "47.0105",
@@ -860,7 +860,7 @@
    "Instrument"
   ]
  },
- "Telecom Installers & Repairers": {
+ "Internet & Phone Line Installers": {
   "cips": [
    "47.0103",
    "46.0303"
@@ -880,7 +880,7 @@
    "Woodworking"
   ]
  },
- "Industrial Engineering Technicians": {
+ "Industrial Engineering Techs (Factory Efficiency)": {
   "cips": [
    "15.0612",
    "15.0613",
@@ -906,7 +906,7 @@
    "45.0702"
   ]
  },
- "Ship Engineers": {
+ "Ship Engineers (Engine Room)": {
   "cips": [
    "49.0309",
    "14.2201"
@@ -923,7 +923,7 @@
    "Radar"
   ]
  },
- "Avionics Technicians": {
+ "Avionics (Aircraft Electronics) Techs": {
   "cips": [
    "47.0609",
    "47.0607",
@@ -935,7 +935,7 @@
    "Airframe"
   ]
  },
- "Cargo & Freight Agents": {
+ "Shipping & Freight Agents": {
   "cips": [
    "52.0203"
   ],

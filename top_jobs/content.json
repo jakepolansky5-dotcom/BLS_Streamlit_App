@@ -527,7 +527,7 @@
         {
           "soc": "49-9044",
           "name": "Millwright",
-          "plural": "Millwrights",
+          "plural": "Millwrights (Factory Machine Installers)",
           "path_short": "Apprenticeship or technical college",
           "train_at": [
             "apprenticeship",
@@ -554,8 +554,8 @@
         },
         {
           "soc": "49-2095",
-          "name": "Power Substation Technician",
-          "plural": "Power Substation Technicians",
+          "name": "Power Plant & Substation Tech",
+          "plural": "Power Plant & Substation Techs",
           "path_short": "Certificate or 2-year degree",
           "train_at": [
             "college"
@@ -581,8 +581,8 @@
         },
         {
           "soc": "49-2022, 49-9052",
-          "name": "Telecom Installer & Repairer",
-          "plural": "Telecom Installers & Repairers",
+          "name": "Internet & Phone Line Installer",
+          "plural": "Internet & Phone Line Installers",
           "path_short": "On-the-job training or certificate",
           "train_at": [
             "onjob",
@@ -971,7 +971,7 @@
         {
           "soc": "31-2011",
           "name": "Occupational Therapy Assistant",
-          "plural": "Occupational Therapy Assistants",
+          "plural": "Occupational Therapy Assistants (Everyday Skills)",
           "path_short": "2-year degree + license",
           "train_at": [
             "college"
@@ -1439,8 +1439,8 @@
         },
         {
           "soc": "17-3026",
-          "name": "Industrial Engineering Technician",
-          "plural": "Industrial Engineering Technicians",
+          "name": "Industrial Engineering Tech",
+          "plural": "Industrial Engineering Techs (Factory Efficiency)",
           "path_short": "2-year degree",
           "train_at": [
             "college"
@@ -2059,7 +2059,7 @@
         {
           "soc": "53-5031",
           "name": "Ship Engineer",
-          "plural": "Ship Engineers",
+          "plural": "Ship Engineers (Engine Room)",
           "path_short": "Coast Guard credential + time on the water",
           "train_at": [
             "onjob",
@@ -2087,8 +2087,8 @@
         },
         {
           "soc": "49-2091",
-          "name": "Avionics Technician",
-          "plural": "Avionics Technicians",
+          "name": "Avionics (Aircraft Electronics) Tech",
+          "plural": "Avionics (Aircraft Electronics) Techs",
           "path_short": "Aviation maintenance program (about 2 years)",
           "train_at": [
             "college"
@@ -2114,8 +2114,8 @@
         },
         {
           "soc": "43-5011",
-          "name": "Cargo & Freight Agent",
-          "plural": "Cargo & Freight Agents",
+          "name": "Shipping & Freight Agent",
+          "plural": "Shipping & Freight Agents",
           "path_short": "On-the-job training",
           "train_at": [
             "onjob"

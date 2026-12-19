@@ -120,7 +120,8 @@ Each region's list for a sector (`regional_lists` in `build_data.py`): from the 
 the most openings there; the last place goes to the region's strongest specialty (passes test 1 there and has at
 least `SPECIALTY_SHARE` = 1.5 times its fair share of openings; the most concentrated one wins) when it isn't already
 listed. If fewer careers qualify than the list needs, the sector's next-biggest careers in the region fill it (and
-then also count as in demand there in "Jobs by region"). Copy for careers that appear only in regional lists lives
+then also count as in demand there in "Jobs by region"). A career with fewer than `REGION_MIN_SHOWN` (5) openings a year in a region is never
+listed or checked there, so a few regional lists are shorter than 5. Copy for careers that appear only in regional lists lives
 in each sector's `more_jobs` in `content.json` (same fields as `jobs`; How to get there comes from
 `career_paths.json`). The build warns "No copy for …" if a list needs a career with no copy yet.
 

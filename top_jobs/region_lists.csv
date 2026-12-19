@@ -119,14 +119,14 @@ Factory Assemblers,Skilled Trades,51-2090,Lake Charles,13,Yes,No,No,
 Factory Assemblers,Skilled Trades,51-2090,Alexandria,18,Yes,No,No,
 Factory Assemblers,Skilled Trades,51-2090,Shreveport,36,Yes,No,No,
 Factory Assemblers,Skilled Trades,51-2090,Monroe,38,Yes,Yes,No,
-Telecom Installers & Repairers,Skilled Trades,"49-2022, 49-9052",New Orleans,90,Yes,No,No,
-Telecom Installers & Repairers,Skilled Trades,"49-2022, 49-9052",Baton Rouge,72,Yes,No,No,
-Telecom Installers & Repairers,Skilled Trades,"49-2022, 49-9052",Houma,9,No,No,No,
-Telecom Installers & Repairers,Skilled Trades,"49-2022, 49-9052",Lafayette,25,No,No,No,
-Telecom Installers & Repairers,Skilled Trades,"49-2022, 49-9052",Lake Charles,26,Yes,No,No,
-Telecom Installers & Repairers,Skilled Trades,"49-2022, 49-9052",Alexandria,12,No,No,No,
-Telecom Installers & Repairers,Skilled Trades,"49-2022, 49-9052",Shreveport,27,No,No,No,
-Telecom Installers & Repairers,Skilled Trades,"49-2022, 49-9052",Monroe,36,Yes,Yes,No,
+Internet & Phone Line Installers,Skilled Trades,"49-2022, 49-9052",New Orleans,90,Yes,No,No,
+Internet & Phone Line Installers,Skilled Trades,"49-2022, 49-9052",Baton Rouge,72,Yes,No,No,
+Internet & Phone Line Installers,Skilled Trades,"49-2022, 49-9052",Houma,9,No,No,No,
+Internet & Phone Line Installers,Skilled Trades,"49-2022, 49-9052",Lafayette,25,No,No,No,
+Internet & Phone Line Installers,Skilled Trades,"49-2022, 49-9052",Lake Charles,26,Yes,No,No,
+Internet & Phone Line Installers,Skilled Trades,"49-2022, 49-9052",Alexandria,12,No,No,No,
+Internet & Phone Line Installers,Skilled Trades,"49-2022, 49-9052",Shreveport,27,No,No,No,
+Internet & Phone Line Installers,Skilled Trades,"49-2022, 49-9052",Monroe,36,Yes,Yes,No,
 Workplace Safety Specialists,Skilled Trades,19-5011,New Orleans,46,Yes,No,No,
 Workplace Safety Specialists,Skilled Trades,19-5011,Baton Rouge,102,Yes,Yes,No,
 Workplace Safety Specialists,Skilled Trades,19-5011,Houma,21,Yes,Yes,No,
@@ -145,12 +145,12 @@ Alarm System Installers,Skilled Trades,49-2098,Shreveport,14,Yes,No,No,
 Alarm System Installers,Skilled Trades,49-2098,Monroe,13,Yes,No,No,
 Ironworkers,Skilled Trades,47-2221,New Orleans,10,No,No,No,
 Ironworkers,Skilled Trades,47-2221,Baton Rouge,63,Yes,Yes,No,
-Ironworkers,Skilled Trades,47-2221,Houma,3,No,No,No,
+Ironworkers,Skilled Trades,47-2221,Houma,3,No,No,No,Fewer than 5 openings a year
 Ironworkers,Skilled Trades,47-2221,Lafayette,16,Yes,No,No,
 Ironworkers,Skilled Trades,47-2221,Lake Charles,5,No,No,No,
 Ironworkers,Skilled Trades,47-2221,Alexandria,39,Yes,Yes,Yes,Regional specialty
 Ironworkers,Skilled Trades,47-2221,Shreveport,8,No,No,No,
-Ironworkers,Skilled Trades,47-2221,Monroe,2,No,No,No,
+Ironworkers,Skilled Trades,47-2221,Monroe,2,No,No,No,Fewer than 5 openings a year
 Building Inspectors,Skilled Trades,47-4011,New Orleans,39,Yes,No,No,
 Building Inspectors,Skilled Trades,47-4011,Baton Rouge,42,Yes,No,No,
 Building Inspectors,Skilled Trades,47-4011,Houma,6,Yes,No,No,
@@ -161,31 +161,31 @@ Building Inspectors,Skilled Trades,47-4011,Shreveport,14,No,No,No,
 Building Inspectors,Skilled Trades,47-4011,Monroe,12,Yes,No,No,
 Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,New Orleans,11,No,No,No,
 Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Baton Rouge,96,Yes,Yes,Yes,Regional specialty
-Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Houma,3,No,No,No,
-Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Lafayette,4,No,No,No,
+Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Houma,3,No,No,No,Fewer than 5 openings a year
+Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Lafayette,4,No,No,No,Fewer than 5 openings a year
 Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Lake Charles,10,Yes,No,No,
-Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Alexandria,4,No,No,No,
+Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Alexandria,4,No,No,No,Fewer than 5 openings a year
 Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Shreveport,9,No,No,No,
-Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Monroe,1,No,No,No,
+Boilermakers (Tank & Boiler Builders),Skilled Trades,47-2011,Monroe,1,No,No,No,Fewer than 5 openings a year
 Aircraft Mechanics,Skilled Trades,49-3011,New Orleans,41,Yes,No,No,
 Aircraft Mechanics,Skilled Trades,49-3011,Baton Rouge,11,No,No,No,
-Aircraft Mechanics,Skilled Trades,49-3011,Houma,4,No,No,No,
+Aircraft Mechanics,Skilled Trades,49-3011,Houma,4,No,No,No,Fewer than 5 openings a year
 Aircraft Mechanics,Skilled Trades,49-3011,Lafayette,33,Yes,Yes,No,
 Aircraft Mechanics,Skilled Trades,49-3011,Lake Charles,14,Yes,Yes,No,
 Aircraft Mechanics,Skilled Trades,49-3011,Alexandria,5,No,No,No,
 Aircraft Mechanics,Skilled Trades,49-3011,Shreveport,11,No,No,No,
-Aircraft Mechanics,Skilled Trades,49-3011,Monroe,2,No,No,No,
+Aircraft Mechanics,Skilled Trades,49-3011,Monroe,2,No,No,No,Fewer than 5 openings a year
 Chemical Lab Technicians,Skilled Trades,19-4031,New Orleans,30,Yes,No,No,
 Chemical Lab Technicians,Skilled Trades,19-4031,Baton Rouge,52,Yes,Yes,No,
-Chemical Lab Technicians,Skilled Trades,19-4031,Houma,3,No,No,No,
+Chemical Lab Technicians,Skilled Trades,19-4031,Houma,3,No,No,No,Fewer than 5 openings a year
 Chemical Lab Technicians,Skilled Trades,19-4031,Lafayette,7,No,No,No,
 Chemical Lab Technicians,Skilled Trades,19-4031,Lake Charles,16,Yes,Yes,No,
-Chemical Lab Technicians,Skilled Trades,19-4031,Alexandria,1,No,No,No,
+Chemical Lab Technicians,Skilled Trades,19-4031,Alexandria,1,No,No,No,Fewer than 5 openings a year
 Chemical Lab Technicians,Skilled Trades,19-4031,Shreveport,8,No,No,No,
-Chemical Lab Technicians,Skilled Trades,19-4031,Monroe,2,No,No,No,
+Chemical Lab Technicians,Skilled Trades,19-4031,Monroe,2,No,No,No,Fewer than 5 openings a year
 Power Line Workers,Skilled Trades,49-9051,New Orleans,17,No,No,No,
 Power Line Workers,Skilled Trades,49-9051,Baton Rouge,41,Yes,No,No,
-Power Line Workers,Skilled Trades,49-9051,Houma,3,No,No,No,
+Power Line Workers,Skilled Trades,49-9051,Houma,3,No,No,No,Fewer than 5 openings a year
 Power Line Workers,Skilled Trades,49-9051,Lafayette,9,No,No,No,
 Power Line Workers,Skilled Trades,49-9051,Lake Charles,16,Yes,Yes,No,
 Power Line Workers,Skilled Trades,49-9051,Alexandria,14,No,No,No,
@@ -193,52 +193,52 @@ Power Line Workers,Skilled Trades,49-9051,Shreveport,8,No,No,No,
 Power Line Workers,Skilled Trades,49-9051,Monroe,7,Yes,No,No,
 Insulation Installers,Skilled Trades,47-2131,New Orleans,10,No,No,No,
 Insulation Installers,Skilled Trades,47-2131,Baton Rouge,65,Yes,Yes,No,
-Insulation Installers,Skilled Trades,47-2131,Houma,2,No,No,No,
-Insulation Installers,Skilled Trades,47-2131,Lafayette,4,No,No,No,
+Insulation Installers,Skilled Trades,47-2131,Houma,2,No,No,No,Fewer than 5 openings a year
+Insulation Installers,Skilled Trades,47-2131,Lafayette,4,No,No,No,Fewer than 5 openings a year
 Insulation Installers,Skilled Trades,47-2131,Lake Charles,17,Yes,Yes,Yes,Regional specialty
-Insulation Installers,Skilled Trades,47-2131,Alexandria,1,No,No,No,
-Insulation Installers,Skilled Trades,47-2131,Shreveport,3,No,No,No,
-Insulation Installers,Skilled Trades,47-2131,Monroe,1,No,No,No,
-Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",New Orleans,3,No,No,No,
+Insulation Installers,Skilled Trades,47-2131,Alexandria,1,No,No,No,Fewer than 5 openings a year
+Insulation Installers,Skilled Trades,47-2131,Shreveport,3,No,No,No,Fewer than 5 openings a year
+Insulation Installers,Skilled Trades,47-2131,Monroe,1,No,No,No,Fewer than 5 openings a year
+Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",New Orleans,3,No,No,No,Fewer than 5 openings a year
 Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",Baton Rouge,18,No,No,No,
-Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",Houma,2,No,No,No,
-Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",Lafayette,4,No,No,No,
+Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",Houma,2,No,No,No,Fewer than 5 openings a year
+Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",Lafayette,4,No,No,No,Fewer than 5 openings a year
 Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",Lake Charles,15,Yes,No,No,
 Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",Alexandria,22,Yes,Yes,No,
 Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",Shreveport,30,Yes,Yes,No,
 Sawmill & Woodworking Machine Operators,Skilled Trades,"51-7041, 51-7042",Monroe,6,No,No,No,
-Millwrights,Skilled Trades,49-9044,New Orleans,11,No,No,No,
-Millwrights,Skilled Trades,49-9044,Baton Rouge,26,Yes,No,No,
-Millwrights,Skilled Trades,49-9044,Houma,2,No,No,No,
-Millwrights,Skilled Trades,49-9044,Lafayette,3,No,No,No,
-Millwrights,Skilled Trades,49-9044,Lake Charles,8,Yes,No,No,
-Millwrights,Skilled Trades,49-9044,Alexandria,3,No,No,No,
-Millwrights,Skilled Trades,49-9044,Shreveport,26,Yes,Yes,Yes,Regional specialty
-Millwrights,Skilled Trades,49-9044,Monroe,4,No,No,No,
+Millwrights (Factory Machine Installers),Skilled Trades,49-9044,New Orleans,11,No,No,No,
+Millwrights (Factory Machine Installers),Skilled Trades,49-9044,Baton Rouge,26,Yes,No,No,
+Millwrights (Factory Machine Installers),Skilled Trades,49-9044,Houma,2,No,No,No,Fewer than 5 openings a year
+Millwrights (Factory Machine Installers),Skilled Trades,49-9044,Lafayette,3,No,No,No,Fewer than 5 openings a year
+Millwrights (Factory Machine Installers),Skilled Trades,49-9044,Lake Charles,8,Yes,No,No,
+Millwrights (Factory Machine Installers),Skilled Trades,49-9044,Alexandria,3,No,No,No,Fewer than 5 openings a year
+Millwrights (Factory Machine Installers),Skilled Trades,49-9044,Shreveport,26,Yes,Yes,Yes,Regional specialty
+Millwrights (Factory Machine Installers),Skilled Trades,49-9044,Monroe,4,No,No,No,Fewer than 5 openings a year
 Elevator Installers & Repairers,Skilled Trades,47-4021,New Orleans,33,Yes,Yes,Yes,Regional specialty
 Elevator Installers & Repairers,Skilled Trades,47-4021,Baton Rouge,31,Yes,Yes,No,
-Elevator Installers & Repairers,Skilled Trades,47-4021,Houma,4,No,No,No,
-Elevator Installers & Repairers,Skilled Trades,47-4021,Lafayette,2,No,No,No,
-Elevator Installers & Repairers,Skilled Trades,47-4021,Lake Charles,1,No,No,No,
-Elevator Installers & Repairers,Skilled Trades,47-4021,Alexandria,0,No,No,No,
-Elevator Installers & Repairers,Skilled Trades,47-4021,Shreveport,0,No,No,No,
-Elevator Installers & Repairers,Skilled Trades,47-4021,Monroe,0,No,No,No,
-Power Substation Technicians,Skilled Trades,49-2095,New Orleans,12,No,No,No,
-Power Substation Technicians,Skilled Trades,49-2095,Baton Rouge,6,No,No,No,
-Power Substation Technicians,Skilled Trades,49-2095,Houma,4,No,No,No,
-Power Substation Technicians,Skilled Trades,49-2095,Lafayette,16,Yes,Yes,Yes,Regional specialty
-Power Substation Technicians,Skilled Trades,49-2095,Lake Charles,1,No,No,No,
-Power Substation Technicians,Skilled Trades,49-2095,Alexandria,2,No,No,No,
-Power Substation Technicians,Skilled Trades,49-2095,Shreveport,2,No,No,No,
-Power Substation Technicians,Skilled Trades,49-2095,Monroe,6,Yes,Yes,Yes,Regional specialty
+Elevator Installers & Repairers,Skilled Trades,47-4021,Houma,4,No,No,No,Fewer than 5 openings a year
+Elevator Installers & Repairers,Skilled Trades,47-4021,Lafayette,2,No,No,No,Fewer than 5 openings a year
+Elevator Installers & Repairers,Skilled Trades,47-4021,Lake Charles,1,No,No,No,Fewer than 5 openings a year
+Elevator Installers & Repairers,Skilled Trades,47-4021,Alexandria,0,No,No,No,Fewer than 5 openings a year
+Elevator Installers & Repairers,Skilled Trades,47-4021,Shreveport,0,No,No,No,Fewer than 5 openings a year
+Elevator Installers & Repairers,Skilled Trades,47-4021,Monroe,0,No,No,No,Fewer than 5 openings a year
+Power Plant & Substation Techs,Skilled Trades,49-2095,New Orleans,12,No,No,No,
+Power Plant & Substation Techs,Skilled Trades,49-2095,Baton Rouge,6,No,No,No,
+Power Plant & Substation Techs,Skilled Trades,49-2095,Houma,4,No,No,No,Fewer than 5 openings a year
+Power Plant & Substation Techs,Skilled Trades,49-2095,Lafayette,16,Yes,Yes,Yes,Regional specialty
+Power Plant & Substation Techs,Skilled Trades,49-2095,Lake Charles,1,No,No,No,Fewer than 5 openings a year
+Power Plant & Substation Techs,Skilled Trades,49-2095,Alexandria,2,No,No,No,Fewer than 5 openings a year
+Power Plant & Substation Techs,Skilled Trades,49-2095,Shreveport,2,No,No,No,Fewer than 5 openings a year
+Power Plant & Substation Techs,Skilled Trades,49-2095,Monroe,6,Yes,Yes,Yes,Regional specialty
 Commercial Divers,Skilled Trades,49-9092,New Orleans,9,No,No,No,
 Commercial Divers,Skilled Trades,49-9092,Baton Rouge,8,No,No,No,
 Commercial Divers,Skilled Trades,49-9092,Houma,16,Yes,Yes,Yes,Regional specialty
-Commercial Divers,Skilled Trades,49-9092,Lafayette,4,No,No,No,
-Commercial Divers,Skilled Trades,49-9092,Lake Charles,2,No,No,No,
-Commercial Divers,Skilled Trades,49-9092,Alexandria,0,No,No,No,
-Commercial Divers,Skilled Trades,49-9092,Shreveport,3,No,No,No,
-Commercial Divers,Skilled Trades,49-9092,Monroe,0,No,No,No,
+Commercial Divers,Skilled Trades,49-9092,Lafayette,4,No,No,No,Fewer than 5 openings a year
+Commercial Divers,Skilled Trades,49-9092,Lake Charles,2,No,No,No,Fewer than 5 openings a year
+Commercial Divers,Skilled Trades,49-9092,Alexandria,0,No,No,No,Fewer than 5 openings a year
+Commercial Divers,Skilled Trades,49-9092,Shreveport,3,No,No,No,Fewer than 5 openings a year
+Commercial Divers,Skilled Trades,49-9092,Monroe,0,No,No,No,Fewer than 5 openings a year
 Nursing Assistants (CNAs),Healthcare,31-1131,New Orleans,725,Yes,No,Yes,Most openings in the region
 Nursing Assistants (CNAs),Healthcare,31-1131,Baton Rouge,658,Yes,No,Yes,Most openings in the region
 Nursing Assistants (CNAs),Healthcare,31-1131,Houma,102,Yes,No,Yes,Most openings in the region
@@ -367,14 +367,14 @@ X-Ray Techs,Healthcare,29-2034,Lake Charles,10,Yes,No,No,
 X-Ray Techs,Healthcare,29-2034,Alexandria,13,Yes,No,No,
 X-Ray Techs,Healthcare,29-2034,Shreveport,24,Yes,No,No,
 X-Ray Techs,Healthcare,29-2034,Monroe,12,Yes,No,No,
-Dental Hygienists,Healthcare,29-1292,New Orleans,62,Yes,No,No,
-Dental Hygienists,Healthcare,29-1292,Baton Rouge,39,Yes,No,No,
-Dental Hygienists,Healthcare,29-1292,Houma,7,Yes,No,No,
-Dental Hygienists,Healthcare,29-1292,Lafayette,20,Yes,No,No,
-Dental Hygienists,Healthcare,29-1292,Lake Charles,6,No,No,No,
-Dental Hygienists,Healthcare,29-1292,Alexandria,6,Yes,No,No,
-Dental Hygienists,Healthcare,29-1292,Shreveport,19,Yes,No,No,
-Dental Hygienists,Healthcare,29-1292,Monroe,13,Yes,No,No,
+Dental Hygienists (Teeth Cleaning),Healthcare,29-1292,New Orleans,62,Yes,No,No,
+Dental Hygienists (Teeth Cleaning),Healthcare,29-1292,Baton Rouge,39,Yes,No,No,
+Dental Hygienists (Teeth Cleaning),Healthcare,29-1292,Houma,7,Yes,No,No,
+Dental Hygienists (Teeth Cleaning),Healthcare,29-1292,Lafayette,20,Yes,No,No,
+Dental Hygienists (Teeth Cleaning),Healthcare,29-1292,Lake Charles,6,No,No,No,
+Dental Hygienists (Teeth Cleaning),Healthcare,29-1292,Alexandria,6,Yes,No,No,
+Dental Hygienists (Teeth Cleaning),Healthcare,29-1292,Shreveport,19,Yes,No,No,
+Dental Hygienists (Teeth Cleaning),Healthcare,29-1292,Monroe,13,Yes,No,No,
 Respiratory (Breathing) Therapists,Healthcare,29-1126,New Orleans,54,Yes,No,No,
 Respiratory (Breathing) Therapists,Healthcare,29-1126,Baton Rouge,28,Yes,No,No,
 Respiratory (Breathing) Therapists,Healthcare,29-1126,Houma,7,Yes,No,No,
@@ -391,19 +391,19 @@ Physical Therapists,Healthcare,29-1123,Lake Charles,10,Yes,No,No,
 Physical Therapists,Healthcare,29-1123,Alexandria,10,Yes,No,No,
 Physical Therapists,Healthcare,29-1123,Shreveport,19,Yes,No,No,
 Physical Therapists,Healthcare,29-1123,Monroe,9,Yes,No,No,
-Occupational Therapists,Healthcare,29-1122,New Orleans,48,Yes,No,No,
-Occupational Therapists,Healthcare,29-1122,Baton Rouge,31,Yes,No,No,
-Occupational Therapists,Healthcare,29-1122,Houma,8,Yes,No,No,
-Occupational Therapists,Healthcare,29-1122,Lafayette,12,No,No,No,
-Occupational Therapists,Healthcare,29-1122,Lake Charles,7,No,No,No,
-Occupational Therapists,Healthcare,29-1122,Alexandria,8,Yes,No,No,
-Occupational Therapists,Healthcare,29-1122,Shreveport,15,Yes,No,No,
-Occupational Therapists,Healthcare,29-1122,Monroe,7,Yes,No,No,
+Occupational Therapists (Everyday Skills),Healthcare,29-1122,New Orleans,48,Yes,No,No,
+Occupational Therapists (Everyday Skills),Healthcare,29-1122,Baton Rouge,31,Yes,No,No,
+Occupational Therapists (Everyday Skills),Healthcare,29-1122,Houma,8,Yes,No,No,
+Occupational Therapists (Everyday Skills),Healthcare,29-1122,Lafayette,12,No,No,No,
+Occupational Therapists (Everyday Skills),Healthcare,29-1122,Lake Charles,7,No,No,No,
+Occupational Therapists (Everyday Skills),Healthcare,29-1122,Alexandria,8,Yes,No,No,
+Occupational Therapists (Everyday Skills),Healthcare,29-1122,Shreveport,15,Yes,No,No,
+Occupational Therapists (Everyday Skills),Healthcare,29-1122,Monroe,7,Yes,No,No,
 Surgical Techs,Healthcare,29-2055,New Orleans,44,Yes,No,No,
 Surgical Techs,Healthcare,29-2055,Baton Rouge,39,Yes,No,No,
 Surgical Techs,Healthcare,29-2055,Houma,5,No,No,No,
 Surgical Techs,Healthcare,29-2055,Lafayette,14,No,No,No,
-Surgical Techs,Healthcare,29-2055,Lake Charles,4,No,No,No,
+Surgical Techs,Healthcare,29-2055,Lake Charles,4,No,No,No,Fewer than 5 openings a year
 Surgical Techs,Healthcare,29-2055,Alexandria,6,Yes,No,No,
 Surgical Techs,Healthcare,29-2055,Shreveport,15,Yes,No,No,
 Surgical Techs,Healthcare,29-2055,Monroe,5,No,No,No,
@@ -412,31 +412,31 @@ Massage Therapists,Healthcare,31-9011,Baton Rouge,40,Yes,No,No,
 Massage Therapists,Healthcare,31-9011,Houma,6,No,No,No,
 Massage Therapists,Healthcare,31-9011,Lafayette,9,No,No,No,
 Massage Therapists,Healthcare,31-9011,Lake Charles,18,Yes,Yes,Yes,Regional specialty
-Massage Therapists,Healthcare,31-9011,Alexandria,3,No,No,No,
+Massage Therapists,Healthcare,31-9011,Alexandria,3,No,No,No,Fewer than 5 openings a year
 Massage Therapists,Healthcare,31-9011,Shreveport,10,No,No,No,
-Massage Therapists,Healthcare,31-9011,Monroe,3,No,No,No,
+Massage Therapists,Healthcare,31-9011,Monroe,3,No,No,No,Fewer than 5 openings a year
 Physician Assistants,Healthcare,29-1071,New Orleans,55,Yes,Yes,Yes,Regional specialty
 Physician Assistants,Healthcare,29-1071,Baton Rouge,27,Yes,No,No,
 Physician Assistants,Healthcare,29-1071,Houma,5,Yes,No,No,
 Physician Assistants,Healthcare,29-1071,Lafayette,9,No,No,No,
-Physician Assistants,Healthcare,29-1071,Lake Charles,3,No,No,No,
-Physician Assistants,Healthcare,29-1071,Alexandria,4,No,No,No,
+Physician Assistants,Healthcare,29-1071,Lake Charles,3,No,No,No,Fewer than 5 openings a year
+Physician Assistants,Healthcare,29-1071,Alexandria,4,No,No,No,Fewer than 5 openings a year
 Physician Assistants,Healthcare,29-1071,Shreveport,12,No,No,No,
-Physician Assistants,Healthcare,29-1071,Monroe,4,No,No,No,
-Occupational Therapy Assistants,Healthcare,31-2011,New Orleans,29,Yes,No,No,
-Occupational Therapy Assistants,Healthcare,31-2011,Baton Rouge,20,No,No,No,
-Occupational Therapy Assistants,Healthcare,31-2011,Houma,7,Yes,No,No,
-Occupational Therapy Assistants,Healthcare,31-2011,Lafayette,8,No,No,No,
-Occupational Therapy Assistants,Healthcare,31-2011,Lake Charles,9,Yes,No,No,
-Occupational Therapy Assistants,Healthcare,31-2011,Alexandria,10,Yes,Yes,Yes,Regional specialty
-Occupational Therapy Assistants,Healthcare,31-2011,Shreveport,15,Yes,No,No,
-Occupational Therapy Assistants,Healthcare,31-2011,Monroe,8,Yes,No,No,
+Physician Assistants,Healthcare,29-1071,Monroe,4,No,No,No,Fewer than 5 openings a year
+Occupational Therapy Assistants (Everyday Skills),Healthcare,31-2011,New Orleans,29,Yes,No,No,
+Occupational Therapy Assistants (Everyday Skills),Healthcare,31-2011,Baton Rouge,20,No,No,No,
+Occupational Therapy Assistants (Everyday Skills),Healthcare,31-2011,Houma,7,Yes,No,No,
+Occupational Therapy Assistants (Everyday Skills),Healthcare,31-2011,Lafayette,8,No,No,No,
+Occupational Therapy Assistants (Everyday Skills),Healthcare,31-2011,Lake Charles,9,Yes,No,No,
+Occupational Therapy Assistants (Everyday Skills),Healthcare,31-2011,Alexandria,10,Yes,Yes,Yes,Regional specialty
+Occupational Therapy Assistants (Everyday Skills),Healthcare,31-2011,Shreveport,15,Yes,No,No,
+Occupational Therapy Assistants (Everyday Skills),Healthcare,31-2011,Monroe,8,Yes,No,No,
 Software Developers,"Science, Tech, and Engineering",15-1252,New Orleans,77,Yes,No,Yes,Most openings in the region
 Software Developers,"Science, Tech, and Engineering",15-1252,Baton Rouge,88,Yes,No,Yes,Most openings in the region
-Software Developers,"Science, Tech, and Engineering",15-1252,Houma,4,No,No,No,
+Software Developers,"Science, Tech, and Engineering",15-1252,Houma,4,No,No,No,Fewer than 5 openings a year
 Software Developers,"Science, Tech, and Engineering",15-1252,Lafayette,49,Yes,No,Yes,Most openings in the region
 Software Developers,"Science, Tech, and Engineering",15-1252,Lake Charles,6,No,No,No,
-Software Developers,"Science, Tech, and Engineering",15-1252,Alexandria,4,No,No,Yes,Added so the region shows a full list
+Software Developers,"Science, Tech, and Engineering",15-1252,Alexandria,4,No,No,No,Fewer than 5 openings a year
 Software Developers,"Science, Tech, and Engineering",15-1252,Shreveport,23,Yes,No,Yes,Most openings in the region
 Software Developers,"Science, Tech, and Engineering",15-1252,Monroe,12,Yes,No,Yes,Most openings in the region
 Computer Support Techs (IT Help Desk),"Science, Tech, and Engineering",15-1232,New Orleans,86,Yes,No,Yes,Most openings in the region
@@ -457,18 +457,18 @@ Civil Engineers,"Science, Tech, and Engineering",17-2051,Shreveport,17,Yes,No,Ye
 Civil Engineers,"Science, Tech, and Engineering",17-2051,Monroe,10,Yes,No,Yes,Most openings in the region
 Business Technology Analysts,"Science, Tech, and Engineering",15-1211,New Orleans,41,Yes,No,No,
 Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Baton Rouge,60,Yes,Yes,No,
-Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Houma,3,No,No,No,
+Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Houma,3,No,No,No,Fewer than 5 openings a year
 Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Lafayette,17,Yes,No,Yes,Most openings in the region
-Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Lake Charles,4,No,No,No,
-Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Alexandria,4,No,No,Yes,Added so the region shows a full list
+Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Lake Charles,4,No,No,No,Fewer than 5 openings a year
+Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Alexandria,4,No,No,No,Fewer than 5 openings a year
 Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Shreveport,11,No,No,Yes,Added so the region shows a full list
 Business Technology Analysts,"Science, Tech, and Engineering",15-1211,Monroe,5,No,No,No,
 Environmental Scientists,"Science, Tech, and Engineering",19-2041,New Orleans,38,Yes,No,No,
 Environmental Scientists,"Science, Tech, and Engineering",19-2041,Baton Rouge,81,Yes,Yes,Yes,Most openings in the region
-Environmental Scientists,"Science, Tech, and Engineering",19-2041,Houma,3,No,No,No,
+Environmental Scientists,"Science, Tech, and Engineering",19-2041,Houma,3,No,No,No,Fewer than 5 openings a year
 Environmental Scientists,"Science, Tech, and Engineering",19-2041,Lafayette,9,No,No,No,
 Environmental Scientists,"Science, Tech, and Engineering",19-2041,Lake Charles,6,No,No,No,
-Environmental Scientists,"Science, Tech, and Engineering",19-2041,Alexandria,4,No,No,Yes,Added so the region shows a full list
+Environmental Scientists,"Science, Tech, and Engineering",19-2041,Alexandria,4,No,No,No,Fewer than 5 openings a year
 Environmental Scientists,"Science, Tech, and Engineering",19-2041,Shreveport,6,No,No,No,
 Environmental Scientists,"Science, Tech, and Engineering",19-2041,Monroe,5,No,No,No,
 Industrial Engineers,"Science, Tech, and Engineering",17-2112,New Orleans,57,Yes,No,Yes,Most openings in the region
@@ -476,15 +476,15 @@ Industrial Engineers,"Science, Tech, and Engineering",17-2112,Baton Rouge,41,Yes
 Industrial Engineers,"Science, Tech, and Engineering",17-2112,Houma,6,No,No,No,
 Industrial Engineers,"Science, Tech, and Engineering",17-2112,Lafayette,8,No,No,No,
 Industrial Engineers,"Science, Tech, and Engineering",17-2112,Lake Charles,11,Yes,No,No,
-Industrial Engineers,"Science, Tech, and Engineering",17-2112,Alexandria,2,No,No,No,
+Industrial Engineers,"Science, Tech, and Engineering",17-2112,Alexandria,2,No,No,No,Fewer than 5 openings a year
 Industrial Engineers,"Science, Tech, and Engineering",17-2112,Shreveport,13,Yes,No,Yes,Most openings in the region
-Industrial Engineers,"Science, Tech, and Engineering",17-2112,Monroe,4,No,No,No,
+Industrial Engineers,"Science, Tech, and Engineering",17-2112,Monroe,4,No,No,No,Fewer than 5 openings a year
 Drafters (Building & Road Plans),"Science, Tech, and Engineering",17-3011,New Orleans,33,Yes,No,No,
 Drafters (Building & Road Plans),"Science, Tech, and Engineering",17-3011,Baton Rouge,43,Yes,No,No,
 Drafters (Building & Road Plans),"Science, Tech, and Engineering",17-3011,Houma,9,Yes,Yes,Yes,Most openings in the region
 Drafters (Building & Road Plans),"Science, Tech, and Engineering",17-3011,Lafayette,11,No,No,No,
 Drafters (Building & Road Plans),"Science, Tech, and Engineering",17-3011,Lake Charles,9,Yes,No,No,
-Drafters (Building & Road Plans),"Science, Tech, and Engineering",17-3011,Alexandria,2,No,No,No,
+Drafters (Building & Road Plans),"Science, Tech, and Engineering",17-3011,Alexandria,2,No,No,No,Fewer than 5 openings a year
 Drafters (Building & Road Plans),"Science, Tech, and Engineering",17-3011,Shreveport,7,No,No,No,
 Drafters (Building & Road Plans),"Science, Tech, and Engineering",17-3011,Monroe,7,Yes,No,No,
 Mechanical Engineers,"Science, Tech, and Engineering",17-2141,New Orleans,42,Yes,No,Yes,Most openings in the region
@@ -492,7 +492,7 @@ Mechanical Engineers,"Science, Tech, and Engineering",17-2141,Baton Rouge,36,Yes
 Mechanical Engineers,"Science, Tech, and Engineering",17-2141,Houma,5,No,No,No,
 Mechanical Engineers,"Science, Tech, and Engineering",17-2141,Lafayette,9,No,No,No,
 Mechanical Engineers,"Science, Tech, and Engineering",17-2141,Lake Charles,10,Yes,No,No,
-Mechanical Engineers,"Science, Tech, and Engineering",17-2141,Alexandria,2,No,No,No,
+Mechanical Engineers,"Science, Tech, and Engineering",17-2141,Alexandria,2,No,No,No,Fewer than 5 openings a year
 Mechanical Engineers,"Science, Tech, and Engineering",17-2141,Shreveport,7,No,No,No,
 Mechanical Engineers,"Science, Tech, and Engineering",17-2141,Monroe,5,No,No,No,
 Land Surveyors,"Science, Tech, and Engineering",17-1022,New Orleans,26,No,No,No,
@@ -500,57 +500,57 @@ Land Surveyors,"Science, Tech, and Engineering",17-1022,Baton Rouge,27,Yes,No,No
 Land Surveyors,"Science, Tech, and Engineering",17-1022,Houma,10,Yes,Yes,Yes,Most openings in the region
 Land Surveyors,"Science, Tech, and Engineering",17-1022,Lafayette,24,Yes,Yes,Yes,Most openings in the region
 Land Surveyors,"Science, Tech, and Engineering",17-1022,Lake Charles,7,No,No,No,
-Land Surveyors,"Science, Tech, and Engineering",17-1022,Alexandria,2,No,No,No,
+Land Surveyors,"Science, Tech, and Engineering",17-1022,Alexandria,2,No,No,No,Fewer than 5 openings a year
 Land Surveyors,"Science, Tech, and Engineering",17-1022,Shreveport,8,No,No,No,
 Land Surveyors,"Science, Tech, and Engineering",17-1022,Monroe,8,Yes,No,Yes,Most openings in the region
 Architects,"Science, Tech, and Engineering",17-1011,New Orleans,37,Yes,No,No,
 Architects,"Science, Tech, and Engineering",17-1011,Baton Rouge,36,Yes,No,No,
-Architects,"Science, Tech, and Engineering",17-1011,Houma,2,No,No,No,
+Architects,"Science, Tech, and Engineering",17-1011,Houma,2,No,No,No,Fewer than 5 openings a year
 Architects,"Science, Tech, and Engineering",17-1011,Lafayette,13,No,No,No,
 Architects,"Science, Tech, and Engineering",17-1011,Lake Charles,6,No,No,No,
-Architects,"Science, Tech, and Engineering",17-1011,Alexandria,2,No,No,No,
+Architects,"Science, Tech, and Engineering",17-1011,Alexandria,2,No,No,No,Fewer than 5 openings a year
 Architects,"Science, Tech, and Engineering",17-1011,Shreveport,6,No,No,No,
-Architects,"Science, Tech, and Engineering",17-1011,Monroe,4,No,No,No,
+Architects,"Science, Tech, and Engineering",17-1011,Monroe,4,No,No,No,Fewer than 5 openings a year
 Data Scientists,"Science, Tech, and Engineering",15-2051,New Orleans,13,No,No,No,
 Data Scientists,"Science, Tech, and Engineering",15-2051,Baton Rouge,74,Yes,Yes,Yes,Most openings in the region
-Data Scientists,"Science, Tech, and Engineering",15-2051,Houma,1,No,No,No,
-Data Scientists,"Science, Tech, and Engineering",15-2051,Lafayette,3,No,No,No,
+Data Scientists,"Science, Tech, and Engineering",15-2051,Houma,1,No,No,No,Fewer than 5 openings a year
+Data Scientists,"Science, Tech, and Engineering",15-2051,Lafayette,3,No,No,No,Fewer than 5 openings a year
 Data Scientists,"Science, Tech, and Engineering",15-2051,Lake Charles,6,No,No,No,
-Data Scientists,"Science, Tech, and Engineering",15-2051,Alexandria,1,No,No,No,
-Data Scientists,"Science, Tech, and Engineering",15-2051,Shreveport,4,No,No,No,
-Data Scientists,"Science, Tech, and Engineering",15-2051,Monroe,1,No,No,No,
-Industrial Engineering Technicians,"Science, Tech, and Engineering",17-3026,New Orleans,12,No,No,No,
-Industrial Engineering Technicians,"Science, Tech, and Engineering",17-3026,Baton Rouge,63,Yes,Yes,Yes,Most openings in the region
-Industrial Engineering Technicians,"Science, Tech, and Engineering",17-3026,Houma,3,No,No,No,
-Industrial Engineering Technicians,"Science, Tech, and Engineering",17-3026,Lafayette,0,No,No,No,
-Industrial Engineering Technicians,"Science, Tech, and Engineering",17-3026,Lake Charles,13,Yes,Yes,Yes,Most openings in the region
-Industrial Engineering Technicians,"Science, Tech, and Engineering",17-3026,Alexandria,0,No,No,No,
-Industrial Engineering Technicians,"Science, Tech, and Engineering",17-3026,Shreveport,2,No,No,No,
-Industrial Engineering Technicians,"Science, Tech, and Engineering",17-3026,Monroe,0,No,No,No,
+Data Scientists,"Science, Tech, and Engineering",15-2051,Alexandria,1,No,No,No,Fewer than 5 openings a year
+Data Scientists,"Science, Tech, and Engineering",15-2051,Shreveport,4,No,No,No,Fewer than 5 openings a year
+Data Scientists,"Science, Tech, and Engineering",15-2051,Monroe,1,No,No,No,Fewer than 5 openings a year
+Industrial Engineering Techs (Factory Efficiency),"Science, Tech, and Engineering",17-3026,New Orleans,12,No,No,No,
+Industrial Engineering Techs (Factory Efficiency),"Science, Tech, and Engineering",17-3026,Baton Rouge,63,Yes,Yes,Yes,Most openings in the region
+Industrial Engineering Techs (Factory Efficiency),"Science, Tech, and Engineering",17-3026,Houma,3,No,No,No,Fewer than 5 openings a year
+Industrial Engineering Techs (Factory Efficiency),"Science, Tech, and Engineering",17-3026,Lafayette,0,No,No,No,Fewer than 5 openings a year
+Industrial Engineering Techs (Factory Efficiency),"Science, Tech, and Engineering",17-3026,Lake Charles,13,Yes,Yes,Yes,Most openings in the region
+Industrial Engineering Techs (Factory Efficiency),"Science, Tech, and Engineering",17-3026,Alexandria,0,No,No,No,Fewer than 5 openings a year
+Industrial Engineering Techs (Factory Efficiency),"Science, Tech, and Engineering",17-3026,Shreveport,2,No,No,No,Fewer than 5 openings a year
+Industrial Engineering Techs (Factory Efficiency),"Science, Tech, and Engineering",17-3026,Monroe,0,No,No,No,Fewer than 5 openings a year
 Surveying & Mapping Technicians,"Science, Tech, and Engineering",17-3031,New Orleans,24,Yes,No,No,
 Surveying & Mapping Technicians,"Science, Tech, and Engineering",17-3031,Baton Rouge,22,Yes,No,No,
 Surveying & Mapping Technicians,"Science, Tech, and Engineering",17-3031,Houma,8,Yes,Yes,Yes,Most openings in the region
 Surveying & Mapping Technicians,"Science, Tech, and Engineering",17-3031,Lafayette,12,No,No,No,
 Surveying & Mapping Technicians,"Science, Tech, and Engineering",17-3031,Lake Charles,5,No,No,No,
-Surveying & Mapping Technicians,"Science, Tech, and Engineering",17-3031,Alexandria,3,No,No,No,
+Surveying & Mapping Technicians,"Science, Tech, and Engineering",17-3031,Alexandria,3,No,No,No,Fewer than 5 openings a year
 Surveying & Mapping Technicians,"Science, Tech, and Engineering",17-3031,Shreveport,6,No,No,No,
 Surveying & Mapping Technicians,"Science, Tech, and Engineering",17-3031,Monroe,10,Yes,Yes,Yes,Most openings in the region
 Chemists,"Science, Tech, and Engineering",19-2031,New Orleans,11,No,No,No,
 Chemists,"Science, Tech, and Engineering",19-2031,Baton Rouge,18,Yes,No,No,
-Chemists,"Science, Tech, and Engineering",19-2031,Houma,1,No,No,No,
-Chemists,"Science, Tech, and Engineering",19-2031,Lafayette,4,No,No,No,
+Chemists,"Science, Tech, and Engineering",19-2031,Houma,1,No,No,No,Fewer than 5 openings a year
+Chemists,"Science, Tech, and Engineering",19-2031,Lafayette,4,No,No,No,Fewer than 5 openings a year
 Chemists,"Science, Tech, and Engineering",19-2031,Lake Charles,15,Yes,Yes,Yes,Most openings in the region
-Chemists,"Science, Tech, and Engineering",19-2031,Alexandria,1,No,No,No,
-Chemists,"Science, Tech, and Engineering",19-2031,Shreveport,3,No,No,No,
-Chemists,"Science, Tech, and Engineering",19-2031,Monroe,0,No,No,No,
+Chemists,"Science, Tech, and Engineering",19-2031,Alexandria,1,No,No,No,Fewer than 5 openings a year
+Chemists,"Science, Tech, and Engineering",19-2031,Shreveport,3,No,No,No,Fewer than 5 openings a year
+Chemists,"Science, Tech, and Engineering",19-2031,Monroe,0,No,No,No,Fewer than 5 openings a year
 Chemical Engineers,"Science, Tech, and Engineering",17-2041,New Orleans,10,No,No,No,
 Chemical Engineers,"Science, Tech, and Engineering",17-2041,Baton Rouge,23,Yes,No,No,
-Chemical Engineers,"Science, Tech, and Engineering",17-2041,Houma,0,No,No,No,
-Chemical Engineers,"Science, Tech, and Engineering",17-2041,Lafayette,1,No,No,No,
+Chemical Engineers,"Science, Tech, and Engineering",17-2041,Houma,0,No,No,No,Fewer than 5 openings a year
+Chemical Engineers,"Science, Tech, and Engineering",17-2041,Lafayette,1,No,No,No,Fewer than 5 openings a year
 Chemical Engineers,"Science, Tech, and Engineering",17-2041,Lake Charles,8,Yes,Yes,Yes,Regional specialty
-Chemical Engineers,"Science, Tech, and Engineering",17-2041,Alexandria,0,No,No,No,
-Chemical Engineers,"Science, Tech, and Engineering",17-2041,Shreveport,2,No,No,No,
-Chemical Engineers,"Science, Tech, and Engineering",17-2041,Monroe,0,No,No,No,
+Chemical Engineers,"Science, Tech, and Engineering",17-2041,Alexandria,0,No,No,No,Fewer than 5 openings a year
+Chemical Engineers,"Science, Tech, and Engineering",17-2041,Shreveport,2,No,No,No,Fewer than 5 openings a year
+Chemical Engineers,"Science, Tech, and Engineering",17-2041,Monroe,0,No,No,No,Fewer than 5 openings a year
 Accountants,Business,13-2011,New Orleans,352,Yes,No,Yes,Most openings in the region
 Accountants,Business,13-2011,Baton Rouge,302,Yes,No,Yes,Most openings in the region
 Accountants,Business,13-2011,Houma,46,Yes,No,Yes,Most openings in the region
@@ -622,23 +622,23 @@ Supply Chain Planners,Business,13-1081,Lafayette,20,Yes,No,No,
 Supply Chain Planners,Business,13-1081,Lake Charles,21,Yes,No,No,
 Supply Chain Planners,Business,13-1081,Alexandria,10,Yes,No,No,
 Supply Chain Planners,Business,13-1081,Shreveport,19,Yes,No,No,
-Supply Chain Planners,Business,13-1081,Monroe,3,No,No,No,
+Supply Chain Planners,Business,13-1081,Monroe,3,No,No,No,Fewer than 5 openings a year
 Ad Sales Reps,Business,41-3011,New Orleans,36,Yes,No,No,
 Ad Sales Reps,Business,41-3011,Baton Rouge,34,Yes,No,No,
-Ad Sales Reps,Business,41-3011,Houma,2,No,No,No,
+Ad Sales Reps,Business,41-3011,Houma,2,No,No,No,Fewer than 5 openings a year
 Ad Sales Reps,Business,41-3011,Lafayette,11,No,No,No,
-Ad Sales Reps,Business,41-3011,Lake Charles,4,No,No,No,
-Ad Sales Reps,Business,41-3011,Alexandria,4,No,No,No,
+Ad Sales Reps,Business,41-3011,Lake Charles,4,No,No,No,Fewer than 5 openings a year
+Ad Sales Reps,Business,41-3011,Alexandria,4,No,No,No,Fewer than 5 openings a year
 Ad Sales Reps,Business,41-3011,Shreveport,9,No,No,No,
-Ad Sales Reps,Business,41-3011,Monroe,3,No,No,No,
+Ad Sales Reps,Business,41-3011,Monroe,3,No,No,No,Fewer than 5 openings a year
 Financial Advisors,Business,13-2052,New Orleans,36,Yes,No,No,
 Financial Advisors,Business,13-2052,Baton Rouge,21,No,No,No,
 Financial Advisors,Business,13-2052,Houma,5,Yes,No,No,
 Financial Advisors,Business,13-2052,Lafayette,14,Yes,No,No,
 Financial Advisors,Business,13-2052,Lake Charles,5,No,No,No,
-Financial Advisors,Business,13-2052,Alexandria,3,No,No,No,
+Financial Advisors,Business,13-2052,Alexandria,3,No,No,No,Fewer than 5 openings a year
 Financial Advisors,Business,13-2052,Shreveport,13,Yes,No,No,
-Financial Advisors,Business,13-2052,Monroe,4,No,No,No,
+Financial Advisors,Business,13-2052,Monroe,4,No,No,No,Fewer than 5 openings a year
 Truck Drivers,Transportation,"53-3032, 53-3033",New Orleans,1191,Yes,No,Yes,Most openings in the region
 Truck Drivers,Transportation,"53-3032, 53-3033",Baton Rouge,1289,Yes,No,Yes,Most openings in the region
 Truck Drivers,Transportation,"53-3032, 53-3033",Houma,285,Yes,No,Yes,Most openings in the region
@@ -652,17 +652,17 @@ Deckhands,Transportation,53-5011,Baton Rouge,179,Yes,No,Yes,Most openings in the
 Deckhands,Transportation,53-5011,Houma,307,Yes,Yes,Yes,Most openings in the region
 Deckhands,Transportation,53-5011,Lafayette,102,Yes,No,Yes,Most openings in the region
 Deckhands,Transportation,53-5011,Lake Charles,46,Yes,No,Yes,Most openings in the region
-Deckhands,Transportation,53-5011,Alexandria,1,No,No,No,
+Deckhands,Transportation,53-5011,Alexandria,1,No,No,No,Fewer than 5 openings a year
 Deckhands,Transportation,53-5011,Shreveport,8,No,No,Yes,Added so the region shows a full list
-Deckhands,Transportation,53-5011,Monroe,1,No,No,No,
+Deckhands,Transportation,53-5011,Monroe,1,No,No,No,Fewer than 5 openings a year
 Boat Captains & River Pilots,Transportation,53-5021,New Orleans,262,Yes,No,Yes,Most openings in the region
 Boat Captains & River Pilots,Transportation,53-5021,Baton Rouge,106,Yes,No,Yes,Most openings in the region
 Boat Captains & River Pilots,Transportation,53-5021,Houma,212,Yes,Yes,Yes,Most openings in the region
 Boat Captains & River Pilots,Transportation,53-5021,Lafayette,100,Yes,No,Yes,Most openings in the region
 Boat Captains & River Pilots,Transportation,53-5021,Lake Charles,23,Yes,No,Yes,Most openings in the region
-Boat Captains & River Pilots,Transportation,53-5021,Alexandria,0,No,No,No,
+Boat Captains & River Pilots,Transportation,53-5021,Alexandria,0,No,No,No,Fewer than 5 openings a year
 Boat Captains & River Pilots,Transportation,53-5021,Shreveport,7,No,No,No,
-Boat Captains & River Pilots,Transportation,53-5021,Monroe,1,No,No,No,
+Boat Captains & River Pilots,Transportation,53-5021,Monroe,1,No,No,No,Fewer than 5 openings a year
 Forklift Operators,Transportation,53-7051,New Orleans,121,Yes,No,Yes,Most openings in the region
 Forklift Operators,Transportation,53-7051,Baton Rouge,185,Yes,No,Yes,Most openings in the region
 Forklift Operators,Transportation,53-7051,Houma,27,Yes,No,No,
@@ -676,7 +676,7 @@ Port & Cargo Loaders,Transportation,"53-7072, 53-7121",Baton Rouge,39,Yes,No,No,
 Port & Cargo Loaders,Transportation,"53-7072, 53-7121",Houma,19,Yes,No,No,
 Port & Cargo Loaders,Transportation,"53-7072, 53-7121",Lafayette,65,Yes,No,Yes,Most openings in the region
 Port & Cargo Loaders,Transportation,"53-7072, 53-7121",Lake Charles,17,Yes,No,No,
-Port & Cargo Loaders,Transportation,"53-7072, 53-7121",Alexandria,4,No,No,Yes,Added so the region shows a full list
+Port & Cargo Loaders,Transportation,"53-7072, 53-7121",Alexandria,4,No,No,No,Fewer than 5 openings a year
 Port & Cargo Loaders,Transportation,"53-7072, 53-7121",Shreveport,23,Yes,No,Yes,Most openings in the region
 Port & Cargo Loaders,Transportation,"53-7072, 53-7121",Monroe,8,Yes,No,Yes,Most openings in the region
 Crane Operators,Transportation,53-7021,New Orleans,35,No,No,No,
@@ -684,33 +684,33 @@ Crane Operators,Transportation,53-7021,Baton Rouge,58,Yes,No,Yes,Most openings i
 Crane Operators,Transportation,53-7021,Houma,29,Yes,Yes,Yes,Most openings in the region
 Crane Operators,Transportation,53-7021,Lafayette,16,No,No,No,
 Crane Operators,Transportation,53-7021,Lake Charles,11,Yes,No,No,
-Crane Operators,Transportation,53-7021,Alexandria,2,No,No,Yes,Added so the region shows a full list
+Crane Operators,Transportation,53-7021,Alexandria,2,No,No,No,Fewer than 5 openings a year
 Crane Operators,Transportation,53-7021,Shreveport,10,No,No,Yes,Added so the region shows a full list
-Crane Operators,Transportation,53-7021,Monroe,2,No,No,Yes,Added so the region shows a full list
-Ship Engineers,Transportation,53-5031,New Orleans,56,Yes,Yes,Yes,Regional specialty
-Ship Engineers,Transportation,53-5031,Baton Rouge,7,No,No,No,
-Ship Engineers,Transportation,53-5031,Houma,14,Yes,Yes,Yes,Regional specialty
-Ship Engineers,Transportation,53-5031,Lafayette,13,No,No,No,
-Ship Engineers,Transportation,53-5031,Lake Charles,2,No,No,No,
-Ship Engineers,Transportation,53-5031,Alexandria,0,No,No,No,
-Ship Engineers,Transportation,53-5031,Shreveport,0,No,No,No,
-Ship Engineers,Transportation,53-5031,Monroe,0,No,No,No,
-Cargo & Freight Agents,Transportation,43-5011,New Orleans,41,Yes,Yes,No,
-Cargo & Freight Agents,Transportation,43-5011,Baton Rouge,9,No,No,No,
-Cargo & Freight Agents,Transportation,43-5011,Houma,2,No,No,No,
-Cargo & Freight Agents,Transportation,43-5011,Lafayette,4,No,No,No,
-Cargo & Freight Agents,Transportation,43-5011,Lake Charles,5,No,No,No,
-Cargo & Freight Agents,Transportation,43-5011,Alexandria,2,No,No,Yes,Added so the region shows a full list
-Cargo & Freight Agents,Transportation,43-5011,Shreveport,7,No,No,No,
-Cargo & Freight Agents,Transportation,43-5011,Monroe,2,No,No,Yes,Added so the region shows a full list
-Avionics Technicians,Transportation,49-2091,New Orleans,6,No,No,No,
-Avionics Technicians,Transportation,49-2091,Baton Rouge,0,No,No,No,
-Avionics Technicians,Transportation,49-2091,Houma,2,No,No,No,
-Avionics Technicians,Transportation,49-2091,Lafayette,4,No,No,No,
-Avionics Technicians,Transportation,49-2091,Lake Charles,9,Yes,Yes,Yes,Regional specialty
-Avionics Technicians,Transportation,49-2091,Alexandria,1,No,No,No,
-Avionics Technicians,Transportation,49-2091,Shreveport,1,No,No,No,
-Avionics Technicians,Transportation,49-2091,Monroe,0,No,No,No,
+Crane Operators,Transportation,53-7021,Monroe,2,No,No,No,Fewer than 5 openings a year
+Ship Engineers (Engine Room),Transportation,53-5031,New Orleans,56,Yes,Yes,Yes,Regional specialty
+Ship Engineers (Engine Room),Transportation,53-5031,Baton Rouge,7,No,No,No,
+Ship Engineers (Engine Room),Transportation,53-5031,Houma,14,Yes,Yes,Yes,Regional specialty
+Ship Engineers (Engine Room),Transportation,53-5031,Lafayette,13,No,No,No,
+Ship Engineers (Engine Room),Transportation,53-5031,Lake Charles,2,No,No,No,Fewer than 5 openings a year
+Ship Engineers (Engine Room),Transportation,53-5031,Alexandria,0,No,No,No,Fewer than 5 openings a year
+Ship Engineers (Engine Room),Transportation,53-5031,Shreveport,0,No,No,No,Fewer than 5 openings a year
+Ship Engineers (Engine Room),Transportation,53-5031,Monroe,0,No,No,No,Fewer than 5 openings a year
+Shipping & Freight Agents,Transportation,43-5011,New Orleans,41,Yes,Yes,No,
+Shipping & Freight Agents,Transportation,43-5011,Baton Rouge,9,No,No,No,
+Shipping & Freight Agents,Transportation,43-5011,Houma,2,No,No,No,Fewer than 5 openings a year
+Shipping & Freight Agents,Transportation,43-5011,Lafayette,4,No,No,No,Fewer than 5 openings a year
+Shipping & Freight Agents,Transportation,43-5011,Lake Charles,5,No,No,No,
+Shipping & Freight Agents,Transportation,43-5011,Alexandria,2,No,No,No,Fewer than 5 openings a year
+Shipping & Freight Agents,Transportation,43-5011,Shreveport,7,No,No,No,
+Shipping & Freight Agents,Transportation,43-5011,Monroe,2,No,No,No,Fewer than 5 openings a year
+Avionics (Aircraft Electronics) Techs,Transportation,49-2091,New Orleans,6,No,No,No,
+Avionics (Aircraft Electronics) Techs,Transportation,49-2091,Baton Rouge,0,No,No,No,Fewer than 5 openings a year
+Avionics (Aircraft Electronics) Techs,Transportation,49-2091,Houma,2,No,No,No,Fewer than 5 openings a year
+Avionics (Aircraft Electronics) Techs,Transportation,49-2091,Lafayette,4,No,No,No,Fewer than 5 openings a year
+Avionics (Aircraft Electronics) Techs,Transportation,49-2091,Lake Charles,9,Yes,Yes,Yes,Regional specialty
+Avionics (Aircraft Electronics) Techs,Transportation,49-2091,Alexandria,1,No,No,No,Fewer than 5 openings a year
+Avionics (Aircraft Electronics) Techs,Transportation,49-2091,Shreveport,1,No,No,No,Fewer than 5 openings a year
+Avionics (Aircraft Electronics) Techs,Transportation,49-2091,Monroe,0,No,No,No,Fewer than 5 openings a year
 Teachers (K–12),Teaching & Public Service,"25-2012, 25-2021, 25-2022, 25-2031",New Orleans,819,Yes,No,Yes,Most openings in the region
 Teachers (K–12),Teaching & Public Service,"25-2012, 25-2021, 25-2022, 25-2031",Baton Rouge,758,Yes,No,Yes,Most openings in the region
 Teachers (K–12),Teaching & Public Service,"25-2012, 25-2021, 25-2022, 25-2031",Houma,128,Yes,No,Yes,Most openings in the region

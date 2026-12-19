@@ -21,7 +21,7 @@ Business,,Ad Sales Reps,41-3011,After high school,Advertising Sales Agents
 "Science, Tech, and Engineering",,Drafters (Building & Road Plans),17-3011,Certificate or 2-year degree,Architectural and Civil Drafters
 "Science, Tech, and Engineering",,Environmental Scientists,19-2041,4-year degree or more,"Environmental Scientists and Specialists, Including Health"
 "Science, Tech, and Engineering",,Computer Support Techs (IT Help Desk),15-1232,Certificate or 2-year degree,Computer User Support Specialists
-"Science, Tech, and Engineering",,Industrial Engineering Technicians,17-3026,Certificate or 2-year degree,Industrial Engineering Technologists and Technicians
+"Science, Tech, and Engineering",,Industrial Engineering Techs (Factory Efficiency),17-3026,Certificate or 2-year degree,Industrial Engineering Technologists and Technicians
 "Science, Tech, and Engineering",,Chemists,19-2031,4-year degree or more,Chemists
 "Science, Tech, and Engineering",,Chemical Engineers,17-2041,4-year degree or more,Chemical Engineers
 "Science, Tech, and Engineering",,Surveying & Mapping Technicians,17-3031,After high school,Surveying and Mapping Technicians
@@ -48,9 +48,9 @@ Skilled Trades & Related,Make (Plants & Production),Chemical Lab Technicians,19-
 Skilled Trades & Related,Make (Plants & Production),Sawmill & Woodworking Machine Operators,"51-7041, 51-7042",After high school,"Sawing and Woodworking Machine Setters, Operators, and Tenders"
 Skilled Trades & Related,Build (Construction),Insulation Installers,47-2131,After high school,"Insulation Workers, Floor, Ceiling, and Wall"
 Skilled Trades & Related,Fix (Mechanics & Repair),Power Line Workers,49-9051,After high school,Electrical Power-Line Installers and Repairers
-Skilled Trades & Related,Fix (Mechanics & Repair),Millwrights,49-9044,After high school,Millwrights
-Skilled Trades & Related,Fix (Mechanics & Repair),Power Substation Technicians,49-2095,Certificate or 2-year degree,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay"
-Skilled Trades & Related,Fix (Mechanics & Repair),Telecom Installers & Repairers,"49-2022, 49-9052",After high school,Telecommunications Equipment and Line Installers and Repairers
+Skilled Trades & Related,Fix (Mechanics & Repair),Millwrights (Factory Machine Installers),49-9044,After high school,Millwrights
+Skilled Trades & Related,Fix (Mechanics & Repair),Power Plant & Substation Techs,49-2095,Certificate or 2-year degree,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay"
+Skilled Trades & Related,Fix (Mechanics & Repair),Internet & Phone Line Installers,"49-2022, 49-9052",After high school,Telecommunications Equipment and Line Installers and Repairers
 Skilled Trades & Related,Safety & Inspection,Building Inspectors,47-4011,After high school,Construction and Building Inspectors
 Skilled Trades & Related,Build (Construction),Boilermakers (Tank & Boiler Builders),47-2011,After high school,Boilermakers
 Skilled Trades & Related,Build (Construction),Commercial Divers,49-9092,Certificate or 2-year degree,Commercial Divers
@@ -66,19 +66,19 @@ Healthcare,Therapy & Rehab,Respiratory (Breathing) Therapists,29-1126,Certificat
 Healthcare,Therapy & Rehab,Physical Therapist Assistants,31-2021,Certificate or 2-year degree,Physical Therapist Assistants
 Healthcare,"Lab, Imaging & Health Tech",Health Records Specialists,29-2072,Certificate or 2-year degree,Medical Records Specialists
 Healthcare,Nursing & Patient Care,Licensed Practical Nurses (LPNs),29-2061,Certificate or 2-year degree,Licensed Practical and Licensed Vocational Nurses
-Healthcare,Therapy & Rehab,Occupational Therapists,29-1122,4-year degree or more,Occupational Therapists
+Healthcare,Therapy & Rehab,Occupational Therapists (Everyday Skills),29-1122,4-year degree or more,Occupational Therapists
 Healthcare,Therapy & Rehab,Physical Therapists,29-1123,4-year degree or more,Physical Therapists
 Healthcare,Nursing & Patient Care,Physician Assistants,29-1071,4-year degree or more,Physician Assistants
 Healthcare,Dental & Pharmacy,Pharmacists,29-1051,4-year degree or more,Pharmacists
 Healthcare,"Lab, Imaging & Health Tech",X-Ray Techs,29-2034,Certificate or 2-year degree,Radiologic Technologists and Technicians
-Healthcare,Therapy & Rehab,Occupational Therapy Assistants,31-2011,Certificate or 2-year degree,Occupational Therapy Assistants
+Healthcare,Therapy & Rehab,Occupational Therapy Assistants (Everyday Skills),31-2011,Certificate or 2-year degree,Occupational Therapy Assistants
 Healthcare,"Lab, Imaging & Health Tech",Phlebotomists (Blood Draw Techs),31-9097,Certificate or 2-year degree,Phlebotomists
 Healthcare,"Lab, Imaging & Health Tech",Surgical Techs,29-2055,Certificate or 2-year degree,Surgical Technologists
 Healthcare,Mental Health & Social Work,Social Workers,"21-1022, 21-1023",4-year degree or more,Social Workers (Healthcare & Mental Health)
 Healthcare,Therapy & Rehab,Massage Therapists,31-9011,Certificate or 2-year degree,Massage Therapists
 Healthcare,Dental & Pharmacy,Dental Assistants,31-9091,Certificate or 2-year degree,Dental Assistants
 Healthcare,"Lab, Imaging & Health Tech",Medical Lab Techs,29-2010,4-year degree or more,Clinical Laboratory Technologists and Technicians
-Healthcare,Dental & Pharmacy,Dental Hygienists,29-1292,Certificate or 2-year degree,Dental Hygienists
+Healthcare,Dental & Pharmacy,Dental Hygienists (Teeth Cleaning),29-1292,Certificate or 2-year degree,Dental Hygienists
 Teaching & Public Service,,Teachers (K–12),"25-2012, 25-2021, 25-2022, 25-2031",4-year degree or more,Teachers (Kindergarten through High School)
 Teaching & Public Service,,Special Education Teachers,"25-2052, 25-2058",4-year degree or more,Special Education Teachers
 Teaching & Public Service,,Preschool Teachers,25-2011,Certificate or 2-year degree,"Preschool Teachers, Except Special Education"
@@ -94,9 +94,9 @@ Transportation,,Boat Captains & River Pilots,53-5021,Certificate or 2-year degre
 Transportation,,Crane Operators,53-7021,After high school,Crane and Tower Operators
 Transportation,,Forklift Operators,53-7051,After high school,Industrial Truck and Tractor Operators
 Transportation,,Port & Cargo Loaders,"53-7072, 53-7121",After high school,Pump Operators & Cargo Loaders
-Transportation,,Ship Engineers,53-5031,Certificate or 2-year degree,Ship Engineers
-Transportation,,Avionics Technicians,49-2091,Certificate or 2-year degree,Avionics Technicians
-Transportation,,Cargo & Freight Agents,43-5011,After high school,Cargo and Freight Agents
+Transportation,,Ship Engineers (Engine Room),53-5031,Certificate or 2-year degree,Ship Engineers
+Transportation,,Avionics (Aircraft Electronics) Techs,49-2091,Certificate or 2-year degree,Avionics Technicians
+Transportation,,Shipping & Freight Agents,43-5011,After high school,Cargo and Freight Agents
 Misc,,Lawyers,23-1011,4-year degree or more,Lawyers
 Misc,,Paralegals,23-2011,Certificate or 2-year degree,Paralegals and Legal Assistants
 Misc,,Pest Control Technicians,37-2021,After high school,Pest Control Workers
