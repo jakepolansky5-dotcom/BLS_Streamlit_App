@@ -713,6 +713,34 @@
               "source": "CareerOneStop"
             }
           ]
+        },
+        {
+          "soc": "47-2073",
+          "name": "Heavy Equipment Operator",
+          "plural": "Heavy Equipment Operators",
+          "path_short": "On-the-job training or certificate",
+          "train_at": [
+            "onjob",
+            "college",
+            "preapp"
+          ],
+          "look_for": "heavy equipment operation or construction",
+          "awards": [
+            "cert"
+          ],
+          "prep": {
+            "skills": "Paying close attention, judging space and distance, and following safety rules.",
+            "classes": "Shop, math, and your school's Jump Start career classes in construction or heavy equipment.",
+            "talk_to": "A road or building crew. Ask what machines they run and how they learned.",
+            "try": "Build with blocks or LEGO bricks and plan how to move dirt and materials around a pretend job site."
+          },
+          "videos": [
+            {
+              "url": "https://www.careeronestop.org/Videos/CareerVideos/career-videos.aspx?videocode=47207300",
+              "title": "Career video",
+              "source": "CareerOneStop"
+            }
+          ]
         }
       ]
     },

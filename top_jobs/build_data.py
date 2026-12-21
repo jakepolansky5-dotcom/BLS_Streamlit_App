@@ -290,27 +290,18 @@ def regional_demand(codes: list[str], reg: dict) -> dict:
 def regional_lists(sector: dict, careers: list[dict], reg: dict, n: int) -> tuple[dict, dict]:
     """Each region's top jobs for one sector. Candidates are the sector's careers in occupations.csv (minus
     HEADLINE_EXCLUDE) that are in demand in the region. The list holds as many jobs as the statewide list: the
-    ones with the most openings in the region, except that the last place goes to the region's strongest
-    specialty when one isn't already listed: of the jobs that pass the scaled Top Jobs test there and have at
-    least SPECIALTY_SHARE times their fair share of openings, the most concentrated one. If too few careers are in demand there, the sector's careers with the most
-    openings in the region fill the list. A career with fewer than REGION_MIN_SHOWN openings a year in the region
-    is never listed, so a list can be shorter. Returns {rid: [career, ...]} and {rid: {name: reason}}."""
+    ones with the most openings in the region (specialty plays no part in the ranking). If too few careers are in
+    demand there, the sector's careers with the most openings in the region fill the list. A career with fewer than
+    REGION_MIN_SHOWN openings a year in the region is never listed, so a list can be shorter.
+    Returns {rid: [career, ...]} and {rid: {name: reason}}."""
     pool = [c for c in careers if c["group"] == sector["group"] and c["name"] not in HEADLINE_EXCLUDE]
     lists, why = {}, {}
     for rid in reg:
         st = {c["name"]: regional_stats(c["soc"], reg)[rid] for c in pool}
         by_open = sorted(pool, key=lambda c: -st[c["name"]]["openings"])
         hot = [c for c in by_open if st[c["name"]]["hot"]]
-        pick, reason = hot[:n - 1], {}
-        for c in pick:
-            reason[c["name"]] = "Most openings in the region"
-        spec = sorted((c for c in hot if c not in pick and st[c["name"]]["top_job"]
-                       and st[c["name"]]["ratio"] >= SPECIALTY_SHARE), key=lambda c: -st[c["name"]]["ratio"])
-        rest = [c for c in hot if c not in pick]
-        if spec and spec[0] is not (rest[0] if rest else None):
-            pick.append(spec[0]); reason[spec[0]["name"]] = "Regional specialty"
-        elif rest:
-            pick.append(rest[0]); reason[rest[0]["name"]] = "Most openings in the region"
+        pick = hot[:n]
+        reason = {c["name"]: "Most openings in the region" for c in pick}
         for c in by_open:  # too few careers in demand here: fill with the sector's next-biggest jobs
             if len(pick) >= n:
                 break
@@ -436,7 +427,7 @@ def main() -> None:
                     continue
                 s["lists"][rid].append(j["anchor"]); used.add(j["anchor"])
         region_report.append((s, lists, why))
-        s["jobs"] = [j for j in s["jobs"] if j["anchor"] in used]  # drop copy no region needs right now
+        # keep copy for every career, listed or not: All top jobs and the region view show its video and tips
         s.pop("statewide_count")
     jobs = [j for s in content["sectors"] for j in s["jobs"]]
     # Regional numbers for the table: openings, a demand label scaled to the region's size, growing fast there
