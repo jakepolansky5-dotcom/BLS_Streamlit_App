@@ -281,7 +281,9 @@ def regional_demand(codes: list[str], reg: dict) -> dict:
     """Openings per year in each region and the regions where the job counts as in demand (see the rule above)."""
     st = regional_stats(codes, reg)
     return {"region_openings": {rid: round(x["openings"]) for rid, x in st.items()},
-            "hot_regions": [rid for rid, x in st.items() if x["hot"]]}
+            "hot_regions": [rid for rid, x in st.items() if x["hot"]],
+            # regional specialties: pass the Top Jobs test there with at least SPECIALTY_SHARE times the fair share
+            "specialty_regions": [rid for rid, x in st.items() if x["hot"] and x["top_job"] and x["ratio"] >= SPECIALTY_SHARE]}
 
 
 def regional_lists(sector: dict, careers: list[dict], reg: dict, n: int) -> tuple[dict, dict]:

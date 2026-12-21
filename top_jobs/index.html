@@ -387,12 +387,6 @@ footer p { margin: 0; max-width: 85ch; }
 .ada-note { margin-top: .4rem; padding-top: .8rem; border-top: 1px solid rgba(255,255,255,.25); }
 .pickers { display: grid; gap: 1.1rem; }
 .map-pick { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: .5rem 1.1rem; align-items: center; max-width: 34rem; padding: .7rem .9rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
-.byreg-toggle { display: inline-flex; align-items: center; gap: .45rem; font: inherit; font-family: var(--font-ui); font-weight: 700; color: var(--brand-ink, #fff); background: var(--navy); border: 0; border-radius: 999px; padding: .6rem 1.1rem; cursor: pointer; margin-bottom: 1rem; }
-.byreg-toggle:hover { background: var(--green); }
-.byreg-toggle:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-.byreg-toggle .chev { width: 1.1rem; height: 1.1rem; transition: transform .15s ease; }
-.byreg-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
-@media (prefers-reduced-motion: reduce) { .byreg-toggle .chev { transition: none; } }
 .la-map { width: 100%; height: auto; display: block; }
 .la-map .rg { fill: #e3eaf0; stroke: var(--surface); stroke-width: 2.5; cursor: pointer; transition: fill .15s ease; }
 .la-map .rg:hover { fill: #b9cfe0; }
@@ -417,43 +411,25 @@ footer p { margin: 0; max-width: 85ch; }
 .map-side .linkish { font-size: .85rem; }
 .linkish { all: unset; cursor: pointer; color: var(--green-text); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .linkish:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 3px; }
-/* jobs by region */
-.byreg-controls { display: flex; flex-wrap: wrap; gap: .8rem 1.25rem; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
-.dl-btn { font: inherit; font-family: var(--font-ui); font-weight: 700; font-size: .92rem; color: var(--brand-ink, #fff); background: var(--navy); border: 0; border-radius: 999px; padding: .5rem 1rem; cursor: pointer; }
-.dl-btn:hover { background: var(--green); }
-.dl-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-.byreg-scroll { position: relative; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
-.byreg-scroll:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-.byreg-table { width: 100%; border-collapse: collapse; font-size: .9rem; font-variant-numeric: tabular-nums; }
-.byreg-table th, .byreg-table td { padding: .5rem .45rem; border-bottom: 1px solid var(--line); text-align: center; }
-.byreg-table thead th { font-family: var(--font-ui); font-size: .75rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); vertical-align: bottom; line-height: 1.2; }
-.byreg-table th[scope="row"], .byreg-table th.cn { text-align: left; position: sticky; left: 0; background: var(--surface); z-index: 1; min-width: 11rem; font-weight: 700; color: var(--ink); }
-.byreg-table th.cn { color: var(--muted); }
-.byreg-table .grp-row th { text-align: left; background: var(--tint); color: var(--navy); font-family: var(--font-body); font-size: 1rem; padding-top: .8rem; position: sticky; left: 0; }
-.byreg-table .rc.here { background: #e6f4ee; }
-.byreg-table thead .rc.here { color: var(--green-text); }
-.byreg-table .yes { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--green); color: #fff; }
-.byreg-table .yes svg { width: 1rem; height: 1rem; }
-.byreg-table .cnt { font-weight: 700; white-space: nowrap; }
-.byreg-table .of { font-weight: 400; color: var(--muted); }
+/* your region at a glance */
+.glance-chips { margin-bottom: 1.25rem; }
+.glance-empty, .glance-sum { margin: 0 0 1rem; color: var(--ink); }
+.glance-empty { padding: 1rem 1.1rem; background: var(--surface); border: 1px dashed var(--line); border-radius: 12px; color: var(--muted); }
+.glance-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; align-items: start; }
+.rg-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.2rem .9rem; min-width: 0; }
+.rg-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: .3rem; }
+.rg-top h3 { font-size: var(--step-1); font-weight: 800; }
+.rg-top .count { color: var(--muted); font-size: var(--step--1); }
+.rg-list { list-style: none; margin: 0; padding: 0; }
+.rg-list li { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem; gap: .2rem 1rem; align-items: center; padding-block: .55rem; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.rg-name { font-weight: 700; min-width: 0; overflow-wrap: anywhere; }
+.rg-num { font-size: var(--step--1); color: var(--muted); }
+.rg-num b { color: var(--ink); font-size: 1rem; }
+.spec { display: inline-block; font-family: var(--font-ui); font-size: .72rem; font-weight: 700; letter-spacing: .02em; padding: .05rem .45rem; border-radius: 999px; background: #e6f4ee; color: var(--green-text); border: 1px solid #bfe0d1; vertical-align: .1em; white-space: nowrap; }
+.glance-foot { margin: 1.25rem 0 0; font-size: var(--step--1); color: var(--muted); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-@media (max-width: 900px) {
-  /* narrow screens: full region names turned sideways so all 8 columns fit */
-  .byreg-table thead th.rc { vertical-align: bottom; padding: .5rem .1rem; }
-  .byreg-table thead th.rc .full { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; display: inline-block; text-transform: none; letter-spacing: 0; font-size: .78rem; }
-  .byreg-table th[scope="row"], .byreg-table th.cn { min-width: 9rem; max-width: 11rem; }
-  .byreg-table .of { display: none; }
-  .byreg-table th, .byreg-table td { padding: .45rem .3rem; }
-}
-@media (max-width: 480px) {
-  .byreg-table { font-size: .8rem; }
-  .byreg-table th, .byreg-table td { padding: .4rem .15rem; }
-  .byreg-table th[scope="row"], .byreg-table th.cn { min-width: 0; width: 7.5rem; max-width: 7.5rem; padding-left: .5rem; }
-  .byreg-table .yes { width: 1.2rem; height: 1.2rem; }
-  .byreg-table .yes svg { width: .8rem; height: .8rem; }
-  .byreg-table thead th { font-size: .66rem; letter-spacing: 0; }
-  .byreg-table .grp-row th { font-size: .9rem; }
-  }
+@media (max-width: 760px) { .glance-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 420px) { .rg-list li { grid-template-columns: minmax(0, 1fr) 5.6rem; gap: .2rem .6rem; } .rg-card { padding: .9rem .9rem .8rem; } }
 </style>
 </head>
 <body>
@@ -657,9 +633,9 @@ footer p { margin: 0; max-width: 85ch; }
       sec.querySelectorAll(".glance-scroll, .glance-hint, .glance-scroll + .src-note").forEach((el) => { el.hidden = none; });
       if (!note) return;
       note.hidden = !none;
-      note.innerHTML = none ? `No job in this sector has at least 5 openings a year in the ${esc(r.name)} region. Choose Statewide above, or <button type="button" class="linkish" data-open-byreg>see every job by region</button>.` : "";
+      note.innerHTML = none ? `No job in this sector has at least 5 openings a year in the ${esc(r.name)} region. Choose Statewide above, or <button type="button" class="linkish" data-open-byreg>see every job in demand in the region</button>.` : "";
     });
-    const br = document.getElementById("by-region"); if (br && br.dataset.ready && byRegOpen) renderByRegion();
+    const br = document.getElementById("by-region"); if (br && br.dataset.ready) renderByRegion();
   }
 
   function setRegion(id) {
@@ -856,41 +832,48 @@ footer p { margin: 0; max-width: 85ch; }
     if (again) { again.value = parish; again.focus(); }
   });
 
-  // ---------- jobs by region: every career, every region ----------
-  let byRegGroup = "", byRegOpen = false;
-  const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  // ---------- your region at a glance: every career in demand in the chosen region ----------
+  const glanceOpen = new Set();   // groups showing their full list
+  const GLANCE_N = 5;
   function renderByRegion() {
     const el = document.getElementById("by-region"); if (!el) return;
     el.dataset.ready = "1";
-    const r = region(), rule = data.sources.regional_rule;
-    const groups = data.groups.filter((g) => !byRegGroup || g.name === byRegGroup);
-    const head = regions.map((x) => `<th scope="col" class="rc${r && r.id === x.id ? " here" : ""}" title="${esc(x.name)} region"><span class="full">${esc(x.name)}</span></th>`).join("");
-    const body = groups.map((g) => `<tr class="grp-row"><th scope="rowgroup" colspan="${regions.length + 2}">${esc(g.name)}</th></tr>` + g.careers.map((c) => {
-      const hot = c.hot_regions || [];
-      return `<tr><th scope="row">${esc(c.name)}</th>
-        ${regions.map((x) => `<td class="rc${r && r.id === x.id ? " here" : ""}">${hot.includes(x.id) ? `<span class="yes">${CHECK}<span class="sr">In demand in ${esc(x.name)}</span></span>` : `<span class="sr">Not in demand in ${esc(x.name)}</span>`}</td>`).join("")}
-        <td class="cnt">${hot.length}<span class="of"> of ${regions.length}</span></td></tr>`;
-    }).join("")).join("");
-    const table = !byRegOpen ? "" : `
-      <div class="byreg-controls">
-        <div class="chips" role="group" aria-label="Filter by sector">
-          <button type="button" class="toggle" data-byreg-group="" aria-pressed="${!byRegGroup}">All sectors</button>
-          ${data.groups.map((g) => `<button type="button" class="toggle" data-byreg-group="${esc(g.name)}" aria-pressed="${byRegGroup === g.name}">${esc(g.name)}</button>`).join("")}
-        </div>
-        <button type="button" class="dl-btn" data-byreg-download>Download as a spreadsheet (CSV)</button>
-      </div>
-      <div class="byreg-scroll" tabindex="0" role="region" aria-label="Careers and the regions where they are in demand">
-        <table class="byreg-table"><thead><tr><th scope="col" class="cn">Career</th>${head}<th scope="col" class="cnt">Regions</th></tr></thead><tbody>${body}</tbody></table>
-      </div>
-`;
+    const r = region();
+    const chips = `<div class="chips glance-chips" role="group" aria-label="Louisiana regions">
+        ${regions.map((x) => `<button type="button" class="toggle" data-glance-region="${esc(x.id)}" aria-pressed="${!!(r && r.id === x.id)}">${esc(x.name)}</button>`).join("")}
+      </div>`;
+    let body = `<p class="glance-empty">Pick a region above to see its list.</p>`;
+    if (r) {
+      const lists = data.groups.map((g, gi) => {
+        const jobs = g.careers.filter((c) => (c.hot_regions || []).includes(r.id))
+          .sort((a, b) => ((b.region_openings || {})[r.id] || 0) - ((a.region_openings || {})[r.id] || 0));
+        return { g, gi, jobs };
+      }).filter((x) => x.jobs.length);
+      const total = lists.reduce((n, x) => n + x.jobs.length, 0);
+      const max = Math.max(1, ...lists.flatMap((x) => x.jobs.map((c) => (c.region_openings || {})[r.id] || 0)));
+      body = `<p class="glance-sum"><b>${total}</b> careers are in demand in the ${esc(r.name)} region. They are grouped by sector, with the most job openings first.</p>
+        <div class="glance-grid">${lists.map(({ g, gi, jobs }) => {
+          const open = glanceOpen.has(gi), shown = open ? jobs : jobs.slice(0, GLANCE_N);
+          return `<section class="rg-card" aria-labelledby="rg-h-${gi}">
+            <div class="rg-top"><h3 id="rg-h-${gi}">${esc(g.name)}</h3><span class="count">${jobs.length} ${jobs.length === 1 ? "career" : "careers"}</span></div>
+            <ol class="rg-list" id="rg-list-${gi}">${shown.map((c) => {
+              const n = (c.region_openings || {})[r.id] || 0, spec = (c.specialty_regions || []).includes(r.id);
+              return `<li><span class="rg-name">${esc(c.name)}${spec ? ` <span class="spec">Specialty</span>` : ""}</span>
+                <span class="rg-num"><b>${roughly(n).toLocaleString("en-US")}</b> a year<span class="meter" aria-hidden="true"><i style="width:${Math.max(4, Math.round((100 * n) / max))}%"></i></span></span></li>`;
+            }).join("")}</ol>
+            ${jobs.length > GLANCE_N ? `<button type="button" class="more" data-glance-more="${gi}" aria-expanded="${open}" aria-controls="rg-list-${gi}">${open ? "Show fewer" : `Show all ${jobs.length}`}</button>` : ""}
+          </section>`;
+        }).join("")}</div>`;
+    }
     el.innerHTML = `<div class="wrap">
       <div class="browse-head">
-        <p class="eyebrow">Every career, every region</p>
-        <h2 id="byreg-title">Jobs in demand by region</h2>
-        <p>A check means the career has at least 5 openings a year in that Louisiana Works region and is one of the region's top jobs or is in demand there: it passes the Top Jobs test in that region (projected to grow there, median pay of at least $${(rule.min_wage / 1000).toFixed(0)}K, and at least ${rule.state_openings} openings a year statewide, scaled to the region's size), or it is one of the region's biggest sources of openings (one of its ${rule.top_n} jobs with the most openings, or the region has its fair share of the job's openings and at least ${rule.min_openings} a year). Source: <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">${esc(data.sources.regional)}</a>.</p>
+        <p class="eyebrow">Your region at a glance</p>
+        <h2 id="byreg-title">${r ? `Jobs in demand in the ${esc(r.name)} region` : "Jobs in demand in your region"}</h2>
+        <p>Every career with at least 5 job openings a year in the region that is one of its top jobs or is in demand there. <span class="spec">Specialty</span> marks a job the region has far more of than its fair share (see the notes at the bottom of the page).</p>
       </div>
-      <button type="button" class="byreg-toggle" data-byreg-toggle aria-expanded="${byRegOpen}" aria-controls="byreg-body">${byRegOpen ? "Hide the table" : "Show every job by region"}${CHEV}</button>
-      <div id="byreg-body">${table}</div>
+      ${chips}
+      ${body}
+      <p class="glance-foot">Source: <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">${esc(data.sources.regional)}</a>. <button type="button" class="linkish" data-byreg-download>Download every career in every region (CSV)</button></p>
     </div>`;
   }
   renderByRegion();
@@ -901,17 +884,28 @@ footer p { margin: 0; max-width: 85ch; }
     return rows.map((r) => r.map(q).join(",")).join("\r\n");
   }
   document.addEventListener("click", (e) => {
-    const g = e.target.closest("[data-byreg-group]");
-    if (e.target.closest("[data-byreg-toggle]")) { byRegOpen = !byRegOpen; renderByRegion(); const t = document.querySelector("[data-byreg-toggle]"); if (t) t.focus(); return; }
+    const rb = e.target.closest("[data-glance-region]");
+    if (rb) {
+      const id = rb.dataset.glanceRegion;
+      setRegion(regionId === id ? null : id);
+      const again = document.querySelector(`[data-glance-region="${id}"]`); if (again) again.focus();
+      return;
+    }
+    const more = e.target.closest("[data-glance-more]");
+    if (more) {
+      const gi = Number(more.dataset.glanceMore);
+      if (glanceOpen.has(gi)) glanceOpen.delete(gi); else glanceOpen.add(gi);
+      renderByRegion();
+      const again = document.querySelector(`[data-glance-more="${gi}"]`); if (again) again.focus();
+      return;
+    }
     if (e.target.closest("[data-open-byreg]")) {
-      byRegOpen = true; renderByRegion();
       const sec = document.getElementById("by-region");
       const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       sec.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
-      const t = sec.querySelector("[data-byreg-toggle]"); if (t) t.focus({ preventScroll: true });
+      const t = sec.querySelector("h2"); if (t) { t.tabIndex = -1; t.focus({ preventScroll: true }); }
       return;
     }
-    if (g) { byRegGroup = g.dataset.byregGroup; renderByRegion(); const again = document.querySelector(`[data-byreg-group="${CSS.escape(byRegGroup)}"]`); if (again) again.focus(); return; }
     if (e.target.closest("[data-byreg-download]")) {
       const blob = new Blob(["\ufeff" + byRegionCsv()], { type: "text/csv;charset=utf-8" });
       const a = document.createElement("a");
@@ -1054,6 +1048,8 @@ footer p { margin: 0; max-width: 85ch; }
     <p>Training near you combines two sources. College programs: ${data.training_source ? `<a href="${esc(data.training_source.url)}" target="_blank" rel="noopener">${esc(data.training_source.label)}</a>` : "U.S. Department of Education IPEDS"}; a school is listed if it awarded a program the federal crosswalk links to the job, at the levels that job needs. State-approved training: ${(data.training_source || {}).approved && data.training_source.approved.url ? `<a href="${esc(data.training_source.approved.url)}" target="_blank" rel="noopener">${esc(data.training_source.approved.label)}</a>` : "Louisiana's Eligible Training Provider List"}, which adds non-credit courses, private training schools, and workforce programs, matched by the occupations each program lists, with program length where reported. Check with each provider for current offerings.</p>
     <p>"How to get there" is a plain-language summary. Each one links to the U.S. Bureau of Labor Statistics' Occupational Outlook Handbook (or O*NET OnLine) page that explains that path in more detail.</p>
     <p>Your region: when you pick a region, each sector shows that region's own top jobs (5, or 4 for Teaching &amp; Public Service). They come from every career in the sector that is in demand in the region: it passes the Top Jobs test there (projected to grow there, median pay of at least $${(src.regional_rule.min_wage / 1000).toFixed(0)}K, and at least ${src.regional_rule.state_openings} openings a year statewide, scaled to the region's size), or it is one of the region's biggest sources of openings (one of its ${src.regional_rule.top_n} jobs with the most openings, or the region has its fair share of the job's openings and at least ${src.regional_rule.min_openings} a year). The jobs with the most openings in the region make the list, and the last place goes to the region's strongest specialty: a job that passes the Top Jobs test there and has at least one and a half times its fair share of the state's openings. Where too few careers qualify, the sector's next-biggest jobs in the region fill the list. A job with fewer than 5 openings a year in a region is never shown there, so a few regional lists are shorter. Openings, demand labels, and "Growing fast" then show the region's numbers; demand labels use the statewide cutoffs scaled to the region's share of all openings. Pay stays statewide. From <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.regional)}</a>.</p>
+    <p><b>Fair share:</b> what a region would get of a job's statewide openings if that job were spread across Louisiana like all other jobs. For example, Houma has about 5% of all openings in the state, so its fair share of a job with 100 openings a year statewide is about 5.</p>
+    <p><b>Specialty:</b> a job that passes the Top Jobs test in a region and has at least 1.5 times its fair share there. For example, Houma expects about 16 openings a year for commercial divers, about 8 times its fair share of 2.</p>
     <p>Want to see every job? Explore the full forecasts and <a href="https://www.laworks.net/Stars/default.aspx" target="_blank" rel="noopener">Louisiana Star Jobs</a> on LA Works.</p>
     <p class="ada-note"><strong>Accessibility.</strong> Louisiana Works is an Equal Opportunity Employer/Program. Auxiliary aids and services are available upon request to individuals with disabilities. TDD: (800) 259-5154. Read the <a href="https://www.laworks.net/Disclaimer.asp" target="_blank" rel="noopener">Louisiana Works Accessibility Statement</a>.</p>`;
 })();

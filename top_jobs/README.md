@@ -132,7 +132,13 @@ in the region's top jobs, and why). `python top_jobs/make_region_list.py` turns 
 `PAY_HIDE` in `build_data.py` lists job codes whose pay is not shown (currently Industrial Engineering Technicians:
 BLS publishes no Louisiana estimate and the LA Works median looks unreliable).
 Data: LA Works 2024–2034 projections for each Regional Labor Market Area (`…AllProjRLMA1.xlsx` … `RLMA8.xlsx`,
-cached in `.cache/rlma`); `build_data.py` adds `region_openings` and `hot_regions` to every job and career.
+cached in `.cache/rlma`); `build_data.py` adds `region_openings`, `hot_regions`, and `specialty_regions` (passes the
+Top Jobs test there with at least `SPECIALTY_SHARE` times the fair share) to every job and career.
+
+"Your region at a glance" (`#by-region`, near the bottom of the page) replaces the old career × region checkmark grid:
+after a region is picked it lists every career in demand there (`hot_regions`), grouped by sector and sorted by the
+region's openings, 5 per sector with "Show all", and a Specialty tag from `specialty_regions`. Its CSV download still
+gives the full career × region grid. The page notes define "fair share" and "specialty".
 
 Map shapes: `region_map.json`, built from U.S. Census Bureau parish boundaries (us-atlas) by
 `tools/make_region_map.mjs`, which merges parishes into regions using `content.json` → `regions`. Rebuild it only
