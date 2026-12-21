@@ -495,7 +495,7 @@ footer p { margin: 0; max-width: 85ch; }
       <div class="browse-head">
         <p class="eyebrow">Every career, every sector</p>
         <h2 id="browse-title">All top jobs</h2>
-        <p>These are the jobs with the most openings in Louisiana each year. Each group shows its top 5. Open a group to see every career, sort by pay or training time, or pick how much school you want. If you pick a region, each career shows its job openings in that region and statewide, and groups are ordered by the region's openings. Pay shown is typical (median) pay in Louisiana, from the U.S. Bureau of Labor Statistics.</p>
+        <p>Every career on this site, grouped by sector. Each group shows the 5 with the most job openings; open a group to see them all, sort by pay or training time, or pick how much school you want. Choose Statewide or a region below: with a region, each career shows its openings there and statewide. Pay is typical (median) pay in Louisiana.</p>
       </div>
       <div class="browse-dl" id="browse-dl"></div>
       <div class="region-bar" data-uid="browse"></div>
@@ -516,7 +516,8 @@ footer p { margin: 0; max-width: 85ch; }
   const data = window.TOP_JOBS;
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const k = (n) => n ? "$" + Math.round(n / 1000) + "K" : "n/a";
-  const roughly = (n) => (n >= 1000 ? Math.round(n / 100) * 100 : n >= 25 ? Math.round(n / 10) * 10 : Math.max(1, Math.round(n))).toLocaleString("en-US");
+  // openings are forecasts, so every count is rounded: nearest 100 from 1,000, nearest 10 from 25, else nearest 5
+  const roughly = (n) => (n < 4.5 ? "Under 5" : (n >= 1000 ? Math.round(n / 100) * 100 : n >= 25 ? Math.round(n / 10) * 10 : Math.round(n / 5) * 5).toLocaleString("en-US"));
   const level = { "Very high demand": 3, "High demand": 2, "In demand": 1 };
   const article = (w) => (/^(HR\b|[aeiou])/i.test(w) ? "an " : "a ");
   const lower = (w) => w.split(" ").map((x) => (/^[A-Z][a-z]/.test(x) ? x.toLowerCase() : x)).join(" ");
@@ -533,7 +534,7 @@ footer p { margin: 0; max-width: 85ch; }
     const fast = r ? (j.region_growing_fast || []).includes(r.id) : j.growing_fast;
     return `
     <span class="demand">${bars(label)}${esc(label)}</span>
-    <span class="demand-sub">About ${roughly(n)} job opening${roughly(n) === "1" ? "" : "s"} every year${r ? ` in the ${esc(r.name)} region` : ""}</span>
+    <span class="demand-sub">About ${roughly(n)} job openings every year${r ? ` in the ${esc(r.name)} region` : ""}</span>
     ${fast ? '<span class="chip">Growing fast</span>' : ""}`;
   };
 
@@ -607,8 +608,9 @@ footer p { margin: 0; max-width: 85ch; }
 
   function regionBarHtml(uid) {
     const r = region();
-    return `<p class="region-q">${PIN}${r ? `Showing training near the ${esc(r.name)} region` : "Where do you live? Pick your region to see training near you."}</p>
-      <div class="chips" role="group" aria-label="Louisiana regions">
+    return `<p class="region-q">${PIN}${r ? `Showing job openings and training for the ${esc(r.name)} region` : "Showing statewide numbers. Pick your region to see its job openings and training near you."}</p>
+      <div class="chips" role="group" aria-label="Statewide or a Louisiana region">
+        <button type="button" class="toggle" data-region="" aria-pressed="${!regionId}">Statewide</button>
         ${regions.map((x) => `<button type="button" class="toggle" data-region="${esc(x.id)}" aria-pressed="${x.id === regionId}">${esc(x.name)}</button>`).join("")}
       </div>
       <label class="parish-pick">Not sure? Pick your parish:
@@ -1128,7 +1130,7 @@ footer p { margin: 0; max-width: 85ch; }
             <span class="paym">${k(c.pay)} typical pay</span></span>
         </span>
         ${(() => { const r = region(), n = opensHere(c);
-          const nums = r ? `<span class="opn-r"><b>${n ? roughly(n) : "0"}</b> <span class="rn">${esc(r.name)}</span></span><span class="opn-s">${roughly(c.openings)} statewide</span>`
+          const nums = r ? `<span class="opn-r"><b>${n ? roughly(n) : "None"}</b> <span class="rn">${esc(r.name)}</span></span><span class="opn-s">${roughly(c.openings)} statewide</span>`
             : `<b>${roughly(c.openings)}</b> a year`;
           return `<span class="opn">${nums}<span class="meter" aria-hidden="true"><i style="width:${Math.max(4, Math.round(100 * n / (max || 1)))}%"></i></span></span>`; })()}
         <span class="pay2">${k(c.pay)}<small>typical pay</small></span>
@@ -1209,14 +1211,15 @@ footer p { margin: 0; max-width: 85ch; }
 
   const src = data.sources;
   document.getElementById("sources").innerHTML = `
-    <p><strong>Where the numbers come from.</strong> Job demand: <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.projections)}</a>. "Very high demand" means at least 1,000 openings a year statewide, "High demand" at least 400, and every other job here is marked "In demand." "Growing fast" means the job is expected to grow 10% or more by 2034.</p>
-    <p>Pay: <a href="${esc(src.wages_url)}" target="_blank" rel="noopener">${esc(src.wages)}</a>. Starting pay is what the lower-paid quarter of Louisiana workers in each job earn (25th percentile); typical pay is the middle (median); "at the top" is what the highest-paid 10% earn (90th percentile). Statewide figures; most come straight from the BLS data service, and some from <a href="https://www.onetonline.org/" target="_blank" rel="noopener">O*NET OnLine</a>, which republishes the same BLS figures. They are estimates of what current workers earn, not guaranteed first-year pay.</p>
-    <p>In "All top jobs," careers that combine several job codes (like K–12 teachers) add up the openings of every code, and their pay is an average weighted by openings. Each career shows the least school you need to start.</p>
-    <p>Training near you combines two sources. College programs: ${data.training_source ? `<a href="${esc(data.training_source.url)}" target="_blank" rel="noopener">${esc(data.training_source.label)}</a>` : "U.S. Department of Education IPEDS"}; a school is listed if it awarded a program the federal crosswalk links to the job, at the levels that job needs. State-approved training: ${(data.training_source || {}).approved && data.training_source.approved.url ? `<a href="${esc(data.training_source.approved.url)}" target="_blank" rel="noopener">${esc(data.training_source.approved.label)}</a>` : "Louisiana's Eligible Training Provider List"}, which adds non-credit courses, private training schools, and workforce programs, matched by the occupations each program lists, with program length where reported. Check with each provider for current offerings.</p>
-    <p>"How to get there" is a plain-language summary. Each one links to the U.S. Bureau of Labor Statistics' Occupational Outlook Handbook (or O*NET OnLine) page that explains that path in more detail.</p>
-    <p>Your region: in Explore top jobs by region, each sector starts with the chosen region's own top jobs (5, or 4 for Teaching &amp; Public Service). They come from every career in the sector that is in demand in the region: it passes the Top Jobs test there (projected to grow there, median pay of at least $${(src.regional_rule.min_wage / 1000).toFixed(0)}K, and at least ${src.regional_rule.state_openings} openings a year statewide, scaled to the region's size), or it is one of the region's biggest sources of openings (one of its ${src.regional_rule.top_n} jobs with the most openings, or the region has its fair share of the job's openings and at least ${src.regional_rule.min_openings} a year). The jobs with the most openings in the region make the list, and the last place goes to the region's strongest specialty: a job that passes the Top Jobs test there and has at least one and a half times its fair share of the state's openings. Where too few careers qualify, the sector's next-biggest jobs in the region fill the list. A job with fewer than 5 openings a year in a region is never shown there, so a few regional lists are shorter. "Show all" adds every other career in demand in the region. Openings there are the region's own; pay stays statewide. The sector view always shows the statewide top jobs. The green bars compare jobs within the same sector. From <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.regional)}</a>.</p>
-    <p><b>Fair share:</b> what a region would get of a job's statewide openings if that job were spread across Louisiana like all other jobs. For example, Houma has about 5% of all openings in the state, so its fair share of a job with 100 openings a year statewide is about 5.</p>
-    <p><b>Specialty:</b> a job that passes the Top Jobs test in a region and has at least 1.5 times its fair share there. For example, Houma expects about 16 openings a year for commercial divers, about 8 times its fair share of 2.</p>
+    <p><strong>About the numbers</strong></p>
+    <p><b>Top Jobs.</b> A Top Job pays a typical (median) wage of at least $${(src.regional_rule.min_wage / 1000).toFixed(0)}K, has at least ${src.regional_rule.state_openings} job openings a year statewide, and is expected to grow by 2034. Each sector features its top jobs: 10 for Skilled Trades, Healthcare, and Science, Tech, and Engineering, 5 for Business and Transportation, and 4 for Teaching &amp; Public Service. In the first three sectors, the second five are the sector's other Top Jobs with the best mix of openings and typical pay. All top jobs also includes careers that qualify only in certain regions, like commercial divers in Houma.</p>
+    <p><b>Job openings</b> are yearly averages from <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.projections)}</a> and its regional forecasts. They count new jobs and jobs that open when workers retire or change careers. Openings are rounded: to the nearest 100 from 1,000, the nearest 10 from 25, and the nearest 5 below that. The downloads give the exact forecast numbers. <b>Very high demand</b> means 1,000 or more openings a year statewide, <b>High demand</b> 400 or more, and <b>Growing fast</b> 10% or more growth by 2034.</p>
+    <p><b>Pay</b> is what Louisiana workers earn, from <a href="${esc(src.wages_url)}" target="_blank" rel="noopener">${esc(src.wages)}</a> (some figures through <a href="https://www.onetonline.org/" target="_blank" rel="noopener">O*NET OnLine</a>). To start = 25th percentile, typical = median, at the top = 90th percentile. These are estimates for current workers, not a promised first-year salary. Pay is always statewide.</p>
+    <p><b>Regions.</b> In the region view, each sector starts with the region's own top jobs: the careers in demand there with the most openings, with the last spot going to the region's biggest specialty. A career is in demand in a region if it passes the Top Jobs test scaled to the region's size, or if it is one of the region's biggest sources of openings (one of its ${src.regional_rule.top_n} largest, or at least ${src.regional_rule.min_openings} openings a year and close to its fair share). Careers with fewer than 5 openings a year in a region are not shown there.</p>
+    <p><b>Fair share:</b> what a region would get of a job's statewide openings if the job were spread across Louisiana like all other jobs. Houma has about 5% of the state's openings, so its fair share of a job with 100 openings a year is about 5.</p>
+    <p><b>Specialty:</b> a job that passes the Top Jobs test in a region and has at least 1.5 times its fair share there. Houma expects about 15 openings a year for commercial divers, about 8 times its fair share of 2.</p>
+    <p><b>Combined careers,</b> like K–12 teachers, add up the openings of every job code in them; their pay is averaged, weighted by openings.</p>
+    <p><b>Training near you</b> lists schools that recently graduated students from a matching program (${data.training_source ? `<a href="${esc(data.training_source.url)}" target="_blank" rel="noopener">${esc(data.training_source.label)}</a>` : "U.S. Department of Education IPEDS"}), plus state-approved training from ${(data.training_source || {}).approved && data.training_source.approved.url ? `<a href="${esc(data.training_source.approved.url)}" target="_blank" rel="noopener">${esc(data.training_source.approved.label)}</a>` : "Louisiana's Eligible Training Provider List"}. Check with each school for current programs. <b>How to get there</b> links to the U.S. Bureau of Labor Statistics or O*NET page with more detail.</p>
     <p>Want to see every job? Explore the full forecasts and <a href="https://www.laworks.net/Stars/default.aspx" target="_blank" rel="noopener">Louisiana Star Jobs</a> on LA Works.</p>
     <p class="ada-note"><strong>Accessibility.</strong> Louisiana Works is an Equal Opportunity Employer/Program. Auxiliary aids and services are available upon request to individuals with disabilities. TDD: (800) 259-5154. Read the <a href="https://www.laworks.net/Disclaimer.asp" target="_blank" rel="noopener">Louisiana Works Accessibility Statement</a>.</p>`;
 })();

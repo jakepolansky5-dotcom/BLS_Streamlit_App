@@ -41,6 +41,7 @@ REGION_TOP_N, REGION_SHARE, REGION_MIN_OPENINGS = 100, 0.9, 15
 SPECIALTY_SHARE = 1.5
 # A job is never shown (or checked) in a region where it has fewer than this many openings a year
 REGION_MIN_SHOWN = 5
+REGION_LIST_N = 5          # a region's list per sector (statewide lists can be longer; Teaching keeps 4)
 # Careers kept off the headline lists (still in All careers)
 HEADLINE_EXCLUDE = {"Firefighters"}
 # No published Louisiana BLS wage and an LA Works median that looks unreliable (statewide $160K, Baton Rouge $65K):
@@ -423,7 +424,7 @@ def main() -> None:
     region_report = []
     for s in content["sectors"]:
         by_codes_job = {frozenset(j["codes"]): j for j in s["jobs"]}
-        lists, why = regional_lists(s, careers_all, reg, s["statewide_count"])
+        lists, why = regional_lists(s, careers_all, reg, min(REGION_LIST_N, s["statewide_count"]))
         s["lists"] = {"state": [j["anchor"] for j in s["jobs"] if j["statewide"]]}
         used = {j["anchor"] for j in s["jobs"] if j["statewide"]}
         for rid, picks in lists.items():
