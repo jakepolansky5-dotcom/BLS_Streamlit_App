@@ -386,6 +386,37 @@ footer p { margin: 0; max-width: 85ch; }
 }
 .ada-note { margin-top: .4rem; padding-top: .8rem; border-top: 1px solid rgba(255,255,255,.25); }
 .pickers { display: grid; gap: 1.1rem; }
+.doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.door { display: grid; gap: .25rem; align-content: start; text-align: left; cursor: pointer; padding: .95rem 1.1rem; border: 2px solid var(--navy); border-radius: 14px; background: var(--bg); color: var(--ink); font: inherit; font-family: var(--font-ui); }
+.door b { font-size: var(--step-1); line-height: 1.2; color: var(--navy); }
+.door span { font-size: var(--step--1); color: var(--muted); line-height: 1.35; }
+.door:hover { border-color: var(--green); }
+.door:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.door[aria-pressed="true"] { background: var(--navy); }
+.door[aria-pressed="true"] b { color: var(--on-navy); }
+.door[aria-pressed="true"] span { color: var(--on-navy); opacity: .85; }
+@media (max-width: 760px) { .doors { grid-template-columns: minmax(0, 1fr); gap: .55rem; } .door { padding: .75rem .9rem; } }
+.map-chips { gap: .4rem; }
+@media (max-width: 760px) { .top-region .map-pick { grid-template-columns: minmax(0, 1fr); max-width: none; } .top-region .la-map { max-width: 15rem; margin-inline: auto; } }
+@media (min-width: 761px) { .top-region .map-pick { max-width: 50rem; grid-template-columns: 15rem minmax(0, 1fr); padding: 1rem 1.2rem; } }
+.map-chips .toggle { font-size: .88rem; }
+.dl-row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.dl-row .dl-note { font-size: var(--step--1); color: var(--muted); }
+.dl-btn { font: inherit; font-family: var(--font-ui); font-weight: 700; font-size: .92rem; color: var(--brand-ink, #fff); background: var(--navy); border: 0; border-radius: 999px; padding: .5rem 1rem; cursor: pointer; }
+.dl-btn:hover { background: var(--green); }
+.dl-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.dl-msg { font-size: var(--step--1); color: var(--muted); margin: 0; }
+.dl-msg:empty { display: none; }
+.browse-dl { margin: -.5rem 0 1.25rem; display: grid; gap: .4rem; }
+.glance-foot { display: grid; gap: .5rem; }
+.rg-item { border-top: 1px solid var(--line); }
+.rg-item > .rg-row { all: unset; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem 1.1rem; gap: .2rem 1rem; align-items: center; width: 100%; padding-block: .55rem; cursor: pointer; font-variant-numeric: tabular-nums; }
+.rg-item > .rg-row:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
+.rg-row .chev-c { width: 1.1rem; height: 1.1rem; color: var(--muted); transition: transform .15s ease; }
+.rg-row[aria-expanded="true"] .chev-c { transform: rotate(180deg); }
+.rg-more-h { margin: .9rem 0 .2rem; font-family: var(--font-ui); font-size: .75rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.rg-card.open { grid-column: 1 / -1; }
+.rg-detail { margin: 0 0 .9rem; }
 .map-pick { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: .5rem 1.1rem; align-items: center; max-width: 34rem; padding: .7rem .9rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
 .la-map { width: 100%; height: auto; display: block; }
 .la-map .rg { fill: #e3eaf0; stroke: var(--surface); stroke-width: 2.5; cursor: pointer; transition: fill .15s ease; }
@@ -420,7 +451,6 @@ footer p { margin: 0; max-width: 85ch; }
 .rg-top h3 { font-size: var(--step-1); font-weight: 800; }
 .rg-top .count { color: var(--muted); font-size: var(--step--1); }
 .rg-list { list-style: none; margin: 0; padding: 0; }
-.rg-list li { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem; gap: .2rem 1rem; align-items: center; padding-block: .55rem; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
 .rg-name { font-weight: 700; min-width: 0; overflow-wrap: anywhere; }
 .rg-num { font-size: var(--step--1); color: var(--muted); }
 .rg-num b { color: var(--ink); font-size: 1rem; }
@@ -428,7 +458,7 @@ footer p { margin: 0; max-width: 85ch; }
 .glance-foot { margin: 1.25rem 0 0; font-size: var(--step--1); color: var(--muted); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 760px) { .glance-grid { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 420px) { .rg-list li { grid-template-columns: minmax(0, 1fr) 5.6rem; gap: .2rem .6rem; } .rg-card { padding: .9rem .9rem .8rem; } }
+@media (max-width: 420px) { .rg-item > .rg-row { grid-template-columns: minmax(0, 1fr) 5.6rem 1rem; gap: .2rem .6rem; } .rg-card { padding: .9rem .9rem .8rem; } }
 </style>
 </head>
 <body>
@@ -440,30 +470,39 @@ footer p { margin: 0; max-width: 85ch; }
     <p class="tagline">Your future works here.</p>
     <p class="lead"><b>Top Jobs</b> are those that both offer good wages and will be in-demand during the next decade. If you’re a current student in Louisiana and considering what you want to do after high school, take some time to explore the jobs on this site.</p>
     <div class="pickers">
-      <div class="cats">
+      <div class="doors" role="group" aria-label="How do you want to explore?">
+        <button type="button" class="door" data-view="sector" aria-pressed="false" aria-controls="view-sector"><b>Explore top jobs by sector</b><span>Skilled trades, healthcare, tech, and more</span></button>
+        <button type="button" class="door" data-view="region" aria-pressed="false" aria-controls="by-region"><b>Explore top jobs by region</b><span>See the jobs most in demand near you</span></button>
+        <button type="button" class="door" data-view="all" aria-pressed="false" aria-controls="all-careers"><b>Explore all top jobs</b><span>Every career, with pay, training, and data to download</span></button>
+      </div>
+      <div class="cats view-nav" id="nav-sector" hidden>
         <p class="cats-label">Choose a sector to see its top jobs</p>
         <ul class="jump" id="jump" aria-label="Sectors"></ul>
       </div>
-      <div class="top-region" id="top-region"></div>
+      <div class="top-region view-nav" id="top-region" hidden></div>
     </div>
   </div>
 </header>
 
 <main>
-  <div class="wrap pick-prompt" id="pick-prompt"><p>Pick a sector above to see its top jobs, what the work is like, how to get ready, and where to train near you.</p></div>
-  <div id="sectors"></div>
+  <div id="view-sector" hidden>
+    <div class="wrap pick-prompt" id="pick-prompt"><p>Pick a sector above to see its top jobs, what the work is like, how to get ready, and where to train near you.</p></div>
+    <div id="sectors"></div>
+  </div>
+  <div class="wrap pick-prompt" id="door-prompt"><p>Pick a way to explore above: by sector, by region, or every top job at once.</p></div>
   <section id="all-careers" class="browse" aria-labelledby="browse-title" hidden>
     <div class="wrap">
       <div class="browse-head">
-        <p class="eyebrow">Every career group</p>
-        <h2 id="browse-title">Browse all in-demand careers</h2>
+        <p class="eyebrow">Every career, every sector</p>
+        <h2 id="browse-title">All top jobs</h2>
         <p>These are the jobs with the most openings in Louisiana each year. Each group shows its top 5. Open a group to see every career, sort by pay or training time, or pick how much school you want. If you pick a region, each career shows its job openings in that region and statewide, and groups are ordered by the region's openings. Pay shown is typical (median) pay in Louisiana, from the U.S. Bureau of Labor Statistics.</p>
       </div>
+      <div class="browse-dl" id="browse-dl"></div>
       <div class="region-bar" data-uid="browse"></div>
       <div class="groups" id="groups"></div>
     </div>
   </section>
-  <section id="by-region" class="browse byreg" aria-labelledby="byreg-title"></section>
+  <section id="by-region" class="browse byreg" aria-labelledby="byreg-title" hidden></section>
 </main>
 
 <footer>
@@ -592,20 +631,22 @@ footer p { margin: 0; max-width: 85ch; }
       </svg>` : "";
     return `<div class="map-pick">${map}
       <div class="map-side">
-        <p class="cats-label">${PIN}Your region (optional)</p>
-        <p class="map-status" aria-live="polite">${r ? `Top jobs for the <b>${esc(r.name)}</b> region.` : `Showing all of Louisiana. Pick a region to see the jobs most in demand near you.`}</p>
-        <label class="map-parish" for="top-region-select"><span class="sr">Region or parish</span>
+        <p class="cats-label">${PIN}Pick your region</p>
+        <p class="map-status" aria-live="polite">${r ? `Showing top jobs for the <b>${esc(r.name)}</b> region.` : `Showing all of Louisiana. Tap the map or pick a region.`}</p>
+        <div class="chips map-chips" role="group" aria-label="Statewide or a Louisiana region">
+          <button type="button" class="toggle" data-glance-region="" aria-pressed="${!r}">Statewide</button>
+          ${regions.map((x) => `<button type="button" class="toggle" data-glance-region="${esc(x.id)}" aria-pressed="${!!(r && r.id === x.id)}">${esc(x.name)}</button>`).join("")}
+        </div>
+        <label class="map-parish" for="top-region-select">Not sure? Pick your parish:
           <select id="top-region-select" data-mini-region>
-            <option value="all"${r ? "" : " selected"}>Statewide (all of Louisiana)</option>
-            <optgroup label="Regions">${regions.map((x) => `<option value="r:${esc(x.id)}"${r && x.id === r.id ? " selected" : ""}>${esc(x.name)}</option>`).join("")}</optgroup>
-            <optgroup label="Parishes">${allParishes.map((p) => `<option value="p:${esc(p)}">${esc(p)}</option>`).join("")}</optgroup>
+            <option value="">Choose a parish</option>
+            ${allParishes.map((p) => `<option value="p:${esc(p)}">${esc(p)}</option>`).join("")}
           </select></label>
         ${r ? `<p class="map-parishes">The ${esc(r.name)} region includes ${esc(r.parishes.join(", "))} parishes.</p>` : ""}
-        <button type="button" class="linkish" data-open-byreg>See every job by region</button>
       </div></div>`;
   };
   function applyRegion() {
-    const r = region();
+    const r = null;   // the sector view always shows the statewide top jobs; regions have their own view
     const top = document.getElementById("top-region"); if (top) top.innerHTML = topRegionHtml();
     data.sectors.filter((s) => s.status === "live").forEach((s) => {
       const sec = document.getElementById(s.id); if (!sec) return;
@@ -632,7 +673,7 @@ footer p { margin: 0; max-width: 85ch; }
       sec.querySelectorAll(".glance-scroll, .glance-hint, .glance-scroll + .src-note").forEach((el) => { el.hidden = none; });
       if (!note) return;
       note.hidden = !none;
-      note.innerHTML = none ? `No job in this sector has at least 5 openings a year in the ${esc(r.name)} region. Choose Statewide above, or <button type="button" class="linkish" data-open-byreg>see every job in demand in the region</button>.` : "";
+      note.innerHTML = "";
     });
     const br = document.getElementById("by-region"); if (br && br.dataset.ready) renderByRegion();
   }
@@ -650,7 +691,29 @@ footer p { margin: 0; max-width: 85ch; }
 
   // ---------- categories: one section at a time ----------
   const CATS = data.sectors.filter((s) => s.status === "live").map((s) => s.id).concat("all-careers");
+  let view = null;
+  function setView(v, scroll = true) {
+    view = v;
+    document.querySelectorAll(".doors [data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+    document.getElementById("door-prompt").hidden = !!v;
+    document.getElementById("nav-sector").hidden = v !== "sector";
+    document.getElementById("view-sector").hidden = v !== "sector";
+    document.getElementById("top-region").hidden = v !== "region";
+    document.getElementById("by-region").hidden = v !== "region";
+    document.getElementById("all-careers").hidden = v !== "all";
+    try { if (v) localStorage.setItem("latj-view", v); } catch (e) { /* storage blocked */ }
+    if (scroll && v !== "sector") {
+      const el = document.getElementById(v === "region" ? "top-region" : "all-careers");
+      const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (el) el.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+    }
+  }
+  document.querySelector(".doors").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-view]"); if (b) setView(b.dataset.view);
+  });
   function showCategory(id, scroll = true) {
+    if (id === "all-careers") { setView("all", scroll); return; }
+    if (view !== "sector") setView("sector", false);
     CATS.forEach((c) => { const el = document.getElementById(c); if (el) el.hidden = c !== id; });
     document.getElementById("pick-prompt").hidden = true;
     document.querySelectorAll("#jump [data-cat]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.cat === id)));
@@ -682,7 +745,7 @@ footer p { margin: 0; max-width: 85ch; }
   // jump links
   document.getElementById("jump").innerHTML = data.sectors.filter((s) => s.status === "live").map((s, i) =>
     `<li><button type="button" data-cat="${esc(s.id)}" aria-pressed="false" aria-controls="${esc(s.id)}">${esc(s.name)}</button></li>`).join("")
-    + `<li><button type="button" data-cat="all-careers" aria-pressed="false" aria-controls="all-careers">All careers</button></li>`;
+;
   document.getElementById("jump").addEventListener("click", (e) => {
     const b = e.target.closest("[data-cat]");
     if (b) showCategory(b.dataset.cat);
@@ -807,7 +870,7 @@ footer p { margin: 0; max-width: 85ch; }
       const sel = own && own.querySelector("[data-mini-region]");
       if (sel) { sel.focus(); if (sel.showPicker) try { sel.showPicker(); } catch (err) { /* not allowed */ } return; }
       const scope = e.target.closest("section") || document;
-      const bar = scope.querySelector(".region-bar[data-uid]");
+      const bar = scope.querySelector(".region-bar[data-uid]") || (view === "region" ? document.getElementById("top-region") : null);
       if (!bar) return;
       const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       bar.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "center" });
@@ -831,60 +894,150 @@ footer p { margin: 0; max-width: 85ch; }
     if (again) { again.value = parish; again.focus(); }
   });
 
-  // ---------- your region at a glance: every career in demand in the chosen region ----------
-  const glanceOpen = new Set();   // groups showing their full list
+  // ---------- explore by region: each sector's top jobs in the chosen region, then the rest in demand there ----------
+  const glanceOpen = new Set();   // sector cards showing their full list
+  const glanceJobs = new Set();   // careers opened in the region view ("gi:idx")
   const GLANCE_N = 5;
+  // the sector behind each career group (by matching its featured jobs to the group's careers)
+  const groupSector = data.groups.map((g) => {
+    const names = new Set(g.careers.map((c) => c.name));
+    return data.sectors.filter((s) => s.status === "live").find((s) => s.jobs.some((j) => names.has(j.plural))) || null;
+  });
+  // the careers on each sector's top list, statewide ("state") and in each region
+  const topLists = {};
+  data.sectors.forEach((s) => Object.entries(s.lists || {}).forEach(([key, anchors]) => anchors.forEach((a) => {
+    const j = s.jobs.find((x) => x.anchor === a); if (!j) return;
+    (topLists[j.plural] = topLists[j.plural] || new Set()).add(key);
+  })));
+  const onTopList = (c, key) => !!(topLists[c.name] && topLists[c.name].has(key));
+
+  const glanceItem = (c, gi, n, max, r) => {
+    const idx = data.groups[gi].careers.indexOf(c), key = `${gi}:${idx}`, open = glanceJobs.has(key);
+    const spec = !!r && (c.specialty_regions || []).includes(r.id);
+    return `<li class="rg-item">
+      <button type="button" class="rg-row" data-glance-job="${key}" aria-expanded="${open}" aria-controls="rgd-${gi}-${idx}">
+        <span class="rg-name">${esc(c.name)}${spec ? ` <span class="spec">Specialty</span>` : ""}</span>
+        <span class="rg-num"><b>${roughly(n)}</b> a year<span class="meter" aria-hidden="true"><i style="width:${Math.max(4, Math.round((100 * n) / max))}%"></i></span></span>
+        ${CHEV.replace('class="chev"', 'class="chev-c"')}
+      </button>
+      <div class="crow-detail rg-detail" id="rgd-${gi}-${idx}" ${open ? "" : "hidden"}>${open ? careerDetail(c) : ""}</div>
+    </li>`;
+  };
+
   function renderByRegion() {
     const el = document.getElementById("by-region"); if (!el) return;
     el.dataset.ready = "1";
-    const r = region();
-    const chips = `<div class="chips glance-chips" role="group" aria-label="Statewide or a Louisiana region">
-        <button type="button" class="toggle" data-glance-region="" aria-pressed="${!r}">Statewide</button>
-        ${regions.map((x) => `<button type="button" class="toggle" data-glance-region="${esc(x.id)}" aria-pressed="${!!(r && r.id === x.id)}">${esc(x.name)}</button>`).join("")}
-      </div>`;
-    // statewide: every career on the site; a region: the careers in demand there
+    const r = region(), key = r ? r.id : "state";
     const opens = (c) => (r ? (c.region_openings || {})[r.id] || 0 : c.openings || 0);
-    let body = "";
-    {
-      const lists = data.groups.map((g, gi) => {
-        const jobs = g.careers.filter((c) => !r || (c.hot_regions || []).includes(r.id))
-          .sort((a, b) => opens(b) - opens(a));
-        return { g, gi, jobs };
-      }).filter((x) => x.jobs.length);
-      const total = lists.reduce((n, x) => n + x.jobs.length, 0);
-      const max = Math.max(1, ...lists.flatMap((x) => x.jobs.map(opens)));
-      body = `<p class="glance-sum">${r ? `<b>${total}</b> careers are in demand in the ${esc(r.name)} region. They are grouped by sector, with the most job openings in the region first.` : `All <b>${total}</b> careers on this site, grouped by sector, with the most job openings statewide first.`}</p>
-        <div class="glance-grid">${lists.map(({ g, gi, jobs }) => {
-          const open = glanceOpen.has(gi), shown = open ? jobs : jobs.slice(0, GLANCE_N);
-          return `<section class="rg-card" aria-labelledby="rg-h-${gi}">
-            <div class="rg-top"><h3 id="rg-h-${gi}">${esc(g.name)}</h3><span class="count">${jobs.length} ${jobs.length === 1 ? "career" : "careers"}</span></div>
-            <ol class="rg-list" id="rg-list-${gi}">${shown.map((c) => {
-              const n = opens(c), spec = !!r && (c.specialty_regions || []).includes(r.id);
-              return `<li><span class="rg-name">${esc(c.name)}${spec ? ` <span class="spec">Specialty</span>` : ""}</span>
-                <span class="rg-num"><b>${roughly(n).toLocaleString("en-US")}</b> a year<span class="meter" aria-hidden="true"><i style="width:${Math.max(4, Math.round((100 * n) / max))}%"></i></span></span></li>`;
-            }).join("")}</ol>
-            ${jobs.length > GLANCE_N ? `<button type="button" class="more" data-glance-more="${gi}" aria-expanded="${open}" aria-controls="rg-list-${gi}">${open ? "Show fewer" : `Show all ${jobs.length}`}</button>` : ""}
-          </section>`;
-        }).join("")}</div>`;
-    }
+    const lists = data.groups.map((g, gi) => {
+      const pool = g.careers.filter((c) => !r || (c.hot_regions || []).includes(r.id)).sort((a, b) => opens(b) - opens(a));
+      // a sector's own top list comes first (the same jobs the sector view features), then everything else in demand
+      let top = groupSector[gi] ? pool.filter((c) => onTopList(c, key)) : pool.slice(0, GLANCE_N);
+      if (!top.length) top = pool.slice(0, GLANCE_N);
+      const rest = pool.filter((c) => !top.includes(c));
+      return { g, gi, top, rest, all: top.concat(rest) };
+    }).filter((x) => x.all.length);
+    const total = lists.reduce((n, x) => n + x.all.length, 0);
+    const cards = lists.map(({ g, gi, top, rest, all }) => {
+      const open = glanceOpen.has(gi) || all.some((c) => glanceJobs.has(`${gi}:${data.groups[gi].careers.indexOf(c)}`) && rest.includes(c));
+      const max = Math.max(1, ...all.map(opens));   // bars scale within each sector
+      const row = (c) => glanceItem(c, gi, opens(c), max, r);
+      return `<section class="rg-card${open ? " open" : ""}" aria-labelledby="rg-h-${gi}">
+        <div class="rg-top"><h3 id="rg-h-${gi}">${esc(g.name)}</h3><span class="count">${all.length} ${all.length === 1 ? "career" : "careers"}</span></div>
+        <ol class="rg-list" id="rg-list-${gi}">${top.map(row).join("")}</ol>
+        ${rest.length && open ? `<p class="rg-more-h">More careers ${r ? "in demand in the region" : "in Louisiana"}</p><ol class="rg-list">${rest.map(row).join("")}</ol>` : ""}
+        ${rest.length ? `<button type="button" class="more" data-glance-more="${gi}" aria-expanded="${open}" aria-controls="rg-list-${gi}">${open ? "Show the top jobs only" : `Show all ${all.length}`}</button>` : ""}
+      </section>`;
+    }).join("");
     el.innerHTML = `<div class="wrap">
       <div class="browse-head">
-        <p class="eyebrow">Your region at a glance</p>
-        <h2 id="byreg-title">${r ? `Jobs in demand in the ${esc(r.name)} region` : "Top jobs across Louisiana"}</h2>
-        <p>${r ? "Every career with at least 5 job openings a year in the region that is one of its top jobs or is in demand there." : "Every career on this site, with its job openings a year across Louisiana. Pick a region to see the careers in demand there."} <span class="spec">Specialty</span> marks a job a region has far more of than its fair share (see the notes at the bottom of the page).</p>
+        <p class="eyebrow">Top jobs by region</p>
+        <h2 id="byreg-title">${r ? `Top jobs in the ${esc(r.name)} region` : "Top jobs across Louisiana"}</h2>
+        <p>${r ? `Each sector starts with the ${esc(r.name)} region's own top jobs. Show all to see every career with at least 5 job openings a year that is in demand there. <span class="spec">Specialty</span> marks a job the region has far more of than its fair share (see the notes at the bottom of the page).`
+          : "Each sector starts with its top jobs across Louisiana. Pick a region above to see the jobs most in demand near you."} Click a job to see what it's like and where to train.</p>
       </div>
-      ${chips}
-      ${body}
-      <p class="glance-foot">Source: <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">${esc(data.sources.regional)}</a>. <button type="button" class="linkish" data-byreg-download>Download every career in every region (CSV)</button></p>
+      <p class="glance-sum">${r ? `<b>${total}</b> careers are in demand in the ${esc(r.name)} region, grouped by sector, with the most job openings in the region first.` : `All <b>${total}</b> careers on this site, grouped by sector, with the most job openings statewide first.`}</p>
+      <div class="glance-grid">${cards}</div>
+      <div class="glance-foot">${downloadRow()}<p class="dl-msg">Source: <a href="${esc(data.sources.projections_url)}" target="_blank" rel="noopener">${esc(data.sources.regional)}</a>.</p></div>
     </div>`;
   }
-  renderByRegion();
-  function byRegionCsv() {
-    const q = (v) => `"${String(v).replace(/"/g, '""')}"`;
-    const rows = [["Group", "Career", "SOC code(s)", ...regions.map((x) => x.name + " region"), "Number of regions", "Openings per year (statewide)"]];
-    data.groups.forEach((g) => g.careers.forEach((c) => rows.push([g.name, c.name, c.soc.join(", "), ...regions.map((x) => ((c.hot_regions || []).includes(x.id) ? "In demand" : "")), (c.hot_regions || []).length, Math.round(c.openings)])));
-    return rows.map((r) => r.map(q).join(",")).join("\r\n");
+
+  // ---------- data downloads: every career, statewide and in every region (CSV or Excel) ----------
+  const downloadRow = () => `<div class="dl-row"><span class="dl-note">Download the data for every career and region:</span>
+      <button type="button" class="dl-btn" data-download="xlsx">Excel (.xlsx)</button>
+      <button type="button" class="dl-btn" data-download="csv">CSV</button></div>
+      <p class="dl-msg" data-dl-msg aria-live="polite"></p>`;
+  const yes = (b) => (b ? "Yes" : "");
+  function exportTables() {
+    const careers = [["Sector", "Career", "SOC code(s)", "Least school to start", "Job openings a year (Louisiana)", "Pay to start", "Typical pay", "Pay at the top", "Statewide top job",
+      ...regions.flatMap((x) => [`${x.name}: openings a year`, `${x.name}: in demand`, `${x.name}: top job`])]];
+    const byRegion = [["Region", "Sector", "Career", "SOC code(s)", "Job openings a year in the region", "Job openings a year (Louisiana)", "In demand in the region", "Regional specialty", "On the region's top jobs list"]];
+    data.groups.forEach((g) => g.careers.forEach((c) => {
+      careers.push([g.name, c.name, c.soc.join(", "), SCHOOL_LONG[c.education], Math.round(c.openings), c.pay_start || "", c.pay || "", c.pay_top || "", yes(onTopList(c, "state")),
+        ...regions.flatMap((x) => [(c.region_openings || {})[x.id] || 0, yes((c.hot_regions || []).includes(x.id)), yes(onTopList(c, x.id))])]);
+      regions.forEach((x) => byRegion.push([x.name, g.name, c.name, c.soc.join(", "), (c.region_openings || {})[x.id] || 0, Math.round(c.openings),
+        (c.hot_regions || []).includes(x.id) ? "Yes" : "No", (c.specialty_regions || []).includes(x.id) ? "Yes" : "No", onTopList(c, x.id) ? "Yes" : "No"]));
+    }));
+    return { careers, byRegion };
   }
+  const toCsv = (rows) => "\ufeff" + rows.map((r) => r.map((v) => (typeof v === "number" ? String(v) : `"${String(v).replace(/"/g, '""')}"`)).join(",")).join("\r\n");
+
+  // a small .xlsx writer: SpreadsheetML parts in an uncompressed zip
+  const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k2 = 0; k2 < 8; k2++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = (b) => { let c = 0xffffffff; for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+  function zip(files) {
+    const enc = new TextEncoder(), parts = [], dir = []; let off = 0;
+    files.forEach(([name, text]) => {
+      const nb = enc.encode(name), db = enc.encode(text), crc = crc32(db);
+      const h = new DataView(new ArrayBuffer(30));
+      h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(6, 0x0800, true); h.setUint32(14, crc, true);
+      h.setUint32(18, db.length, true); h.setUint32(22, db.length, true); h.setUint16(26, nb.length, true);
+      const d = new DataView(new ArrayBuffer(46));
+      d.setUint32(0, 0x02014b50, true); d.setUint16(4, 20, true); d.setUint16(6, 20, true); d.setUint16(8, 0x0800, true); d.setUint32(16, crc, true);
+      d.setUint32(20, db.length, true); d.setUint32(24, db.length, true); d.setUint16(28, nb.length, true); d.setUint32(42, off, true);
+      parts.push(new Uint8Array(h.buffer), nb, db); dir.push(new Uint8Array(d.buffer), nb);
+      off += 30 + nb.length + db.length;
+    });
+    const size = dir.reduce((n, x) => n + x.length, 0), e = new DataView(new ArrayBuffer(22));
+    e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, size, true); e.setUint32(16, off, true);
+    return new Blob([...parts, ...dir, new Uint8Array(e.buffer)], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
+  }
+  const xesc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "");
+  const colName = (i) => { let s = ""; i++; while (i) { const m = (i - 1) % 26; s = String.fromCharCode(65 + m) + s; i = Math.floor((i - 1) / 26); } return s; };
+  const sheetXml = (rows, widths) => `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${widths.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join("")}</cols><sheetData>${rows.map((r, ri) =>
+    `<row r="${ri + 1}">${r.map((v, ci) => { const ref = colName(ci) + (ri + 1), st = ri === 0 ? ' s="1"' : typeof v === "number" && /pay/i.test(rows[0][ci]) ? ' s="2"' : "";
+      return typeof v === "number" ? `<c r="${ref}"${st}><v>${v}</v></c>` : v === "" ? "" : `<c r="${ref}" t="inlineStr"${st}><is><t>${xesc(v)}</t></is></c>`; }).join("")}</row>`).join("")}</sheetData><autoFilter ref="A1:${colName(rows[0].length - 1)}${rows.length}"/></worksheet>`;
+  function toXlsx(sheets) {
+    const ns = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
+    return zip([
+      ["[Content_Types].xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join("")}</Types>`],
+      ["_rels/.rels", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+      ["xl/workbook.xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook ${ns}><sheets>${sheets.map((sh, i) => `<sheet name="${xesc(sh.name)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join("")}</sheets></workbook>`],
+      ["xl/_rels/workbook.xml.rels", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${sheets.map((_, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join("")}<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
+      ["xl/styles.xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="1"><numFmt numFmtId="164" formatCode="&quot;$&quot;#,##0"/></numFmts><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf><xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`],
+      ...sheets.map((sh, i) => [`xl/worksheets/sheet${i + 1}.xml`, sheetXml(sh.rows, sh.widths)]),
+    ]);
+  }
+
+  // the claude.ai viewer hands files over through its downloads capability; elsewhere a normal download link
+  let dlApi = null;
+  try { if (window.claude && window.claude.use) window.claude.use("downloads").then((x) => { dlApi = x; }, () => {}); } catch (e) { /* not in the viewer */ }
+  async function saveFile(filename, data, btn) {
+    const msg = btn.closest(".glance-foot, .browse-head, .wrap").querySelector("[data-dl-msg]");
+    const say = (t) => { if (msg) msg.textContent = t; };
+    say("");
+    if (dlApi) {
+      try { await dlApi.save({ filename, data }); say(`Saved ${filename}.`); }
+      catch (err) { say(err && err.code === "declined" ? "Download cancelled." : "This view can't save files. Open the page in a browser to download the data."); }
+      return;
+    }
+    const blob = data instanceof Blob ? data : new Blob([data], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = filename;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
   document.addEventListener("click", (e) => {
     const rb = e.target.closest("[data-glance-region]");
     if (rb) {
@@ -893,27 +1046,31 @@ footer p { margin: 0; max-width: 85ch; }
       const again = document.querySelector(`[data-glance-region="${id}"]`); if (again) again.focus();
       return;
     }
+    const gj = e.target.closest("[data-glance-job]");
+    if (gj) {
+      const key = gj.dataset.glanceJob;
+      glanceJobs.has(key) ? glanceJobs.delete(key) : glanceJobs.add(key);
+      renderByRegion();
+      const again = document.querySelector(`[data-glance-job="${key}"]`); if (again) again.focus();
+      return;
+    }
     const more = e.target.closest("[data-glance-more]");
     if (more) {
       const gi = Number(more.dataset.glanceMore);
-      if (glanceOpen.has(gi)) glanceOpen.delete(gi); else glanceOpen.add(gi);
+      if (glanceOpen.has(gi)) { glanceOpen.delete(gi); [...glanceJobs].filter((x) => x.startsWith(gi + ":")).forEach((x) => glanceJobs.delete(x)); } else glanceOpen.add(gi);
       renderByRegion();
       const again = document.querySelector(`[data-glance-more="${gi}"]`); if (again) again.focus();
       return;
     }
-    if (e.target.closest("[data-open-byreg]")) {
-      const sec = document.getElementById("by-region");
-      const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      sec.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
-      const t = sec.querySelector("h2"); if (t) { t.tabIndex = -1; t.focus({ preventScroll: true }); }
-      return;
-    }
-    if (e.target.closest("[data-byreg-download]")) {
-      const blob = new Blob(["\ufeff" + byRegionCsv()], { type: "text/csv;charset=utf-8" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob); a.download = "la-top-jobs-by-region.csv";
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    if (e.target.closest("[data-open-byreg]")) { setView("region"); return; }
+    const dl = e.target.closest("[data-download]");
+    if (dl) {
+      const t = exportTables(), day = data.sources.built || "";
+      if (dl.dataset.download === "csv") saveFile(`la-top-jobs-${day}.csv`, toCsv(t.careers), dl);
+      else saveFile(`la-top-jobs-${day}.xlsx`, toXlsx([
+        { name: "All careers", rows: t.careers, widths: [22, 34, 16, 26, 14, 12, 12, 12, 12, ...regions.flatMap(() => [14, 12, 10])] },
+        { name: "By region", rows: t.byRegion, widths: [14, 22, 34, 16, 14, 14, 12, 12, 14] },
+      ]), dl);
     }
   });
 
@@ -959,7 +1116,8 @@ footer p { margin: 0; max-width: 85ch; }
       <div class="pay-stats">${pays.map(([v, lbl]) => `<span class="pay-stat">${k(v)}<small>${lbl}</small></span>`).join("")}</div>
       <h5>Training near you</h5>
       <div>${train}</div>
-      ${spot ? `<a class="spot-link" href="#${esc(spot.anchor)}">See the video and how to get ready ↑</a>` : ""}`;
+      ${spot && spot.videos && spot.videos[0] ? `<h5>What's it like?</h5><p class="cd-desc"><a href="${esc(spot.videos[0].url)}" target="_blank" rel="noopener">${esc(spot.videos[0].title)} · ${esc(spot.videos[0].source)} ↗</a></p>` : ""}
+      ${spot && spot.prep ? `<h5>Get ready in middle &amp; high school</h5>${prepHtml(spot)}` : ""}`;
   };
   const careerRow = (c, max, gi) => {
     const idx = data.groups[gi].careers.indexOf(c), key = `${gi}:${idx}`, open = openCareers.has(key);
@@ -1042,14 +1200,21 @@ footer p { margin: 0; max-width: 85ch; }
     if (b.hasAttribute("data-toggle") && !st.open) card.scrollIntoView({ block: "nearest" });
   });
 
+  renderByRegion();
+  document.getElementById("browse-dl").innerHTML = downloadRow();
+  // reopen the view used last time (per browser), else wait for a choice
+  let lastView = null;
+  try { lastView = localStorage.getItem("latj-view"); } catch (e) { /* storage blocked */ }
+  if (["sector", "region", "all"].includes(lastView)) setView(lastView, false);
+
   const src = data.sources;
   document.getElementById("sources").innerHTML = `
     <p><strong>Where the numbers come from.</strong> Job demand: <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.projections)}</a>. "Very high demand" means at least 1,000 openings a year statewide, "High demand" at least 400, and every other job here is marked "In demand." "Growing fast" means the job is expected to grow 10% or more by 2034.</p>
     <p>Pay: <a href="${esc(src.wages_url)}" target="_blank" rel="noopener">${esc(src.wages)}</a>. Starting pay is what the lower-paid quarter of Louisiana workers in each job earn (25th percentile); typical pay is the middle (median); "at the top" is what the highest-paid 10% earn (90th percentile). Statewide figures; most come straight from the BLS data service, and some from <a href="https://www.onetonline.org/" target="_blank" rel="noopener">O*NET OnLine</a>, which republishes the same BLS figures. They are estimates of what current workers earn, not guaranteed first-year pay.</p>
-    <p>In "Browse all in-demand careers," careers that combine several job codes (like K–12 teachers) add up the openings of every code, and their pay is an average weighted by openings. Each career shows the least school you need to start.</p>
+    <p>In "All top jobs," careers that combine several job codes (like K–12 teachers) add up the openings of every code, and their pay is an average weighted by openings. Each career shows the least school you need to start.</p>
     <p>Training near you combines two sources. College programs: ${data.training_source ? `<a href="${esc(data.training_source.url)}" target="_blank" rel="noopener">${esc(data.training_source.label)}</a>` : "U.S. Department of Education IPEDS"}; a school is listed if it awarded a program the federal crosswalk links to the job, at the levels that job needs. State-approved training: ${(data.training_source || {}).approved && data.training_source.approved.url ? `<a href="${esc(data.training_source.approved.url)}" target="_blank" rel="noopener">${esc(data.training_source.approved.label)}</a>` : "Louisiana's Eligible Training Provider List"}, which adds non-credit courses, private training schools, and workforce programs, matched by the occupations each program lists, with program length where reported. Check with each provider for current offerings.</p>
     <p>"How to get there" is a plain-language summary. Each one links to the U.S. Bureau of Labor Statistics' Occupational Outlook Handbook (or O*NET OnLine) page that explains that path in more detail.</p>
-    <p>Your region: when you pick a region, each sector shows that region's own top jobs (5, or 4 for Teaching &amp; Public Service). They come from every career in the sector that is in demand in the region: it passes the Top Jobs test there (projected to grow there, median pay of at least $${(src.regional_rule.min_wage / 1000).toFixed(0)}K, and at least ${src.regional_rule.state_openings} openings a year statewide, scaled to the region's size), or it is one of the region's biggest sources of openings (one of its ${src.regional_rule.top_n} jobs with the most openings, or the region has its fair share of the job's openings and at least ${src.regional_rule.min_openings} a year). The jobs with the most openings in the region make the list, and the last place goes to the region's strongest specialty: a job that passes the Top Jobs test there and has at least one and a half times its fair share of the state's openings. Where too few careers qualify, the sector's next-biggest jobs in the region fill the list. A job with fewer than 5 openings a year in a region is never shown there, so a few regional lists are shorter. Openings, demand labels, and "Growing fast" then show the region's numbers; demand labels use the statewide cutoffs scaled to the region's share of all openings. Pay stays statewide. From <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.regional)}</a>.</p>
+    <p>Your region: in Explore top jobs by region, each sector starts with the chosen region's own top jobs (5, or 4 for Teaching &amp; Public Service). They come from every career in the sector that is in demand in the region: it passes the Top Jobs test there (projected to grow there, median pay of at least $${(src.regional_rule.min_wage / 1000).toFixed(0)}K, and at least ${src.regional_rule.state_openings} openings a year statewide, scaled to the region's size), or it is one of the region's biggest sources of openings (one of its ${src.regional_rule.top_n} jobs with the most openings, or the region has its fair share of the job's openings and at least ${src.regional_rule.min_openings} a year). The jobs with the most openings in the region make the list, and the last place goes to the region's strongest specialty: a job that passes the Top Jobs test there and has at least one and a half times its fair share of the state's openings. Where too few careers qualify, the sector's next-biggest jobs in the region fill the list. A job with fewer than 5 openings a year in a region is never shown there, so a few regional lists are shorter. "Show all" adds every other career in demand in the region. Openings there are the region's own; pay stays statewide. The sector view always shows the statewide top jobs. The green bars compare jobs within the same sector. From <a href="${esc(src.projections_url)}" target="_blank" rel="noopener">${esc(src.regional)}</a>.</p>
     <p><b>Fair share:</b> what a region would get of a job's statewide openings if that job were spread across Louisiana like all other jobs. For example, Houma has about 5% of all openings in the state, so its fair share of a job with 100 openings a year statewide is about 5.</p>
     <p><b>Specialty:</b> a job that passes the Top Jobs test in a region and has at least 1.5 times its fair share there. For example, Houma expects about 16 openings a year for commercial divers, about 8 times its fair share of 2.</p>
     <p>Want to see every job? Explore the full forecasts and <a href="https://www.laworks.net/Stars/default.aspx" target="_blank" rel="noopener">Louisiana Star Jobs</a> on LA Works.</p>

@@ -135,10 +135,15 @@ Data: LA Works 2024–2034 projections for each Regional Labor Market Area (`…
 cached in `.cache/rlma`); `build_data.py` adds `region_openings`, `hot_regions`, and `specialty_regions` (passes the
 Top Jobs test there with at least `SPECIALTY_SHARE` times the fair share) to every job and career.
 
-"Your region at a glance" (`#by-region`, near the bottom of the page) replaces the old career × region checkmark grid.
-Statewide (the default) lists all careers by statewide openings; after a region is picked it lists every career in
-demand there (`hot_regions`) by the region's openings. Both are grouped by sector, 5 per sector with "Show all", and a Specialty tag from `specialty_regions`. Its CSV download still
-gives the full career × region grid. The page notes define "fair share" and "specialty".
+The page opens with three buttons that each show one view (the last choice is remembered per browser):
+**Explore top jobs by sector** (sector buttons, then each sector's statewide top jobs with full details),
+**Explore top jobs by region** (`#by-region`: the map, region buttons with Statewide, and a parish picker; each sector
+card starts with that region's own top list from `lists`, then "Show all" adds every career in demand there by
+regional openings, with Specialty tags from `specialty_regions`), and **Explore all top jobs** (`#all-careers`).
+The region choice is shared: it also sets "Training near you" everywhere. Green bars compare jobs within one sector.
+The region and all-jobs views offer **Excel (.xlsx)** and **CSV** downloads built in the browser: "All careers"
+(statewide numbers, pay, and openings / in demand / top job for each region) and, in the workbook, "By region"
+(one row per career and region). In the claude.ai preview the files go through the viewer's downloads capability.
 
 Map shapes: `region_map.json`, built from U.S. Census Bureau parish boundaries (us-atlas) by
 `tools/make_region_map.mjs`, which merges parishes into regions using `content.json` → `regions`. Rebuild it only
