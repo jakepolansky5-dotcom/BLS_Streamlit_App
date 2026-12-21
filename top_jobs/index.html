@@ -413,8 +413,7 @@ footer p { margin: 0; max-width: 85ch; }
 .linkish:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 3px; }
 /* your region at a glance */
 .glance-chips { margin-bottom: 1.25rem; }
-.glance-empty, .glance-sum { margin: 0 0 1rem; color: var(--ink); }
-.glance-empty { padding: 1rem 1.1rem; background: var(--surface); border: 1px dashed var(--line); border-radius: 12px; color: var(--muted); }
+.glance-sum { margin: 0 0 1rem; color: var(--ink); }
 .glance-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; align-items: start; }
 .rg-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.2rem .9rem; min-width: 0; }
 .rg-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: .3rem; }
@@ -839,25 +838,28 @@ footer p { margin: 0; max-width: 85ch; }
     const el = document.getElementById("by-region"); if (!el) return;
     el.dataset.ready = "1";
     const r = region();
-    const chips = `<div class="chips glance-chips" role="group" aria-label="Louisiana regions">
+    const chips = `<div class="chips glance-chips" role="group" aria-label="Statewide or a Louisiana region">
+        <button type="button" class="toggle" data-glance-region="" aria-pressed="${!r}">Statewide</button>
         ${regions.map((x) => `<button type="button" class="toggle" data-glance-region="${esc(x.id)}" aria-pressed="${!!(r && r.id === x.id)}">${esc(x.name)}</button>`).join("")}
       </div>`;
-    let body = `<p class="glance-empty">Pick a region above to see its list.</p>`;
-    if (r) {
+    // statewide: every career on the site; a region: the careers in demand there
+    const opens = (c) => (r ? (c.region_openings || {})[r.id] || 0 : c.openings || 0);
+    let body = "";
+    {
       const lists = data.groups.map((g, gi) => {
-        const jobs = g.careers.filter((c) => (c.hot_regions || []).includes(r.id))
-          .sort((a, b) => ((b.region_openings || {})[r.id] || 0) - ((a.region_openings || {})[r.id] || 0));
+        const jobs = g.careers.filter((c) => !r || (c.hot_regions || []).includes(r.id))
+          .sort((a, b) => opens(b) - opens(a));
         return { g, gi, jobs };
       }).filter((x) => x.jobs.length);
       const total = lists.reduce((n, x) => n + x.jobs.length, 0);
-      const max = Math.max(1, ...lists.flatMap((x) => x.jobs.map((c) => (c.region_openings || {})[r.id] || 0)));
-      body = `<p class="glance-sum"><b>${total}</b> careers are in demand in the ${esc(r.name)} region. They are grouped by sector, with the most job openings first.</p>
+      const max = Math.max(1, ...lists.flatMap((x) => x.jobs.map(opens)));
+      body = `<p class="glance-sum">${r ? `<b>${total}</b> careers are in demand in the ${esc(r.name)} region. They are grouped by sector, with the most job openings in the region first.` : `All <b>${total}</b> careers on this site, grouped by sector, with the most job openings statewide first.`}</p>
         <div class="glance-grid">${lists.map(({ g, gi, jobs }) => {
           const open = glanceOpen.has(gi), shown = open ? jobs : jobs.slice(0, GLANCE_N);
           return `<section class="rg-card" aria-labelledby="rg-h-${gi}">
             <div class="rg-top"><h3 id="rg-h-${gi}">${esc(g.name)}</h3><span class="count">${jobs.length} ${jobs.length === 1 ? "career" : "careers"}</span></div>
             <ol class="rg-list" id="rg-list-${gi}">${shown.map((c) => {
-              const n = (c.region_openings || {})[r.id] || 0, spec = (c.specialty_regions || []).includes(r.id);
+              const n = opens(c), spec = !!r && (c.specialty_regions || []).includes(r.id);
               return `<li><span class="rg-name">${esc(c.name)}${spec ? ` <span class="spec">Specialty</span>` : ""}</span>
                 <span class="rg-num"><b>${roughly(n).toLocaleString("en-US")}</b> a year<span class="meter" aria-hidden="true"><i style="width:${Math.max(4, Math.round((100 * n) / max))}%"></i></span></span></li>`;
             }).join("")}</ol>
@@ -868,8 +870,8 @@ footer p { margin: 0; max-width: 85ch; }
     el.innerHTML = `<div class="wrap">
       <div class="browse-head">
         <p class="eyebrow">Your region at a glance</p>
-        <h2 id="byreg-title">${r ? `Jobs in demand in the ${esc(r.name)} region` : "Jobs in demand in your region"}</h2>
-        <p>Every career with at least 5 job openings a year in the region that is one of its top jobs or is in demand there. <span class="spec">Specialty</span> marks a job the region has far more of than its fair share (see the notes at the bottom of the page).</p>
+        <h2 id="byreg-title">${r ? `Jobs in demand in the ${esc(r.name)} region` : "Top jobs across Louisiana"}</h2>
+        <p>${r ? "Every career with at least 5 job openings a year in the region that is one of its top jobs or is in demand there." : "Every career on this site, with its job openings a year across Louisiana. Pick a region to see the careers in demand there."} <span class="spec">Specialty</span> marks a job a region has far more of than its fair share (see the notes at the bottom of the page).</p>
       </div>
       ${chips}
       ${body}
@@ -887,7 +889,7 @@ footer p { margin: 0; max-width: 85ch; }
     const rb = e.target.closest("[data-glance-region]");
     if (rb) {
       const id = rb.dataset.glanceRegion;
-      setRegion(regionId === id ? null : id);
+      setRegion(id || null);
       const again = document.querySelector(`[data-glance-region="${id}"]`); if (again) again.focus();
       return;
     }

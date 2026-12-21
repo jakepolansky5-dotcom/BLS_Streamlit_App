@@ -135,9 +135,9 @@ Data: LA Works 2024–2034 projections for each Regional Labor Market Area (`…
 cached in `.cache/rlma`); `build_data.py` adds `region_openings`, `hot_regions`, and `specialty_regions` (passes the
 Top Jobs test there with at least `SPECIALTY_SHARE` times the fair share) to every job and career.
 
-"Your region at a glance" (`#by-region`, near the bottom of the page) replaces the old career × region checkmark grid:
-after a region is picked it lists every career in demand there (`hot_regions`), grouped by sector and sorted by the
-region's openings, 5 per sector with "Show all", and a Specialty tag from `specialty_regions`. Its CSV download still
+"Your region at a glance" (`#by-region`, near the bottom of the page) replaces the old career × region checkmark grid.
+Statewide (the default) lists all careers by statewide openings; after a region is picked it lists every career in
+demand there (`hot_regions`) by the region's openings. Both are grouped by sector, 5 per sector with "Show all", and a Specialty tag from `specialty_regions`. Its CSV download still
 gives the full career × region grid. The page notes define "fair share" and "specialty".
 
 Map shapes: `region_map.json`, built from U.S. Census Bureau parish boundaries (us-atlas) by
